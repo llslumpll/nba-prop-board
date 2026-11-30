@@ -11,6 +11,10 @@ The user's targets: base rung 70%+ and the ladder cashing more often than not. T
 Replay Oct 28-Nov 25 (23 nights at Kalshi asks): base 21/23 (91%), ladder (base + next) cashed 15/23 (65%),
 +4 bonus 6/23 (26%); +8.1U on 31.1U staked. Both halves held (base 88% / 93%). Picked from a grid of 48 settings
 on 23 nights, so the live record decides. Locks when its game tips; graded each morning.
+Update 110 (Nov 30): the user wants the base to hit most of the time (the ladders are for fun). A base rung hits
+about as often as its price says, so the base band moved up to 85-95%. Re-run Oct 28-Nov 29 (24 nights, same
+player rule): 70-90% base 21/25 (84%, priced 79%), cashed 14/25, +4.0U; 85-95% base 22/24 (92%, priced 90%),
+cashed 17/24 (71%), +2.5U. Live at 70-90% (Nov 27-29): base 2/3, cashed 0/3.
 """
 from __future__ import annotations
 
@@ -23,7 +27,7 @@ import tipsters as T
 PATH = Path(__file__).resolve().parent.parent / "data" / "tipsters" / "nlbladder.json"
 STEPS = ((0, 1.0), (2, 0.25), (4, 0.1))
 PER_NIGHT = 1
-ASK_LO, ASK_HI = 0.70, 0.90
+ASK_LO, ASK_HI = 0.85, 0.95   # Nov 30 (update 110): base 70-90% -> 85-95%, so the base hits most nights
 MIN_RECENT = 28.0
 
 

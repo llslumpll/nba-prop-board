@@ -24,7 +24,7 @@ MIN_NIGHTS = 30
 REPLAY = {   # from each module's docstring / launch notes (claude/nba-site-status.md)
     "bestk": {"w": 97, "n": 110, "u": 17.1, "txt": "97-13 (88%) · +17.1U"},
     "role": {"w": 53, "n": 82, "u": 10.5, "txt": "53-29 (65%) · +10.5U"},
-    "nlblad": {"txt": "base 21/23 (91%) · cashed 15/23 (65%) · +8.1U"},
+    "nlblad": {"txt": "base 22/24 (92%) · cashed 17/24 (71%) · +2.5U (base 85-95%)"},
     "triple": {"txt": "cashed 11/21 (52%) · +12.1U"},
 }
 
@@ -77,7 +77,7 @@ def _ladders(s: dict | None) -> dict | None:
             "need": MIN_NIGHTS, "verdict": v, "cls": cls,
             "live": f"base {w}/{n}" + (f" ({round(100 * w / n)}%)" if n else "") + f" · cashed {site.get('full', 0)}/{n}",
             "price": round(100 * sum(ps) / len(ps)) if ps else None, "exp": round(sum(ps), 1), "u": u,
-            "replay": REPLAY["nlblad"]["txt"], "target": "base 70%+ · cash more often than not"}
+            "replay": REPLAY["nlblad"]["txt"], "target": "base hits most nights (85-95% priced) · cash more often than not"}
 
 
 def _triple(s: dict | None) -> dict | None:
