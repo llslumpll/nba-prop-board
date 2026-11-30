@@ -43,6 +43,8 @@ TIPSTERS = {
              "note": "Daily 'NBA Prop #1-6' cards with odds. Every posted pick graded here, but he never posts a miss himself. Added Nov 19."},
     "huncho": {"name": "HunchoGambles", "handle": "@HunchoGambles", "what": "straights", "honest": True,
                "note": "Nightly 'NBA PROP #1-7' posts with write-ups (role players, players coming back, matchups) and a running 'NBA RECORD' (66-43 on Nov 30) that matched the box scores when checked Nov 19; posts his losing days too. No odds posted: graded at -110 (est.). Only his points/rebounds/assists/threes props are tracked (free throws, FG made, blocks and 1Q props aren't on Kalshi). Added Nov 30, backfilled from Nov 25."},
+    "cgs": {"name": "CGS Edge Model", "handle": "@CGSEDGEMODEL", "what": "model props", "honest": True,
+            "note": "A betting model's daily NBA prop card (mostly unders on P+A / P+R combos) with Bovada odds, projections and a full recap every night. Since Nov 18 his posted results match the box scores (12-9); his own YTD count is 43-32. Our Nov 19 check of his earlier picks found 12-16, so the record here starts Nov 18. Added Nov 30."},
     "nlb": {"name": "Next Level Bets", "handle": "@NextLevelBets_", "what": "straights + ladder base rungs", "honest": False,
             "note": "Free 'NBA Play' props and ladders (base rung graded here). Over two seasons only his assists picks win (2025-26 written plays: assists 43-28, +5.6U; everything else lost), so every assists pick is tagged STANDOUT. Posts results only on winning days. Re-added Nov 26 (this season's ladders backfilled)."},
     "gobpm": {"name": "Goblin Polymarket", "handle": "@PotdPrizepicks", "what": "Polymarket daily combo", "honest": False,
