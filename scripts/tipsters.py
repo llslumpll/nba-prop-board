@@ -39,8 +39,6 @@ TIPSTERS = {
              "note": "Big nightly lists of 1U props (4-18 a night), running November record posted daily and it matches the box scores. Rarely posts odds: graded at -110 (est.). Added Nov 19."},
     "peaky": {"name": "PeakyProps", "handle": "@PeakyProps", "what": "straights", "honest": True,
               "note": "Daily 3-5 prop card at posted odds with a full recap. Best on assists, rebounds and reb+ast; points about break-even. Added Nov 19."},
-    "diogo": {"name": "tipsterdiogo", "handle": "@tipsterdiogo", "what": "straights", "honest": True,
-              "note": "'Sneaky Picks' / 'Fade Zone' props at posted odds, often collabs with WizBetz. Posts misses too. Added Nov 19."},
     "izzo": {"name": "IzzoBets", "handle": "@IzzoBets", "what": "straights", "honest": False,
              "note": "Daily 'NBA Prop #1-6' cards with odds. Every posted pick graded here, but he never posts a miss himself. Added Nov 19."},
     "nlb": {"name": "Next Level Bets", "handle": "@NextLevelBets_", "what": "straights + ladder base rungs", "honest": False,
@@ -58,7 +56,8 @@ TIPSTERS = {
 }
 SHORT_MAX = 210  # Sam's safest slip: the ones priced +210 or shorter are the ones that cashed
 DROPPED = ("FieldsFocus (61-60, -6.8U), vanishpicks (9-13, -5.4U), QuentinLocks (12-13, -3.6U), billhpicks (19-17, -0.5U), AngeloProps (7-6, -0.5U), swan_wbg (36-57, -25.4U), ZiggyBetsFR (ladders, 14-14 flat), "
-           "Bearprops (13-14 legs, never posts a loss)")
+           "Bearprops (13-14 legs, never posts a loss), "
+           "tipsterdiogo (23-22, -1.4U at posted odds; tail test 2-3, -1.5U; dropped Nov 30 weekly review, picks kept in picks.json)")
 LAB = {"pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "dd": "DOUBLE-DOUBLE"}
 PARTS = {"pts": ("pts",), "reb": ("reb",), "ast": ("ast",), "fg3m": ("fg3m",), "pra": ("pts", "reb", "ast"),
          "pr": ("pts", "reb"), "pa": ("pts", "ast"), "ra": ("reb", "ast")}
@@ -647,7 +646,7 @@ def model_check(leg: dict, odds, rows: dict) -> dict | None:
 
 def summary(box, sl: dict | None = None, now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
-    allp = _load(PICKS, {}).get("picks", [])
+    allp = [p for p in _load(PICKS, {}).get("picks", []) if p["tipster"] in TIPSTERS]  # dropped tipsters' history stays in picks.json
     st = _load(STATE, {"price": {}, "combos": {}})
     ply, team = _box_index(box)
     by_team, by_gid = _tips(sl)

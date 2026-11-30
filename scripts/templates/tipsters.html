@@ -149,7 +149,7 @@
   <p class="small dim">Every kind of pick the site tracks, graded against what you would have paid. The site learns from wins <i>and</i> losses: a kind only counts once its hit rate beats its price over enough picks. <b>Proven picks tonight</b> on the home page uses only PROVEN and PROMISING kinds.</p>
   {{ pvm.kinds_table(proven, u) }}{% endif %}
   <h2 class="hv-h3" id="agree">Tipster + our model</h2>
-  <p class="small dim">Each prop from the profitable tipsters (Dr. Profit, WizBetz, byrnetts, PeakyProps, tipsterdiogo, IzzoBets, Sam's straights) checked against our projection for that player. <b>Strong spot</b> = our projection is on his side, he projects for {{ tp.agree_min }}+ minutes, and the price is better than &minus;125. Their write-ups lean on role changes and starters' minutes; this shows when the numbers back them up.</p>
+  <p class="small dim">Each prop from the profitable tipsters (Dr. Profit, WizBetz, byrnetts, PeakyProps, IzzoBets, Sam's straights) checked against our projection for that player. <b>Strong spot</b> = our projection is on his side, he projects for {{ tp.agree_min }}+ minutes, and the price is better than &minus;125. Their write-ups lean on role changes and starters' minutes; this shows when the numbers back them up.</p>
   {% set ar = tp.agree_rec %}
   <div class="hv-rec pz-board">
     <div class="hv-tile"><b>{{ ar.strong.w }}-{{ ar.strong.l }}</b><span>strong spot &middot; {{ u(ar.strong.u) }}{% if ar.strong.per is not none %} &middot; {{ '%+d'|format(ar.strong.per) }}%/pick{% endif %}</span></div>
