@@ -1,0 +1,36 @@
+name: Logger alert (Mac asleep)
+
+# Dispatched by the hourly tipster-logger task when it can't reach the user's Mac.
+# Posts one wake-up message a day to Discord (alerts.py mac_asleep); fixed text, no inputs.
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: nba-site-repo-write   # shared by every workflow that commits to main
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post the wake-up message (once a day)
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python scripts/alerts.py mac_asleep
+      - name: Remember it was sent
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/alerts_state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Logger alert: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3; do git push -q && exit 0; git pull -q --rebase origin main; done
+          exit 1

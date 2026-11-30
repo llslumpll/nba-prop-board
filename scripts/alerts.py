@@ -16,6 +16,10 @@ What gets sent (each thing once; data/alerts_state.json remembers what was sent)
   * the site's picks (Nov 24): the 3x slip and Best 5 on Kalshi ~40 minutes before the first of their games tips,
     the 3x slip again when it locks if its legs changed since, and both results in the morning recap
   * a one-time "connected" message the first time the secret works
+  * logging gaps (Nov 30): the hourly tipster logger needs the user's Mac awake. When a logger run can't reach
+    the Mac it dispatches notify.yml (`python scripts/alerts.py mac_asleep`), which posts a wake-up message
+    once a day. Fallback: the first build after 4 PM CT on a game day with no tipster picks logged yet and the
+    first tip still ahead posts the same kind of message (once a day; skipped if the Mac alert already went out).
 """
 
 from __future__ import annotations
@@ -210,6 +214,58 @@ def site_pick_messages(date: str, now: datetime, sent: dict) -> list[tuple[str, 
     return out
 
 
+LOG_CHECK_HOUR_CT = 16   # after the 11:47 AM - 3:47 PM logger runs; 4:47 and 5:47 PM are still ahead
+LAST_LOGGER_RUN = "5:47 PM CT"
+
+
+def mac_asleep_text(date: str) -> str:
+    return (f"😴 **Tipster logger can't reach your Mac** ({date}). It needs the Mac awake with the Claude app open "
+            f"to read X. Wake it before the next run (hourly at :47, last at {LAST_LOGGER_RUN}). "
+            "If it's later than that, open Claude and say \"log today's tipster picks\".")
+
+
+def logging_gap_message(sl: dict, now: datetime, sent: dict) -> tuple[str, str] | None:
+    """Fallback for a whole afternoon with nothing logged (game days only, before the first tip)."""
+    date, games = sl.get("date"), sl.get("games") or []
+    if not date or not games:
+        return None
+    date = str(date)
+    local = now.astimezone(CT)
+    if local.hour < LOG_CHECK_HOUR_CT or local.strftime("%Y-%m-%d") != date:
+        return None
+    tips = [g["tip_utc"] if isinstance(g["tip_utc"], datetime) else datetime.fromisoformat(str(g["tip_utc"])) for g in games]
+    if now >= min(tips) or f"macasleep|{date}" in sent:
+        return None
+    try:
+        picks = json.loads((ROOT / "tipsters" / "picks.json").read_text()).get("picks", [])
+    except Exception:  # noqa: BLE001
+        return None
+    if any(str(r.get("date")) == date for r in picks):
+        return None
+    return (f"nolog|{date}", f"⚠️ **No tipster picks logged yet today** ({date}, first tip {_ct(min(tips))}). "
+                             f"Your Mac was probably asleep during the logger runs. Wake it and keep the Claude app open "
+                             f"(runs at :47 each hour, last at {LAST_LOGGER_RUN}); if it's later than that, open Claude and "
+                             "say \"log today's tipster picks\".")
+
+
+def mac_asleep(now: datetime | None = None) -> str:
+    """notify.yml entry point: one wake-up message a day (the slate date in New York)."""
+    now = now or datetime.now(timezone.utc)
+    url = _url()
+    if not url:
+        return "no webhook"
+    date = now.astimezone(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+    st = _load()
+    sent = st.setdefault("sent", {})
+    if f"macasleep|{date}" in sent:
+        return "already sent today"
+    if not _post(url, mac_asleep_text(date)):
+        return "post failed"
+    sent[f"macasleep|{date}"] = now.strftime("%Y-%m-%d %H:%M UTC")
+    _save(st, now)
+    return "sent"
+
+
 def recap_message(now: datetime) -> tuple[str, str] | None:
     """Once a day, the first build after 9 AM CT: yesterday's slate."""
     local = now.astimezone(CT)
@@ -304,6 +360,12 @@ def run(sl: dict, now: datetime | None = None, res: dict | None = None) -> dict:
             msgs.append(([k for k, _ in new[:12]], f"💰 **GOOD PRICE{'S' if len(new) > 1 else ''}: worth betting now**\n{body}\n{SITE}picks.html"))
     except Exception as e:  # noqa: BLE001
         print(f"Good-price check failed: {e}")
+    try:  # nothing logged by 4 PM CT on a game day: the Mac was probably asleep
+        gap = logging_gap_message(sl, now, sent)
+        if gap:
+            msgs.append(gap)
+    except Exception as e:  # noqa: BLE001
+        print(f"Logging-gap check failed: {e}")
     try:
         rc = recap_message(now)
         if rc:
@@ -327,3 +389,9 @@ def run(sl: dict, now: datetime | None = None, res: dict | None = None) -> dict:
                 st["connected"] = stamp
     _save(st, now)
     return {"enabled": True, "sent": n}
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["mac_asleep"]:
+        print(f"Mac-asleep alert: {mac_asleep()}")
