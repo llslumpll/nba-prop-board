@@ -10,16 +10,23 @@
 <article class="pz-card {{ 'pz-pending' if r.status != 'graded' else ('pz-won' if r.res == 'hit' else ('pz-lost' if r.res == 'miss' else '')) }}">
   <div class="pz-head"><div><div class="pz-title">{{ label }}</div>
     <div class="pz-sub">{% if r.posted_et %}POSTED {{ r.posted_et }}{% endif %}{% if r.game %} &middot; {{ r.game }}{% endif %}{% if r.tip %} &middot; {{ r.tip }}{% endif %}</div></div></div>
-  <div class="pz-tags"><span class="u-tag u-0">TRACKING ONLY</span>{% if r.out %} <span class="pr-tag pr-toohigh" style="margin-left:0">PLAYER OUT</span>{% endif %} {{ m.model_tag(r.model) }}</div>
+  <div class="pz-tags">{% if r.stake %}<span class="u-tag u-{{ (r.stake * 100)|int }}" title="Stake while this kind of pick stays PROVEN">{{ r.stake|fmtu }}U</span>{% else %}<span class="u-tag u-0">TRACKING ONLY</span>{% endif %}{% if r.out %} <span class="pr-tag pr-toohigh" style="margin-left:0">PLAYER OUT</span>{% endif %} {{ m.model_tag(r.model) }}</div>
   <ul class="pz-legs">{% set l = r.legs[0] %}
     <li class="pz-leg {{ 'pz-hit' if l.res == 'hit' else ('pz-miss' if l.res == 'miss' else '') }}"><span class="pz-res">{{ mres(l.res) }}</span>{% if r.team %}{{ m.badge(badge(r.team)) }}{% endif %}<span class="pz-what">{{ mleg(l) }}{% if l.actual is not none %} <span class="dim small">had {{ l.actual }}</span>{% endif %}{% if l.cut %} <span class="cut-tag" title="{{ l.cut.note if l.cut.injured else 'Played far fewer minutes than projected (injury, fouls, ejection or blowout).' }} Still counts: Kalshi settles on what he did once he plays.">{{ 'LEFT INJURED' if l.cut.injured else 'MINUTES CUT SHORT' }} &middot; {{ l.cut.min }} of {{ l.cut.proj }} min</span>{% endif %}</span>
-      <span class="pz-meta">{% if r.out %}<span class="stat-bad">Ruled out</span> <span class="dim small">&middot; skip, it will void</span>{% elif r.your %}<b>{{ r.your.odds }}</b> <span class="dim small">your price &middot; {{ r.your.src }} (posted {{ mam(r.odds) }})</span>{% else %}<b>{{ mam(r.odds) }}</b> <span class="dim small">posted{% if r.book %} ({{ r.book }}){% endif %} &middot; no matching Kalshi/Polymarket number yet</span>{% endif %}{{ m.model_meta(r.model) }}</span></li>
+      <span class="pz-meta">{% if r.out %}<span class="stat-bad">Ruled out</span> <span class="dim small">&middot; skip, it will void</span>{% elif r.your and r.your.lim_odds %}<b class="lim" title="Post a Kalshi limit order at this price instead of buying at the ask">post {{ r.your.lim_odds }}</b> <span class="dim small">buy now {{ r.your.odds }} &middot; Kalshi (posted {{ mam(r.odds) }})</span>{% elif r.your %}<b>{{ r.your.odds }}</b> <span class="dim small">your price &middot; {{ r.your.src }} (posted {{ mam(r.odds) }})</span>{% else %}<b>{{ mam(r.odds) }}</b> <span class="dim small">posted{% if r.book %} ({{ r.book }}){% endif %} &middot; no matching Kalshi/Polymarket number yet</span>{% endif %}{{ m.model_meta(r.model) }}</span></li>
   </ul>
 </article>
 {%- endmacro %}
 <section class="myboard" id="myboard">
   <h2 class="h2x">Your board tonight</h2>
   <p class="small dim">Everything that fits how you bet, in one place: <b>75%+ favorites</b>, picks from the tipsters with a <b>proven record</b>, and <b>safe lines</b> you can get cheaper than they really hit. Tracking only &middot; prices update with every build until tip.</p>
+
+  {% set mb = board.main %}
+  {% if mb %}<h3 class="hv-h3" id="main">Main bets tonight</h3>
+  <p class="small dim">Tipster props our model agrees with: the only picks on the site beating the price over time{% for k in mb.kinds %} &middot; <b>{{ k.name }}</b> {{ k.w }}-{{ k.n - k.w }}, {{ mu(k.u) }} ({{ k.status }}){% endfor %}. Strong spot 1U, model agrees 0.5U, staked only while the kind stays PROVEN. <b>Post</b> = put in a Kalshi limit order at that price instead of buying at the ask: on 7,276 past picks, buying at the ask lost 7.4% a bet after Kalshi's fee, posting at the middle broke even. It may not fill; if the price runs away, skip it.</p>
+  {% if mb.rows %}<div class="pz-grid">{% for r in mb.rows %}{{ pick_card(r, (r.who.name or r.tipster)|upper ~ (' · STRONG SPOT' if r.tag == 'strong' else ' · MODEL AGREES')) }}{% endfor %}</div>
+  <p class="small dim">Tonight: {{ mb.rows|length }} pick{{ 's' if mb.rows|length != 1 }} &middot; {{ mb.u|fmtu }}U total.</p>
+  {% else %}<p class="small dim">None yet tonight. These fill in as tipster picks are logged (hourly until 6 PM CT) and our projections come in, until each game tips.</p>{% endif %}{% endif %}
 
   {% set tx = board.tx %}
   {% if tx %}<h3 class="hv-h3" id="triple">3x slip tonight</h3>

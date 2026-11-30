@@ -48,7 +48,7 @@ def _kladder(date: str, player: str) -> dict:
         return {}
     for r in rows.values():
         if r.get("stat") == "ast" and T._norm(r.get("player", "")) == T._norm(player) and r.get("kladder"):
-            return {int(k): a for k, _b, a in r["kladder"] if a}
+            return {int(k): (b, a) for k, b, a in r["kladder"] if a}
     return {}
 
 
@@ -90,11 +90,13 @@ def sync(box, sl: dict, now: datetime | None = None, inj=None) -> None:
         tiers = []
         for step, (off, stake) in enumerate(STEPS):
             rung = l["rung"] + off
-            ask = l["ask"] if off == 0 else kl.get(rung)
+            ba = kl.get(rung) or (None, None)
+            ask = l["ask"] if off == 0 else ba[1]
             if not ask:
                 continue
+            lim = l.get("lim") if off == 0 else triple.limit(ba[0], ask)
             tiers.append({"player": l["player"], "stat": "ast", "rung": rung, "line": rung - 0.5, "side": "over",
-                          "ask": round(ask, 2), "stake": stake, "step": step, "team": l.get("team"), "opp": l.get("opp"),
+                          "ask": round(ask, 2), "lim": lim, "stake": stake, "step": step, "team": l.get("team"), "opp": l.get("opp"),
                           "game_id": l.get("game_id"), "tip": l.get("tip")})
         add.append({"player": l["player"], "team": l.get("team"), "opp": l.get("opp"), "tip": l.get("tip"),
                     "game_id": l.get("game_id"), "l5": l["l5"], "sea": l["sea"], "m5": l["m5"], "smin": l["smin"],
