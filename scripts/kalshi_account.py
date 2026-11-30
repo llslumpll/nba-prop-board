@@ -146,13 +146,16 @@ def build(fills: list, settlements: list, titles: dict) -> list[dict]:
         else:
             yes = (f.get("outcome_side") or "yes") == "yes"
             bought = True
-        b = by.setdefault(t, {"net": 0.0, "cash": 0.0, "fee": 0.0, "cost": 0.0, "n_yes": 0.0, "n_no": 0.0, "first": None})
+        b = by.setdefault(t, {"net": 0.0, "cash": 0.0, "fee": 0.0, "cost": 0.0, "n_yes": 0.0, "n_no": 0.0, "first": None,
+                                "n_mk": 0.0, "n_tk": 0.0})
         b["net"] += n if yes else -n
         b["cash"] += -n * yp if yes else n * yp
         b["fee"] += _f(f.get("fee_cost"))
         if bought:
             b["cost"] += n * (yp if yes else np_)
             b["n_yes" if yes else "n_no"] += n
+            if f.get("is_taker") is not None:   # update 111: posted (resting limit order) vs bought at the ask
+                b["n_tk" if f["is_taker"] else "n_mk"] += n
         ct = f.get("created_time") or ""
         if ct and (b["first"] is None or ct < b["first"]):
             b["first"] = ct
@@ -184,7 +187,8 @@ def build(fills: list, settlements: list, titles: dict) -> list[dict]:
                      "side": side, "line": "", "book": "Kalshi", "price": _am(avg), "kind": _kind(t),
                      "units": f"{staked / UNIT:.2f}", "units_f": round(staked / UNIT, 2),
                      "payout": round(1 / avg, 4) if 0 < avg < 1 else None, "result": result,
-                     "pl": round(pl / UNIT, 2) if pl is not None else 0.0, "row": 0})
+                     "pl": round(pl / UNIT, 2) if pl is not None else 0.0, "row": 0,
+                     "posted": round(b["n_mk"] / (b["n_mk"] + b["n_tk"]), 2) if (b["n_mk"] + b["n_tk"]) else None})
     rows.sort(key=lambda r: (r["date_iso"], r["ticker"]))
     for i, r in enumerate(rows, 1):
         r["row"] = 2000 + i
