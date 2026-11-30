@@ -26,7 +26,7 @@
   {% set tx = tp.triple %}{% set bk = tp.bestk %}{% set rs = tp.role %}
   {% if (tx and tx.tonight) or (bk and bk.tonight) %}
   <h2 class="hv-h3" id="site-picks">The site's picks tonight</h2>
-  <p class="small dim"><b>3x slip</b>: one Kalshi combo, the one most likely to cash at a 3x+ quote.{% if tx and tx.rec.n %} Record {{ tx.rec.w }} of {{ tx.rec.n }} cashed, {{ u(tx.rec.u) }}.{% endif %} <b>Best 5 on Kalshi</b>: five straight bets, the Kalshi legs with the biggest real edge.{% if bk and bk.rec.n %} Record {{ bk.rec.w }}-{{ bk.rec.n - bk.rec.w }}, {{ u(bk.rec.u) }}.{% endif %} Same cards as Your board; each leg shows live progress once its game tips.</p>
+  <p class="small dim"><b>3x slip</b>: one Kalshi combo, the one most likely to cash at a 3x+ quote.{% if tx and tx.rec.n %} Record {{ tx.rec.w }} of {{ tx.rec.n }} cashed, {{ u(tx.rec.u) }}.{% endif %} <b>Best 5 on Kalshi</b>: five straight bets, the Kalshi legs with the biggest real edge.{% if bk and bk.rec.n %} Record {{ bk.rec.w }}-{{ bk.rec.n - bk.rec.w }}, {{ u(bk.rec.u) }}.{% endif %} Same cards as Your board; each leg shows live progress once its game tips. <a href="#record">Live vs replay &rarr;</a></p>
   <div class="pz-grid">{% if tx and tx.tonight %}{{ cz.triple_card(tx.tonight, tp.lab, tp.p_to_am) }}{% endif %}{% if bk and bk.tonight %}{{ cz.bestk_card(bk.tonight, tp.lab, tp.p_to_am, 'BEST 5 ON KALSHI') }}{% endif %}</div>
   {% endif %}
   <p class="small dim">{{ tp.today }} &middot; Each pick is priced at the best line you could get when the site first saw it (Kalshi or Polymarket US at the same number, or FanDuel at the same line) and graded the same night. Picks are added when you ask Claude to log them.</p>
@@ -118,6 +118,21 @@
 <section class="hidden" data-tab-panel="tp:record">
   {% set txr = tp.triple %}{% set bkr = tp.bestk %}{% set rsr = tp.role %}
   {% if (txr and txr.nights) or (bkr and bkr.nights) or (rsr and rsr.nights) %}
+  {% set sc = tp.score %}{% if sc and sc.rows %}
+  <h2 class="hv-h3" id="scorecard">Live vs replay</h2>
+  <p class="small dim">Each of the site's picks started from a replay of earlier nights. This is how each one is doing for real since it went live, next to what its prices expected. <b>EARLY</b> = not enough picks yet to judge ({{ sc.rows[0].need }} legs for straights, 30 nights for ladders and the 3x slip); one bad week means little until then.</p>
+  <div class="sc-list">
+    {% for r in sc.rows %}<div class="sc-row">
+      <div class="sc-head"><b>{{ r.name }}</b> <span class="sc-v sc-{{ r.cls }}">{{ r.verdict }}</span></div>
+      <div class="sc-line"><span class="sc-k">LIVE</span> {{ r.live }} &middot; {{ u(r.u) }}{% if r.price is not none %} <span class="dim">&middot; priced {{ r.price }}%{% if r.price_word %} ({{ r.price_word }}){% endif %}</span>{% endif %}</div>
+      <div class="sc-line dim"><span class="sc-k">REPLAY</span> {{ r.replay }}</div>
+      {% if r.target %}<div class="sc-line dim"><span class="sc-k">GOAL</span> {{ r.target }}</div>{% endif %}
+      <div class="sc-bar" title="{{ r.n }} of {{ r.need }} {{ r.unit }} needed to judge"><i style="width:{{ [100, (100 * r.n / r.need)|round|int]|min }}%"></i></div>
+      <div class="sc-line small dim">{{ r.n }} of {{ r.need }} {{ r.unit }} graded</div>
+    </div>{% endfor %}
+  </div>
+  <p class="small dim">All four together since launch: <b>{{ u(sc.u) }}</b> at the site's stakes (1U a leg or slip; ladders 1U / 0.25U / 0.1U).</p>
+  {% endif %}
   <h2 class="hv-h3" id="site-record">The site's picks, every night</h2>
   <p class="small dim">Graded each morning against final box scores. 3x slip at 1U at its estimated Kalshi quote; Best 5 on Kalshi and Role-change assists at 1U a leg at Kalshi's ask. A leg whose player didn't play is void.</p>
   <div class="hv-rec pz-board">
