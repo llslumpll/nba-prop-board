@@ -32,7 +32,7 @@ import itertools
 import json
 import math
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from datetime import date as _date
 from pathlib import Path
 
@@ -63,11 +63,19 @@ def _key(ask, model_p, never_missed, sweet) -> str:
     return f"{_band(ask)}|{int(model_p - ask >= 0.05)}|{int(never_missed)}|{int(sweet)}"
 
 
+RECENT_DAYS = 14
+RECENT = {}   # bucket -> mean (hit - ask) over the last RECENT_DAYS days before the slate (update 112), set by calibrate()
+
+
 def calibrate(box, before: str) -> dict:
-    """{bucket: (hits - sum of asks) / (n + 50)} over every graded Kalshi rung leg before `before`. Cached per day."""
+    """{bucket: (hits - sum of asks) / (n + 50)} over every graded Kalshi rung leg before `before`. Cached per day.
+    Also fills RECENT: each bucket's raw edge over the last 14 days only, so Best 5 can bench a pattern that has
+    stopped beating the price (update 112)."""
+    global RECENT
     try:
         c = json.loads(CAL_PATH.read_text())
-        if c.get("before") == before:
+        if c.get("before") == before and "recent" in c:
+            RECENT = c["recent"]
             return c["adj"]
     except Exception:  # noqa: BLE001
         pass
@@ -76,6 +84,8 @@ def calibrate(box, before: str) -> dict:
     import siteladder as SL
     logs = SL._logs(box)
     acc: dict = {}
+    acc14: dict = {}
+    cut14 = (_date.fromisoformat(before) - timedelta(days=RECENT_DAYS)).isoformat()
     for f in sorted(glob.glob(str(T.PRED_DIR / "*.json"))):
         d = Path(f).stem[:10]
         if d < "2026-10-28" or d >= before:
@@ -106,9 +116,15 @@ def calibrate(box, before: str) -> dict:
                 a = acc.setdefault(k, [0, 0.0])
                 a[0] += 1
                 a[1] += (r["actual"] >= rung) - ask
+                if d >= cut14:
+                    b = acc14.setdefault(k, [0, 0.0])
+                    b[0] += 1
+                    b[1] += (r["actual"] >= rung) - ask
     adj = {k: round(v[1] / (v[0] + 50), 4) for k, v in acc.items()}
+    RECENT = {k: round(v[1] / v[0], 4) for k, v in acc14.items() if v[0]}
     CAL_PATH.parent.mkdir(parents=True, exist_ok=True)
-    CAL_PATH.write_text(json.dumps({"before": before, "adj": adj, "n": {k: v[0] for k, v in acc.items()}}, indent=1, sort_keys=True))
+    CAL_PATH.write_text(json.dumps({"before": before, "adj": adj, "n": {k: v[0] for k, v in acc.items()},
+                                    "recent": RECENT, "recent_n": {k: v[0] for k, v in acc14.items()}}, indent=1, sort_keys=True))
     return adj
 WIN = {"pts": (10, 2.0, 4.0), "reb": (4, 2.0, 3.0)}
 NAMES = {"pts": "points", "reb": "rebounds", "ast": "assists", "fg3m": "threes"}
@@ -178,11 +194,12 @@ def candidates(date: str, box, now: datetime, inj=None) -> list[dict]:
             h10 = sum(x[st] >= rung for x in lg) / len(lg)
             never = min(x[st] for x in lg) >= rung
             why = fits(st, rung, proj, h10)
-            est = min(0.99, ask + adj.get(_key(ask, mp, never, bool(why)), 0.0))
+            bk = _key(ask, mp, never, bool(why))
+            est = min(0.99, ask + adj.get(bk, 0.0))
             out.append({"player": r["player"], "team": r.get("team"), "opp": r.get("opp"), "stat": st, "rung": rung,
                         "line": rung - 0.5, "side": "over", "ask": round(ask, 2), "lim": limit(bid, ask), "p": round(T._kcost(ask), 4),
                         "model_p": round(mp, 3), "est": round(est, 4), "proj": round(proj, 1), "h10": round(h10, 2),
-                        "never": never, "why": why, "game_id": r.get("game_id"), "tip": r.get("tip_utc"), "min_down": None})
+                        "never": never, "why": why, "bucket": bk, "recent": RECENT.get(bk), "game_id": r.get("game_id"), "tip": r.get("tip_utc"), "min_down": None})
     return out
 
 

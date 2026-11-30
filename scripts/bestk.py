@@ -10,6 +10,14 @@ Both were in profit in each half-month. Legs come from triple.candidates (same f
 player not out/doubtful/questionable, no MINUTES DOWN flag, 5+ games) and each leg's real chance from triple.calibrate.
 One leg per player, edge over 1 point. A leg locks when its game tips; open slots refill until then.
 Graded every morning at 1U per leg at the Kalshi ask.
+
+Update 112 (Nov 30): a fairer re-test, walk-forward (each night calibrated only on EARLIER nights, as live) with
+Kalshi's taker fee, Nov 1-29: 111-21 (84% vs 78% priced), +8.8U at the ask (+13.1U posting at the middle), but the
+edge shrank every week: +8.1U, +2.0U, +1.7U, -3.0U. The early profit came from 60-70% rungs the player cleared in
+all of his last 10; lately the picks are mostly 80-85% assists rungs that hit at their price. Recency weighting,
+14-day windows, stricter edges, other price bands and fewer legs did not fix it. Benching a leg whose pattern
+(triple bucket) hasn't beaten the price by 2+ points over the last 14 days: 113-19, +10.8U, last week -1.0U
+instead of -3.0U. Modest; protective. From Dec 1.
 """
 from __future__ import annotations
 
@@ -24,6 +32,8 @@ PATH = Path(__file__).resolve().parent.parent / "data" / "tipsters" / "bestk.jso
 SIZE = 5
 ASK_LO, ASK_HI = 0.60, 0.90
 MIN_EDGE = 0.01
+RECENT_MIN = 0.02   # update 112: the leg's pattern must also have beaten the price by 2+ points over the last 14 days
+RECENT_FROM = "2026-12-01"   # not applied to Nov 30's board (already posted before tip)
 
 
 def _load() -> dict:
@@ -58,6 +68,8 @@ def sync(box, sl: dict, now: datetime | None = None, inj=None) -> None:
         if len(add) >= open_n:
             break
         if c["edge"] <= MIN_EDGE or c["player"] in players:
+            continue
+        if date >= RECENT_FROM and (c.get("recent") is None or c["recent"] < RECENT_MIN):   # update 112
             continue
         add.append(c)
         players.add(c["player"])
