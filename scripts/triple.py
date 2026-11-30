@@ -169,7 +169,7 @@ def candidates(date: str, box, now: datetime, inj=None) -> list[dict]:
             continue
         proj = float(r["projected"])
         mu, var = r.get("blend_mean") or r.get("projected"), r.get("var")
-        for rung, _b, ask in r["kladder"]:
+        for rung, bid, ask in r["kladder"]:
             if not ask or not ASK_LO <= ask <= ASK_HI:
                 continue
             mp = model.prob_over(st, mu, var, rung - 0.5) if mu is not None and var else None
@@ -180,10 +180,21 @@ def candidates(date: str, box, now: datetime, inj=None) -> list[dict]:
             why = fits(st, rung, proj, h10)
             est = min(0.99, ask + adj.get(_key(ask, mp, never, bool(why)), 0.0))
             out.append({"player": r["player"], "team": r.get("team"), "opp": r.get("opp"), "stat": st, "rung": rung,
-                        "line": rung - 0.5, "side": "over", "ask": round(ask, 2), "p": round(T._kcost(ask), 4),
+                        "line": rung - 0.5, "side": "over", "ask": round(ask, 2), "lim": limit(bid, ask), "p": round(T._kcost(ask), 4),
                         "model_p": round(mp, 3), "est": round(est, 4), "proj": round(proj, 1), "h10": round(h10, 2),
                         "never": never, "why": why, "game_id": r.get("game_id"), "tip": r.get("tip_utc"), "min_down": None})
     return out
+
+
+def limit(bid, ask) -> float | None:
+    """Where to post a Kalshi limit order (update 109): the middle of the bid/ask, rounded down to a cent but
+    always above the bid. On 17,886 Kalshi rungs priced 50-95% (Oct 20-Nov 29) the hit rate (71.0%) sat at the
+    middle (70.2%), below the ask (71.8%). With Kalshi's fees (taker 0.07*p*(1-p) when you buy at the ask; maker
+    0.0175*p*(1-p) on sports when a resting order fills): buying at the ask -3.1% a bet, posting here +0.4%.
+    The model's own over/under picks: -7.4% vs +0.1%. None when the spread is a cent or less (nothing to save)."""
+    if not bid or not ask or ask - bid < 0.015:
+        return None
+    return round(max(bid + 0.01, math.floor((bid + ask) / 2 * 100 + 1e-9) / 100), 2)
 
 
 def choose(legs: list[dict], target: float = TARGET) -> dict | None:

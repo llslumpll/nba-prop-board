@@ -2,6 +2,7 @@
 {% set SRCN = {'doc': 'Dr. Profit', 'wiz': 'WizBetz', 'byrn': 'byrnetts', 'peaky': 'PeakyProps', 'diogo': 'tipsterdiogo', 'izzo': 'IzzoBets', 'samb': 'Sam straight', 'sam': 'Sam slip', 'gobpm': 'Goblin combo', 'tacos': 'Safe Lines', 'fav': 'Favorites 75%+'} %}
 {# live tracker hook (Nov 24): filled in the browser from static/live.json once the leg's game tips #}
 {% macro lvx(l) -%}{%- if l.lv -%}<span class="lv" hidden data-lv="{{ l.lv.gid }}|{{ l.lv.pid }}|{{ l.stat }}|{{ l.lv.line }}|{{ l.lv.side }}|{{ l.lv.proj if l.lv.proj is not none else '' }}|{{ l.lv.pm if l.lv.pm is not none else '' }}"></span>{%- elif l.lvg -%}<span class="lv" hidden data-lvg="{{ l.lvg }}"></span>{%- endif -%}{%- endmacro %}
+{% macro post(l, p_to_am) -%}{%- if l.lim and l.lim < l.ask -%}<b class="lim" title="Post a limit order at this price instead of buying at the ask">post {{ p_to_am(l.lim) }}</b> <span class="dim small">buy now {{ p_to_am(l.ask) }}</span>{%- else -%}<b>{{ p_to_am(l.ask) }}</b>{%- endif -%}{%- endmacro %}
 {% macro cres(r) -%}{{ {'hit': '&#10004;', 'miss': '&#10008;', 'push': '&ndash;', 'void': '&ndash;'}.get(r, '&#9675;')|safe }}{%- endmacro %}
 {% macro cushion_card(t, c, lab, p_to_am) %}
 <article class="pz-card {{ 'pz-pending' if t.status != 'graded' else ('pz-won' if t.hit else 'pz-lost') }}">
@@ -59,7 +60,8 @@
   <div class="pz-tags"><span class="u-tag u-0">TRACKING ONLY</span> <span class="anchor-tag">ALL LEGS ON KALSHI</span></div>
   <ul class="pz-legs">{% for l in s.legs %}<li class="pz-leg {{ 'pz-hit' if l.res == 'hit' else ('pz-miss' if l.res == 'miss' else '') }}"><span class="pz-res">{{ cres(l.res) }}</span>
     <span class="pz-what">{{ l.player }} <span class="pp-pick pp-over">{{ l.rung }}+ {{ lab.get(l.stat, l.stat) }}</span>{% if l.actual is not none %} <span class="dim small">had {{ l.actual }}</span>{% endif %}{% if l.cut %} <span class="cut-tag">{{ 'LEFT INJURED' if l.cut.injured else 'MINUTES CUT SHORT' }} &middot; {{ l.cut.min }} of {{ l.cut.proj }} min</span>{% endif %}</span>
-    {{ lvx(l) }}<span class="pz-meta"><b>{{ p_to_am(l.ask) }}</b> <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; <b>really hits ~{{ (l.est * 100)|round|int }}%</b> &middot; our proj {{ l.proj }} &middot; last 10: {{ (l.h10 * 100)|round|int }}% &middot; {{ l.team }} vs {{ l.opp }}</span></span></li>{% endfor %}</ul>
+    {{ lvx(l) }}<span class="pz-meta">{{ post(l, p_to_am) }} <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; <b>really hits ~{{ (l.est * 100)|round|int }}%</b> &middot; our proj {{ l.proj }} &middot; last 10: {{ (l.h10 * 100)|round|int }}% &middot; {{ l.team }} vs {{ l.opp }}</span></span></li>{% endfor %}</ul>
+  {% if s.legs|selectattr('lim')|list %}<p class="small dim" style="margin:6px 12px 10px"><b>Post</b> = put in a Kalshi limit order at that price instead of buying at the ask (on Kalshi rungs this season, posting at the middle beat buying at the ask by about 3.5% a bet after fees). It may not fill; if the price runs away, skip the leg.</p>{% endif %}
 </article>
 {% endmacro %}
 
@@ -69,7 +71,7 @@
   <div class="pz-tags"><span class="u-tag u-0">TESTING</span> <span class="anchor-tag">ALL LEGS ON KALSHI</span></div>
   <ul class="pz-legs">{% for l in s.legs %}<li class="pz-leg {{ 'pz-hit' if l.res == 'hit' else ('pz-miss' if l.res == 'miss' else '') }}"><span class="pz-res">{{ cres(l.res) }}</span>
     <span class="pz-what">{{ l.player }} <span class="pp-pick pp-over">{{ l.rung }}+ {{ lab.get(l.stat, l.stat) }}</span>{% if l.actual is not none %} <span class="dim small">had {{ l.actual }}</span>{% endif %}{% if l.cut %} <span class="cut-tag">{{ 'LEFT INJURED' if l.cut.injured else 'MINUTES CUT SHORT' }} &middot; {{ l.cut.min }} of {{ l.cut.proj }} min</span>{% endif %}</span>
-    {{ lvx(l) }}<span class="pz-meta"><b>{{ p_to_am(l.ask) }}</b> <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; <b>last 5: {{ l.l5 }} ast</b> (season {{ l.sea }}) &middot; {{ l.m5 }} min (season {{ l.smin }}) &middot; {{ l.team }} vs {{ l.opp }}</span></span></li>{% endfor %}</ul>
+    {{ lvx(l) }}<span class="pz-meta">{{ post(l, p_to_am) }} <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; <b>last 5: {{ l.l5 }} ast</b> (season {{ l.sea }}) &middot; {{ l.m5 }} min (season {{ l.smin }}) &middot; {{ l.team }} vs {{ l.opp }}</span></span></li>{% endfor %}</ul>
 </article>
 {% endmacro %}
 
@@ -80,6 +82,6 @@
   <p class="small dim" style="margin:4px 12px 0">Why him: last 5 games {{ lad.l5 }} assists (season {{ lad.sea }}) in {{ lad.m5 }} minutes (season {{ lad.smin }}). Ladder cashes when the base and next rung both hit.</p>
   <ul class="pz-legs">{% for l in lad.tiers %}<li class="pz-leg {{ 'pz-hit' if l.res == 'hit' else ('pz-miss' if l.res == 'miss' else '') }}"><span class="pz-res">{{ cres(l.res) }}</span>
     <span class="pz-what">{{ ['Base', 'Next rung', 'Bonus'][l.step if l.step is defined else loop.index0] }} <span class="pp-pick pp-over">{{ l.rung }}+ {{ lab.get(l.stat, l.stat) }}</span>{% if l.actual is not none %} <span class="dim small">had {{ l.actual }}</span>{% endif %}</span>
-    {{ lvx(l) }}<span class="pz-meta"><b>{{ p_to_am(l.ask) }}</b> <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; {{ l.stake }}U</span></span></li>{% endfor %}</ul>
+    {{ lvx(l) }}<span class="pz-meta">{{ post(l, p_to_am) }} <span class="dim small">Kalshi {{ (l.ask * 100)|round|int }}% &middot; {{ l.stake }}U</span></span></li>{% endfor %}</ul>
 </article>
 {% endmacro %}

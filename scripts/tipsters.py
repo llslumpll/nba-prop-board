@@ -288,7 +288,9 @@ def your_price(leg: dict, prow: dict | None) -> dict | None:
             if rung == n:
                 c = _kcost(ask) if over and ask else (_kcost(1 - bid) if (not over and bid) else None)
                 if c:
-                    best = {"src": "Kalshi", "p": round(c, 4)}
+                    import triple   # update 109: where to post a limit order (YES side, or NO = 1 - the other side)
+                    lim = triple.limit(bid, ask) if over else (triple.limit(1 - ask, 1 - bid) if ask and bid else None)
+                    best = {"src": "Kalshi", "p": round(c, 4), "raw": round(ask if over else 1 - bid, 2), "lim": lim}
     fd = (prow.get("mkt") or {}).get("fanduel")
     if fd and fd[0] == ln:
         c = fd[1] if over else fd[2]
@@ -674,6 +676,8 @@ def summary(box, sl: dict | None = None, now: datetime | None = None) -> dict:
         yp = st["price"].get(p["id"])
         if yp:
             r["your"] = {**yp, "odds": p_to_am(yp["p"])}
+            if yp.get("lim") and yp.get("raw") and yp["lim"] < yp["raw"]:
+                r["your"]["lim_odds"] = p_to_am(yp["lim"])
             r["your_units"] = (1 / yp["p"] - 1) if g.get("res") == "hit" else (-1.0 if g.get("res") == "miss" else 0.0)
         out_rows.append(r)
     graded = [r for r in out_rows if r["status"] == "graded" and r["res"] in ("hit", "miss")]
