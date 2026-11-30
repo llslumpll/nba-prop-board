@@ -1586,3 +1586,16 @@ html:not([data-theme="court"]) .pz-straight .pz-legs::after { content: none; }
 .trk-home .trk-tile b { font-size: 1.7rem; }
 .model-hero { margin: 10px 0 18px; }
 .model-hero .boards { width: 100%; }
+
+/* Live vs replay scorecard (update 108) */
+.sc-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; margin: 10px 0; }
+.sc-row { background: #141113; border: 2px solid var(--line); padding: 10px 12px; }
+.sc-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 1.05rem; margin-bottom: 6px; }
+.sc-v { font-size: 0.75rem; font-weight: 800; letter-spacing: 1px; padding: 2px 7px; white-space: nowrap; }
+.sc-early { border: 2px dashed #5a4f52; color: #9a8d90; }
+.sc-good { border: 2px solid #2fd47a; color: #8dffbf; background: rgba(47, 212, 122,.12); }
+.sc-bad { border: 2px dashed #ff5a6e; color: #ff98a5; }
+.sc-line { margin: 3px 0; }
+.sc-k { display: inline-block; min-width: 4.6em; font-size: 0.72rem; font-weight: 800; letter-spacing: 1px; color: var(--text-dim); }
+.sc-bar { height: 6px; background: #2a2326; margin: 8px 0 2px; }
+.sc-bar i { display: block; height: 100%; background: #ff9a1f; }

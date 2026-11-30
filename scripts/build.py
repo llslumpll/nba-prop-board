@@ -594,6 +594,11 @@ def build(args) -> None:
             tp["nlblad"] = nlbladder.summary(box, sl.get("date"))
         except Exception as e:  # noqa: BLE001
             print(f"Next Level ladders failed: {e}")
+        try:  # Live vs replay scorecard (update 108)
+            import scorecard
+            tp["score"] = scorecard.build(tp)
+        except Exception as e:  # noqa: BLE001
+            print(f"Scorecard failed: {e}")
         print(f"Tipsters: {sum(t['n'] for t in tp['tipsters'])} graded, {len(tp['tonight'])} today")
     except Exception as e:  # noqa: BLE001
         tp = None
