@@ -989,27 +989,40 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.3455,
-  "be_under": 0.7535,
-  "best5": [],
-  "blend_mean": 1.1,
+  "be_over": 0.705,
+  "be_under": 0.3761,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 1.16,
   "blend_w": 0.225,
-  "break_even": 0.7535,
-  "call": "UNDER",
-  "chance": 0.7019,
-  "close_at": "2026-12-03 07:21 UTC",
-  "close_line": 1.5,
-  "close_mkt": 0.705,
+  "break_even": 0.705,
+  "call": "OVER",
+  "chance": 0.6613,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.665,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": false,
   "kladder": [
    [
+    1,
+    0.64,
+    0.69
+   ],
+   [
     2,
-    0.26,
+    0.28,
     0.33
    ],
    [
@@ -1024,21 +1037,21 @@
    ]
   ],
   "label": "lean",
-  "line": 1.5,
+  "line": 0.5,
   "line_source": "kalshi",
   "lines": {
-   "kalshi": 1.5
+   "kalshi": 0.5
   },
-  "market_side": 0.705,
+  "market_side": 0.665,
   "mkt": {
    "kalshi": [
-    1.5,
-    0.3455,
-    0.7535
+    0.5,
+    0.705,
+    0.3761
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "against",
   "opp": "MIA",
   "out_ctx": [
    "Felix Okpara",
@@ -1051,7 +1064,7 @@
   "proj_min": 23.8,
   "projected": 1.1,
   "role_gap": false,
-  "skip": "fg3m|kalshi|UNDER",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-03 07:21 UTC",
@@ -1074,6 +1087,7 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 1.28,
   "why": "23.8 min (recent 24.6, \u22120.9 team-minutes adjustment); \u00d7 0.044 3-pointers made/min (87% this season's 0.045 over 20 games, 13% prior 0.043); context: pace vs MIA +1%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on WAS +5%; shot-zone matchup +4% (where he scores vs where MIA gives up points); calibration -0.0."
  },
@@ -1394,21 +1408,24 @@
   "blend_w": 0.225,
   "break_even": 0.6757,
   "call": "UNDER",
-  "chance": 0.6593,
+  "chance": 0.6609,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 1.5,
   "close_mkt": 0.655,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.65,
-    0.69
+    0.67,
+    0.7
    ],
    [
     2,
@@ -1445,7 +1462,7 @@
     0.6757
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -1456,7 +1473,7 @@
   ],
   "player": "Andrew Wiggins",
   "player_id": 3059319,
-  "proj_min": 24.0,
+  "proj_min": 23.6,
   "projected": 1.2,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
@@ -1482,8 +1499,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.315,
-  "why": "24.0 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.050 3-pointers made/min (87% this season's 0.047 over 20 games, 13% prior 0.066); context: home +1%, opponent defense +2%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 1.292,
+  "why": "23.6 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.050 3-pointers made/min (87% this season's 0.047 over 20 games, 13% prior 0.066); context: home +1%, opponent defense +2%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Andrew Wiggins|pra|401910086": {
   "actual": null,
@@ -1492,17 +1510,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.59,
+  "blend_mean": 13.54,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5056,
+  "chance": 0.5023,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 13.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -1521,7 +1542,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -1532,8 +1553,8 @@
   ],
   "player": "Andrew Wiggins",
   "player_id": 3059319,
-  "proj_min": 24.0,
-  "projected": 13.9,
+  "proj_min": 23.6,
+  "projected": 13.7,
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
@@ -1558,8 +1579,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 35.329,
-  "why": "24.0 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.568 pts+reb+ast/min (87% this season's 0.517 over 20 games, 13% prior 0.772); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points)."
+  "updates": 1,
+  "var": 34.74,
+  "why": "23.6 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.568 pts+reb+ast/min (87% this season's 0.517 over 20 games, 13% prior 0.772); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Andrew Wiggins|pr|401910086": {
   "actual": null,
@@ -1568,17 +1590,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 10.87,
+  "blend_mean": 10.83,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5234,
+  "chance": 0.5207,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -1597,7 +1622,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -1608,8 +1633,8 @@
   ],
   "player": "Andrew Wiggins",
   "player_id": 3059319,
-  "proj_min": 24.0,
-  "projected": 12.2,
+  "proj_min": 23.6,
+  "projected": 12.0,
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
@@ -1634,8 +1659,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 31.268,
-  "why": "24.0 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.498 pts+reb/min (87% this season's 0.454 over 20 games, 13% prior 0.685); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 30.775,
+  "why": "23.6 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.498 pts+reb/min (87% this season's 0.454 over 20 games, 13% prior 0.685); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Andrew Wiggins|pts|401910086": {
   "actual": null,
@@ -1646,11 +1672,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 7.9,
+  "blend_mean": 7.87,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5088,
+  "chance": 0.5057,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 7.5,
   "close_mkt": null,
@@ -1659,19 +1685,41 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    5,
+    0.73,
+    0.8
+   ],
+   [
+    10,
+    0.34,
+    0.38
+   ],
+   [
+    15,
+    0.12,
+    0.13
+   ]
+  ],
   "label": "lean",
   "line": 7.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 7.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.3965,
+    0.6757
+   ],
    "prizepicks": [
     7.5,
     0.542,
@@ -1689,8 +1737,8 @@
   ],
   "player": "Andrew Wiggins",
   "player_id": 3059319,
-  "proj_min": 24.0,
-  "projected": 9.3,
+  "proj_min": 23.6,
+  "projected": 9.1,
   "role_gap": false,
   "skip": "pts|prizepicks|OVER",
   "snaps": {
@@ -1715,9 +1763,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 23.772,
-  "why": "24.0 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.385 points/min (80% this season's 0.343 over 20 games, 20% prior 0.524); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 23.358,
+  "why": "23.6 min (recent 24.7, \u22120.7 team-minutes adjustment); \u00d7 0.385 points/min (80% this season's 0.343 over 20 games, 20% prior 0.524); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Anthony Davis|fg3m|401910086": {
   "actual": null,
@@ -2295,17 +2343,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.71,
+  "blend_mean": 3.69,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5083,
+  "chance": 0.5109,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 3.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2324,7 +2375,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2335,8 +2386,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 3.6,
+  "proj_min": 32.8,
+  "projected": 3.5,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -2361,44 +2412,44 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 4.388,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.103 assists/min (80% this season's 0.105 over 20 games, 20% prior 0.105); context: home +1%, opponent defense +2%, shared production on MIA \u22126%; calibration +0.0."
+  "updates": 1,
+  "var": 4.313,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.103 assists/min (80% this season's 0.105 over 20 games, 20% prior 0.105); context: home +1%, opponent defense +2%, shared production on MIA \u22126%; calibration +0.0."
  },
  "Bam Adebayo|fg3m|401910086": {
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6952,
-  "be_under": 0.3659,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2026-12-03 07:21:02 UTC"
-  },
-  "blend_mean": 1.25,
+  "be_over": 0.3455,
+  "be_under": 0.6952,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 1.16,
   "blend_w": 0.225,
   "break_even": 0.6952,
-  "call": "OVER",
-  "chance": 0.6446,
-  "close_at": "2026-12-03 07:21 UTC",
-  "close_line": 0.5,
-  "close_mkt": 0.665,
+  "call": "UNDER",
+  "chance": 0.6895,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.675,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 0.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.65,
+    0.67,
     0.68
    ],
    [
     2,
-    0.28,
+    0.32,
     0.33
    ],
    [
@@ -2408,26 +2459,26 @@
    ],
    [
     4,
-    0.04,
+    0.03,
     0.06
    ]
   ],
   "label": "lean",
-  "line": 0.5,
+  "line": 1.5,
   "line_source": "kalshi",
   "lines": {
-   "kalshi": 0.5
+   "kalshi": 1.5
   },
-  "market_side": 0.665,
+  "market_side": 0.675,
   "mkt": {
    "kalshi": [
-    0.5,
-    0.6952,
-    0.3659
+    1.5,
+    0.3455,
+    0.6952
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "WAS",
   "out_ctx": [
    "Felix Okpara",
@@ -2437,10 +2488,10 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
+  "proj_min": 32.8,
   "projected": 1.0,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|kalshi|UNDER",
   "snaps": {
    "open": {
     "at": "2026-12-03 07:21 UTC",
@@ -2465,8 +2516,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.451,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.030 3-pointers made/min (87% this season's 0.024 over 20 games, 13% prior 0.043); context: home +1%, opponent defense +4%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 1.425,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.030 3-pointers made/min (87% this season's 0.024 over 20 games, 13% prior 0.043); context: home +1%, opponent defense +4%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Bam Adebayo|pa|401910086": {
   "actual": null,
@@ -2475,17 +2527,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 23.41,
+  "blend_mean": 23.32,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.503,
+  "chance": 0.5057,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 23.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 23.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2504,7 +2559,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2515,8 +2570,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 23.1,
+  "proj_min": 32.8,
+  "projected": 22.7,
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
@@ -2541,8 +2596,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 88.315,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.672 pts+ast/min (87% this season's 0.668 over 20 games, 13% prior 0.678); context: home +1%, opponent defense +2%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 86.778,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.672 pts+ast/min (87% this season's 0.668 over 20 games, 13% prior 0.678); context: home +1%, opponent defense +2%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Bam Adebayo|pra|401910086": {
   "actual": null,
@@ -2551,17 +2607,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 33.26,
+  "blend_mean": 33.14,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5083,
+  "chance": 0.5127,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 33.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 33.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2580,7 +2639,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2591,8 +2650,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 32.5,
+  "proj_min": 32.8,
+  "projected": 31.9,
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
@@ -2617,8 +2676,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 110.042,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.936 pts+reb+ast/min (87% this season's 0.919 over 20 games, 13% prior 0.978); context: home +1%, opponent defense +3%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points)."
+  "updates": 1,
+  "var": 108.161,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.936 pts+reb+ast/min (87% this season's 0.919 over 20 games, 13% prior 0.978); context: home +1%, opponent defense +3%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Bam Adebayo|pr|401910086": {
   "actual": null,
@@ -2627,17 +2687,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 29.37,
+  "blend_mean": 29.26,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5044,
+  "chance": 0.508,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 29.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 29.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2656,7 +2719,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2667,8 +2730,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 28.9,
+  "proj_min": 32.8,
+  "projected": 28.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -2693,8 +2756,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 100.878,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.833 pts+reb/min (87% this season's 0.814 over 20 games, 13% prior 0.872); context: home +1%, opponent defense +3%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 99.192,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.833 pts+reb/min (87% this season's 0.814 over 20 games, 13% prior 0.872); context: home +1%, opponent defense +3%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Bam Adebayo|pts|401910086": {
   "actual": null,
@@ -2702,17 +2766,13 @@
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "pts:best5"
-  ],
-  "best5_at": {
-   "pts:best5": "2026-12-03 07:21:02 UTC"
-  },
-  "blend_mean": 19.6,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 19.53,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5046,
+  "chance": 0.5012,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 19.5,
   "close_mkt": 0.505,
@@ -2721,15 +2781,20 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
+    10,
+    0.91,
+    0.97
+   ],
+   [
     15,
     0.75,
-    0.82
+    0.81
    ],
    [
     20,
@@ -2778,8 +2843,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 19.6,
+  "proj_min": 32.8,
+  "projected": 19.2,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -2804,9 +2869,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 80.865,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.570 points/min (80% this season's 0.563 over 20 games, 20% prior 0.573); context: home +1%, opponent defense +2%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 79.457,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.570 points/min (80% this season's 0.563 over 20 games, 20% prior 0.573); context: home +1%, opponent defense +2%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Bam Adebayo|ra|401910086": {
   "actual": null,
@@ -2815,17 +2880,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.41,
+  "blend_mean": 13.36,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.505,
+  "chance": 0.508,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 13.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2844,7 +2912,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2855,8 +2923,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 13.1,
+  "proj_min": 32.8,
+  "projected": 12.9,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -2881,8 +2949,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 17.623,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.373 reb+ast/min (71% this season's 0.356 over 20 games, 29% prior 0.405); context: home +1%, opponent defense +3%, shared production on MIA \u22122%; calibration +0.0."
+  "updates": 1,
+  "var": 17.317,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.373 reb+ast/min (71% this season's 0.356 over 20 games, 29% prior 0.405); context: home +1%, opponent defense +3%, shared production on MIA \u22122%; calibration +0.0."
  },
  "Bam Adebayo|reb|401910086": {
   "actual": null,
@@ -2891,17 +2960,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 9.74,
+  "blend_mean": 9.7,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.502,
+  "chance": 0.5062,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 9.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -2920,7 +2992,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -2931,8 +3003,8 @@
   ],
   "player": "Bam Adebayo",
   "player_id": 4066261,
-  "proj_min": 33.4,
-  "projected": 9.7,
+  "proj_min": 32.8,
+  "projected": 9.5,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -2957,8 +3029,113 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 12.152,
-  "why": "33.4 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.274 rebounds/min (62% this season's 0.251 over 20 games, 38% prior 0.300); context: home +1%, opponent defense +3%, shared production on MIA \u22121%."
+  "updates": 1,
+  "var": 11.909,
+  "why": "32.8 min (recent 34.7, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.274 rebounds/min (62% this season's 0.251 over 20 games, 38% prior 0.300); context: home +1%, opponent defense +3%, shared production on MIA \u22121%."
+ },
+ "Bilal Coulibaly|fg3m|401910086": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6561,
+  "be_under": 0.4269,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 1.19,
+  "blend_w": 0.225,
+  "break_even": 0.6561,
+  "call": "OVER",
+  "chance": 0.5922,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.615,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910086,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    1,
+    0.59,
+    0.64
+   ],
+   [
+    2,
+    0.23,
+    0.3
+   ],
+   [
+    3,
+    0.04,
+    0.11
+   ],
+   [
+    4,
+    0.02,
+    0.04
+   ]
+  ],
+  "label": "lean",
+  "line": 0.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 0.5
+  },
+  "market_side": 0.615,
+  "mkt": {
+   "kalshi": [
+    0.5,
+    0.6561,
+    0.4269
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "MIA",
+  "out_ctx": [
+   "Felix Okpara",
+   "Jamir Watkins",
+   "Justin Champagnie",
+   "Tristan Vukcevic"
+  ],
+  "player": "Bilal Coulibaly",
+  "player_id": 5104155,
+  "proj_min": 24.1,
+  "projected": 0.9,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.6561,
+    "call": "OVER",
+    "chance": 0.5922,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.615,
+    "projected": 0.9,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "WAS",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T00:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.587,
+  "why": "24.1 min (recent 24.9, \u22120.9 team-minutes adjustment); \u00d7 0.034 3-pointers made/min (87% this season's 0.032 over 20 games, 13% prior 0.043); context: pace vs MIA +1%, road \u22121%, rest +1%, opponent defense +3%, shared production on WAS +5%; shot-zone matchup +4% (where he scores vs where MIA gives up points); calibration -0.0."
  },
  "Bilal Coulibaly|pra|401910086": {
   "actual": null,
@@ -3198,33 +3375,56 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.7244,
-  "be_under": 0.3965,
+  "be_over": 0.6952,
+  "be_under": 0.3761,
   "best5": [
    "fg3m:best5"
   ],
   "best5_at": {
    "fg3m:best5": "2026-12-03 07:21:02 UTC"
   },
-  "blend_mean": 1.17,
+  "blend_mean": 1.21,
   "blend_w": 0.225,
-  "break_even": 0.7244,
+  "break_even": 0.6952,
   "call": "OVER",
-  "chance": 0.6599,
-  "close_at": "2026-12-03 07:21 UTC",
+  "chance": 0.6732,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 0.5,
-  "close_mkt": 0.665,
+  "close_mkt": 0.66,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 0.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.62,
-    0.71
+    0.64,
+    0.68
+   ],
+   [
+    2,
+    0.3,
+    0.35
+   ],
+   [
+    3,
+    0.09,
+    0.16
+   ],
+   [
+    4,
+    0.02,
+    0.06
+   ],
+   [
+    5,
+    0.01,
+    0.03
    ]
   ],
   "label": "lean",
@@ -3233,15 +3433,15 @@
   "lines": {
    "kalshi": 0.5
   },
-  "market_side": 0.665,
+  "market_side": 0.66,
   "mkt": {
    "kalshi": [
     0.5,
-    0.7244,
-    0.3965
+    0.6952,
+    0.3761
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -3252,8 +3452,8 @@
   ],
   "player": "Bobby Portis",
   "player_id": 3064482,
-  "proj_min": 17.7,
-  "projected": 1.1,
+  "proj_min": 21.6,
+  "projected": 1.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -3280,8 +3480,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.304,
-  "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.064 3-pointers made/min (93% this season's 0.063 over 20 games, 7% prior 0.072); context: home +1%, opponent defense +2%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 1.593,
+  "why": "21.6 min (recent 18.2, \u22120.5 team-minutes adjustment; the model had him at 17.7, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.064 3-pointers made/min (93% this season's 0.063 over 20 games, 7% prior 0.072); context: home +1%, opponent defense +2%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Bobby Portis|pra|401910086": {
   "actual": null,
@@ -3290,17 +3491,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.3,
+  "blend_mean": 14.98,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5119,
+  "call": "OVER",
+  "chance": 0.5283,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 14.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -3319,7 +3523,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -3330,10 +3534,10 @@
   ],
   "player": "Bobby Portis",
   "player_id": 3064482,
-  "proj_min": 17.7,
-  "projected": 13.6,
+  "proj_min": 21.6,
+  "projected": 16.6,
   "role_gap": false,
-  "skip": "pra|prizepicks",
+  "skip": "pra|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -3356,8 +3560,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 36.442,
-  "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.751 pts+reb+ast/min (93% this season's 0.734 over 20 games, 7% prior 0.893); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points)."
+  "updates": 1,
+  "var": 44.47,
+  "why": "21.6 min (recent 18.2, \u22120.5 team-minutes adjustment; the model had him at 17.7, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.751 pts+reb+ast/min (93% this season's 0.734 over 20 games, 7% prior 0.893); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration "
  },
  "Bobby Portis|pts|401910086": {
   "actual": null,
@@ -3368,36 +3573,56 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 7.46,
+  "blend_mean": 7.83,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5306,
+  "call": "OVER",
+  "chance": 0.5021,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 7.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.31,
+    0.38
+   ],
+   [
+    15,
+    0.07,
+    0.13
+   ]
+  ],
   "label": "lean",
   "line": 7.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 7.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.3965,
+    0.705
+   ],
    "prizepicks": [
     7.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -3408,10 +3633,10 @@
   ],
   "player": "Bobby Portis",
   "player_id": 3064482,
-  "proj_min": 17.7,
-  "projected": 7.3,
+  "proj_min": 21.6,
+  "projected": 9.0,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": "pts|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -3434,8 +3659,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 18.814,
-  "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.409 points/min (89% this season's 0.381 over 20 games, 11% prior 0.548); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 22.982,
+  "why": "21.6 min (recent 18.2, \u22120.5 team-minutes adjustment; the model had him at 17.7, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.409 points/min (89% this season's 0.381 over 20 games, 11% prior 0.548); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0"
  },
  "Bobby Portis|reb|401910086": {
   "actual": null,
@@ -3443,23 +3669,22 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2026-12-03 06:20:55 UTC"
-  },
-  "blend_mean": 5.65,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 5.9,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5207,
+  "call": "OVER",
+  "chance": 0.5148,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 5.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -3478,7 +3703,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -3489,8 +3714,8 @@
   ],
   "player": "Bobby Portis",
   "player_id": 3064482,
-  "proj_min": 17.7,
-  "projected": 5.1,
+  "proj_min": 21.6,
+  "projected": 6.3,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -3517,8 +3742,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 7.018,
-  "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.279 rebounds/min (77% this season's 0.285 over 20 games, 23% prior 0.272); context: home +1%, opponent defense +2%, shared production on MIA \u22121%."
+  "updates": 1,
+  "var": 8.72,
+  "why": "21.6 min (recent 18.2, \u22120.5 team-minutes adjustment; the model had him at 17.7, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.279 rebounds/min (77% this season's 0.285 over 20 games, 23% prior 0.272); context: home +1%, opponent defense +2%, shared production on MIA \u22121%."
  },
  "Brice Sensabaugh|pa|401910089": {
   "actual": null,
@@ -4035,6 +4261,99 @@
   "units_raw": 0.0,
   "var": 2.785,
   "why": "19.8 min (recent 20.6, \u22120.8 team-minutes adjustment); \u00d7 0.104 assists/min (88% this season's 0.113 over 18 games, 12% prior 0.086); context: home +1%, opponent defense +1%, shared production on CHI \u22126%; calibration +0.0."
+ },
+ "Buddy Hield|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5574,
+  "be_under": 0.4874,
+  "best5": [],
+  "blend_mean": 2.99,
+  "blend_w": 0.225,
+  "break_even": 0.5574,
+  "call": "OVER",
+  "chance": 0.5053,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.535,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    3,
+    0.53,
+    0.54
+   ],
+   [
+    4,
+    0.28,
+    0.35
+   ],
+   [
+    5,
+    0.16,
+    0.19
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.535,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.5574,
+    0.4874
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Buddy Hield",
+  "player_id": 2990984,
+  "proj_min": 19.8,
+  "projected": 2.4,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.5574,
+    "call": "OVER",
+    "chance": 0.5053,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.535,
+    "projected": 2.4,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 4.553,
+  "why": "19.8 min (recent 20.6, \u22120.8 team-minutes adjustment); \u00d7 0.121 3-pointers made/min (92% this season's 0.125 over 18 games, 8% prior 0.095); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Buddy Hield|pa|401910087": {
   "actual": null,
@@ -4787,17 +5106,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 8.7,
+  "blend_mean": 8.67,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5073,
+  "chance": 0.5113,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 8.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 8.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -4816,7 +5138,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -4827,8 +5149,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 8.5,
+  "proj_min": 34.0,
+  "projected": 8.3,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -4853,8 +5175,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 10.92,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.236 assists/min (80% this season's 0.244 over 20 games, 20% prior 0.201); context: home +1%, opponent defense +2%, shared production on MIA \u22126%; calibration +0.0."
+  "updates": 1,
+  "var": 10.731,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.236 assists/min (80% this season's 0.244 over 20 games, 20% prior 0.201); context: home +1%, opponent defense +2%, shared production on MIA \u22126%; calibration +0.0."
  },
  "Davion Mitchell|fg3m|401910086": {
   "actual": null,
@@ -4862,27 +5185,31 @@
   "anchor": null,
   "be_over": 0.5971,
   "be_under": 0.4572,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2026-12-03 07:21:02 UTC"
-  },
-  "blend_mean": 2.03,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 2.02,
   "blend_w": 0.225,
   "break_even": 0.5971,
   "call": "OVER",
-  "chance": 0.5697,
+  "chance": 0.5677,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 1.5,
   "close_mkt": 0.57,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
+   [
+    1,
+    0.8,
+    0.85
+   ],
    [
     2,
     0.56,
@@ -4918,7 +5245,7 @@
     0.4572
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -4929,7 +5256,7 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
+  "proj_min": 34.0,
   "projected": 2.0,
   "role_gap": false,
   "skip": null,
@@ -4957,8 +5284,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 2.562,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.061 3-pointers made/min (87% this season's 0.066 over 20 games, 13% prior 0.046); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 2.517,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.061 3-pointers made/min (87% this season's 0.066 over 20 games, 13% prior 0.046); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Davion Mitchell|pa|401910086": {
   "actual": null,
@@ -4967,17 +5295,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 22.74,
+  "blend_mean": 22.65,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5095,
+  "chance": 0.5058,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 22.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 22.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -4996,7 +5327,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -5007,8 +5338,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 23.6,
+  "proj_min": 34.0,
+  "projected": 23.2,
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
@@ -5033,8 +5364,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 60.675,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.679 pts+ast/min (87% this season's 0.710 over 20 games, 13% prior 0.536); context: home +1%, shared production on MIA \u22125%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 59.619,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.679 pts+ast/min (87% this season's 0.710 over 20 games, 13% prior 0.536); context: home +1%, shared production on MIA \u22125%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Davion Mitchell|pra|401910086": {
   "actual": null,
@@ -5043,17 +5375,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 24.88,
+  "blend_mean": 24.78,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5176,
+  "chance": 0.513,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 24.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 24.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -5072,7 +5407,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -5083,8 +5418,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 26.2,
+  "proj_min": 34.0,
+  "projected": 25.8,
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
@@ -5109,8 +5444,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 69.649,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.751 pts+reb+ast/min (87% this season's 0.777 over 20 games, 13% prior 0.632); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points)."
+  "updates": 1,
+  "var": 68.464,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.751 pts+reb+ast/min (87% this season's 0.777 over 20 games, 13% prior 0.632); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Davion Mitchell|pr|401910086": {
   "actual": null,
@@ -5119,11 +5455,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 16.77,
+  "blend_mean": 16.71,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5139,
+  "chance": 0.5104,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 16.5,
   "close_mkt": null,
@@ -5132,7 +5468,7 @@
   "first_frozen_at": "2026-12-03 07:01 UTC",
   "first_line": 15.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -5162,8 +5498,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 17.7,
+  "proj_min": 34.0,
+  "projected": 17.4,
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
@@ -5188,9 +5524,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 45.239,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.512 pts+reb/min (87% this season's 0.533 over 20 games, 13% prior 0.431); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration +0.0."
+  "updates": 2,
+  "var": 44.453,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.512 pts+reb/min (87% this season's 0.533 over 20 games, 13% prior 0.431); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Davion Mitchell|pts|401910086": {
   "actual": null,
@@ -5201,11 +5537,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.8,
+  "blend_mean": 13.74,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5072,
+  "chance": 0.511,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 13.5,
   "close_mkt": null,
@@ -5214,19 +5550,41 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.76,
+    0.77
+   ],
+   [
+    15,
+    0.45,
+    0.46
+   ],
+   [
+    20,
+    0.13,
+    0.17
+   ]
+  ],
   "label": "lean",
   "line": 13.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 14.5,
    "prizepicks": 13.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    14.5,
+    0.4774,
+    0.5673
+   ],
    "prizepicks": [
     13.5,
     0.542,
@@ -5244,8 +5602,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 14.8,
+  "proj_min": 34.0,
+  "projected": 14.6,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -5270,9 +5628,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 39.286,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.432 points/min (80% this season's 0.466 over 20 games, 20% prior 0.335); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 38.602,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.432 points/min (80% this season's 0.466 over 20 games, 20% prior 0.335); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +2% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Davion Mitchell|ra|401910086": {
   "actual": null,
@@ -5281,17 +5639,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.41,
+  "blend_mean": 11.36,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5056,
+  "chance": 0.5082,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 11.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -5310,7 +5671,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -5321,8 +5682,8 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
-  "projected": 11.1,
+  "proj_min": 34.0,
+  "projected": 10.9,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -5347,8 +5708,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 16.53,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.310 reb+ast/min (71% this season's 0.311 over 20 games, 29% prior 0.296); context: home +1%, opponent defense +1%, shared production on MIA \u22125%; calibration +0.0."
+  "updates": 1,
+  "var": 16.243,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.310 reb+ast/min (71% this season's 0.311 over 20 games, 29% prior 0.296); context: home +1%, opponent defense +1%, shared production on MIA \u22125%; calibration +0.0."
  },
  "Davion Mitchell|reb|401910086": {
   "actual": null,
@@ -5357,17 +5719,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 2.75,
+  "blend_mean": 2.74,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5034,
+  "chance": 0.501,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 2.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -5386,7 +5751,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -5397,7 +5762,7 @@
   ],
   "player": "Davion Mitchell",
   "player_id": 4278053,
-  "proj_min": 34.6,
+  "proj_min": 34.0,
   "projected": 2.8,
   "role_gap": false,
   "skip": null,
@@ -5423,8 +5788,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 3.282,
-  "why": "34.6 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.078 rebounds/min (62% this season's 0.067 over 20 games, 38% prior 0.095); context: home +1%, opponent defense +1%, shared production on MIA \u22121%."
+  "updates": 1,
+  "var": 3.223,
+  "why": "34.0 min (recent 35.9, \u22121.0 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.078 rebounds/min (62% this season's 0.067 over 20 games, 38% prior 0.095); context: home +1%, opponent defense +1%, shared production on MIA \u22121%."
  },
  "Deni Avdija|pa|401910089": {
   "actual": null,
@@ -5594,12 +5960,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "combos:best5"
-  ],
-  "best5_at": {
-   "combos:best5": "2026-12-03 06:20:55 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 31.03,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -6261,41 +6623,61 @@
  "Donovan Mitchell|fg3m|401910087": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 2.62,
+  "blend_mean": 2.6,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5142,
-  "close_at": "2026-12-03 06:20 UTC",
+  "chance": 0.5181,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 2.5,
-  "close_mkt": null,
+  "close_mkt": 0.505,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    3,
+    0.49,
+    0.5
+   ],
+   [
+    5,
+    0.11,
+    0.15
+   ]
+  ],
   "label": "lean",
   "line": 2.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 2.5,
    "prizepicks": 2.5
   },
-  "market_side": null,
+  "market_side": 0.505,
   "mkt": {
+   "kalshi": [
+    2.5,
+    0.5175,
+    0.5275
+   ],
    "prizepicks": [
     2.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CHI",
   "out_ctx": [
@@ -6310,7 +6692,7 @@
   "proj_min": 33.6,
   "projected": 2.4,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -6327,7 +6709,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "CLE",
@@ -6335,6 +6717,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 2.372,
   "why": "33.6 min (recent 34.4, \u22120.9 team-minutes adjustment); \u00d7 0.078 3-pointers made/min (87% this season's 0.072 over 20 games, 13% prior 0.094); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration -0.0."
  },
@@ -6741,17 +7124,20 @@
   "best5_at": {
    "ast:best5": "2026-12-03 06:20:55 UTC"
   },
-  "blend_mean": 5.68,
+  "blend_mean": 5.66,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5241,
+  "chance": 0.5268,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 5.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -6770,7 +7156,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -6781,8 +7167,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 5.1,
+  "proj_min": 30.1,
+  "projected": 5.0,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -6809,8 +7195,101 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 7.942,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.163 assists/min (88% this season's 0.159 over 19 games, 12% prior 0.172); context: home +1%, opponent defense +1%, shared production on MIA \u22126%; calibration +0.0."
+  "updates": 1,
+  "var": 7.805,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.163 assists/min (88% this season's 0.159 over 19 games, 12% prior 0.172); context: home +1%, opponent defense +1%, shared production on MIA \u22126%; calibration +0.0."
+ },
+ "Giannis Antetokounmpo|fg3m|401910086": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4774,
+  "be_under": 0.6267,
+  "best5": [],
+  "blend_mean": 0.56,
+  "blend_w": 0.225,
+  "break_even": 0.6267,
+  "call": "UNDER",
+  "chance": 0.5896,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.575,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910086,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.39,
+    0.46
+   ],
+   [
+    2,
+    0.11,
+    0.14
+   ],
+   [
+    3,
+    0.02,
+    0.04
+   ]
+  ],
+  "label": "lean",
+  "line": 0.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 0.5
+  },
+  "market_side": 0.575,
+  "mkt": {
+   "kalshi": [
+    0.5,
+    0.4774,
+    0.6267
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "WAS",
+  "out_ctx": [
+   "Felix Okpara",
+   "Jamir Watkins",
+   "Justin Champagnie",
+   "Tristan Vukcevic"
+  ],
+  "player": "Giannis Antetokounmpo",
+  "player_id": 3032977,
+  "proj_min": 30.1,
+  "projected": 0.5,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.6267,
+    "call": "UNDER",
+    "chance": 0.5896,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.575,
+    "projected": 0.5,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "MIA",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T00:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 0.524,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.016 3-pointers made/min (93% this season's 0.016 over 19 games, 7% prior 0.018); context: home +1%, opponent defense +2%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Giannis Antetokounmpo|pa|401910086": {
   "actual": null,
@@ -6819,11 +7298,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 34.86,
+  "blend_mean": 34.73,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5204,
+  "chance": 0.5245,
   "close_at": "2026-12-03 07:01 UTC",
   "close_line": 35.5,
   "close_mkt": null,
@@ -6832,7 +7311,7 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 34.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:01 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -6862,8 +7341,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 32.7,
+  "proj_min": 30.1,
+  "projected": 32.1,
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
@@ -6888,9 +7367,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 80.017,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.048 pts+ast/min (93% this season's 1.037 over 19 games, 7% prior 1.013); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 78.625,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.048 pts+ast/min (93% this season's 1.037 over 19 games, 7% prior 1.013); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Giannis Antetokounmpo|pra|401910086": {
   "actual": null,
@@ -6899,11 +7378,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 46.95,
+  "blend_mean": 46.77,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5176,
+  "chance": 0.5233,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 47.5,
   "close_mkt": null,
@@ -6912,7 +7391,7 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 47.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -6942,8 +7421,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 45.1,
+  "proj_min": 30.1,
+  "projected": 44.3,
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
@@ -6968,9 +7447,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 131.195,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.436 pts+reb+ast/min (93% this season's 1.434 over 19 games, 7% prior 1.332); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
+  "updates": 2,
+  "var": 128.913,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.436 pts+reb+ast/min (93% this season's 1.434 over 19 games, 7% prior 1.332); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Giannis Antetokounmpo|pr|401910086": {
   "actual": null,
@@ -6978,18 +7457,26 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 41.94,
+  "best5": [
+   "combos:best5"
+  ],
+  "best5_at": {
+   "combos:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 41.79,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5174,
+  "chance": 0.5221,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 42.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 42.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -7008,7 +7495,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -7019,8 +7506,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 40.0,
+  "proj_min": 30.1,
+  "projected": 39.3,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -7045,8 +7532,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 109.228,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.274 pts+reb/min (93% this season's 1.275 over 19 games, 7% prior 1.160); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 107.382,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 1.274 pts+reb/min (93% this season's 1.275 over 19 games, 7% prior 1.160); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Giannis Antetokounmpo|pts|401910086": {
   "actual": null,
@@ -7060,11 +7548,11 @@
   "best5_at": {
    "pts:best5": "2026-12-03 07:21:02 UTC"
   },
-  "blend_mean": 29.15,
+  "blend_mean": 29.04,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5167,
+  "chance": 0.5219,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 29.5,
   "close_mkt": 0.495,
@@ -7073,14 +7561,14 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 29.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     20,
-    0.83,
+    0.85,
     0.88
    ],
    [
@@ -7101,7 +7589,7 @@
    [
     40,
     0.12,
-    0.13
+    0.14
    ]
   ],
   "label": "lean",
@@ -7135,8 +7623,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 27.6,
+  "proj_min": 30.1,
+  "projected": 27.1,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -7161,9 +7649,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 64.936,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.884 points/min (88% this season's 0.878 over 19 games, 12% prior 0.841); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 63.806,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.884 points/min (88% this season's 0.878 over 19 games, 12% prior 0.841); context: home +1%, opponent defense +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Giannis Antetokounmpo|ra|401910086": {
   "actual": null,
@@ -7172,17 +7660,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.22,
+  "blend_mean": 18.15,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5114,
+  "chance": 0.5143,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 18.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -7201,7 +7692,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -7212,8 +7703,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 17.3,
+  "proj_min": 30.1,
+  "projected": 17.0,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -7238,8 +7729,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 33.92,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.545 reb+ast/min (83% this season's 0.556 over 19 games, 17% prior 0.491); context: home +1%, opponent defense +2%, shared production on MIA \u22122%; calibration +0.0."
+  "updates": 1,
+  "var": 33.33,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.545 reb+ast/min (83% this season's 0.556 over 19 games, 17% prior 0.491); context: home +1%, opponent defense +2%, shared production on MIA \u22122%; calibration +0.0."
  },
  "Giannis Antetokounmpo|reb|401910086": {
   "actual": null,
@@ -7247,18 +7739,26 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 12.71,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 12.66,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5159,
+  "chance": 0.52,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 12.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 12.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -7277,7 +7777,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -7288,8 +7788,8 @@
   ],
   "player": "Giannis Antetokounmpo",
   "player_id": 3032977,
-  "proj_min": 30.7,
-  "projected": 12.1,
+  "proj_min": 30.1,
+  "projected": 11.8,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -7314,8 +7814,112 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 20.185,
-  "why": "30.7 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.377 rebounds/min (76% this season's 0.397 over 19 games, 24% prior 0.319); context: home +1%, opponent defense +2%, shared production on MIA \u22121%."
+  "updates": 1,
+  "var": 19.772,
+  "why": "30.1 min (recent 31.9, \u22120.9 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.377 rebounds/min (76% this season's 0.397 over 19 games, 24% prior 0.319); context: home +1%, opponent defense +2%, shared production on MIA \u22121%."
+ },
+ "Isaac Okoro|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4067,
+  "be_under": 0.6365,
+  "best5": [],
+  "blend_mean": 1.3,
+  "blend_w": 0.225,
+  "break_even": 0.6365,
+  "call": "UNDER",
+  "chance": 0.6376,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.615,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.65,
+    0.74
+   ],
+   [
+    2,
+    0.38,
+    0.39
+   ],
+   [
+    3,
+    0.13,
+    0.17
+   ],
+   [
+    4,
+    0.05,
+    0.07
+   ],
+   [
+    5,
+    0.01,
+    0.09
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.615,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.4067,
+    0.6365
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Isaac Okoro",
+  "player_id": 4432822,
+  "proj_min": 26.5,
+  "projected": 1.1,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.6365,
+    "call": "UNDER",
+    "chance": 0.6376,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.615,
+    "projected": 1.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.296,
+  "why": "26.5 min (recent 27.6, \u22121.1 team-minutes adjustment); \u00d7 0.040 3-pointers made/min (87% this season's 0.038 over 20 games, 13% prior 0.046); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Isaac Okoro|pa|401910087": {
   "actual": null,
@@ -7554,43 +8158,66 @@
  },
  "Isaac Okoro|pts|401910087": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.7 pts (pattern)"
-  ],
-  "anchor": null,
+  "adj": [],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 9.31,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 9.48,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5403,
-  "close_at": "2026-12-03 06:20 UTC",
+  "chance": 0.5013,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 9.5,
-  "close_mkt": null,
+  "close_mkt": 0.485,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.51,
+    0.52
+   ],
+   [
+    20,
+    0.04,
+    0.07
+   ]
+  ],
   "label": "lean",
   "line": 9.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 9.5
   },
-  "market_side": null,
+  "market_side": 0.485,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.5375,
+    0.5075
+   ],
    "prizepicks": [
     9.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
   "out_ctx": [
@@ -7605,7 +8232,7 @@
   "proj_min": 26.5,
   "projected": 8.7,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -7620,7 +8247,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "CHI",
@@ -7628,7 +8255,8 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 28.657,
+  "updates": 1,
+  "var": 28.69,
   "why": "26.5 min (recent 27.6, \u22121.1 team-minutes adjustment); \u00d7 0.314 points/min (80% this season's 0.298 over 20 games, 20% prior 0.358); context: home +1%, shared production on CHI +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Ja Morant|ast|401910089": {
@@ -8133,6 +8761,104 @@
   "updates": 1,
   "var": 14.015,
   "why": "26.6 min (recent 28.1, \u22120.9 team-minutes adjustment with Damian Lillard out, \u22120.6 blowout risk (ratings margin 12)); \u00d7 0.349 reb+ast/min (60% this season's 0.323 over 6 games, 40% prior 0.356); context: home +1%, opponent defense \u22121%, shared production on POR \u22122%; calibration +0.0."
+ },
+ "Jalen Smith|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4067,
+  "be_under": 0.6365,
+  "best5": [],
+  "blend_mean": 2.26,
+  "blend_w": 0.225,
+  "break_even": 0.6365,
+  "call": "UNDER",
+  "chance": 0.6138,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.615,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.83,
+    0.87
+   ],
+   [
+    3,
+    0.38,
+    0.39
+   ],
+   [
+    4,
+    0.15,
+    0.21
+   ],
+   [
+    5,
+    0.09,
+    0.1
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.615,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.4067,
+    0.6365
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Jalen Smith",
+  "player_id": 4397189,
+  "proj_min": 26.6,
+  "projected": 2.3,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.6365,
+    "call": "UNDER",
+    "chance": 0.6138,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.615,
+    "projected": 2.3,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.737,
+  "why": "26.6 min (recent 27.7, \u22121.1 team-minutes adjustment); \u00d7 0.085 3-pointers made/min (85% this season's 0.089 over 17 games, 15% prior 0.072); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Jalen Smith|pa|401910087": {
   "actual": null,
@@ -8685,40 +9411,55 @@
  "James Harden|fg3m|401910087": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 2.65,
+  "blend_mean": 2.6,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5072,
-  "close_at": "2026-12-03 06:20 UTC",
+  "chance": 0.5188,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 2.5,
-  "close_mkt": null,
+  "close_mkt": 0.515,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    3,
+    0.48,
+    0.49
+   ]
+  ],
   "label": "lean",
   "line": 2.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 2.5,
    "prizepicks": 2.5
   },
-  "market_side": null,
+  "market_side": 0.515,
   "mkt": {
+   "kalshi": [
+    2.5,
+    0.5075,
+    0.5375
+   ],
    "prizepicks": [
     2.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CHI",
   "out_ctx": [
@@ -8733,7 +9474,7 @@
   "proj_min": 33.6,
   "projected": 2.5,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -8748,7 +9489,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "CLE",
@@ -8756,6 +9497,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 2.59,
   "why": "33.6 min (recent 34.4, \u22120.9 team-minutes adjustment); \u00d7 0.082 3-pointers made/min (93% this season's 0.081 over 19 games, 7% prior 0.084); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration -0.0; listed Day-To-Day."
  },
@@ -10028,6 +10770,104 @@
   "var": 2.28,
   "why": "25.9 min (recent 26.5, \u22120.7 team-minutes adjustment); \u00d7 0.095 assists/min (71% this season's 0.101 over 12 games, 29% prior 0.091); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22121%; calibration +0.0."
  },
+ "Jaylon Tyson|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5772,
+  "be_under": 0.4774,
+  "best5": [],
+  "blend_mean": 1.87,
+  "blend_w": 0.225,
+  "break_even": 0.5772,
+  "call": "OVER",
+  "chance": 0.526,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.55,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    1,
+    0.72,
+    0.81
+   ],
+   [
+    2,
+    0.54,
+    0.56
+   ],
+   [
+    4,
+    0.1,
+    0.14
+   ],
+   [
+    5,
+    0.04,
+    0.07
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.55,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.5772,
+    0.4774
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Jaylon Tyson",
+  "player_id": 4683747,
+  "proj_min": 25.9,
+  "projected": 1.6,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.5772,
+    "call": "OVER",
+    "chance": 0.526,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.55,
+    "projected": 1.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "5-14 games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.006,
+  "why": "25.9 min (recent 26.5, \u22120.7 team-minutes adjustment); \u00d7 0.064 3-pointers made/min (80% this season's 0.059 over 12 games, 20% prior 0.070); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration +0.0."
+ },
  "Jaylon Tyson|pa|401910087": {
   "actual": null,
   "adj": [],
@@ -10261,43 +11101,66 @@
  },
  "Jaylon Tyson|pts|401910087": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.7 pts (pattern)"
-  ],
-  "anchor": null,
+  "adj": [],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 9.66,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 9.72,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5165,
-  "close_at": "2026-12-03 06:20 UTC",
+  "call": "OVER",
+  "chance": 0.5144,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 9.5,
-  "close_mkt": null,
+  "close_mkt": 0.505,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.5,
+    0.51
+   ],
+   [
+    20,
+    0.05,
+    0.08
+   ]
+  ],
   "label": "lean",
   "line": 9.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 9.5
   },
-  "market_side": null,
+  "market_side": 0.505,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.5275,
+    0.5175
+   ],
    "prizepicks": [
     9.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CHI",
   "out_ctx": [
@@ -10312,7 +11175,7 @@
   "proj_min": 25.9,
   "projected": 10.2,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -10327,7 +11190,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "CLE",
@@ -10335,6 +11198,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 39.053,
   "why": "25.9 min (recent 26.5, \u22120.7 team-minutes adjustment); \u00d7 0.396 points/min (71% this season's 0.333 over 12 games, 29% prior 0.478); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22123%; shot-zone matchup +3% (where he scores vs where CHI gives up points); calibration +0.0."
  },
@@ -10422,37 +11286,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.54,
+  "blend_mean": 12.76,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5018,
-  "close_at": "2026-12-03 06:20 UTC",
-  "close_line": 13.5,
+  "chance": 0.5122,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 12.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 13.5,
+  "line": 12.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 13.5
+   "prizepicks": 12.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    13.5,
+    12.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "against",
   "opp": "CLE",
   "out_ctx": [
    "Caleb Wilson",
@@ -10489,6 +11356,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 70.261,
   "why": "19.5 min (recent 20.3, \u22120.8 team-minutes adjustment); \u00d7 0.669 pts+reb+ast/min (89% this season's 0.701 over 12 games, 11% prior 0.619); context: home +1%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.0."
  },
@@ -10570,6 +11438,104 @@
   "units_raw": 0.0,
   "var": 42.43,
   "why": "19.5 min (recent 20.3, \u22120.8 team-minutes adjustment); \u00d7 0.486 points/min (83% this season's 0.521 over 12 games, 17% prior 0.425); context: home +1%, shared production on CHI +1%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.0."
+ },
+ "Josh Giddey|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4472,
+  "be_under": 0.6069,
+  "best5": [],
+  "blend_mean": 1.4,
+  "blend_w": 0.225,
+  "break_even": 0.6069,
+  "call": "UNDER",
+  "chance": 0.6033,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.58,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.41,
+    0.43
+   ],
+   [
+    3,
+    0.17,
+    0.2
+   ],
+   [
+    4,
+    0.06,
+    0.08
+   ],
+   [
+    5,
+    0.01,
+    0.06
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.58,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.4472,
+    0.6069
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Josh Giddey",
+  "player_id": 4871145,
+  "proj_min": 28.9,
+  "projected": 1.1,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.6069,
+    "call": "UNDER",
+    "chance": 0.6033,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.58,
+    "projected": 1.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.346,
+  "why": "28.9 min (recent 30.1, \u22121.2 team-minutes adjustment); \u00d7 0.040 3-pointers made/min (86% this season's 0.035 over 19 games, 14% prior 0.057); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Josh Giddey|pa|401910087": {
   "actual": null,
@@ -10907,37 +11873,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 17.02,
+  "blend_mean": 16.25,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5195,
-  "close_at": "2026-12-03 06:20 UTC",
-  "close_line": 17.5,
+  "chance": 0.5106,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 16.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 17.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 17.5,
+  "line": 16.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 17.5
+   "prizepicks": 16.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    17.5,
+    16.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "CLE",
   "out_ctx": [
    "Caleb Wilson",
@@ -10974,6 +11943,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 32.461,
   "why": "28.9 min (recent 30.1, \u22121.2 team-minutes adjustment); \u00d7 0.525 reb+ast/min (70% this season's 0.545 over 19 games, 30% prior 0.491); context: home +1%, shared production on CHI \u22123%; calibration +0.0."
  },
@@ -12841,30 +13811,33 @@
   "be_over": 0.4371,
   "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 3.39,
+  "blend_mean": 3.38,
   "blend_w": 0.225,
   "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5704,
+  "chance": 0.5732,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 3.5,
   "close_mkt": 0.585,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.76,
+    0.8,
     0.85
    ],
    [
     3,
     0.6,
-    0.66
+    0.64
    ],
    [
     4,
@@ -12896,7 +13869,7 @@
     0.6069
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -12907,7 +13880,7 @@
   ],
   "player": "Klay Thompson",
   "player_id": 6475,
-  "proj_min": 25.2,
+  "proj_min": 24.7,
   "projected": 3.6,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
@@ -12933,8 +13906,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 4.658,
-  "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.151 3-pointers made/min (93% this season's 0.155 over 19 games, 7% prior 0.117); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 4.576,
+  "why": "24.7 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.151 3-pointers made/min (93% this season's 0.155 over 19 games, 7% prior 0.117); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Klay Thompson|pa|401910086": {
   "actual": null,
@@ -12943,17 +13917,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 15.77,
+  "blend_mean": 15.7,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5107,
+  "chance": 0.5079,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 15.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 15.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -12972,7 +13949,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -12983,8 +13960,8 @@
   ],
   "player": "Klay Thompson",
   "player_id": 6475,
-  "proj_min": 25.2,
-  "projected": 16.7,
+  "proj_min": 24.7,
+  "projected": 16.4,
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
@@ -13009,8 +13986,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 59.378,
-  "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.669 pts+ast/min (93% this season's 0.685 over 19 games, 7% prior 0.599); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 58.345,
+  "why": "24.7 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.669 pts+ast/min (93% this season's 0.685 over 19 games, 7% prior 0.599); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Klay Thompson|pra|401910086": {
   "actual": null,
@@ -13019,11 +13997,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.54,
+  "blend_mean": 18.47,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5018,
+  "call": "UNDER",
+  "chance": 0.5016,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 18.5,
   "close_mkt": null,
@@ -13032,7 +14010,7 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -13062,10 +14040,10 @@
   ],
   "player": "Klay Thompson",
   "player_id": 6475,
-  "proj_min": 25.2,
-  "projected": 18.7,
+  "proj_min": 24.7,
+  "projected": 18.3,
   "role_gap": false,
-  "skip": "pra|prizepicks|OVER",
+  "skip": "pra|prizepicks",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -13088,9 +14066,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
-  "var": 64.137,
-  "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.745 pts+reb+ast/min (93% this season's 0.755 over 19 games, 7% prior 0.710); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration +0.0."
+  "updates": 3,
+  "var": 63.022,
+  "why": "24.7 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.745 pts+reb+ast/min (93% this season's 0.755 over 19 games, 7% prior 0.710); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Klay Thompson|pr|401910086": {
   "actual": null,
@@ -13099,17 +14077,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 15.7,
+  "blend_mean": 15.64,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5091,
+  "chance": 0.5064,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 15.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 15.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -13128,7 +14109,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -13139,8 +14120,8 @@
   ],
   "player": "Klay Thompson",
   "player_id": 6475,
-  "proj_min": 25.2,
-  "projected": 16.4,
+  "proj_min": 24.7,
+  "projected": 16.1,
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
@@ -13165,8 +14146,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 57.342,
-  "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.660 pts+reb/min (93% this season's 0.666 over 19 games, 7% prior 0.634); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 56.414,
+  "why": "24.7 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.660 pts+reb/min (93% this season's 0.666 over 19 games, 7% prior 0.634); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Klay Thompson|pts|401910086": {
   "actual": null,
@@ -13177,11 +14159,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.69,
+  "blend_mean": 13.64,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.516,
+  "chance": 0.5192,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 13.5,
   "close_mkt": null,
@@ -13190,19 +14172,41 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.7,
+    0.77
+   ],
+   [
+    15,
+    0.39,
+    0.45
+   ],
+   [
+    20,
+    0.13,
+    0.19
+   ]
+  ],
   "label": "lean",
   "line": 13.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 14.5,
    "prizepicks": 13.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    14.5,
+    0.4673,
+    0.6267
+   ],
    "prizepicks": [
     13.5,
     0.542,
@@ -13220,8 +14224,8 @@
   ],
   "player": "Klay Thompson",
   "player_id": 6475,
-  "proj_min": 25.2,
-  "projected": 14.4,
+  "proj_min": 24.7,
+  "projected": 14.1,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -13246,9 +14250,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 52.732,
-  "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.582 points/min (88% this season's 0.596 over 19 games, 12% prior 0.523); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 51.814,
+  "why": "24.7 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.582 points/min (88% this season's 0.596 over 19 games, 12% prior 0.523); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Kyshawn George|fg3m|401910086": {
   "actual": null,
@@ -13800,6 +14804,104 @@
   "var": 7.273,
   "why": "31.9 min (recent 33.4, \u22121.2 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.152 rebounds/min (64% this season's 0.135 over 21 games, 36% prior 0.173); context: pace vs MIA +1%, road \u22121%, rest +1%, shared production on WAS +1%."
  },
+ "Matas Buzelis|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4572,
+  "be_under": 0.5872,
+  "best5": [],
+  "blend_mean": 2.4,
+  "blend_w": 0.225,
+  "break_even": 0.5872,
+  "call": "UNDER",
+  "chance": 0.5752,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.565,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.62,
+    0.7
+   ],
+   [
+    3,
+    0.43,
+    0.44
+   ],
+   [
+    4,
+    0.18,
+    0.24
+   ],
+   [
+    5,
+    0.11,
+    0.12
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.565,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.4572,
+    0.5872
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Matas Buzelis",
+  "player_id": 4711294,
+  "proj_min": 29.7,
+  "projected": 2.3,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.5872,
+    "call": "UNDER",
+    "chance": 0.5752,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.565,
+    "projected": 2.3,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.54,
+  "why": "29.7 min (recent 31.0, \u22121.2 team-minutes adjustment); \u00d7 0.076 3-pointers made/min (87% this season's 0.075 over 20 games, 13% prior 0.071); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
+ },
  "Matas Buzelis|pa|401910087": {
   "actual": null,
   "adj": [],
@@ -14044,43 +15146,66 @@
  },
  "Matas Buzelis|pts|401910087": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.7 pts (pattern)"
-  ],
-  "anchor": null,
+  "adj": [],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 19.07,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 18.85,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5504,
-  "close_at": "2026-12-03 06:20 UTC",
+  "chance": 0.535,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 19.5,
-  "close_mkt": null,
+  "close_mkt": 0.515,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    20,
+    0.48,
+    0.49
+   ],
+   [
+    30,
+    0.03,
+    0.12
+   ]
+  ],
   "label": "lean",
   "line": 19.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 19.5,
    "prizepicks": 19.5
   },
-  "market_side": null,
+  "market_side": 0.515,
   "mkt": {
+   "kalshi": [
+    19.5,
+    0.5075,
+    0.5375
+   ],
    "prizepicks": [
     19.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
   "out_ctx": [
@@ -14095,7 +15220,7 @@
   "proj_min": 29.7,
   "projected": 17.6,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -14110,7 +15235,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "CHI",
@@ -14118,7 +15243,8 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 49.985,
+  "updates": 1,
+  "var": 50.014,
   "why": "29.7 min (recent 31.0, \u22121.2 team-minutes adjustment); \u00d7 0.565 points/min (80% this season's 0.573 over 20 games, 20% prior 0.525); context: home +1%, shared production on CHI +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Meleek Thomas|ast|401910087": {
@@ -14284,6 +15410,83 @@
   "units_raw": 0.0,
   "var": 2.172,
   "why": "23.3 min (recent 23.9, \u22120.6 team-minutes adjustment); \u00d7 0.099 3-pointers made/min (86% this season's 0.103 over 18 games, 14% prior 0.065); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration -0.0."
+ },
+ "Meleek Thomas|pa|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 12.96,
+  "blend_w": 0.225,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5231,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 12.5,
+  "close_mkt": null,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 12.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 12.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    12.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Meleek Thomas",
+  "player_id": 5041951,
+  "proj_min": 23.3,
+  "projected": 14.6,
+  "role_gap": false,
+  "skip": "pa|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5231,
+    "line": 12.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 14.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "pa",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 38.972,
+  "why": "23.3 min (recent 23.9, \u22120.6 team-minutes adjustment); \u00d7 0.629 pts+ast/min (86% this season's 0.628 over 18 games, 14% prior 0.616); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22123%; shot-zone matchup +2% (where he scores vs where CHI gives up points); calibration -0.0."
  },
  "Meleek Thomas|pra|401910087": {
   "actual": null,
@@ -14517,6 +15720,83 @@
   "units_raw": 0.0,
   "var": 33.085,
   "why": "23.3 min (recent 23.9, \u22120.6 team-minutes adjustment); \u00d7 0.536 points/min (78% this season's 0.547 over 18 games, 22% prior 0.483); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22123%; shot-zone matchup +2% (where he scores vs where CHI gives up points); calibration -0.0."
+ },
+ "Meleek Thomas|ra|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.67,
+  "blend_w": 0.225,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5179,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 4.5,
+  "close_mkt": null,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Meleek Thomas",
+  "player_id": 5041951,
+  "proj_min": 23.3,
+  "projected": 5.2,
+  "role_gap": false,
+  "skip": "ra|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5179,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ra",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 5.931,
+  "why": "23.3 min (recent 23.9, \u22120.6 team-minutes adjustment); \u00d7 0.214 reb+ast/min (69% this season's 0.194 over 18 games, 31% prior 0.268); context: pace vs CHI +1%, road \u22121%, shared production on CLE +1%; calibration +0.0."
  },
  "Meleek Thomas|reb|401910087": {
   "actual": null,
@@ -15059,6 +16339,111 @@
   "var": 9.866,
   "why": "20.2 min (recent 21.0, \u22120.8 team-minutes adjustment); \u00d7 0.307 reb+ast/min (71% this season's 0.265 over 10 games, 29% prior 0.375); context: home +1%, opponent defense +1%, shared production on CHI \u22121%; calibration +0.0."
  },
+ "Patrick Williams|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6659,
+  "be_under": 0.4472,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 0.98,
+  "blend_w": 0.225,
+  "break_even": 0.6659,
+  "call": "OVER",
+  "chance": 0.6245,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.61,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.57,
+    0.65
+   ],
+   [
+    2,
+    0.28,
+    0.31
+   ],
+   [
+    3,
+    0.07,
+    0.13
+   ],
+   [
+    4,
+    0.04,
+    0.05
+   ]
+  ],
+  "label": "lean",
+  "line": 0.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 0.5
+  },
+  "market_side": 0.61,
+  "mkt": {
+   "kalshi": [
+    0.5,
+    0.6659,
+    0.4472
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Patrick Williams",
+  "player_id": 4431687,
+  "proj_min": 18.8,
+  "projected": 1.1,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.6659,
+    "call": "OVER",
+    "chance": 0.6245,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.61,
+    "projected": 1.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CHI",
+  "tier": "5-14 games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.056,
+  "why": "18.8 min (recent 19.6, \u22120.8 team-minutes adjustment); \u00d7 0.058 3-pointers made/min (81% this season's 0.053 over 13 games, 19% prior 0.062); context: home +1%, opponent defense +1%, shared production on CHI \u22125%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration +0.0."
+ },
  "Patrick Williams|pra|401910087": {
   "actual": null,
   "adj": [],
@@ -15303,21 +16688,24 @@
   "blend_w": 0.225,
   "break_even": 0.6659,
   "call": "UNDER",
-  "chance": 0.6479,
+  "chance": 0.6496,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 1.5,
   "close_mkt": 0.645,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.67,
-    0.74
+    0.69,
+    0.7
    ],
    [
     2,
@@ -15326,13 +16714,18 @@
    ],
    [
     3,
-    0.1,
-    0.17
+    0.11,
+    0.15
    ],
    [
     4,
     0.04,
     0.07
+   ],
+   [
+    5,
+    0.01,
+    0.03
    ]
   ],
   "label": "lean",
@@ -15349,7 +16742,7 @@
     0.6659
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -15360,7 +16753,7 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
+  "proj_min": 26.9,
   "projected": 1.2,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
@@ -15386,8 +16779,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.216,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.046 3-pointers made/min (85% this season's 0.049 over 17 games, 15% prior 0.039); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 1.194,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.046 3-pointers made/min (85% this season's 0.049 over 17 games, 15% prior 0.039); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Pelle Larsson|pa|401910086": {
   "actual": null,
@@ -15396,17 +16790,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.53,
+  "blend_mean": 14.47,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5013,
+  "call": "UNDER",
+  "chance": 0.5011,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 14.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -15425,7 +16822,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -15436,10 +16833,10 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
-  "projected": 14.6,
+  "proj_min": 26.9,
+  "projected": 14.4,
   "role_gap": false,
-  "skip": "pa|prizepicks|OVER",
+  "skip": "pa|prizepicks",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -15462,8 +16859,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 52.785,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.532 pts+ast/min (85% this season's 0.517 over 17 games, 15% prior 0.543); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 51.866,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.532 pts+ast/min (85% this season's 0.517 over 17 games, 15% prior 0.543); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Pelle Larsson|pra|401910086": {
   "actual": null,
@@ -15472,17 +16870,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 17.59,
+  "blend_mean": 17.52,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5039,
+  "chance": 0.5009,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 17.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 17.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -15501,7 +16902,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -15512,8 +16913,8 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
-  "projected": 17.9,
+  "proj_min": 26.9,
+  "projected": 17.6,
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
@@ -15538,8 +16939,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 69.01,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.646 pts+reb+ast/min (85% this season's 0.626 over 17 games, 15% prior 0.673); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points)."
+  "updates": 1,
+  "var": 67.848,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.646 pts+reb+ast/min (85% this season's 0.626 over 17 games, 15% prior 0.673); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Pelle Larsson|pr|401910086": {
   "actual": null,
@@ -15548,17 +16950,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.48,
+  "blend_mean": 14.43,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5009,
+  "chance": 0.5033,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 14.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -15577,7 +16982,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -15588,8 +16993,8 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
-  "projected": 14.4,
+  "proj_min": 26.9,
+  "projected": 14.2,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -15614,8 +17019,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 51.741,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.524 pts+reb/min (85% this season's 0.507 over 17 games, 15% prior 0.552); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 1,
+  "var": 50.912,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.524 pts+reb/min (85% this season's 0.507 over 17 games, 15% prior 0.552); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Pelle Larsson|pts|401910086": {
   "actual": null,
@@ -15626,11 +17032,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.44,
+  "blend_mean": 11.39,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5308,
+  "chance": 0.5336,
   "close_at": "2026-12-03 07:01 UTC",
   "close_line": 11.5,
   "close_mkt": null,
@@ -15639,19 +17045,41 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:01 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.58,
+    0.63
+   ],
+   [
+    15,
+    0.21,
+    0.28
+   ],
+   [
+    20,
+    0.08,
+    0.1
+   ]
+  ],
   "label": "lean",
   "line": 11.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 11.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.6463,
+    0.4371
+   ],
    "prizepicks": [
     11.5,
     0.542,
@@ -15669,8 +17097,8 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
-  "projected": 11.2,
+  "proj_min": 26.9,
+  "projected": 11.0,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -15695,9 +17123,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 38.135,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.412 points/min (77% this season's 0.398 over 17 games, 23% prior 0.422); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 37.471,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.412 points/min (77% this season's 0.398 over 17 games, 23% prior 0.422); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +3% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Pelle Larsson|ra|401910086": {
   "actual": null,
@@ -15706,17 +17134,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 6.57,
+  "blend_mean": 6.54,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5051,
+  "chance": 0.5032,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 6.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -15735,7 +17166,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -15746,8 +17177,8 @@
   ],
   "player": "Pelle Larsson",
   "player_id": 4601025,
-  "proj_min": 27.4,
-  "projected": 6.8,
+  "proj_min": 26.9,
+  "projected": 6.7,
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
@@ -15772,8 +17203,102 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 11.038,
-  "why": "27.4 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.239 reb+ast/min (68% this season's 0.228 over 17 games, 32% prior 0.251); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; calibration +0.0."
+  "updates": 1,
+  "var": 10.847,
+  "why": "26.9 min (recent 28.5, \u22120.8 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.239 reb+ast/min (68% this season's 0.228 over 17 games, 32% prior 0.251); context: home +1%, opponent defense +1%, shared production on MIA \u22123%; calibration +0.0."
+ },
+ "Peyton Watson|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4472,
+  "be_under": 0.5971,
+  "best5": [],
+  "blend_mean": 1.51,
+  "blend_w": 0.225,
+  "break_even": 0.5971,
+  "call": "UNDER",
+  "chance": 0.6046,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.575,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    2,
+    0.42,
+    0.43
+   ],
+   [
+    3,
+    0.16,
+    0.2
+   ],
+   [
+    4,
+    0.06,
+    0.08
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.575,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.4472,
+    0.5971
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Peyton Watson",
+  "player_id": 4576087,
+  "proj_min": 26.9,
+  "projected": 1.1,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.5971,
+    "call": "UNDER",
+    "chance": 0.6046,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.575,
+    "projected": 1.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.963,
+  "why": "26.9 min (recent 27.6, \u22120.7 team-minutes adjustment); \u00d7 0.045 3-pointers made/min (92% this season's 0.045 over 17 games, 8% prior 0.046); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration -0.0."
  },
  "Peyton Watson|pa|401910087": {
   "actual": null,
@@ -16177,20 +17702,23 @@
   "blend_w": 0.225,
   "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5551,
+  "chance": 0.557,
   "close_at": "2026-12-03 07:21 UTC",
   "close_line": 1.5,
   "close_mkt": 0.555,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.72,
+    0.74,
     0.75
    ],
    [
@@ -16200,12 +17728,12 @@
    ],
    [
     3,
-    0.16,
+    0.17,
     0.23
    ],
    [
     4,
-    0.07,
+    0.08,
     0.1
    ],
    [
@@ -16228,7 +17756,7 @@
     0.5772
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "WAS",
   "out_ctx": [
@@ -16239,7 +17767,7 @@
   ],
   "player": "Ryan Conwell",
   "player_id": 5107157,
-  "proj_min": 21.7,
+  "proj_min": 21.4,
   "projected": 1.5,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
@@ -16265,8 +17793,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.743,
-  "why": "21.7 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.074 3-pointers made/min (86% this season's 0.076 over 18 games, 14% prior 0.065); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
+  "updates": 1,
+  "var": 1.712,
+  "why": "21.4 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.074 3-pointers made/min (86% this season's 0.076 over 18 games, 14% prior 0.065); context: home +1%, opponent defense \u22121%, shared production on MIA \u22123%; calibration -0.0."
  },
  "Ryan Conwell|pra|401910086": {
   "actual": null,
@@ -16275,11 +17804,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.76,
+  "blend_mean": 11.71,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.515,
+  "chance": 0.5122,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 11.5,
   "close_mkt": null,
@@ -16288,7 +17817,7 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
@@ -16318,8 +17847,8 @@
   ],
   "player": "Ryan Conwell",
   "player_id": 5107157,
-  "proj_min": 21.7,
-  "projected": 12.7,
+  "proj_min": 21.4,
+  "projected": 12.4,
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
@@ -16344,9 +17873,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 45.023,
-  "why": "21.7 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.580 pts+reb+ast/min (86% this season's 0.562 over 18 games, 14% prior 0.751); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration +0.0."
+  "updates": 2,
+  "var": 44.241,
+  "why": "21.4 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.580 pts+reb+ast/min (86% this season's 0.562 over 18 games, 14% prior 0.751); context: home +1%, shared production on MIA \u22123%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration +0.0."
  },
  "Ryan Conwell|pts|401910086": {
   "actual": null,
@@ -16357,11 +17886,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 7.68,
+  "blend_mean": 7.65,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5123,
+  "chance": 0.5148,
   "close_at": "2026-12-03 06:20 UTC",
   "close_line": 7.5,
   "close_mkt": null,
@@ -16370,19 +17899,41 @@
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:41 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    5,
+    0.71,
+    0.78
+   ],
+   [
+    10,
+    0.29,
+    0.35
+   ],
+   [
+    15,
+    0.1,
+    0.12
+   ]
+  ],
   "label": "lean",
   "line": 7.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 7.5
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.3659,
+    0.7244
+   ],
    "prizepicks": [
     7.5,
     0.542,
@@ -16400,8 +17951,8 @@
   ],
   "player": "Ryan Conwell",
   "player_id": 5107157,
-  "proj_min": 21.7,
-  "projected": 8.3,
+  "proj_min": 21.4,
+  "projected": 8.2,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -16426,9 +17977,9 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 27.726,
-  "why": "21.7 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.391 points/min (78% this season's 0.379 over 18 games, 22% prior 0.483); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
+  "updates": 2,
+  "var": 27.244,
+  "why": "21.4 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.391 points/min (78% this season's 0.379 over 18 games, 22% prior 0.483); context: home +1%, shared production on MIA \u22124%; shot-zone matchup +1% (where he scores vs where WAS gives up points); calibration -0.0."
  },
  "Ryan Conwell|reb|401910086": {
   "actual": null,
@@ -16505,6 +18056,99 @@
   "units_raw": 0.0,
   "var": 3.294,
   "why": "21.7 min (recent 22.4, \u22120.6 team-minutes adjustment); \u00d7 0.119 rebounds/min (60% this season's 0.106 over 18 games, 40% prior 0.135); context: home +1%, opponent defense +1%, shared production on MIA \u22121%."
+ },
+ "Sam Merrill|fg3m|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6069,
+  "be_under": 0.4371,
+  "best5": [],
+  "blend_mean": 2.09,
+  "blend_w": 0.225,
+  "break_even": 0.6069,
+  "call": "OVER",
+  "chance": 0.5783,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.585,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    2,
+    0.58,
+    0.59
+   ],
+   [
+    4,
+    0.15,
+    0.18
+   ],
+   [
+    5,
+    0.07,
+    0.09
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.585,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.6069,
+    0.4371
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Sam Merrill",
+  "player_id": 4066757,
+  "proj_min": 25.0,
+  "projected": 2.0,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.6069,
+    "call": "OVER",
+    "chance": 0.5783,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.585,
+    "projected": 2.0,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.632,
+  "why": "25.0 min (recent 25.6, \u22120.6 team-minutes adjustment); \u00d7 0.086 3-pointers made/min (83% this season's 0.076 over 15 games, 17% prior 0.102); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22125%; shot-zone matchup \u22122% (where he scores vs where CHI gives up points); calibration -0.0."
  },
  "Sam Merrill|pa|401910087": {
   "actual": null,
@@ -16590,37 +18234,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.7,
+  "blend_mean": 14.47,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5106,
-  "close_at": "2026-12-03 06:20 UTC",
-  "close_line": 13.5,
+  "call": "UNDER",
+  "chance": 0.5013,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 14.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 13.5,
+  "line": 14.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 13.5
+   "prizepicks": 14.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    13.5,
+    14.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "CHI",
   "out_ctx": [
    "Caleb Wilson",
@@ -16634,7 +18281,7 @@
   "proj_min": 25.0,
   "projected": 14.4,
   "role_gap": false,
-  "skip": "pra|prizepicks|OVER",
+  "skip": "pra|prizepicks",
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -16657,8 +18304,9 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 50.802,
-  "why": "25.0 min (recent 25.6, \u22120.6 team-minutes adjustment); \u00d7 0.579 pts+reb+ast/min (83% this season's 0.548 over 15 games, 17% prior 0.647); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22122%."
+  "updates": 1,
+  "var": 50.838,
+  "why": "25.0 min (recent 25.6, \u22120.6 team-minutes adjustment); \u00d7 0.579 pts+reb+ast/min (83% this season's 0.548 over 15 games, 17% prior 0.647); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22122%; calibration +0.0."
  },
  "Sam Merrill|pr|401910087": {
   "actual": null,
@@ -16743,43 +18391,71 @@
  },
  "Sam Merrill|pts|401910087": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.7 pts (pattern)"
-  ],
-  "anchor": null,
+  "adj": [],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 9.46,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-03 07:41:00 UTC"
+  },
+  "blend_mean": 9.06,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.53,
-  "close_at": "2026-12-03 06:20 UTC",
+  "chance": 0.5297,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 9.5,
-  "close_mkt": null,
+  "close_mkt": 0.535,
   "date": "2026-12-03",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.46,
+    0.47
+   ],
+   [
+    15,
+    0.13,
+    0.21
+   ],
+   [
+    20,
+    0.04,
+    0.07
+   ]
+  ],
   "label": "lean",
   "line": 9.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 9.5,
    "prizepicks": 9.5
   },
-  "market_side": null,
+  "market_side": 0.535,
   "mkt": {
+   "kalshi": [
+    9.5,
+    0.4874,
+    0.5574
+   ],
    "prizepicks": [
     9.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "CHI",
   "out_ctx": [
@@ -16794,7 +18470,7 @@
   "proj_min": 25.0,
   "projected": 9.3,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-03 06:20 UTC",
@@ -16809,7 +18485,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "CLE",
@@ -16817,7 +18493,8 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 34.743,
+  "updates": 1,
+  "var": 34.78,
   "why": "25.0 min (recent 25.6, \u22120.6 team-minutes adjustment); \u00d7 0.385 points/min (75% this season's 0.345 over 15 games, 25% prior 0.447); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22123%; calibration -0.0."
  },
  "Sam Merrill|ra|401910087": {
@@ -17978,37 +19655,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.64,
+  "blend_mean": 17.87,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5076,
-  "close_at": "2026-12-03 06:20 UTC",
-  "close_line": 18.5,
+  "chance": 0.5201,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 17.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910089,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 18.5,
+  "line": 17.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 18.5
+   "prizepicks": 17.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    18.5,
+    17.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "against",
   "opp": "UTA",
   "out_ctx": [
    "Chris Youngblood",
@@ -18049,8 +19729,9 @@
   "tip_utc": "2026-12-04T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 51.175,
-  "why": "32.2 min (recent 33.9, \u22121.1 team-minutes adjustment with Damian Lillard out, \u22120.6 blowout risk (ratings margin 12)); \u00d7 0.599 pts+reb+ast/min (88% this season's 0.584 over 21 games, 12% prior 0.634); context: home +1%, opponent defense +1%, shared production on POR \u22121%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points)."
+  "updates": 1,
+  "var": 51.202,
+  "why": "32.2 min (recent 33.9, \u22121.1 team-minutes adjustment with Damian Lillard out, \u22120.6 blowout risk (ratings margin 12)); \u00d7 0.599 pts+reb+ast/min (88% this season's 0.584 over 21 games, 12% prior 0.634); context: home +1%, opponent defense +1%, shared production on POR \u22121%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Toumani Camara|pr|401910089": {
   "actual": null,
@@ -18386,36 +20067,39 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.6561,
-  "be_under": 0.3965,
+  "be_under": 0.3863,
   "best5": [
    "fg3m:best5"
   ],
   "best5_at": {
    "fg3m:best5": "2026-12-03 07:21:02 UTC"
   },
-  "blend_mean": 2.42,
+  "blend_mean": 2.44,
   "blend_w": 0.225,
   "break_even": 0.6561,
   "call": "OVER",
-  "chance": 0.6248,
-  "close_at": "2026-12-03 07:21 UTC",
+  "chance": 0.6287,
+  "close_at": "2026-12-03 07:41 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.63,
+  "close_mkt": 0.635,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 07:21 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:21 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910086,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.79,
+    0.84,
     0.87
    ],
    [
     2,
-    0.62,
+    0.63,
     0.64
    ],
    [
@@ -18440,15 +20124,15 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.63,
+  "market_side": 0.635,
   "mkt": {
    "kalshi": [
     1.5,
     0.6561,
-    0.3965
+    0.3863
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "MIA",
   "out_ctx": [
@@ -18487,6 +20171,7 @@
   "tip_utc": "2026-12-04T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 3.672,
   "why": "30.5 min (recent 31.9, \u22121.1 team-minutes adjustment, \u22120.3 blowout risk (ratings margin 10)); \u00d7 0.068 3-pointers made/min (93% this season's 0.067 over 21 games, 7% prior 0.075); context: pace vs MIA +1%, road \u22121%, rest +1%, opponent defense +3%, shared production on WAS +5%; shot-zone matchup +4% (where he scores vs where MIA gives up points); calibration -0.0."
  },
@@ -18962,12 +20647,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2026-12-03 06:20:55 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 0.71,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -19047,40 +20728,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 17.34,
+  "blend_mean": 18.12,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5069,
-  "close_at": "2026-12-03 07:01 UTC",
-  "close_line": 17.5,
+  "chance": 0.5164,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 18.5,
   "close_mkt": null,
   "date": "2026-12-03",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-03 06:20 UTC",
   "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-03 07:01 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 17.5,
+  "line": 18.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 17.5
+   "prizepicks": 18.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    17.5,
+    18.5,
     0.542,
     0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "agree",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "CLE",
   "out_ctx": [
    "Caleb Wilson",
@@ -19117,7 +20798,7 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 43.717,
   "why": "21.0 min (recent 21.9, \u22120.9 team-minutes adjustment); \u00d7 0.775 pts+ast/min (87% this season's 0.802 over 20 games, 13% prior 0.681); context: home +1%, shared production on CHI \u22121%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0."
  },
@@ -19606,37 +21287,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.93,
+  "blend_mean": 12.71,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5193,
-  "close_at": "2026-12-03 06:20 UTC",
-  "close_line": 11.5,
+  "chance": 0.5091,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 12.5,
   "close_mkt": null,
   "date": "2026-12-03",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-03 06:20 UTC",
+  "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-03 06:20 UTC",
+  "frozen_at": "2026-12-03 07:41 UTC",
   "game_id": 401910087,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 12.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 12.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    12.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "agree",
   "opp": "CHI",
   "out_ctx": [
    "Caleb Wilson",
@@ -19673,8 +21357,9 @@
   "tip_utc": "2026-12-04T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 79.685,
-  "why": "19.6 min (recent 20.1, \u22120.5 team-minutes adjustment); \u00d7 0.680 pts+reb+ast/min (87% this season's 0.684 over 20 games, 13% prior 0.748); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22122%; shot-zone matchup +2% (where he scores vs where CHI gives up points)."
+  "updates": 1,
+  "var": 79.744,
+  "why": "19.6 min (recent 20.1, \u22120.5 team-minutes adjustment); \u00d7 0.680 pts+reb+ast/min (87% this season's 0.684 over 20 games, 13% prior 0.748); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22122%; shot-zone matchup +2% (where he scores vs where CHI gives up points); calibration +0.0."
  },
  "Tyrese Proctor|pts|401910087": {
   "actual": null,
@@ -19758,5 +21443,82 @@
   "updates": 1,
   "var": 35.765,
   "why": "19.6 min (recent 20.1, \u22120.5 team-minutes adjustment); \u00d7 0.428 points/min (80% this season's 0.420 over 20 games, 20% prior 0.493); context: pace vs CHI +1%, road \u22121%, shared production on CLE \u22123%; shot-zone matchup +2% (where he scores vs where CHI gives up points); calibration -0.0."
+ },
+ "Tyrese Proctor|reb|401910087": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 3.0,
+  "blend_w": 0.225,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5153,
+  "close_at": "2026-12-03 07:41 UTC",
+  "close_line": 2.5,
+  "close_mkt": null,
+  "date": "2026-12-03",
+  "flip": null,
+  "frozen_at": "2026-12-03 07:41 UTC",
+  "game_id": 401910087,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 2.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    2.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CHI",
+  "out_ctx": [
+   "Caleb Wilson",
+   "Evan Mobley",
+   "Nae'Qwan Tomlin",
+   "Norchad Omier",
+   "Norman Powell"
+  ],
+  "player": "Tyrese Proctor",
+  "player_id": 5023693,
+  "proj_min": 19.6,
+  "projected": 2.7,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-03 07:41 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5153,
+    "line": 2.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 2.7,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-04T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 6.063,
+  "why": "19.6 min (recent 20.1, \u22120.5 team-minutes adjustment); \u00d7 0.131 rebounds/min (62% this season's 0.142 over 20 games, 38% prior 0.121); context: pace vs CHI +1%, road \u22121%, shared production on CLE +3%."
  }
 }
