@@ -61,6 +61,9 @@ def build_night(date: str, box, now: datetime) -> list[dict]:
     except Exception:  # noqa: BLE001
         return []
     by_stat = defaultdict(list)
+    # Dec 4 2026: on 2-game slates use two players (one per game) instead of skipping the night
+    n_games = len({r.get("game_id") for r in rows.values() if r.get("game_id")})
+    need = max(2, min(3, n_games))
     for r in rows.values():
         st = r.get("stat")
         if st not in RUNG or not r.get("kladder"):
@@ -99,9 +102,9 @@ def build_night(date: str, box, now: datetime) -> list[dict]:
                 continue
             pick.append(c)
             games.add(c["game_id"])
-            if len(pick) == 3:
+            if len(pick) == need:
                 break
-        if len(pick) < 3:
+        if len(pick) < need:
             continue
         tiers = []
         for k in range(3):
@@ -116,7 +119,7 @@ def build_night(date: str, box, now: datetime) -> list[dict]:
                              "model_p": round(mp, 3) if mp is not None else None,
                              "h10": round(sum(v >= rung for v in c["_last10"]) / len(c["_last10"]), 2),
                              "rung": rung, "line": rung - 0.5, "side": "over", "p": round(T._kcost(ask), 4), "ask": round(ask, 2)})
-            if len(legs) < 3:
+            if len(legs) < len(pick):
                 break
             pay = 1.0
             for l in legs:

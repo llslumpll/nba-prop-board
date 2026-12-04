@@ -85,7 +85,7 @@
   {% else %}<p class="small dim">No cushion combo yet today: it needs enough safe legs (cushion props at 75&ndash;92% and 75%+ favorites) on Kalshi to reach about +400. It rebuilds every build as picks come in.</p>{% endif %}
   <h2 class="hv-h3">Site ladders vs Sam</h2>
   {% set sx = tp.siteladder or {} %}
-  <p class="small dim">The site's own Sam-style lotto ladders: three players from different games at one standard Kalshi rung (10+ points, 4+ assists, 4+ rebounds, 2+ threes) priced 55&ndash;82%, picked by the model's chance and their last-10 rate against the price. Step 2 and 3 move the same three players up a rung. Graded every night against Sam's safest slip. In the Oct 31&ndash;Nov 19 replay the site's legs hit 65% against 67% prices while Sam's hit 74% against 67%, so this is a race to watch, not a pick to follow yet.</p>
+  <p class="small dim">The site's own Sam-style lotto ladders: three players from different games (two on 2-game nights) at one standard Kalshi rung (10+ points, 4+ assists, 4+ rebounds, 2+ threes) priced 55&ndash;82%, picked by the model's chance and their last-10 rate against the price. Step 2 and 3 move the same players up a rung. Graded every night against Sam's safest slip. In the Oct 31&ndash;Nov 19 replay the site's legs hit 65% against 67% prices while Sam's hit 74% against 67%, so this is a race to watch, not a pick to follow yet.</p>
   <div class="hv-rec pz-board">
     {% set r1 = (sx.rec or {}).get(1) %}
     <div class="hv-tile"><b>{{ r1.w if r1 else 0 }}/{{ r1.n if r1 else 0 }}</b><span>site step 1 cashed{% if r1 and r1.n %} &middot; {{ u(r1.u) }}{% endif %}</span></div>
@@ -113,7 +113,7 @@
   <h3 class="hv-h3">Site ladders</h3>
   {% if sx.tonight and sx.tonight.ladders %}
   <div class="pz-grid">{% for lad in sx.tonight.ladders %}{% for t in lad.tiers %}{{ cz.ladder_card(lad, t, sx.tonight.locked, tp.lab, tp.p_to_am) }}{% endfor %}{% endfor %}</div>
-  {% else %}<p class="small dim">No site ladder yet today: it needs three players from different games at a standard rung priced 55&ndash;82% on Kalshi.</p>{% endif %}
+  {% else %}<p class="small dim">No site ladder yet today: it needs three players from different games (two on 2-game nights) at a standard rung priced 55&ndash;82% on Kalshi.</p>{% endif %}
 </section>
 
 <section class="hidden" data-tab-panel="tp:record">
