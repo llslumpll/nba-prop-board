@@ -108,7 +108,7 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
     # Sam legs: cushion / no cushion (Kalshi ask at his rung)
     ply, team = T._box_index(box)
     for pk in T._load(T.PICKS, {}).get("picks", []):
-        if pk["tipster"] != "sam":
+        if pk["tipster"] not in T.SAM_KEYS:
             continue
         rows = T._pred_rows(pk["date"])
         g = T.grade_pick(pk, ply, team)

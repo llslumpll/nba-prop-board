@@ -55,11 +55,12 @@ TIPSTERS = {
             "note": "Only the spread legs out of his parlays, graded as -110 straights. His full parlays went 1 of 10."},
     "samb": {"name": "Sam boring straights", "handle": "@TheModelManSam", "what": "straights", "honest": False,
              "note": "His free daily 'boring straight' (one NBA prop, spread or moneyline). NBA ones only; his college and NFL straights aren't graded here. Usually posts the wins, rarely the misses. Added Nov 20 (backfilled from Oct 27)."},
-    "samd": {"name": "Sam (Discord)", "handle": "Sam's ParlayScience Discord", "what": "straights + safest lotto slip", "honest": True,
-             "note": "From the user's screenshots of Sam's paid ParlayScience Discord (added Dec 4, from Dec 3). His straights and the safest slip of each lotto ladder, graded at 1U like every tipster here (his own stakes: 0.3U on the safe slip, 0.5-1U on straights). The bigger lotto tiers (+900 to +50,000 at 0.05-0.25U) are tracked separately so one long shot doesn't swamp the record. Logged only when screenshots are sent."},
+    "samd": {"name": "Sam (Discord)", "handle": "Sam's ParlayScience Discord", "what": "straights + lotto ladders", "honest": True,
+             "note": "From the user's screenshots of Sam's paid ParlayScience Discord (added Dec 4, from Dec 3). His straights and his lotto ladders, analyzed exactly like his free ones: the base (safest) slip is the graded pick at 1U, with the same MODEL CUSHION check on every leg, the +210 short-price split, the site-ladder race and the Sam + model best legs; the steps above it (his +900 to +50,000 slips) are shown and graded on each card but not added to the units, so one long shot doesn't swamp the record. His own stakes: 0.3U base, 0.15-0.25U step 2, 0.05-0.1U step 3, 0.5-1U straights. Logged only when screenshots are sent."},
     "sam": {"name": "Sam", "handle": "@TheModelManSam", "what": "safest lotto slip", "honest": None,
             "note": "The lowest tier of his daily 3-tier lotto ladder (3 role players at low lines). Priced +210 or shorter it went 7 of 11 through Nov 17."},
 }
+SAM_KEYS = ("sam", "samd")  # Dec 4: his Discord ladders get the same analysis as his free ones
 SHORT_MAX = 210  # Sam's safest slip: the ones priced +210 or shorter are the ones that cashed
 DROPPED = ("FieldsFocus (61-60, -6.8U), vanishpicks (9-13, -5.4U), QuentinLocks (12-13, -3.6U), billhpicks (19-17, -0.5U), AngeloProps (7-6, -0.5U), swan_wbg (36-57, -25.4U), ZiggyBetsFR (ladders, 14-14 flat), "
            "Bearprops (13-14 legs, never posts a loss), "
@@ -313,7 +314,7 @@ def your_price(leg: dict, prow: dict | None) -> dict | None:
 
 
 CUSH_SOFT = {"pts": 5, "reb": 3, "ast": 2.5, "fg3m": 1, "pra": 6, "pr": 5, "pa": 5, "ra": 3}   # update 87: per-stat cushion
-CUSH_SRC = ("doc", "wiz", "byrn", "peaky", "diogo", "izzo", "samb", "gobpm", "sam", "tacos", "fav")  # leg priority when a player repeats
+CUSH_SRC = ("doc", "wiz", "byrn", "peaky", "diogo", "izzo", "samb", "gobpm", "sam", "samd", "tacos", "fav")  # leg priority when a player repeats
 CUSH_TIERS = (4.0, 5.0, 6.5, 8.0)   # +300 (cushion legs 75-85% only) and +400 / +550 / +700 (all safe legs)
 CUSH_300_HI = 0.85
 CUSH_MAX_LEGS = 16   # safest-first legs are 86-92%, so +400 takes about 13 of them
@@ -668,14 +669,25 @@ def summary(box, sl: dict | None = None, now: datetime | None = None) -> dict:
             if p["date"] not in pr_cache:
                 pr_cache[p["date"]] = _pred_rows(p["date"])
             r["model"] = model_check(p["legs"][0], p.get("odds"), pr_cache[p["date"]])
-        if p["tipster"] == "sam" and p.get("legs"):  # update 96: Sam + model cushion check per leg
+        if p["tipster"] in SAM_KEYS and p.get("legs"):  # update 96: Sam + model cushion check per leg
             import siteladder
             if p["date"] not in pr_cache:
                 pr_cache[p["date"]] = _pred_rows(p["date"])
             r["sam_checks"] = [siteladder.sam_check(l, pr_cache[p["date"]].get((_norm(l["player"]), l["stat"])))
                                for l in p["legs"]]
-        if p["tipster"] == "sam":
+        if p["tipster"] in SAM_KEYS:
             r["short"] = p["odds"] <= SHORT_MAX
+        if p.get("tiers"):  # Dec 4: Sam's ladder steps above the base (safe) slip, each graded like the base
+            tl = []
+            for i, t in enumerate(p["tiers"]):
+                if not t.get("legs"):
+                    tl.append({"step": i + 2, "odds": t.get("odds"), "u": t.get("u"), "res": None, "unknown": True})
+                    continue
+                rs_ = [grade_leg(l, p["date"], ply, team)[0] for l in t["legs"]]
+                res_ = None if any(x is None for x in rs_) else ("miss" if "miss" in rs_ else ("void" if all(x == "void" for x in rs_) else "hit"))
+                tl.append({"step": i + 2, "odds": t.get("odds"), "u": t.get("u"), "res": res_,
+                           "legs": [{**l, "res": x} for l, x in zip(t["legs"], rs_)]})
+            r["tiers"] = tl
         if p["kind"] == "prop" and "legs" not in g:
             r["legs"] = p["legs"]
         r["units"] = profit(p["odds"], True) if g.get("res") == "hit" else (-1.0 if g.get("res") == "miss" else 0.0)
@@ -735,8 +747,8 @@ def summary(box, sl: dict | None = None, now: datetime | None = None) -> dict:
         per.append({"key": k, **t, **rec(rs), "tail": rec(tail, "your_units"), "spots": spots, "legrec": legrec, "stand": stand})
     tail_all = [r for r in graded if "your_units" in r]
     for t in per:
-        if t["key"] == "sam":
-            rs = sorted([r for r in graded if r["tipster"] == "sam" and r.get("short")], key=lambda r: r["date"])
+        if t["key"] in SAM_KEYS:
+            rs = sorted([r for r in graded if r["tipster"] == t["key"] and r.get("short")], key=lambda r: r["date"])
             t["short"] = rec(rs)
     # combos
     combos, tier_rows = [], []

@@ -13,7 +13,7 @@
 <p class="lede">The accounts you follow, checked against final scores. Only the ones with a <b>real, honestly posted winning record</b> are tracked, and every pick they post from now on is logged before tip and graded here.</p>
 {% set ts = tp.tipsters or [] %}
 <div class="hv-rec pz-board">
-  {% for t in ts %}<div class="hv-tile"><b>{{ t.w }}-{{ t.l }}</b><span>{{ t.name }}{% if t.key == 'gob' %} spreads{% elif t.key == 'sam' %} safest slip{% elif t.key == 'gobpm' %} combos{% endif %} &middot; {{ u(t.u) }}</span></div>{% endfor %}
+  {% for t in ts %}<div class="hv-tile"><b>{{ t.w }}-{{ t.l }}</b><span>{{ t.name }}{% if t.key == 'gob' %} spreads{% elif t.key in ('sam', 'samd') %} base slips{% elif t.key == 'gobpm' %} combos{% endif %} &middot; {{ u(t.u) }}</span></div>{% endfor %}
   <div class="hv-tile"><b>{% if tp.tail and tp.tail.n %}{{ tp.tail.w }}-{{ tp.tail.l }}{% else %}NEW{% endif %}</b><span>{% if tp.tail and tp.tail.n %}tail test at your price &middot; {{ u(tp.tail.u) }}{% else %}tail test starts Nov 18{% endif %}</span></div>
 </div>
 <p class="small dim">Since {{ tp.season_from or 'opening night' }}: 1U per pick at the odds each account posted. Everything on this page is tracking only.</p>
@@ -32,7 +32,7 @@
   <p class="small dim">{{ tp.today }} &middot; Each pick is priced at the best line you could get when the site first saw it (Kalshi or Polymarket US at the same number, or FanDuel at the same line) and graded the same night. Picks are added when you ask Claude to log them.</p>
   {% for t in ts %}
   {% set rows = (tp.tonight or [])|selectattr('tipster', 'equalto', t.key)|list %}
-  <h2 class="hv-h3">{{ t.name }}{% if rows %} &middot; {{ rows|length }} pick{{ 's' if rows|length != 1 }}{% endif %}{% if t.key == 'gob' %} &middot; spreads only{% elif t.key == 'sam' %} &middot; safest lotto slip{% endif %}</h2>
+  <h2 class="hv-h3">{{ t.name }}{% if rows %} &middot; {{ rows|length }} pick{{ 's' if rows|length != 1 }}{% endif %}{% if t.key == 'gob' %} &middot; spreads only{% elif t.key == 'sam' %} &middot; safest lotto slip{% elif t.key == 'samd' %} &middot; ladders (base slip graded) + straights{% endif %}</h2>
   {% if not rows %}<p class="small dim">No picks logged for today yet.</p>{% else %}
   <div class="pz-grid">
   {% for r in rows %}
@@ -49,6 +49,7 @@
         {{ cz.lvx(l) }}{% if r.legs|length > 1 %}{% set sc = (r.sam_checks or [])[loop.index0] if r.sam_checks else none %}<span class="pz-meta"><span class="dim small">leg {{ loop.index }}</span>{% if sc %} {% if sc.ok %}<span class="pr-tag pr-good pr-strong" style="margin-left:0" title="Our projection clears his rung by the cushion. His legs like this: 18-1 in the review.">MODEL CUSHION</span>{% else %}<span class="pr-tag pr-disagree" style="margin-left:0">NO CUSHION</span>{% endif %} <span class="dim small">our proj {{ sc.proj }}{% if sc.ask %} &middot; Kalshi {{ (sc.ask * 100)|round|int }}%{% endif %}</span>{% endif %}</span>{% else %}<span class="pz-meta"><b>{{ am(r.odds) }}</b> <span class="dim small">posted{% if r.book %} ({{ r.book }}){% endif %}</span>{% if r.your %} &middot; <span class="small">your price <b>{{ r.your.odds }}</b> {{ r.your.src }}</span>{% else %} &middot; <span class="dim small">no matching Kalshi/Polymarket/FanDuel price</span>{% endif %}{{ m.model_meta(r.model) }}</span>{% endif %}</li>
     {% endfor %}{% endif %}
     </ul>
+    {% if r.tiers %}<div class="small" style="margin:2px 12px 10px"><b>Ladder:</b> base {{ res_icon(r.res) }} <span class="dim">{{ am(r.odds) }}</span>{% for t2 in r.tiers %} &middot; step {{ t2.step }} {% if t2.unknown %}<span class="dim">legs not shown</span>{% else %}{{ res_icon(t2.res) }}{% endif %} <span class="dim">{{ am(t2.odds) }}{% if t2.u %} &middot; his {{ t2.u }}U{% endif %}</span>{% endfor %}{% for t2 in r.tiers if t2.legs %}<br><span class="dim">step {{ t2.step }}: {% for l in t2.legs %}{{ legtxt(l) }}{% if l.res %} {{ res_icon(l.res) }}{% endif %}{{ ', ' if not loop.last }}{% endfor %}</span>{% endfor %}</div>{% endif %}
   </article>
   {% endfor %}
   </div>{% endif %}
@@ -89,7 +90,7 @@
     {% set r1 = (sx.rec or {}).get(1) %}
     <div class="hv-tile"><b>{{ r1.w if r1 else 0 }}/{{ r1.n if r1 else 0 }}</b><span>site step 1 cashed{% if r1 and r1.n %} &middot; {{ u(r1.u) }}{% endif %}</span></div>
     {% if sx.legs and sx.legs.n %}<div class="hv-tile"><b>{{ sx.legs.w }}/{{ sx.legs.n }}</b><span>site legs hit &middot; priced {{ sx.legs.price }}%</span></div>{% endif %}
-    {% for t in tp.tipsters if t.key == 'sam' %}<div class="hv-tile"><b>{{ t.w }}-{{ t.l }}</b><span>Sam safest slip &middot; {{ u(t.u) }}</span></div>{% endfor %}
+    {% for t in tp.tipsters if t.key in ('sam', 'samd') %}<div class="hv-tile"><b>{{ t.w }}-{{ t.l }}</b><span>{{ 'Sam safest slip' if t.key == 'sam' else 'Sam Discord base slips + straights' }} &middot; {{ u(t.u) }}</span></div>{% endfor %}
     {% if sx.sam and sx.sam.n %}<div class="hv-tile"><b>{{ sx.sam.w }}/{{ sx.sam.n }}</b><span>Sam legs hit{% if sx.sam.price %} &middot; priced {{ sx.sam.price }}%{% endif %}</span></div>{% endif %}
   </div>
   {# update 98: last night's graded slips stay visible the next day, with LEFT INJURED / MINUTES CUT SHORT labels #}
@@ -158,7 +159,7 @@
   <div class="table-wrap table-scroll"><table class="stat-table">
     <thead><tr><th>Account</th><th>Record</th><th>Hit</th><th>Units</th><th>Per pick</th><th>Last 10</th><th>Tail test</th><th>Honesty</th><th>Notes</th></tr></thead><tbody>
     {% for t in ts %}<tr><td><b>{{ t.name }}</b><br><span class="dim small">{{ t.handle }} &middot; {{ t.what }}</span></td><td>{{ t.w }}-{{ t.l }}</td><td>{{ t.rate if t.rate is not none else '-' }}%</td><td>{{ u(t.u) }}</td><td>{{ '%+d'|format(t.per) if t.per is not none else '-' }}%</td><td>{{ t.last10 or '-' }}</td>
-      <td>{% if t.key in ('sam', 'gobpm') %}<span class="dim">&ndash;</span>{% elif t.tail.n %}{{ t.tail.w }}-{{ t.tail.l }} {{ u(t.tail.u) }}{% else %}<span class="dim">starts tonight</span>{% endif %}</td><td>{{ trust(t.honest) }}</td><td class="small dim">{{ t.note }}{% if t.stand and t.stand.n %}<br><b>Standout (assists) picks:</b> {{ t.stand.w }}-{{ t.stand.l }} {{ u(t.stand.u) }}{% endif %}{% if t.short and t.short.n %}<br><b>Priced +210 or shorter:</b> {{ t.short.w }}-{{ t.short.l }} {{ u(t.short.u) }}{% endif %}{% if t.legrec and t.legrec.all.n %}<br><b>Legs:</b> {{ t.legrec.all.w }}/{{ t.legrec.all.n }} hit vs about {{ t.legrec.all.p }}% priced &middot; overs {{ t.legrec.over.w }}/{{ t.legrec.over.n }}, "No" unders {{ t.legrec.under.w }}/{{ t.legrec.under.n }}<br>{% for k, v in t.legrec.by.items() %}{{ k }} {{ v.w }}/{{ v.n }}{{ ' &middot; '|safe if not loop.last }}{% endfor %}{% endif %}</td></tr>{% endfor %}
+      <td>{% if t.key in ('sam', 'samd', 'gobpm') %}<span class="dim">&ndash;</span>{% elif t.tail.n %}{{ t.tail.w }}-{{ t.tail.l }} {{ u(t.tail.u) }}{% else %}<span class="dim">starts tonight</span>{% endif %}</td><td>{{ trust(t.honest) }}</td><td class="small dim">{{ t.note }}{% if t.stand and t.stand.n %}<br><b>Standout (assists) picks:</b> {{ t.stand.w }}-{{ t.stand.l }} {{ u(t.stand.u) }}{% endif %}{% if t.short and t.short.n %}<br><b>Priced +210 or shorter:</b> {{ t.short.w }}-{{ t.short.l }} {{ u(t.short.u) }}{% endif %}{% if t.legrec and t.legrec.all.n %}<br><b>Legs:</b> {{ t.legrec.all.w }}/{{ t.legrec.all.n }} hit vs about {{ t.legrec.all.p }}% priced &middot; overs {{ t.legrec.over.w }}/{{ t.legrec.over.n }}, "No" unders {{ t.legrec.under.w }}/{{ t.legrec.under.n }}<br>{% for k, v in t.legrec.by.items() %}{{ k }} {{ v.w }}/{{ v.n }}{{ ' &middot; '|safe if not loop.last }}{% endfor %}{% endif %}</td></tr>{% endfor %}
     </tbody></table></div>
   {% if proven %}{% import "_proven.html" as pvm %}<h2 class="hv-h3" id="proven">What's beating the price</h2>
   <p class="small dim">Every kind of pick the site tracks, graded against what you would have paid. The site learns from wins <i>and</i> losses: a kind only counts once its hit rate beats its price over enough picks. <b>Proven picks tonight</b> on the home page uses only PROVEN and PROMISING kinds.</p>
@@ -181,7 +182,7 @@
   </div>
   <div class="table-wrap"><table class="stat-table">
     <thead><tr><th>Account</th><th>Best at</th><th>Skip</th></tr></thead><tbody>
-    {% for t in ts if t.key not in ('gob', 'sam', 'gobpm') %}<tr><td><b>{{ t.name }}</b></td>
+    {% for t in ts if t.key not in ('gob', 'sam', 'samd', 'gobpm') %}<tr><td><b>{{ t.name }}</b></td>
       <td class="small">{% for b in t.spots.best %}<span class="stat-good">{{ b.kind }}</span> {{ b.w }}-{{ b.l }} ({{ '%+.1f'|format(b.u) }}U){{ '<br>'|safe if not loop.last }}{% else %}<span class="dim">nothing clear yet</span>{% endfor %}</td>
       <td class="small">{% for b in t.spots.skip %}<span class="stat-bad">{{ b.kind }}</span> {{ b.w }}-{{ b.l }} ({{ '%+.1f'|format(b.u) }}U){{ '<br>'|safe if not loop.last }}{% else %}<span class="dim">&ndash;</span>{% endfor %}</td></tr>{% endfor %}
     </tbody></table></div>

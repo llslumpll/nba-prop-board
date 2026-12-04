@@ -207,7 +207,7 @@ def summary(box, today: str | None, sam: dict | None = None) -> dict:
     if sam is None:
         sam = {"n": 0, "w": 0, "p": 0.0}
         for pk in T._load(T.PICKS, {}).get("picks", []):
-            if pk["tipster"] != "sam":
+            if pk["tipster"] not in T.SAM_KEYS:
                 continue
             rows = T._pred_rows(pk["date"])
             for leg in T.grade_pick(pk, ply, team).get("legs") or []:
@@ -275,7 +275,7 @@ def sync_best(sl: dict, now: datetime | None = None) -> None:
     rows = T._pred_rows(date)
     legs, seen = [], set()
     for pk in T._load(T.PICKS, {}).get("picks", []):
-        if pk["tipster"] != "sam" or pk["date"] != date:
+        if pk["tipster"] not in T.SAM_KEYS or pk["date"] != date:
             continue
         for leg in pk.get("legs") or []:
             key = (T._norm(leg["player"]), leg["stat"], leg["line"])
@@ -324,7 +324,7 @@ def best_summary(box, today: str | None) -> dict:
             u += (s["pays_k"] - 1) if hit else -1
     tag = {"ok": {"n": 0, "w": 0, "p": 0.0, "np": 0}, "no": {"n": 0, "w": 0, "p": 0.0, "np": 0}}
     for pk in T._load(T.PICKS, {}).get("picks", []):
-        if pk["tipster"] != "sam":
+        if pk["tipster"] not in T.SAM_KEYS:
             continue
         rows = T._pred_rows(pk["date"])
         for leg in T.grade_pick(pk, ply, team).get("legs") or []:
