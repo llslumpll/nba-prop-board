@@ -55,6 +55,8 @@ TIPSTERS = {
             "note": "Only the spread legs out of his parlays, graded as -110 straights. His full parlays went 1 of 10."},
     "samb": {"name": "Sam boring straights", "handle": "@TheModelManSam", "what": "straights", "honest": False,
              "note": "His free daily 'boring straight' (one NBA prop, spread or moneyline). NBA ones only; his college and NFL straights aren't graded here. Usually posts the wins, rarely the misses. Added Nov 20 (backfilled from Oct 27)."},
+    "samd": {"name": "Sam (Discord)", "handle": "Sam's ParlayScience Discord", "what": "straights + safest lotto slip", "honest": True,
+             "note": "From the user's screenshots of Sam's paid ParlayScience Discord (added Dec 4, from Dec 3). His straights and the safest slip of each lotto ladder, graded at 1U like every tipster here (his own stakes: 0.3U on the safe slip, 0.5-1U on straights). The bigger lotto tiers (+900 to +50,000 at 0.05-0.25U) are tracked separately so one long shot doesn't swamp the record. Logged only when screenshots are sent."},
     "sam": {"name": "Sam", "handle": "@TheModelManSam", "what": "safest lotto slip", "honest": None,
             "note": "The lowest tier of his daily 3-tier lotto ladder (3 role players at low lines). Priced +210 or shorter it went 7 of 11 through Nov 17."},
 }
