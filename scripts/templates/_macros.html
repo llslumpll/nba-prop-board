@@ -1,3 +1,5 @@
+{# update 115: how often this price has actually hit this season (pricehits.py) #}
+{% macro hits(h, what='HITS', show_price=false) %}{% if h %}<span class="ph-tag ph-{{ h.sig }}" title="This season, everything priced {{ h.exp }}% (+/- {{ h.win }}) {{ 'hit' if what == 'HITS' else 'won' }} {{ h.rate }}% of the time ({{ h.n }}; 95% range {{ h.lo }}-{{ h.hi }}%). Green = clearly above its price, red = clearly below, yellow = about the price.">{% if show_price %}PRICED {{ h.exp }}% &middot; {% endif %}{{ what }} {{ h.rate }}%</span>{% endif %}{% endmacro %}
 {% macro badge(b) -%}
 <span class="team-badge" style="background:{{ b.color }};color:{{ b.text }};box-shadow:0 0 0 2px {{ b.outline }}">{{ b.abbr }}</span>
 {%- endmacro %}
@@ -167,7 +169,7 @@
       {% else %}<b>{{ (p.chance * 100)|round(0)|int }}%</b>{{ meter(p.chance) }}{% endif %}
     </div>
     {# long-box layout (update 74): the price next to the chance, as odds (never cents); PrizePicks has no odds, so FLEX #}
-    <div class="tc-price">{% set be = p.break_even %}{% if be %}<b>{% if p.line_source == 'prizepicks' %}FLEX{% elif be >= 0.5 %}-{{ (100 * be / (1 - be))|round|int }}{% else %}+{{ (100 * (1 - be) / be)|round|int }}{% endif %}</b><span>NEEDS {{ '%.1f'|format(be * 100) }}%</span>{% for o in p.books or [] %}<small class="tc-book{{ ' tc-better' if o.better }}" title="{{ o.book|title }} {{ 'at the same number' if o.same else 'uses ' ~ (o.line|fmtline) ~ ' for this side' }}{{ ': cheaper than the price above' if o.better }}">{{ o.book }} {% if not o.same %}{{ p.call[0] }}{{ o.line|fmtline }} {% endif %}<b>{{ o.odds }}</b></small>{% endfor %}{% else %}<b>&ndash;</b><span>NO PRICE</span>{% endif %}</div>
+    <div class="tc-price">{% set be = p.break_even %}{% if be %}<b>{% if p.line_source == 'prizepicks' %}FLEX{% elif be >= 0.5 %}-{{ (100 * be / (1 - be))|round|int }}{% else %}+{{ (100 * (1 - be) / be)|round|int }}{% endif %}</b><span>NEEDS {{ '%.1f'|format(be * 100) }}%</span>{% if p.line_source != 'prizepicks' %}{{ hits(ph('prop', p.stat, be)) }}{% endif %}{% for o in p.books or [] %}<small class="tc-book{{ ' tc-better' if o.better }}" title="{{ o.book|title }} {{ 'at the same number' if o.same else 'uses ' ~ (o.line|fmtline) ~ ' for this side' }}{{ ': cheaper than the price above' if o.better }}">{{ o.book }} {% if not o.same %}{{ p.call[0] }}{{ o.line|fmtline }} {% endif %}<b>{{ o.odds }}</b></small>{% endfor %}{% else %}<b>&ndash;</b><span>NO PRICE</span>{% endif %}</div>
   </div>
   <div class="tc-pick">
     <span class="pill pill-{{ side }}">{{ p.call }} {{ p.line|fmtline }}</span>{{ utag(stake(p), p.skip, none if p.locked else p.chance, p.break_even) }}{{ rectag(p) }}{{ fliptag(p.flip) }}
@@ -235,8 +237,8 @@
 {% macro proj_pick(st, r=none, s=none, g=none) -%}
 <span class="pp">
   <span class="pp-proj"><em>PROJ</em><b>{{ st.proj }}</b></span>
-  {% if st.pick %}<span class="pp-pick pp-{{ st.pick.side|lower }}">{{ 'OVER' if st.pick.side == 'OVER' else 'UNDER' }} {{ st.pick.line|fmtline }}</span><span class="pp-ch">{{ (st.pick.chance * 100)|round(0)|int }}%</span>{{ utag(st.pick.units, st.pick.skip, st.pick.chance, st.pick.break_even) }}{{ rectag(st.pick) }}{{ fliptag(st.pick.flip) }}{{ movetag(st.pick.move) }}
-  {% elif st.frozen %}<span class="pp-pick pp-{{ st.frozen.call|lower }}" title="frozen before tip">&#128274; {{ st.frozen.call }} {{ st.frozen.line|fmtline }}</span><span class="pp-ch">{{ (st.frozen.chance * 100)|round(0)|int }}%</span>{{ utag(stake(st.frozen), st.frozen.skip, none, st.frozen.break_even) }}{{ fliptag(st.frozen.flip) }}
+  {% if st.pick %}<span class="pp-pick pp-{{ st.pick.side|lower }}">{{ 'OVER' if st.pick.side == 'OVER' else 'UNDER' }} {{ st.pick.line|fmtline }}</span><span class="pp-ch">{{ (st.pick.chance * 100)|round(0)|int }}%</span>{{ utag(st.pick.units, st.pick.skip, st.pick.chance, st.pick.break_even) }}{% if s and st.pick.break_even and st.pick.source != 'prizepicks' %}{{ hits(ph('prop', s, st.pick.break_even), 'HITS', true) }}{% endif %}{{ rectag(st.pick) }}{{ fliptag(st.pick.flip) }}{{ movetag(st.pick.move) }}
+  {% elif st.frozen %}<span class="pp-pick pp-{{ st.frozen.call|lower }}" title="frozen before tip">&#128274; {{ st.frozen.call }} {{ st.frozen.line|fmtline }}</span><span class="pp-ch">{{ (st.frozen.chance * 100)|round(0)|int }}%</span>{{ utag(stake(st.frozen), st.frozen.skip, none, st.frozen.break_even) }}{% if s and st.frozen.break_even and st.frozen.line_source != 'prizepicks' %}{{ hits(ph('prop', s, st.frozen.break_even), 'HITS', true) }}{% endif %}{{ fliptag(st.frozen.flip) }}
   {% else %}<span class="pp-none">no line</span>{% endif %}
   {% if st.pick and st.pick.role_gap %}<span class="pp-gap" title="Our projection is far from the line, most likely a role change the market knows about. Chance pulled toward 50%; kept out of Best 5.">&#9888; big gap vs line</span>{% endif %}
   {% if st.pick and st.frozen and not (st.frozen.call == st.pick.side and st.frozen.line == st.pick.line) %}<span class="pp-fz">&#128274; frozen earlier: {{ st.frozen.call }} {{ st.frozen.line|fmtline }}</span>{% endif %}
@@ -285,6 +287,7 @@
     {{ live_game(p.game_id) }}
   </div>
   <div class="tc-blend">{% if p.market == 'total' %}Blended total <b>{{ p.blend_total }}</b>{% else %}Blended margin <b>{{ '%+.1f'|format(p.blend_margin) }}</b> for {{ g.home }}{% endif %}: ours gets {{ (p.blend_w * 100)|round(0)|int }}% weight (tracks the market at r={{ p.agree if p.agree is defined else '—' }}){% if p.price_str %} &middot; price {{ p.price_str }}{% endif %}</div>
+  {% if p.market == 'moneyline' and p.market_side %}{% set h = ph('ml', none, p.market_side) %}{% if h %}<div class="tc-odds">{{ p.price_str or '' }} = {{ (p.market_side * 100)|round|int }}% &middot; teams at this price won <b class="ph-{{ h.sig }}">{{ h.rate }}%</b> <span class="dim">({{ h.n }} this season)</span></div>{% endif %}{% endif %}
   <div class="tc-foot">
     <span class="src">{{ src_labels[p.source] }}</span> <span class="lean-tag">lean</span>
     {% if p.locked %}<span class="locked">locked</span>{% else %}<span class="early-tag" title="Follows line moves until tip-off, then locks">UPDATES TILL TIP</span>{% endif %}

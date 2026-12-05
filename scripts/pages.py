@@ -622,6 +622,13 @@ def render_all(ctx: dict) -> None:
     now = ctx["now"]
     sd = (ctx.get("slate") or {}).get("date") or now.strftime("%Y-%m-%d")
     env.globals["bet_date"] = f"{int(sd[5:7])}/{int(sd[8:10])}"   # COPY BET rows
+    try:   # update 115: "at this price it hits X%" (pricehits.py)
+        import pricehits
+        pricehits.load(sd)
+        env.globals["ph"] = pricehits.lookup
+    except Exception as e:  # noqa: BLE001
+        print(f"pricehits failed: {e}")
+        env.globals["ph"] = lambda *a, **k: None
     common = {"nav_pages": NAV, "nav_icon": NAV_ICON, "build_time": now.strftime("%Y-%m-%d %H:%M UTC"),
               "cache_bust": _css_hash()}
     DOCS.mkdir(exist_ok=True)
