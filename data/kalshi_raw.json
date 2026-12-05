@@ -2,14 +2,14 @@
  "diagnostics": {
   "per_series": {
    "KXNBA3PT": "2 event(s), 125 market(s), kept 125, 116 priced (bid/ask within 10c)",
-   "KXNBAAST": "2 event(s), 80 market(s), kept 80, 78 priced (bid/ask within 10c)",
+   "KXNBAAST": "2 event(s), 80 market(s), kept 80, 77 priced (bid/ask within 10c)",
    "KXNBAGAME": "13 event(s), 26 market(s), kept 26, 26 priced (bid/ask within 10c)",
    "KXNBAPRA": "2 event(s), 71 market(s), kept 71, 70 priced (bid/ask within 10c)",
    "KXNBAPTS": "2 event(s), 104 market(s), kept 104, 104 priced (bid/ask within 10c)",
-   "KXNBAREB": "2 event(s), 115 market(s), kept 115, 115 priced (bid/ask within 10c)",
-   "KXNBASPREAD": "9 event(s), 297 market(s), kept 297, 241 priced (bid/ask within 10c)",
-   "KXNBATEAMTOTAL": "9 event(s), 342 market(s), kept 342, 205 priced (bid/ask within 10c)",
-   "KXNBATOTAL": "9 event(s), 261 market(s), kept 261, 249 priced (bid/ask within 10c)"
+   "KXNBAREB": "2 event(s), 115 market(s), kept 115, 114 priced (bid/ask within 10c)",
+   "KXNBASPREAD": "9 event(s), 297 market(s), kept 297, 246 priced (bid/ask within 10c)",
+   "KXNBATEAMTOTAL": "9 event(s), 342 market(s), kept 342, 219 priced (bid/ask within 10c)",
+   "KXNBATOTAL": "9 event(s), 261 market(s), kept 261, 255 priced (bid/ask within 10c)"
   },
   "samples": {
    "KXNBA3PT": {
@@ -18,7 +18,7 @@
     "ticker": "KXNBA3PT-26DEC05BOSDET-BOSBSCHEIERMAN55-5",
     "title": "Baylor Scheierman: 5+ threes",
     "yes_ask_dollars": "0.0400",
-    "yes_bid_dollars": "0.0100",
+    "yes_bid_dollars": "0.0200",
     "yes_sub_title": "Baylor Scheierman: 5+"
    },
    "KXNBAAST": {
@@ -72,7 +72,7 @@
     "ticker": "KXNBASPREAD-26DEC05BOSDET-DET8",
     "title": "Detroit wins by over 7.5 points",
     "yes_ask_dollars": "0.1900",
-    "yes_bid_dollars": "0.1600",
+    "yes_bid_dollars": "0.1700",
     "yes_sub_title": "Detroit wins by over 7.5 points"
    },
    "KXNBATEAMTOTAL": {
@@ -160,7 +160,7 @@
    "floor_strike": null,
    "home": "POR",
    "kind": "moneyline",
-   "mid": 0.385,
+   "mid": 0.38,
    "series": "KXNBAGAME",
    "sub_title": "Memphis",
    "team_suffix": "MEM",
@@ -168,7 +168,7 @@
    "title": "Memphis wins",
    "volume": 0,
    "yes_ask": 0.39,
-   "yes_bid": 0.38
+   "yes_bid": 0.37
   },
   {
    "away": "PHX",
@@ -358,14 +358,14 @@
    "floor_strike": null,
    "home": "OKC",
    "kind": "moneyline",
-   "mid": 0.435,
+   "mid": 0.44,
    "series": "KXNBAGAME",
    "sub_title": "Oklahoma City",
    "team_suffix": "OKC",
    "ticker": "KXNBAGAME-26DEC06LALOKC-OKC",
    "title": "Oklahoma City wins",
    "volume": 0,
-   "yes_ask": 0.44,
+   "yes_ask": 0.45,
    "yes_bid": 0.43
   },
   {
@@ -538,7 +538,7 @@
    "floor_strike": null,
    "home": "NOP",
    "kind": "moneyline",
-   "mid": 0.41000000000000003,
+   "mid": 0.415,
    "series": "KXNBAGAME",
    "sub_title": "New Orleans",
    "team_suffix": "NOP",
@@ -546,7 +546,7 @@
    "title": "New Orleans wins",
    "volume": 0,
    "yes_ask": 0.42,
-   "yes_bid": 0.4
+   "yes_bid": 0.41
   },
   {
    "away": "GSW",
@@ -574,7 +574,7 @@
    "floor_strike": 7.5,
    "home": "DET",
    "kind": "spread",
-   "mid": 0.175,
+   "mid": 0.18,
    "series": "KXNBASPREAD",
    "sub_title": "Detroit wins by over 7.5 points",
    "team_suffix": "DET8",
@@ -582,7 +582,7 @@
    "title": "Detroit wins by over 7.5 points",
    "volume": 0,
    "yes_ask": 0.19,
-   "yes_bid": 0.16
+   "yes_bid": 0.17
   },
   {
    "away": "BOS",
@@ -655,6 +655,24 @@
    "volume": 0,
    "yes_ask": 0.3,
    "yes_bid": 0.28
+  },
+  {
+   "away": "BOS",
+   "close_time": "2026-12-08T00:30:00Z",
+   "event_date": "2026-12-05",
+   "event_ticker": "KXNBASPREAD-26DEC05BOSDET",
+   "floor_strike": 21.5,
+   "home": "DET",
+   "kind": "spread",
+   "mid": 0.030000000000000002,
+   "series": "KXNBASPREAD",
+   "sub_title": "Detroit wins by over 21.5 points",
+   "team_suffix": "DET22",
+   "ticker": "KXNBASPREAD-26DEC05BOSDET-DET22",
+   "title": "Detroit wins by over 21.5 points",
+   "volume": 0,
+   "yes_ask": 0.05,
+   "yes_bid": 0.01
   },
   {
    "away": "BOS",
@@ -862,14 +880,14 @@
    "floor_strike": 4.5,
    "home": "DET",
    "kind": "spread",
-   "mid": 0.55,
+   "mid": 0.545,
    "series": "KXNBASPREAD",
    "sub_title": "Boston wins by over 4.5 points",
    "team_suffix": "BOS5",
    "ticker": "KXNBASPREAD-26DEC05BOSDET-BOS5",
    "title": "Boston wins by over 4.5 points",
    "volume": 0,
-   "yes_ask": 0.56,
+   "yes_ask": 0.55,
    "yes_bid": 0.54
   },
   {
@@ -898,7 +916,7 @@
    "floor_strike": 2.5,
    "home": "DET",
    "kind": "spread",
-   "mid": 0.62,
+   "mid": 0.625,
    "series": "KXNBASPREAD",
    "sub_title": "Boston wins by over 2.5 points",
    "team_suffix": "BOS3",
@@ -906,7 +924,7 @@
    "title": "Boston wins by over 2.5 points",
    "volume": 0,
    "yes_ask": 0.63,
-   "yes_bid": 0.61
+   "yes_bid": 0.62
   },
   {
    "away": "BOS",
@@ -916,7 +934,7 @@
    "floor_strike": 28.5,
    "home": "DET",
    "kind": "spread",
-   "mid": 0.04,
+   "mid": 0.035,
    "series": "KXNBASPREAD",
    "sub_title": "Boston wins by over 28.5 points",
    "team_suffix": "BOS29",
@@ -924,7 +942,7 @@
    "title": "Boston wins by over 28.5 points",
    "volume": 0,
    "yes_ask": 0.05,
-   "yes_bid": 0.03
+   "yes_bid": 0.02
   },
   {
    "away": "BOS",
@@ -1024,15 +1042,15 @@
    "floor_strike": 18.5,
    "home": "DET",
    "kind": "spread",
-   "mid": 0.15500000000000003,
+   "mid": 0.155,
    "series": "KXNBASPREAD",
    "sub_title": "Boston wins by over 18.5 points",
    "team_suffix": "BOS19",
    "ticker": "KXNBASPREAD-26DEC05BOSDET-BOS19",
    "title": "Boston wins by over 18.5 points",
    "volume": 0,
-   "yes_ask": 0.17,
-   "yes_bid": 0.14
+   "yes_ask": 0.16,
+   "yes_bid": 0.15
   },
   {
    "away": "BOS",
@@ -1132,7 +1150,7 @@
    "floor_strike": 7.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.39,
+   "mid": 0.395,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 7.5 points",
    "team_suffix": "POR8",
@@ -1140,7 +1158,7 @@
    "title": "Portland wins by over 7.5 points",
    "volume": 0,
    "yes_ask": 0.4,
-   "yes_bid": 0.38
+   "yes_bid": 0.39
   },
   {
    "away": "MEM",
@@ -1219,17 +1237,35 @@
    "close_time": "2026-12-08T03:00:00Z",
    "event_date": "2026-12-05",
    "event_ticker": "KXNBASPREAD-26DEC05MEMPOR",
+   "floor_strike": 31.5,
+   "home": "POR",
+   "kind": "spread",
+   "mid": 0.030000000000000002,
+   "series": "KXNBASPREAD",
+   "sub_title": "Portland wins by over 31.5 points",
+   "team_suffix": "POR32",
+   "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR32",
+   "title": "Portland wins by over 31.5 points",
+   "volume": 0,
+   "yes_ask": 0.05,
+   "yes_bid": 0.01
+  },
+  {
+   "away": "MEM",
+   "close_time": "2026-12-08T03:00:00Z",
+   "event_date": "2026-12-05",
+   "event_ticker": "KXNBASPREAD-26DEC05MEMPOR",
    "floor_strike": 29.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.025,
+   "mid": 0.030000000000000002,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 29.5 points",
    "team_suffix": "POR30",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR30",
    "title": "Portland wins by over 29.5 points",
    "volume": 0,
-   "yes_ask": 0.04,
+   "yes_ask": 0.05,
    "yes_bid": 0.01
   },
   {
@@ -1240,15 +1276,15 @@
    "floor_strike": 2.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.575,
+   "mid": 0.56,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 2.5 points",
    "team_suffix": "POR3",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR3",
    "title": "Portland wins by over 2.5 points",
    "volume": 0,
-   "yes_ask": 0.58,
-   "yes_bid": 0.57
+   "yes_ask": 0.57,
+   "yes_bid": 0.55
   },
   {
    "away": "MEM",
@@ -1276,14 +1312,14 @@
    "floor_strike": 25.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.045,
+   "mid": 0.05,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 25.5 points",
    "team_suffix": "POR26",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR26",
    "title": "Portland wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.06,
+   "yes_ask": 0.07,
    "yes_bid": 0.03
   },
   {
@@ -1348,14 +1384,14 @@
    "floor_strike": 1.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.6,
+   "mid": 0.595,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 1.5 points",
    "team_suffix": "POR2",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR2",
    "title": "Portland wins by over 1.5 points",
    "volume": 0,
-   "yes_ask": 0.61,
+   "yes_ask": 0.6,
    "yes_bid": 0.59
   },
   {
@@ -1402,14 +1438,14 @@
    "floor_strike": 13.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.235,
+   "mid": 0.22999999999999998,
    "series": "KXNBASPREAD",
    "sub_title": "Portland wins by over 13.5 points",
    "team_suffix": "POR14",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR14",
    "title": "Portland wins by over 13.5 points",
    "volume": 0,
-   "yes_ask": 0.25,
+   "yes_ask": 0.24,
    "yes_bid": 0.22
   },
   {
@@ -1546,14 +1582,14 @@
    "floor_strike": 22.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.025,
+   "mid": 0.030000000000000002,
    "series": "KXNBASPREAD",
    "sub_title": "Memphis wins by over 22.5 points",
    "team_suffix": "MEM23",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-MEM23",
    "title": "Memphis wins by over 22.5 points",
    "volume": 0,
-   "yes_ask": 0.04,
+   "yes_ask": 0.05,
    "yes_bid": 0.01
   },
   {
@@ -1672,14 +1708,14 @@
    "floor_strike": 10.5,
    "home": "POR",
    "kind": "spread",
-   "mid": 0.135,
+   "mid": 0.14,
    "series": "KXNBASPREAD",
    "sub_title": "Memphis wins by over 10.5 points",
    "team_suffix": "MEM11",
    "ticker": "KXNBASPREAD-26DEC05MEMPOR-MEM11",
    "title": "Memphis wins by over 10.5 points",
    "volume": 0,
-   "yes_ask": 0.15,
+   "yes_ask": 0.16,
    "yes_bid": 0.12
   },
   {
@@ -1690,14 +1726,14 @@
    "floor_strike": 8.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.10500000000000001,
+   "mid": 0.095,
    "series": "KXNBASPREAD",
    "sub_title": "Phoenix wins by over 8.5 points",
    "team_suffix": "PHX9",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-PHX9",
    "title": "Phoenix wins by over 8.5 points",
    "volume": 0,
-   "yes_ask": 0.14,
+   "yes_ask": 0.12,
    "yes_bid": 0.07
   },
   {
@@ -1708,14 +1744,14 @@
    "floor_strike": 6.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.125,
+   "mid": 0.12,
    "series": "KXNBASPREAD",
    "sub_title": "Phoenix wins by over 6.5 points",
    "team_suffix": "PHX7",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-PHX7",
    "title": "Phoenix wins by over 6.5 points",
    "volume": 0,
-   "yes_ask": 0.16,
+   "yes_ask": 0.15,
    "yes_bid": 0.09
   },
   {
@@ -1726,14 +1762,14 @@
    "floor_strike": 4.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.155,
+   "mid": 0.15,
    "series": "KXNBASPREAD",
    "sub_title": "Phoenix wins by over 4.5 points",
    "team_suffix": "PHX5",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-PHX5",
    "title": "Phoenix wins by over 4.5 points",
    "volume": 0,
-   "yes_ask": 0.19,
+   "yes_ask": 0.18,
    "yes_bid": 0.12
   },
   {
@@ -1762,14 +1798,14 @@
    "floor_strike": 1.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.20500000000000002,
+   "mid": 0.21000000000000002,
    "series": "KXNBASPREAD",
    "sub_title": "Phoenix wins by over 1.5 points",
    "team_suffix": "PHX2",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-PHX2",
    "title": "Phoenix wins by over 1.5 points",
    "volume": 0,
-   "yes_ask": 0.24,
+   "yes_ask": 0.25,
    "yes_bid": 0.17
   },
   {
@@ -1870,7 +1906,7 @@
    "floor_strike": 7.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.565,
+   "mid": 0.5700000000000001,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 7.5 points",
    "team_suffix": "HOU8",
@@ -1878,7 +1914,7 @@
    "title": "Houston wins by over 7.5 points",
    "volume": 0,
    "yes_ask": 0.59,
-   "yes_bid": 0.54
+   "yes_bid": 0.55
   },
   {
    "away": "PHX",
@@ -1888,7 +1924,7 @@
    "floor_strike": 6.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.6,
+   "mid": 0.605,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 6.5 points",
    "team_suffix": "HOU7",
@@ -1896,7 +1932,7 @@
    "title": "Houston wins by over 6.5 points",
    "volume": 0,
    "yes_ask": 0.63,
-   "yes_bid": 0.57
+   "yes_bid": 0.58
   },
   {
    "away": "PHX",
@@ -1906,7 +1942,7 @@
    "floor_strike": 5.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.64,
+   "mid": 0.645,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 5.5 points",
    "team_suffix": "HOU6",
@@ -1914,7 +1950,7 @@
    "title": "Houston wins by over 5.5 points",
    "volume": 0,
    "yes_ask": 0.67,
-   "yes_bid": 0.61
+   "yes_bid": 0.62
   },
   {
    "away": "PHX",
@@ -1924,7 +1960,7 @@
    "floor_strike": 4.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.6599999999999999,
+   "mid": 0.665,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 4.5 points",
    "team_suffix": "HOU5",
@@ -1932,7 +1968,7 @@
    "title": "Houston wins by over 4.5 points",
    "volume": 0,
    "yes_ask": 0.69,
-   "yes_bid": 0.63
+   "yes_bid": 0.64
   },
   {
    "away": "PHX",
@@ -1942,7 +1978,7 @@
    "floor_strike": 3.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.69,
+   "mid": 0.6950000000000001,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 3.5 points",
    "team_suffix": "HOU4",
@@ -1950,7 +1986,7 @@
    "title": "Houston wins by over 3.5 points",
    "volume": 0,
    "yes_ask": 0.73,
-   "yes_bid": 0.65
+   "yes_bid": 0.66
   },
   {
    "away": "PHX",
@@ -1960,14 +1996,14 @@
    "floor_strike": 35.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.05,
+   "mid": 0.045000000000000005,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 35.5 points",
    "team_suffix": "HOU36",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-HOU36",
    "title": "Houston wins by over 35.5 points",
    "volume": 0,
-   "yes_ask": 0.08,
+   "yes_ask": 0.07,
    "yes_bid": 0.02
   },
   {
@@ -1996,14 +2032,14 @@
    "floor_strike": 31.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.07500000000000001,
+   "mid": 0.07,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 31.5 points",
    "team_suffix": "HOU32",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-HOU32",
    "title": "Houston wins by over 31.5 points",
    "volume": 0,
-   "yes_ask": 0.1,
+   "yes_ask": 0.09,
    "yes_bid": 0.05
   },
   {
@@ -2050,14 +2086,14 @@
    "floor_strike": 25.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.125,
+   "mid": 0.12,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 25.5 points",
    "team_suffix": "HOU26",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-HOU26",
    "title": "Houston wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.16,
+   "yes_ask": 0.15,
    "yes_bid": 0.09
   },
   {
@@ -2068,15 +2104,15 @@
    "floor_strike": 23.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.15000000000000002,
+   "mid": 0.16,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 23.5 points",
    "team_suffix": "HOU24",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-HOU24",
    "title": "Houston wins by over 23.5 points",
    "volume": 0,
-   "yes_ask": 0.17,
-   "yes_bid": 0.13
+   "yes_ask": 0.18,
+   "yes_bid": 0.14
   },
   {
    "away": "PHX",
@@ -2104,7 +2140,7 @@
    "floor_strike": 19.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.23500000000000001,
+   "mid": 0.24,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 19.5 points",
    "team_suffix": "HOU20",
@@ -2112,7 +2148,7 @@
    "title": "Houston wins by over 19.5 points",
    "volume": 0,
    "yes_ask": 0.27,
-   "yes_bid": 0.2
+   "yes_bid": 0.21
   },
   {
    "away": "PHX",
@@ -2122,7 +2158,7 @@
    "floor_strike": 1.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.735,
+   "mid": 0.74,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 1.5 points",
    "team_suffix": "HOU2",
@@ -2130,7 +2166,7 @@
    "title": "Houston wins by over 1.5 points",
    "volume": 0,
    "yes_ask": 0.77,
-   "yes_bid": 0.7
+   "yes_bid": 0.71
   },
   {
    "away": "PHX",
@@ -2158,14 +2194,14 @@
    "floor_strike": 15.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.32999999999999996,
+   "mid": 0.32499999999999996,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 15.5 points",
    "team_suffix": "HOU16",
    "ticker": "KXNBASPREAD-26DEC06PHXHOU-HOU16",
    "title": "Houston wins by over 15.5 points",
    "volume": 0,
-   "yes_ask": 0.36,
+   "yes_ask": 0.35,
    "yes_bid": 0.3
   },
   {
@@ -2176,7 +2212,7 @@
    "floor_strike": 14.5,
    "home": "HOU",
    "kind": "spread",
-   "mid": 0.35,
+   "mid": 0.355,
    "series": "KXNBASPREAD",
    "sub_title": "Houston wins by over 14.5 points",
    "team_suffix": "HOU15",
@@ -2184,7 +2220,7 @@
    "title": "Houston wins by over 14.5 points",
    "volume": 0,
    "yes_ask": 0.38,
-   "yes_bid": 0.32
+   "yes_bid": 0.33
   },
   {
    "away": "PHX",
@@ -2320,7 +2356,7 @@
    "floor_strike": 5.5,
    "home": "UTA",
    "kind": "spread",
-   "mid": 0.445,
+   "mid": 0.44,
    "series": "KXNBASPREAD",
    "sub_title": "Utah wins by over 5.5 points",
    "team_suffix": "UTA6",
@@ -2328,7 +2364,7 @@
    "title": "Utah wins by over 5.5 points",
    "volume": 0,
    "yes_ask": 0.49,
-   "yes_bid": 0.4
+   "yes_bid": 0.39
   },
   {
    "away": "MIL",
@@ -2356,7 +2392,7 @@
    "floor_strike": 3.5,
    "home": "UTA",
    "kind": "spread",
-   "mid": 0.485,
+   "mid": 0.48,
    "series": "KXNBASPREAD",
    "sub_title": "Utah wins by over 3.5 points",
    "team_suffix": "UTA4",
@@ -2364,7 +2400,7 @@
    "title": "Utah wins by over 3.5 points",
    "volume": 0,
    "yes_ask": 0.49,
-   "yes_bid": 0.48
+   "yes_bid": 0.47
   },
   {
    "away": "MIL",
@@ -2482,14 +2518,14 @@
    "floor_strike": 1.5,
    "home": "UTA",
    "kind": "spread",
-   "mid": 0.565,
+   "mid": 0.56,
    "series": "KXNBASPREAD",
    "sub_title": "Utah wins by over 1.5 points",
    "team_suffix": "UTA2",
    "ticker": "KXNBASPREAD-26DEC06MILUTA-UTA2",
    "title": "Utah wins by over 1.5 points",
    "volume": 0,
-   "yes_ask": 0.61,
+   "yes_ask": 0.6,
    "yes_bid": 0.52
   },
   {
@@ -2590,14 +2626,14 @@
    "floor_strike": 6.5,
    "home": "UTA",
    "kind": "spread",
-   "mid": 0.275,
+   "mid": 0.27,
    "series": "KXNBASPREAD",
    "sub_title": "Milwaukee wins by over 6.5 points",
    "team_suffix": "MIL7",
    "ticker": "KXNBASPREAD-26DEC06MILUTA-MIL7",
    "title": "Milwaukee wins by over 6.5 points",
    "volume": 0,
-   "yes_ask": 0.31,
+   "yes_ask": 0.3,
    "yes_bid": 0.24
   },
   {
@@ -2813,8 +2849,8 @@
    "ticker": "KXNBASPREAD-26DEC06ORLCLE-ORL4",
    "title": "Orlando wins by over 3.5 points",
    "volume": 0,
-   "yes_ask": 0.42,
-   "yes_bid": 0.32
+   "yes_ask": 0.41,
+   "yes_bid": 0.33
   },
   {
    "away": "ORL",
@@ -2860,14 +2896,14 @@
    "floor_strike": 21.5,
    "home": "CLE",
    "kind": "spread",
-   "mid": 0.060000000000000005,
+   "mid": 0.065,
    "series": "KXNBASPREAD",
    "sub_title": "Orlando wins by over 21.5 points",
    "team_suffix": "ORL22",
    "ticker": "KXNBASPREAD-26DEC06ORLCLE-ORL22",
    "title": "Orlando wins by over 21.5 points",
    "volume": 0,
-   "yes_ask": 0.1,
+   "yes_ask": 0.11,
    "yes_bid": 0.02
   },
   {
@@ -2896,7 +2932,7 @@
    "floor_strike": 1.5,
    "home": "CLE",
    "kind": "spread",
-   "mid": 0.41500000000000004,
+   "mid": 0.42000000000000004,
    "series": "KXNBASPREAD",
    "sub_title": "Orlando wins by over 1.5 points",
    "team_suffix": "ORL2",
@@ -2904,7 +2940,7 @@
    "title": "Orlando wins by over 1.5 points",
    "volume": 0,
    "yes_ask": 0.46,
-   "yes_bid": 0.37
+   "yes_bid": 0.38
   },
   {
    "away": "ORL",
@@ -3019,28 +3055,10 @@
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
-   "floor_strike": 7.5,
-   "home": "CLE",
-   "kind": "spread",
-   "mid": 0.345,
-   "series": "KXNBASPREAD",
-   "sub_title": "Cleveland wins by over 7.5 points",
-   "team_suffix": "CLE8",
-   "ticker": "KXNBASPREAD-26DEC06ORLCLE-CLE8",
-   "title": "Cleveland wins by over 7.5 points",
-   "volume": 0,
-   "yes_ask": 0.39,
-   "yes_bid": 0.3
-  },
-  {
-   "away": "ORL",
-   "close_time": "2026-12-08T23:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
    "floor_strike": 6.5,
    "home": "CLE",
    "kind": "spread",
-   "mid": 0.365,
+   "mid": 0.37,
    "series": "KXNBASPREAD",
    "sub_title": "Cleveland wins by over 6.5 points",
    "team_suffix": "CLE7",
@@ -3048,7 +3066,7 @@
    "title": "Cleveland wins by over 6.5 points",
    "volume": 0,
    "yes_ask": 0.41,
-   "yes_bid": 0.32
+   "yes_bid": 0.33
   },
   {
    "away": "ORL",
@@ -3076,7 +3094,7 @@
    "floor_strike": 4.5,
    "home": "CLE",
    "kind": "spread",
-   "mid": 0.435,
+   "mid": 0.42500000000000004,
    "series": "KXNBASPREAD",
    "sub_title": "Cleveland wins by over 4.5 points",
    "team_suffix": "CLE5",
@@ -3084,7 +3102,7 @@
    "title": "Cleveland wins by over 4.5 points",
    "volume": 0,
    "yes_ask": 0.46,
-   "yes_bid": 0.41
+   "yes_bid": 0.39
   },
   {
    "away": "ORL",
@@ -3094,7 +3112,7 @@
    "floor_strike": 3.5,
    "home": "CLE",
    "kind": "spread",
-   "mid": 0.44999999999999996,
+   "mid": 0.44499999999999995,
    "series": "KXNBASPREAD",
    "sub_title": "Cleveland wins by over 3.5 points",
    "team_suffix": "CLE4",
@@ -3102,7 +3120,7 @@
    "title": "Cleveland wins by over 3.5 points",
    "volume": 0,
    "yes_ask": 0.48,
-   "yes_bid": 0.42
+   "yes_bid": 0.41
   },
   {
    "away": "ORL",
@@ -3285,6 +3303,24 @@
    "yes_bid": 0.17
   },
   {
+   "away": "ORL",
+   "close_time": "2026-12-08T23:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
+   "floor_strike": 10.5,
+   "home": "CLE",
+   "kind": "spread",
+   "mid": 0.255,
+   "series": "KXNBASPREAD",
+   "sub_title": "Cleveland wins by over 10.5 points",
+   "team_suffix": "CLE11",
+   "ticker": "KXNBASPREAD-26DEC06ORLCLE-CLE11",
+   "title": "Cleveland wins by over 10.5 points",
+   "volume": 0,
+   "yes_ask": 0.3,
+   "yes_bid": 0.21
+  },
+  {
    "away": "WAS",
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
@@ -3364,14 +3400,14 @@
    "floor_strike": 14.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.045000000000000005,
+   "mid": 0.055,
    "series": "KXNBASPREAD",
    "sub_title": "Washington wins by over 14.5 points",
    "team_suffix": "WAS15",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-WAS15",
    "title": "Washington wins by over 14.5 points",
    "volume": 0,
-   "yes_ask": 0.07,
+   "yes_ask": 0.09,
    "yes_bid": 0.02
   },
   {
@@ -3382,14 +3418,14 @@
    "floor_strike": 12.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.055,
+   "mid": 0.05,
    "series": "KXNBASPREAD",
    "sub_title": "Washington wins by over 12.5 points",
    "team_suffix": "WAS13",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-WAS13",
    "title": "Washington wins by over 12.5 points",
    "volume": 0,
-   "yes_ask": 0.09,
+   "yes_ask": 0.08,
    "yes_bid": 0.02
   },
   {
@@ -3415,35 +3451,17 @@
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
-   "floor_strike": 8.5,
-   "home": "NYK",
-   "kind": "spread",
-   "mid": 0.575,
-   "series": "KXNBASPREAD",
-   "sub_title": "New York wins by over 8.5 points",
-   "team_suffix": "NYK9",
-   "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK9",
-   "title": "New York wins by over 8.5 points",
-   "volume": 0,
-   "yes_ask": 0.61,
-   "yes_bid": 0.54
-  },
-  {
-   "away": "WAS",
-   "close_time": "2026-12-08T23:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
    "floor_strike": 6.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.665,
+   "mid": 0.6599999999999999,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 6.5 points",
    "team_suffix": "NYK7",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK7",
    "title": "New York wins by over 6.5 points",
    "volume": 0,
-   "yes_ask": 0.71,
+   "yes_ask": 0.7,
    "yes_bid": 0.62
   },
   {
@@ -3454,7 +3472,7 @@
    "floor_strike": 5.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.7,
+   "mid": 0.7050000000000001,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 5.5 points",
    "team_suffix": "NYK6",
@@ -3462,7 +3480,7 @@
    "title": "New York wins by over 5.5 points",
    "volume": 0,
    "yes_ask": 0.74,
-   "yes_bid": 0.66
+   "yes_bid": 0.67
   },
   {
    "away": "WAS",
@@ -3472,14 +3490,14 @@
    "floor_strike": 3.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.75,
+   "mid": 0.745,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 3.5 points",
    "team_suffix": "NYK4",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK4",
    "title": "New York wins by over 3.5 points",
    "volume": 0,
-   "yes_ask": 0.79,
+   "yes_ask": 0.78,
    "yes_bid": 0.71
   },
   {
@@ -3562,14 +3580,14 @@
    "floor_strike": 27.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.125,
+   "mid": 0.12,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 27.5 points",
    "team_suffix": "NYK28",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK28",
    "title": "New York wins by over 27.5 points",
    "volume": 0,
-   "yes_ask": 0.16,
+   "yes_ask": 0.15,
    "yes_bid": 0.09
   },
   {
@@ -3580,14 +3598,14 @@
    "floor_strike": 25.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.155,
+   "mid": 0.15000000000000002,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 25.5 points",
    "team_suffix": "NYK26",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK26",
    "title": "New York wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.18,
+   "yes_ask": 0.17,
    "yes_bid": 0.13
   },
   {
@@ -3598,14 +3616,14 @@
    "floor_strike": 23.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.19,
+   "mid": 0.18,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 23.5 points",
    "team_suffix": "NYK24",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK24",
    "title": "New York wins by over 23.5 points",
    "volume": 0,
-   "yes_ask": 0.24,
+   "yes_ask": 0.22,
    "yes_bid": 0.14
   },
   {
@@ -3634,14 +3652,14 @@
    "floor_strike": 19.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.27,
+   "mid": 0.265,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 19.5 points",
    "team_suffix": "NYK20",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK20",
    "title": "New York wins by over 19.5 points",
    "volume": 0,
-   "yes_ask": 0.32,
+   "yes_ask": 0.31,
    "yes_bid": 0.22
   },
   {
@@ -3667,17 +3685,35 @@
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
+   "floor_strike": 16.5,
+   "home": "NYK",
+   "kind": "spread",
+   "mid": 0.345,
+   "series": "KXNBASPREAD",
+   "sub_title": "New York wins by over 16.5 points",
+   "team_suffix": "NYK17",
+   "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK17",
+   "title": "New York wins by over 16.5 points",
+   "volume": 0,
+   "yes_ask": 0.39,
+   "yes_bid": 0.3
+  },
+  {
+   "away": "WAS",
+   "close_time": "2026-12-08T23:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
    "floor_strike": 15.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.375,
+   "mid": 0.365,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 15.5 points",
    "team_suffix": "NYK16",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK16",
    "title": "New York wins by over 15.5 points",
    "volume": 0,
-   "yes_ask": 0.42,
+   "yes_ask": 0.4,
    "yes_bid": 0.33
   },
   {
@@ -3742,14 +3778,14 @@
    "floor_strike": 10.5,
    "home": "NYK",
    "kind": "spread",
-   "mid": 0.5449999999999999,
+   "mid": 0.5349999999999999,
    "series": "KXNBASPREAD",
    "sub_title": "New York wins by over 10.5 points",
    "team_suffix": "NYK11",
    "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK11",
    "title": "New York wins by over 10.5 points",
    "volume": 0,
-   "yes_ask": 0.59,
+   "yes_ask": 0.57,
    "yes_bid": 0.5
   },
   {
@@ -3769,6 +3805,24 @@
    "volume": 0,
    "yes_ask": 0.6,
    "yes_bid": 0.53
+  },
+  {
+   "away": "LAC",
+   "close_time": "2026-12-09T00:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
+   "floor_strike": 8.5,
+   "home": "MIN",
+   "kind": "spread",
+   "mid": 0.47,
+   "series": "KXNBASPREAD",
+   "sub_title": "Minnesota wins by over 8.5 points",
+   "team_suffix": "MIN9",
+   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN9",
+   "title": "Minnesota wins by over 8.5 points",
+   "volume": 0,
+   "yes_ask": 0.51,
+   "yes_bid": 0.43
   },
   {
    "away": "LAC",
@@ -3883,36 +3937,54 @@
    "close_time": "2026-12-09T00:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
-   "floor_strike": 13.5,
-   "home": "MIN",
-   "kind": "spread",
-   "mid": 0.32,
-   "series": "KXNBASPREAD",
-   "sub_title": "Minnesota wins by over 13.5 points",
-   "team_suffix": "MIN14",
-   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN14",
-   "title": "Minnesota wins by over 13.5 points",
-   "volume": 0,
-   "yes_ask": 0.37,
-   "yes_bid": 0.27
-  },
-  {
-   "away": "LAC",
-   "close_time": "2026-12-09T00:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
    "floor_strike": 11.5,
    "home": "MIN",
    "kind": "spread",
-   "mid": 0.375,
+   "mid": 0.38,
    "series": "KXNBASPREAD",
    "sub_title": "Minnesota wins by over 11.5 points",
    "team_suffix": "MIN12",
    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN12",
    "title": "Minnesota wins by over 11.5 points",
    "volume": 0,
-   "yes_ask": 0.42,
-   "yes_bid": 0.33
+   "yes_ask": 0.41,
+   "yes_bid": 0.35
+  },
+  {
+   "away": "LAC",
+   "close_time": "2026-12-09T00:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
+   "floor_strike": 10.5,
+   "home": "MIN",
+   "kind": "spread",
+   "mid": 0.41000000000000003,
+   "series": "KXNBASPREAD",
+   "sub_title": "Minnesota wins by over 10.5 points",
+   "team_suffix": "MIN11",
+   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN11",
+   "title": "Minnesota wins by over 10.5 points",
+   "volume": 0,
+   "yes_ask": 0.44,
+   "yes_bid": 0.38
+  },
+  {
+   "away": "LAC",
+   "close_time": "2026-12-09T00:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
+   "floor_strike": 9.5,
+   "home": "MIN",
+   "kind": "spread",
+   "mid": 0.435,
+   "series": "KXNBASPREAD",
+   "sub_title": "Minnesota wins by over 9.5 points",
+   "team_suffix": "MIN10",
+   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN10",
+   "title": "Minnesota wins by over 9.5 points",
+   "volume": 0,
+   "yes_ask": 0.47,
+   "yes_bid": 0.4
   },
   {
    "away": "LAC",
@@ -3958,7 +4030,7 @@
    "floor_strike": 2.5,
    "home": "MIN",
    "kind": "spread",
-   "mid": 0.23500000000000001,
+   "mid": 0.23,
    "series": "KXNBASPREAD",
    "sub_title": "Los Angeles C wins by over 2.5 points",
    "team_suffix": "LAC3",
@@ -3966,7 +4038,7 @@
    "title": "Los Angeles C wins by over 2.5 points",
    "volume": 0,
    "yes_ask": 0.27,
-   "yes_bid": 0.2
+   "yes_bid": 0.19
   },
   {
    "away": "LAC",
@@ -4102,7 +4174,7 @@
    "floor_strike": 2.5,
    "home": "OKC",
    "kind": "spread",
-   "mid": 0.39,
+   "mid": 0.395,
    "series": "KXNBASPREAD",
    "sub_title": "Oklahoma City wins by over 2.5 points",
    "team_suffix": "OKC3",
@@ -4110,7 +4182,7 @@
    "title": "Oklahoma City wins by over 2.5 points",
    "volume": 0,
    "yes_ask": 0.42,
-   "yes_bid": 0.36
+   "yes_bid": 0.37
   },
   {
    "away": "LAL",
@@ -4174,7 +4246,7 @@
    "floor_strike": 1.5,
    "home": "OKC",
    "kind": "spread",
-   "mid": 0.42000000000000004,
+   "mid": 0.42500000000000004,
    "series": "KXNBASPREAD",
    "sub_title": "Oklahoma City wins by over 1.5 points",
    "team_suffix": "OKC2",
@@ -4182,7 +4254,7 @@
    "title": "Oklahoma City wins by over 1.5 points",
    "volume": 0,
    "yes_ask": 0.45,
-   "yes_bid": 0.39
+   "yes_bid": 0.4
   },
   {
    "away": "LAL",
@@ -4192,7 +4264,7 @@
    "floor_strike": 17.5,
    "home": "OKC",
    "kind": "spread",
-   "mid": 0.08499999999999999,
+   "mid": 0.095,
    "series": "KXNBASPREAD",
    "sub_title": "Oklahoma City wins by over 17.5 points",
    "team_suffix": "OKC18",
@@ -4200,7 +4272,7 @@
    "title": "Oklahoma City wins by over 17.5 points",
    "volume": 0,
    "yes_ask": 0.12,
-   "yes_bid": 0.05
+   "yes_bid": 0.07
   },
   {
    "away": "LAL",
@@ -4210,7 +4282,7 @@
    "floor_strike": 15.5,
    "home": "OKC",
    "kind": "spread",
-   "mid": 0.12,
+   "mid": 0.11,
    "series": "KXNBASPREAD",
    "sub_title": "Oklahoma City wins by over 15.5 points",
    "team_suffix": "OKC16",
@@ -4218,7 +4290,7 @@
    "title": "Oklahoma City wins by over 15.5 points",
    "volume": 0,
    "yes_ask": 0.15,
-   "yes_bid": 0.09
+   "yes_bid": 0.07
   },
   {
    "away": "LAL",
@@ -4300,7 +4372,7 @@
    "floor_strike": 4.5,
    "home": "OKC",
    "kind": "spread",
-   "mid": 0.435,
+   "mid": 0.44,
    "series": "KXNBASPREAD",
    "sub_title": "Los Angeles L wins by over 4.5 points",
    "team_suffix": "LAL5",
@@ -4308,7 +4380,7 @@
    "title": "Los Angeles L wins by over 4.5 points",
    "volume": 0,
    "yes_ask": 0.48,
-   "yes_bid": 0.39
+   "yes_bid": 0.4
   },
   {
    "away": "LAL",
@@ -4588,14 +4660,14 @@
    "floor_strike": 11.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.045,
+   "mid": 0.049999999999999996,
    "series": "KXNBASPREAD",
    "sub_title": "Sacramento wins by over 11.5 points",
    "team_suffix": "SAC12",
    "ticker": "KXNBASPREAD-26DEC06SACDEN-SAC12",
    "title": "Sacramento wins by over 11.5 points",
    "volume": 0,
-   "yes_ask": 0.08,
+   "yes_ask": 0.09,
    "yes_bid": 0.01
   },
   {
@@ -4696,7 +4768,7 @@
    "floor_strike": 34.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.08499999999999999,
+   "mid": 0.08,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 34.5 points",
    "team_suffix": "DEN35",
@@ -4704,7 +4776,7 @@
    "title": "Denver wins by over 34.5 points",
    "volume": 0,
    "yes_ask": 0.12,
-   "yes_bid": 0.05
+   "yes_bid": 0.04
   },
   {
    "away": "SAC",
@@ -4714,7 +4786,7 @@
    "floor_strike": 32.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.105,
+   "mid": 0.11,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 32.5 points",
    "team_suffix": "DEN33",
@@ -4722,7 +4794,7 @@
    "title": "Denver wins by over 32.5 points",
    "volume": 0,
    "yes_ask": 0.15,
-   "yes_bid": 0.06
+   "yes_bid": 0.07
   },
   {
    "away": "SAC",
@@ -4804,14 +4876,14 @@
    "floor_strike": 16.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.435,
+   "mid": 0.43,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 16.5 points",
    "team_suffix": "DEN17",
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN17",
    "title": "Denver wins by over 16.5 points",
    "volume": 0,
-   "yes_ask": 0.48,
+   "yes_ask": 0.47,
    "yes_bid": 0.39
   },
   {
@@ -4822,7 +4894,7 @@
    "floor_strike": 15.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.445,
+   "mid": 0.44999999999999996,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 15.5 points",
    "team_suffix": "DEN16",
@@ -4830,7 +4902,7 @@
    "title": "Denver wins by over 15.5 points",
    "volume": 0,
    "yes_ask": 0.49,
-   "yes_bid": 0.4
+   "yes_bid": 0.41
   },
   {
    "away": "SAC",
@@ -4858,15 +4930,15 @@
    "floor_strike": 13.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.535,
+   "mid": 0.52,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 13.5 points",
    "team_suffix": "DEN14",
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN14",
    "title": "Denver wins by over 13.5 points",
    "volume": 0,
-   "yes_ask": 0.56,
-   "yes_bid": 0.51
+   "yes_ask": 0.55,
+   "yes_bid": 0.49
   },
   {
    "away": "SAC",
@@ -4876,7 +4948,7 @@
    "floor_strike": 12.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.55,
+   "mid": 0.5449999999999999,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 12.5 points",
    "team_suffix": "DEN13",
@@ -4884,7 +4956,25 @@
    "title": "Denver wins by over 12.5 points",
    "volume": 0,
    "yes_ask": 0.59,
-   "yes_bid": 0.51
+   "yes_bid": 0.5
+  },
+  {
+   "away": "SAC",
+   "close_time": "2026-12-09T02:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06SACDEN",
+   "floor_strike": 11.5,
+   "home": "DEN",
+   "kind": "spread",
+   "mid": 0.5800000000000001,
+   "series": "KXNBASPREAD",
+   "sub_title": "Denver wins by over 11.5 points",
+   "team_suffix": "DEN12",
+   "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN12",
+   "title": "Denver wins by over 11.5 points",
+   "volume": 0,
+   "yes_ask": 0.63,
+   "yes_bid": 0.53
   },
   {
    "away": "SAC",
@@ -4894,15 +4984,15 @@
    "floor_strike": 10.5,
    "home": "DEN",
    "kind": "spread",
-   "mid": 0.6100000000000001,
+   "mid": 0.61,
    "series": "KXNBASPREAD",
    "sub_title": "Denver wins by over 10.5 points",
    "team_suffix": "DEN11",
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN11",
    "title": "Denver wins by over 10.5 points",
    "volume": 0,
-   "yes_ask": 0.66,
-   "yes_bid": 0.56
+   "yes_ask": 0.65,
+   "yes_bid": 0.57
   },
   {
    "away": "BOS",
@@ -4919,7 +5009,7 @@
    "ticker": "KXNBASPREAD-26DEC05BOSDET-DET26",
    "title": "Detroit wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.04,
+   "yes_ask": 0.03,
    "yes_bid": null
   },
   {
@@ -4938,42 +5028,6 @@
    "title": "Detroit wins by over 23.5 points",
    "volume": 0,
    "yes_ask": 0.04,
-   "yes_bid": null
-  },
-  {
-   "away": "BOS",
-   "close_time": "2026-12-08T00:30:00Z",
-   "event_date": "2026-12-05",
-   "event_ticker": "KXNBASPREAD-26DEC05BOSDET",
-   "floor_strike": 21.5,
-   "home": "DET",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Detroit wins by over 21.5 points",
-   "team_suffix": "DET22",
-   "ticker": "KXNBASPREAD-26DEC05BOSDET-DET22",
-   "title": "Detroit wins by over 21.5 points",
-   "volume": 0,
-   "yes_ask": 0.05,
-   "yes_bid": null
-  },
-  {
-   "away": "MEM",
-   "close_time": "2026-12-08T03:00:00Z",
-   "event_date": "2026-12-05",
-   "event_ticker": "KXNBASPREAD-26DEC05MEMPOR",
-   "floor_strike": 31.5,
-   "home": "POR",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Portland wins by over 31.5 points",
-   "team_suffix": "POR32",
-   "ticker": "KXNBASPREAD-26DEC05MEMPOR-POR32",
-   "title": "Portland wins by over 31.5 points",
-   "volume": 0,
-   "yes_ask": 0.05,
    "yes_bid": null
   },
   {
@@ -5125,6 +5179,24 @@
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
+   "floor_strike": 7.5,
+   "home": "CLE",
+   "kind": "spread",
+   "mid": null,
+   "series": "KXNBASPREAD",
+   "sub_title": "Cleveland wins by over 7.5 points",
+   "team_suffix": "CLE8",
+   "ticker": "KXNBASPREAD-26DEC06ORLCLE-CLE8",
+   "title": "Cleveland wins by over 7.5 points",
+   "volume": 0,
+   "yes_ask": 0.39,
+   "yes_bid": 0.29
+  },
+  {
+   "away": "ORL",
+   "close_time": "2026-12-08T23:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
    "floor_strike": 28.5,
    "home": "CLE",
    "kind": "spread",
@@ -5137,24 +5209,6 @@
    "volume": 0,
    "yes_ask": 0.07,
    "yes_bid": null
-  },
-  {
-   "away": "ORL",
-   "close_time": "2026-12-08T23:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06ORLCLE",
-   "floor_strike": 10.5,
-   "home": "CLE",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Cleveland wins by over 10.5 points",
-   "team_suffix": "CLE11",
-   "ticker": "KXNBASPREAD-26DEC06ORLCLE-CLE11",
-   "title": "Cleveland wins by over 10.5 points",
-   "volume": 0,
-   "yes_ask": 0.33,
-   "yes_bid": 0.21
   },
   {
    "away": "WAS",
@@ -5173,6 +5227,24 @@
    "volume": 0,
    "yes_ask": 0.23,
    "yes_bid": 0.12
+  },
+  {
+   "away": "WAS",
+   "close_time": "2026-12-08T23:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
+   "floor_strike": 8.5,
+   "home": "NYK",
+   "kind": "spread",
+   "mid": null,
+   "series": "KXNBASPREAD",
+   "sub_title": "New York wins by over 8.5 points",
+   "team_suffix": "NYK9",
+   "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK9",
+   "title": "New York wins by over 8.5 points",
+   "volume": 0,
+   "yes_ask": 0.65,
+   "yes_bid": 0.54
   },
   {
    "away": "WAS",
@@ -5233,24 +5305,6 @@
    "close_time": "2026-12-08T23:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
-   "floor_strike": 16.5,
-   "home": "NYK",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "New York wins by over 16.5 points",
-   "team_suffix": "NYK17",
-   "ticker": "KXNBASPREAD-26DEC06WASNYK-NYK17",
-   "title": "New York wins by over 16.5 points",
-   "volume": 0,
-   "yes_ask": 0.4,
-   "yes_bid": 0.3
-  },
-  {
-   "away": "WAS",
-   "close_time": "2026-12-08T23:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06WASNYK",
    "floor_strike": 14.5,
    "home": "NYK",
    "kind": "spread",
@@ -5269,24 +5323,6 @@
    "close_time": "2026-12-09T00:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
-   "floor_strike": 8.5,
-   "home": "MIN",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Minnesota wins by over 8.5 points",
-   "team_suffix": "MIN9",
-   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN9",
-   "title": "Minnesota wins by over 8.5 points",
-   "volume": 0,
-   "yes_ask": 0.52,
-   "yes_bid": 0.42
-  },
-  {
-   "away": "LAC",
-   "close_time": "2026-12-09T00:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
    "floor_strike": 5.5,
    "home": "MIN",
    "kind": "spread",
@@ -5297,8 +5333,8 @@
    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN6",
    "title": "Minnesota wins by over 5.5 points",
    "volume": 0,
-   "yes_ask": 0.64,
-   "yes_bid": 0.5
+   "yes_ask": 0.63,
+   "yes_bid": 0.51
   },
   {
    "away": "LAC",
@@ -5423,7 +5459,7 @@
    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN26",
    "title": "Minnesota wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.16,
+   "yes_ask": 0.17,
    "yes_bid": 0.04
   },
   {
@@ -5459,7 +5495,7 @@
    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN2",
    "title": "Minnesota wins by over 1.5 points",
    "volume": 0,
-   "yes_ask": 0.75,
+   "yes_ask": 0.74,
    "yes_bid": 0.62
   },
   {
@@ -5485,6 +5521,24 @@
    "close_time": "2026-12-09T00:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
+   "floor_strike": 13.5,
+   "home": "MIN",
+   "kind": "spread",
+   "mid": null,
+   "series": "KXNBASPREAD",
+   "sub_title": "Minnesota wins by over 13.5 points",
+   "team_suffix": "MIN14",
+   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN14",
+   "title": "Minnesota wins by over 13.5 points",
+   "volume": 0,
+   "yes_ask": 0.38,
+   "yes_bid": 0.27
+  },
+  {
+   "away": "LAC",
+   "close_time": "2026-12-09T00:00:00Z",
+   "event_date": "2026-12-06",
+   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
    "floor_strike": 12.5,
    "home": "MIN",
    "kind": "spread",
@@ -5495,44 +5549,8 @@
    "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN13",
    "title": "Minnesota wins by over 12.5 points",
    "volume": 0,
-   "yes_ask": 0.42,
+   "yes_ask": 0.41,
    "yes_bid": 0.29
-  },
-  {
-   "away": "LAC",
-   "close_time": "2026-12-09T00:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
-   "floor_strike": 10.5,
-   "home": "MIN",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Minnesota wins by over 10.5 points",
-   "team_suffix": "MIN11",
-   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN11",
-   "title": "Minnesota wins by over 10.5 points",
-   "volume": 0,
-   "yes_ask": 0.46,
-   "yes_bid": 0.36
-  },
-  {
-   "away": "LAC",
-   "close_time": "2026-12-09T00:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06LACMIN",
-   "floor_strike": 9.5,
-   "home": "MIN",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Minnesota wins by over 9.5 points",
-   "team_suffix": "MIN10",
-   "ticker": "KXNBASPREAD-26DEC06LACMIN-MIN10",
-   "title": "Minnesota wins by over 9.5 points",
-   "volume": 0,
-   "yes_ask": 0.51,
-   "yes_bid": 0.4
   },
   {
    "away": "LAC",
@@ -5586,7 +5604,7 @@
    "title": "Oklahoma City wins by over 5.5 points",
    "volume": 0,
    "yes_ask": 0.39,
-   "yes_bid": 0.27
+   "yes_bid": 0.28
   },
   {
    "away": "LAL",
@@ -5621,7 +5639,7 @@
    "ticker": "KXNBASPREAD-26DEC06LALOKC-OKC26",
    "title": "Oklahoma City wins by over 25.5 points",
    "volume": 0,
-   "yes_ask": 0.08,
+   "yes_ask": 0.09,
    "yes_bid": null
   },
   {
@@ -5801,8 +5819,8 @@
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN21",
    "title": "Denver wins by over 20.5 points",
    "volume": 0,
-   "yes_ask": 0.39,
-   "yes_bid": 0.26
+   "yes_ask": 0.38,
+   "yes_bid": 0.27
   },
   {
    "away": "SAC",
@@ -5819,7 +5837,7 @@
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN20",
    "title": "Denver wins by over 19.5 points",
    "volume": 0,
-   "yes_ask": 0.41,
+   "yes_ask": 0.4,
    "yes_bid": 0.3
   },
   {
@@ -5881,24 +5899,6 @@
    "close_time": "2026-12-09T02:00:00Z",
    "event_date": "2026-12-06",
    "event_ticker": "KXNBASPREAD-26DEC06SACDEN",
-   "floor_strike": 11.5,
-   "home": "DEN",
-   "kind": "spread",
-   "mid": null,
-   "series": "KXNBASPREAD",
-   "sub_title": "Denver wins by over 11.5 points",
-   "team_suffix": "DEN12",
-   "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN12",
-   "title": "Denver wins by over 11.5 points",
-   "volume": 0,
-   "yes_ask": 0.63,
-   "yes_bid": 0.51
-  },
-  {
-   "away": "SAC",
-   "close_time": "2026-12-09T02:00:00Z",
-   "event_date": "2026-12-06",
-   "event_ticker": "KXNBASPREAD-26DEC06SACDEN",
    "floor_strike": 9.5,
    "home": "DEN",
    "kind": "spread",
@@ -5909,7 +5909,7 @@
    "ticker": "KXNBASPREAD-26DEC06SACDEN-DEN10",
    "title": "Denver wins by over 9.5 points",
    "volume": 0,
-   "yes_ask": 0.7,
+   "yes_ask": 0.68,
    "yes_bid": 0.58
   },
   {
@@ -6082,14 +6082,14 @@
    "floor_strike": 218.5,
    "home": "DET",
    "kind": "total",
-   "mid": 0.25,
+   "mid": 0.245,
    "series": "KXNBATOTAL",
    "sub_title": "Over 218.5 points",
    "team_suffix": "219",
    "ticker": "KXNBATOTAL-26DEC05BOSDET-219",
    "title": "Full Game: Over 218.5 points scored",
    "volume": 0,
-   "yes_ask": 0.26,
+   "yes_ask": 0.25,
    "yes_bid": 0.24
   },
   {
@@ -6118,14 +6118,14 @@
    "floor_strike": 214.5,
    "home": "DET",
    "kind": "total",
-   "mid": 0.325,
+   "mid": 0.32,
    "series": "KXNBATOTAL",
    "sub_title": "Over 214.5 points",
    "team_suffix": "215",
    "ticker": "KXNBATOTAL-26DEC05BOSDET-215",
    "title": "Full Game: Over 214.5 points scored",
    "volume": 0,
-   "yes_ask": 0.34,
+   "yes_ask": 0.33,
    "yes_bid": 0.31
   },
   {
@@ -6352,14 +6352,14 @@
    "floor_strike": 188.5,
    "home": "DET",
    "kind": "total",
-   "mid": 0.855,
+   "mid": 0.86,
    "series": "KXNBATOTAL",
    "sub_title": "Over 188.5 points",
    "team_suffix": "189",
    "ticker": "KXNBATOTAL-26DEC05BOSDET-189",
    "title": "Full Game: Over 188.5 points scored",
    "volume": 0,
-   "yes_ask": 0.87,
+   "yes_ask": 0.88,
    "yes_bid": 0.84
   },
   {
@@ -6532,7 +6532,7 @@
    "floor_strike": 242.5,
    "home": "POR",
    "kind": "total",
-   "mid": 0.14500000000000002,
+   "mid": 0.15000000000000002,
    "series": "KXNBATOTAL",
    "sub_title": "Over 242.5 points",
    "team_suffix": "243",
@@ -6540,7 +6540,7 @@
    "title": "Full Game: Over 242.5 points scored",
    "volume": 0,
    "yes_ask": 0.17,
-   "yes_bid": 0.12
+   "yes_bid": 0.13
   },
   {
    "away": "MEM",
@@ -6586,14 +6586,14 @@
    "floor_strike": 236.5,
    "home": "POR",
    "kind": "total",
-   "mid": 0.235,
+   "mid": 0.22999999999999998,
    "series": "KXNBATOTAL",
    "sub_title": "Over 236.5 points",
    "team_suffix": "237",
    "ticker": "KXNBATOTAL-26DEC05MEMPOR-237",
    "title": "Full Game: Over 236.5 points scored",
    "volume": 0,
-   "yes_ask": 0.26,
+   "yes_ask": 0.25,
    "yes_bid": 0.21
   },
   {
@@ -6640,7 +6640,7 @@
    "floor_strike": 230.5,
    "home": "POR",
    "kind": "total",
-   "mid": 0.33499999999999996,
+   "mid": 0.33999999999999997,
    "series": "KXNBATOTAL",
    "sub_title": "Over 230.5 points",
    "team_suffix": "231",
@@ -6648,7 +6648,7 @@
    "title": "Full Game: Over 230.5 points scored",
    "volume": 0,
    "yes_ask": 0.35,
-   "yes_bid": 0.32
+   "yes_bid": 0.33
   },
   {
    "away": "MEM",
@@ -6784,14 +6784,14 @@
    "floor_strike": 214.5,
    "home": "POR",
    "kind": "total",
-   "mid": 0.705,
+   "mid": 0.7,
    "series": "KXNBATOTAL",
    "sub_title": "Over 214.5 points",
    "team_suffix": "215",
    "ticker": "KXNBATOTAL-26DEC05MEMPOR-215",
    "title": "Full Game: Over 214.5 points scored",
    "volume": 0,
-   "yes_ask": 0.72,
+   "yes_ask": 0.71,
    "yes_bid": 0.69
   },
   {
@@ -6838,14 +6838,14 @@
    "floor_strike": 208.5,
    "home": "POR",
    "kind": "total",
-   "mid": 0.81,
+   "mid": 0.815,
    "series": "KXNBATOTAL",
    "sub_title": "Over 208.5 points",
    "team_suffix": "209",
    "ticker": "KXNBATOTAL-26DEC05MEMPOR-209",
    "title": "Full Game: Over 208.5 points scored",
    "volume": 0,
-   "yes_ask": 0.83,
+   "yes_ask": 0.84,
    "yes_bid": 0.79
   },
   {
@@ -7126,14 +7126,14 @@
    "floor_strike": 229.5,
    "home": "HOU",
    "kind": "total",
-   "mid": 0.31,
+   "mid": 0.30500000000000005,
    "series": "KXNBATOTAL",
    "sub_title": "Over 229.5 points",
    "team_suffix": "230",
    "ticker": "KXNBATOTAL-26DEC06PHXHOU-230",
    "title": "Full Game: Over 229.5 points scored",
    "volume": 0,
-   "yes_ask": 0.35,
+   "yes_ask": 0.34,
    "yes_bid": 0.27
   },
   {
@@ -7144,14 +7144,14 @@
    "floor_strike": 227.5,
    "home": "HOU",
    "kind": "total",
-   "mid": 0.35,
+   "mid": 0.345,
    "series": "KXNBATOTAL",
    "sub_title": "Over 227.5 points",
    "team_suffix": "228",
    "ticker": "KXNBATOTAL-26DEC06PHXHOU-228",
    "title": "Full Game: Over 227.5 points scored",
    "volume": 0,
-   "yes_ask": 0.39,
+   "yes_ask": 0.38,
    "yes_bid": 0.31
   },
   {
@@ -7180,14 +7180,14 @@
    "floor_strike": 223.5,
    "home": "HOU",
    "kind": "total",
-   "mid": 0.44999999999999996,
+   "mid": 0.44499999999999995,
    "series": "KXNBATOTAL",
    "sub_title": "Over 223.5 points",
    "team_suffix": "224",
    "ticker": "KXNBATOTAL-26DEC06PHXHOU-224",
    "title": "Full Game: Over 223.5 points scored",
    "volume": 0,
-   "yes_ask": 0.48,
+   "yes_ask": 0.47,
    "yes_bid": 0.42
   },
   {
@@ -7288,7 +7288,7 @@
    "floor_strike": 211.5,
    "home": "HOU",
    "kind": "total",
-   "mid": 0.71,
+   "mid": 0.6950000000000001,
    "series": "KXNBATOTAL",
    "sub_title": "Over 211.5 points",
    "team_suffix": "212",
@@ -7296,7 +7296,7 @@
    "title": "Full Game: Over 211.5 points scored",
    "volume": 0,
    "yes_ask": 0.73,
-   "yes_bid": 0.69
+   "yes_bid": 0.66
   }
  ]
 }
