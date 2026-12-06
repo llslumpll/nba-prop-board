@@ -63,6 +63,8 @@ KNOBS = {
     "team_k":        ("games of last season's team pace / strength behind this season's", "mul", 1.5, 3.0, 40.0),
     "wowy_w":        ("weight on with/without history when a star teammate is out", "add", 0.25, 0.0, 1.0),
     "opp_out_w":     ("weight on what the opponent allows without its missing players", "add", 0.25, 0.0, 1.0),
+    # update 117 (Dec 6): opponent's rim protector out -> points/rebounds multiplier; starts at 0
+    "rim_out_w":     ("extra points/rebounds when the opponent's rim protector is out", "add", 0.02, 0.0, 0.10),
 }
 BT = Path(__file__).parent.parent / "data" / "backtest.json"
 

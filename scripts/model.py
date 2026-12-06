@@ -91,6 +91,9 @@ class Params:
     use_blowout: bool = True
     wowy_w: float = 0.0       # weight on with/without history when a teammate is out (wowy.py); 0 = off
     opp_out_w: float = 0.0    # weight on what the opponent allows without its missing players; 0 = off
+    rim_out_w: float = 0.0    # update 117: extra points/rebounds share when the OPPONENT's rim protector is out
+                              # (1.3+ blk, 22+ min over his last 20 games). 3 seasons of box scores: ~+1.6% points;
+                              # backtest Dec 6: +1.7/+2.3% under-projection. 0 = off; the weekly tuner may raise it.
     appear_min_g: int = 2     # once his team has played this many games this season...
     appear_cut: float = 0.5   # ...a player who appeared in fewer than this share of them...
     appear_floor: float = 0.2 # ...has his minutes scaled by max(share, floor) (0 games: 41% play, ~10 min, 2025-27)
@@ -349,6 +352,21 @@ def project(box: pl.DataFrame, targets: pl.DataFrame, p: Params | None = None,
         + [(pl.col(f"e_{s}") * pl.col("fresh")).sum().alias(f"free_{s}") for s in STATS])
     outs = t.filter(pl.col("out_flag") & (pl.col("e_pts") >= p.wowy_star) & (pl.col("fresh") >= p.wowy_fresh)
                     ).select("game_id", "team", "player_id", "fresh")
+    rim_games = None
+    if p.rim_out_w > 0 and "blk" in played.columns:
+        try:   # update 117: (game_id, team) where a rim protector is missing
+            rp = played.sort(["player_id", "date"]).with_columns(
+                pl.col("blk").rolling_mean(20, min_samples=5).over("player_id").alias("blk_l20"),
+                pl.col("min").rolling_mean(20, min_samples=5).over("player_id").alias("min_l20")
+            ).select("player_id", pl.col("date").alias("rp_date"), "blk_l20", "min_l20")
+            o = t.filter(pl.col("out_flag")).select("game_id", "team", "player_id", "date")
+            if o.height:
+                o = o.sort("date").join_asof(rp.sort("rp_date"), left_on="date", right_on="rp_date", by="player_id",
+                                             strategy="backward", allow_exact_matches=False)
+                rim_games = o.filter((pl.col("blk_l20") >= 1.3) & (pl.col("min_l20") >= 22)
+                                     ).select("game_id", pl.col("team").alias("opp")).unique()
+        except Exception as e:  # noqa: BLE001
+            print(f"rim_out skipped: {e}")
     t = t.filter(pl.col("present") & pl.col("e_min").is_not_null())
     t = t.join(free, on=["game_id", "team"], how="left").with_columns(
         pl.col("free_min").fill_null(0.0), *[pl.col(f"free_{s}").fill_null(0.0) for s in STATS])
@@ -599,6 +617,23 @@ def project(box: pl.DataFrame, targets: pl.DataFrame, p: Params | None = None,
                     new = sum(pl.col(f"proj_{x}") for x in parts)
                     t = t.with_columns(pl.when(old > 0).then(pl.col(f"proj_{s}") * new / old)
                                        .otherwise(pl.col(f"proj_{s}")).alias(f"proj_{s}"))
+    # --- update 117: opponent's rim protector out -> a little more scoring and rebounding
+    t = t.with_columns(pl.lit(False).alias("opp_rim_out"))
+    if rim_games is not None and rim_games.height:
+        t = t.drop("opp_rim_out").join(rim_games.with_columns(pl.lit(True).alias("opp_rim_out")),
+                                       on=["game_id", "opp"], how="left").with_columns(pl.col("opp_rim_out").fill_null(False))
+        pre = {x: pl.col(f"proj_{x}") for x in ("pts", "reb")}
+        olds = {s: sum(pl.col(f"proj_{x}") for x in parts) for s, parts in STATS.items() if len(parts) > 1}
+        t = t.with_columns([pl.col(f"proj_{s}").alias(f"pre_rim_{s}") for s in STATS])
+        t = t.with_columns([pl.when(pl.col("opp_rim_out")).then(pl.col(f"proj_{x}") * (1 + p.rim_out_w))
+                            .otherwise(pl.col(f"proj_{x}")).alias(f"proj_{x}") for x in ("pts", "reb")])
+        for s, parts in STATS.items():
+            if len(parts) > 1:
+                old = sum(pl.col(f"pre_rim_{x}") for x in parts)
+                new = sum(pl.col(f"proj_{x}") for x in parts)
+                t = t.with_columns(pl.when(old > 0).then(pl.col(f"proj_{s}") * new / old)
+                                   .otherwise(pl.col(f"proj_{s}")).alias(f"proj_{s}"))
+        t = t.drop([f"pre_rim_{s}" for s in STATS])
     return t
 
 
