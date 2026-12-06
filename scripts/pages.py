@@ -784,8 +784,18 @@ def render_all(ctx: dict) -> None:
             sides.append({"badge": teams.badge(tm), "name": teams.full_name(tm), "players": ps[:8],
                           "out": [p["player"] for p in inj.get(tm, []) if p.get("class") == "out"],
                           "q": [p["player"] for p in inj.get(tm, []) if p.get("class") in ("questionable", "probable")]})
-        gcards.append({"g": g, "fd": g.get("fanduel") or {}, "ml": (g.get("fanduel") or {}).get("moneyline"), "k": g.get("kalshi_ml"),
-                       "tp": tp, "sides": sides, "picks": picks})
+        ml_ = (g.get("fanduel") or {}).get("moneyline")
+        trap = []
+        try:   # update 116: trap spots on the favorite (trapspots.py; information only)
+            import trapspots
+            fav_ = None
+            if ml_ and ml_.get("away_prob") is not None and ml_.get("home_prob") is not None:
+                fav_ = g["away"] if ml_["away_prob"] > ml_["home_prob"] else g["home"]
+            trap = trapspots.for_game(ctx.get("box"), g["away"], g["home"], sd, fav_)
+        except Exception as e:  # noqa: BLE001
+            print(f"trapspots failed: {e}")
+        gcards.append({"g": g, "fd": g.get("fanduel") or {}, "ml": ml_, "k": g.get("kalshi_ml"),
+                       "tp": tp, "sides": sides, "picks": picks, "trap": trap})
     g_best5 = sorted([deco_gp(v, by_gid[v["game_id"]]) for v in tstore.values()
                       if "game:best5" in v.get("best5", []) and v["game_id"] in by_gid], key=lambda p: -p["chance"])
     g_value = sorted([deco_gp(v, by_gid[v["game_id"]]) for v in tstore.values()
