@@ -22,13 +22,13 @@
 </head>
 <body>
   <header class="site-head">
-    <a class="brand" href="index.html">PROP EDGE<span class="brand-sub">NBA</span></a>
+    <a class="brand" href="index.html">PROP EDGE<span class="brand-sub">NBA</span></a><a class="v2-mini" href="v2/index.html">★ v2</a>
     <div class="psrch" role="search">
       <input id="psrch-in" type="search" placeholder="&#128269; Search a player…" autocomplete="off" spellcheck="false" aria-label="Search a player" aria-controls="psrch-list">
       <ul id="psrch-list" class="psrch-list hidden" role="listbox"></ul>
     </div>
     <nav class="site-nav" aria-label="Pages">
-      {% for slug, label, href in nav_pages %}<a href="{{ href }}" class="{{ 'active' if current_page == slug else '' }}">{{ label }}</a>{% endfor %}
+      {% for slug, label, href in nav_pages %}<a href="{{ href }}" class="{{ 'active' if current_page == slug else '' }}">{{ label }}</a>{% endfor %}<a href="v2/index.html" class="nav-v2">★ v2</a>
     </nav>
   </header>
   <div class="sys-tagline">⭐ AUTO-BUILD ⭐ EVERY PICK FROZEN BEFORE TIP ⭐ GRADED IN PUBLIC ⭐</div>
