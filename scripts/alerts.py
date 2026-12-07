@@ -214,6 +214,41 @@ def site_pick_messages(date: str, now: datetime, sent: dict) -> list[tuple[str, 
     return out
 
 
+def openline_messages(date: str, now: datetime, sent: dict) -> list:
+    """Update 118: Game Best 5 and Best Value props as soon as the site first makes them (the opening line), since
+    that's where those lists do best. One message per batch of new picks; tracking only (no stakes before ~Dec 21)."""
+    import openlines as OL
+    import predictions as P
+    import provenpicks as PP
+    allr = OL.rows(P.load_all(), P.load_all(True))
+    rec = {k: PP._stat([{"hit": r["hit"], "p": r["p"]} for r in allr if r["kind"] == k and r["hit"] is not None]) for k in OL.KINDS}
+    new = []
+    for r in allr:
+        if r["date"] != date or r["kind"] not in ("open_g5", "open_pv") or r["status"] == "graded":
+            continue
+        try:
+            if r.get("tip") and now >= datetime.fromisoformat(str(r["tip"]).replace("Z", "+00:00")):
+                continue
+        except ValueError:
+            pass
+        k = f"openline|{r['key']}"
+        if k not in sent:
+            new.append((k, r))
+    if not new:
+        return []
+    lines = ["📈 **Opening-line picks** · bet before the line moves (tracking only, no stake yet)"]
+    for kind, head in (("open_g5", "Game Best 5"), ("open_pv", "Best Value props")):
+        rs = [r for _, r in new if r["kind"] == kind]
+        if not rs:
+            continue
+        s = rec[kind]
+        lines.append(f"**{head}** · at the open this season {s['w']}-{s['l']}, {s['u']:+.1f}U ({s['status']})")
+        for r in rs[:10]:
+            lines.append(f"• {r['what']} · {r['src']} {r['odds']}" + (f" · now {r['moved']:g}" if r.get("moved") is not None else ""))
+    lines.append(f"{SITE}history.html")
+    return [([k for k, _ in new], "\n".join(lines))]
+
+
 LOG_CHECK_HOUR_CT = 16   # after the 11:47 AM - 3:47 PM logger runs; 4:47 and 5:47 PM are still ahead
 LAST_LOGGER_RUN = "5:47 PM CT"
 
@@ -353,6 +388,11 @@ def run(sl: dict, now: datetime | None = None, res: dict | None = None) -> dict:
             msgs += site_pick_messages(date, now, sent)
     except Exception as e:  # noqa: BLE001
         print(f"Site picks alert failed: {e}")
+    try:  # opening-line lists (update 118)
+        if date:
+            msgs += openline_messages(date, now, sent)
+    except Exception as e:  # noqa: BLE001
+        print(f"Opening-line alert failed: {e}")
     try:  # new GOOD PRICE picks go out together, in one message
         new = [(k, t) for k, t in good_price_messages(res, now) if k not in sent]
         if new:

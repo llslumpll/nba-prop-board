@@ -25,7 +25,8 @@ PROMISING_EDGE = 0.02
 # rules first set on this date (from a look back over the season): results from here on are the honest test
 SINCE = {"strong": "2026-11-20", "agree": "2026-11-20", "disagree": "2026-11-20", "sam_cush": "2026-11-20",
          "sam_nocush": "2026-11-20", "cushion": "2026-11-20", "single": "2026-11-24", "value2": "2026-11-24",
-         "value3": "2026-11-24", "triple": "2026-11-24", "bestk": "2026-11-24", "role": "2026-11-26"}
+         "value3": "2026-11-24", "triple": "2026-11-24", "bestk": "2026-11-24", "role": "2026-11-26",
+         "open_g5": "2026-12-07", "open_pv": "2026-12-07", "open_p5": "2026-12-07"}
 KINDS = {
     "sam_cush": ("Sam + model legs", "Sam's ladder legs where our projection clears his rung by a cushion (points +2, others +1)"),
     "strong": ("Tipster strong spots", "A profitable tipster's prop where our model agrees, he projects 32+ minutes, price better than -125"),
@@ -43,6 +44,8 @@ KINDS = {
     "role": ("Role-change assists", "Assists legs for players whose role just grew (last 5: 25%+ more assists and more minutes than his season), Kalshi 50-75%"),
     "triple": ("3x slip", "The bankroll-builder 3x slip on Your board, graded as one pick at its estimated Kalshi quote"),
 }
+import openlines as _OL
+KINDS.update(_OL.KINDS)   # update 118: the opening-line lists
 SLIPS = {("single", 1): "single", ("value", 2): "value2", ("value", 3): "value3"}
 
 
@@ -243,6 +246,18 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
                                     "game": l.get("game_id"), "note": f"last 5: {l['l5']} ast vs {l['sea']} season"})
     except Exception as e:  # noqa: BLE001
         print(f"Proven picks: Role-change assists failed: {e}")
+
+    try:  # opening-line lists (update 118): graded at the line/price the site first made the pick at
+        import predictions as _P
+        for r in _OL.rows(_P.load_all(), _P.load_all(True)):
+            if r["hit"] is not None:
+                hist[r["kind"]].append({"date": r["date"], "hit": r["hit"], "p": r["p"]})
+            elif r["date"] == today and r["status"] != "graded" and r["kind"] != "open_p5":
+                tonight.append({"kind": r["kind"], "what": r["what"], "p": r["p"], "price_src": r["src"],
+                                "odds": r["odds"], "src": "opening line", "game": r["game"],
+                                "note": f"line now {r['moved']:g}" if r.get("moved") is not None else "line hasn't moved"})
+    except Exception as e:  # noqa: BLE001
+        print(f"Proven picks: opening-line lists failed: {e}")
 
     kinds = []
     for k, (name, what) in KINDS.items():
