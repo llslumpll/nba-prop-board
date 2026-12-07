@@ -8,12 +8,12 @@
   <div class="card">
     <div class="px" style="font-size:10px;color:var(--par)">LESSONS ON TRIAL</div>
     <table class="lt">
-      <tr><th>Situation</th><th>Legs</th><th>Hit</th><th>Status</th></tr>
+      <tr><th>Situation</th><th>Legs</th><th>Hit</th><th>Priced</th><th>Status</th></tr>
       {% for r in S.lessons %}
-      <tr><td>{{ r.what }}</td><td>{{ r.n }}</td><td>{{ r.hits }}</td><td class="sub">{{ r.status }}</td></tr>
+      <tr><td>{{ r.what }}</td><td>{{ r.n }}</td><td>{{ r.hits }}</td><td>{{ r.exp }}</td><td class="sub">{{ r.status }}</td></tr>
       {% endfor %}
     </table>
-    <div class="sub">Changes no picks yet. A lesson goes to review after {{ lesson_n }} legs, and becomes a rule only if it also holds on the next {{ lesson_n }}.</div>
+    <div class="sub">Changes no picks yet. "Priced" is how many hits Kalshi's prices expected. A lesson goes to review after {{ lesson_n }} legs, and becomes a rule only if it also holds on the next {{ lesson_n }}.</div>
   </div>
 
   {% for n in S.nights if n.journal %}

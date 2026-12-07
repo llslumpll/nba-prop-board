@@ -113,8 +113,12 @@ def money(x: float) -> str:
 
 
 # ------------------------------------------------------------------ legs
-def prop_legs(preds: dict, now: datetime) -> list[dict]:
+def prop_legs(preds: dict, now: datetime, tpreds: dict | None = None) -> list[dict]:
     out = []
+    spread = {}   # game_id -> market margin (absolute), stored with each leg so pre-game situations can be tested
+    for t in (tpreds or {}).values():
+        if t.get("market_margin") is not None:
+            spread[t["game_id"]] = abs(t["market_margin"])
     for k, p in preds.items():
         if p.get("stat") not in STATS or p.get("status") != "pending" or p.get("skip"):
             continue
@@ -142,7 +146,9 @@ def prop_legs(preds: dict, now: datetime) -> list[dict]:
                         "tip": tip.isoformat(), "stat": p["stat"], "what": f"{int(r)}+ {STATS[p['stat']]}",
                         "chance": round(mid, 4), "model": round(pm, 4), "gap": round(gap, 4),
                         "cost": round(ask + fee(ask), 4), "proj": round(mean, 1), "proj_min": p.get("proj_min"),
-                        "line": line, "above": above})
+                        "line": line, "above": above,
+                        "ctx": {"home": p.get("home"), "n_out": len(p.get("out_ctx") or []),
+                                "spread": spread.get(p["game_id"]), "role_gap": p.get("role_gap")}})
     return out
 
 
@@ -269,12 +275,12 @@ def sync(date: str, preds: dict, tpreds: dict, now: datetime) -> dict:
     now_ct = now.astimezone(CT)
     pre_tip = now < ft
     if not n.get("early") and pre_tip and (now_ct.hour >= EARLY_HOUR_CT or now_ct.date().isoformat() > date):
-        slips = build_slips(prop_legs(preds, now), game_legs(tpreds, now))
+        slips = build_slips(prop_legs(preds, now, tpreds), game_legs(tpreds, now))
         stakes(slips, bank)
         n["early"] = {"at": now.isoformat(), "slips": slips}
     if not n.get("final_locked"):
         if pre_tip:
-            slips = build_slips(prop_legs(preds, now), game_legs(tpreds, now))
+            slips = build_slips(prop_legs(preds, now, tpreds), game_legs(tpreds, now))
             stakes(slips, bank)
             n["final"] = {"at": now.isoformat(), "slips": slips}
             if now >= ft - timedelta(minutes=FINAL_LOCK_MIN):
@@ -307,8 +313,12 @@ def _grade_leg(l: dict, preds: dict, tpreds: dict) -> str | None:
 
 def grade(date: str, preds: dict, tpreds: dict) -> dict:
     n = _load(_night_path(date), None)
-    if not n or not n.get("final") or n.get("graded"):
+    if not n or not n.get("final"):
         return n or {}
+    if n.get("graded"):
+        if not (n.get("journal") or {}).get("games") and date >= _days_ago(3):
+            grade_journal_only(n, date, preds, tpreds)
+        return n
     if not n.get("final_locked"):
         return n
     done = True
@@ -316,6 +326,8 @@ def grade(date: str, preds: dict, tpreds: dict) -> dict:
         res = []
         for l in s["legs"]:
             g = _grade_leg(l, preds, tpreds)
+            if g is None and date < _days_ago(2):
+                g = "void"   # postponed / never graded: drop the leg like a book would
             l["result"] = g
             res.append(g)
         if any(r == "miss" for r in res):
@@ -337,12 +349,28 @@ def grade(date: str, preds: dict, tpreds: dict) -> dict:
                                                 -st if r == "lost" else 0.0 if r == "void" else None)
     if done:
         n["graded"] = True
+    if n.get("graded") and not (n.get("journal") or {}).get("games"):
+        # the box scores land with the morning heavy build; keep retrying until the night's games are in
         try:
             n["journal"] = journal(date, n, preds, tpreds)
+            n.pop("journal_error", None)
         except Exception as e:  # noqa: BLE001
             n["journal_error"] = str(e)
     _save(_night_path(date), n)
     return n
+
+
+def _days_ago(k: int) -> str:
+    return (datetime.now(timezone.utc) - timedelta(days=k)).strftime("%Y-%m-%d")
+
+
+def grade_journal_only(n: dict, date: str, preds: dict, tpreds: dict) -> None:
+    try:
+        n["journal"] = journal(date, n, preds, tpreds)
+        n.pop("journal_error", None)
+    except Exception as e:  # noqa: BLE001
+        n["journal_error"] = str(e)
+    _save(_night_path(date), n)
 
 
 def all_nights() -> list[dict]:
@@ -369,7 +397,8 @@ def journal(date: str, n: dict, preds: dict, tpreds: dict) -> dict:
     import dataio
     box = dataio.load_box()
     import polars as pl
-    day = box.filter(pl.col("date").cast(pl.Utf8).str.slice(0, 10) == date) if "date" in box.columns else box.head(0)
+    gids = {p.get("game_id") for p in preds.values()} | {t.get("game_id") for t in tpreds.values()}
+    day = box.filter(pl.col("game_id").is_in([g for g in gids if g is not None]))
     games = {}
     for r in day.iter_rows(named=True):
         g = games.setdefault(r["game_id"], {"teams": {}, "players": {}})
@@ -401,7 +430,7 @@ def journal(date: str, n: dict, preds: dict, tpreds: dict) -> dict:
             notes.append(f"Stepped up: {sp[0]} scored {sp[2]:g} (projected {sp[3]:.1f}).")
         outs = sorted({o for p in preds.values() if p.get("game_id") == gid for o in (p.get("out_ctx") or [])})
         if outs:
-            notes.append("Out: " + ", ".join(outs[:6]) + ("…" if len(outs) > 6 else "") + ".")
+            notes.append("Out: " + ", ".join(outs[:6]) + (" and more." if len(outs) > 6 else "."))
         out_games.append({"game_id": gid, "score": f"{t1} {s1} · {t2} {s2}", "margin": margin, "notes": notes})
     legs = []
     for s in n["final"]["slips"]:
@@ -436,13 +465,27 @@ TAGS = {"short_minutes": "Leg player's minutes came in 6+ under projection",
         "one_short": "Leg missed by exactly one"}
 
 
+PRE = {"big_spread": ("Game spread 10+ (blowout risk), known before tip", lambda c: (c.get("spread") or 0) >= 10),
+       "many_out": ("3+ teammates out, known before tip", lambda c: (c.get("n_out") or 0) >= 3),
+       "road": ("Road player", lambda c: c.get("home") is False)}
+
+
 def lessons(nights: list[dict]) -> list[dict]:
-    """Tally journal situations. Only after-the-fact tags so far: they explain misses; none changes a pick."""
+    """Tally situations. Pre-game ones (stored at lock) are the ones that could ever change a pick; after-the-fact
+    tags explain misses. Hit rate is compared with what Kalshi's prices expected. None changes a pick yet."""
     rows = []
+    legs = [l for n in nights for s in (n.get("final") or {}).get("slips", []) for l in s["legs"]
+            if l.get("kind") == "prop" and l.get("result") in ("hit", "miss")]
+    for tag, (what, f) in PRE.items():
+        ls = [l for l in legs if f(l.get("ctx") or {})]
+        rows.append({"tag": tag, "what": what, "n": len(ls), "hits": sum(l["result"] == "hit" for l in ls),
+                     "exp": round(sum(l["chance"] for l in ls), 1),
+                     "status": "ON TRIAL" if len(ls) < LESSON_N else "REVIEW"})
     allegs = [l for n in nights for l in ((n.get("journal") or {}).get("legs") or [])]
     for tag, what in TAGS.items():
         ls = [l for l in allegs if tag in l["tags"]]
         rows.append({"tag": tag, "what": what, "n": len(ls), "hits": sum(l["result"] == "hit" for l in ls),
+                     "exp": round(sum(l.get("chance") or 0 for l in ls), 1),
                      "status": "ON TRIAL" if len(ls) < LESSON_N else "REVIEW"})
     return rows
 
@@ -479,7 +522,7 @@ def summary(today: str, now: datetime) -> dict:
 def run(preds_by_date: dict, tpreds_by_date: dict, today: str, now: datetime) -> dict:
     """preds_by_date: {date: {key: pred}}. Grades open nights, syncs tonight, returns page data."""
     for n in all_nights():
-        if not n.get("graded") and n["date"] < today:
+        if n["date"] < today and (not n.get("graded") or not (n.get("journal") or {}).get("games")):
             grade(n["date"], preds_by_date.get(n["date"], {}), tpreds_by_date.get(n["date"], {}))
     if today >= START:
         grade(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}))
