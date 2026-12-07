@@ -393,6 +393,12 @@ def run(sl: dict, now: datetime | None = None, res: dict | None = None) -> dict:
             msgs += openline_messages(date, now, sent)
     except Exception as e:  # noqa: BLE001
         print(f"Opening-line alert failed: {e}")
+    try:  # v2: a player in tonight's locked slips ruled out before his game
+        if date:
+            import v2
+            msgs += v2.out_alerts(date, now)
+    except Exception as e:  # noqa: BLE001
+        print(f"v2 out alert failed: {e}")
     try:  # new GOOD PRICE picks go out together, in one message
         new = [(k, t) for k, t in good_price_messages(res, now) if k not in sent]
         if new:

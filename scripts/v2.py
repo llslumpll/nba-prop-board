@@ -46,6 +46,7 @@ FINAL_LOCK_MIN = 40
 STATS = {"pts": "points", "reb": "rebounds", "ast": "assists", "fg3m": "threes"}
 GAP_MIN = 0.04          # projection must beat Kalshi's price by this much
 GAP_UP = 0.08           # ... and by this much on rungs above the player's main line
+PROVEN_GAP = -0.02      # legs backed by v1's PROVEN / PROMISING picks only need the projection not clearly against them
 BUILDER_MIN = 0.80      # builder legs: Kalshi says 80%+
 BUILDER_TARGET = 0.70   # stop adding builder legs once the slip costs <= 70% (pays ~1.43x+)
 BUILDER_MAX = 4
@@ -113,7 +114,30 @@ def money(x: float) -> str:
 
 
 # ------------------------------------------------------------------ legs
-def prop_legs(preds: dict, now: datetime, tpreds: dict | None = None) -> list[dict]:
+def _norm(x: str) -> str:
+    import re
+    import unicodedata
+    x = unicodedata.normalize("NFKD", x or "").encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z]", "", x.lower().replace(" jr", "").replace(" iii", "").replace(" ii", ""))
+
+
+def proven_map(pv: dict | None) -> tuple[dict, dict]:
+    """v1's 'Proven picks tonight' (PROVEN / PROMISING kinds only, same list v1 shows). Returns
+    ({(player, stat): row} for player overs, {game_id: row} for 75%+ moneyline favorites)."""
+    props, mls = {}, {}
+    for t in (pv or {}).get("tonight") or []:
+        if t.get("status") not in ("PROVEN", "PROMISING"):
+            continue
+        if t.get("kind") == "fav75" and t.get("team") and t.get("game"):
+            mls[t["game"]] = t
+        elif t.get("player") and t.get("stat") and t.get("side", "over") == "over" and t.get("line") is not None:
+            k = (_norm(t["player"]), t["stat"])
+            if k not in props or (t["status"], -(t.get("p") or 0)) < (props[k]["status"], -(props[k].get("p") or 0)):
+                props[k] = t
+    return props, mls
+
+
+def prop_legs(preds: dict, now: datetime, tpreds: dict | None = None, proven: dict | None = None) -> list[dict]:
     out = []
     spread = {}   # game_id -> market margin (absolute), stored with each leg so pre-game situations can be tested
     for t in (tpreds or {}).values():
@@ -139,21 +163,37 @@ def prop_legs(preds: dict, now: datetime, tpreds: dict | None = None) -> list[di
             pm = p_atleast(mean, var, int(r))
             gap = pm - mid
             above = line is not None and r > line + 0.5
-            if gap < (GAP_UP if above else GAP_MIN):
+            pr = (proven or {}).get((_norm(p["player"]), p["stat"]))
+            backed = bool(pr) and r <= float(pr["line"]) + 0.5   # same pick or a safer rung than the proven one
+            if backed:
+                if gap < PROVEN_GAP:
+                    continue
+            elif gap < (GAP_UP if above else GAP_MIN):
                 continue
             out.append({"kind": "prop", "key": f"{p['player']}|{p['stat']}|{p['game_id']}", "rung": int(r),
                         "player": p["player"], "team": p.get("team"), "opp": p.get("opp"), "game_id": p["game_id"],
                         "tip": tip.isoformat(), "stat": p["stat"], "what": f"{int(r)}+ {STATS[p['stat']]}",
                         "chance": round(mid, 4), "model": round(pm, 4), "gap": round(gap, 4),
                         "cost": round(ask + fee(ask), 4), "proj": round(mean, 1), "proj_min": p.get("proj_min"),
-                        "line": line, "above": above,
+                        "line": line, "above": above and not backed,
+                        "proven": (f"{pr['kind_name']} ({pr['status'].lower()})" + (f" · {pr['src']}" if pr.get("src") else "")) if backed else None,
                         "ctx": {"home": p.get("home"), "n_out": len(p.get("out_ctx") or []),
                                 "spread": spread.get(p["game_id"]), "role_gap": p.get("role_gap")}})
     return out
 
 
-def game_legs(tpreds: dict, now: datetime) -> list[dict]:
+def game_legs(tpreds: dict, now: datetime, mls: dict | None = None) -> list[dict]:
     out = []
+    for gid, f in (mls or {}).items():
+        k = f"{gid}|moneyline"
+        t = tpreds.get(k)
+        tip = _dt((t or {}).get("tip_utc"))
+        if not t or t.get("pick") != f["team"] or t.get("status") != "pending" or not tip or tip <= now:
+            continue   # graded through the site's own moneyline pick, so it must be the same team
+        out.append({"kind": "game", "key": k, "player": f"{f['team']} to win", "team": t.get("home"), "opp": t.get("away"),
+                    "game_id": gid, "tip": tip.isoformat(), "stat": "moneyline", "what": f"{t.get('away')} @ {t.get('home')} · moneyline",
+                    "chance": round(f["p"], 4), "model": round(t.get("chance") or f["p"], 4), "gap": 0.0,
+                    "cost": round(f["p"], 4), "proven": f"{f['kind_name']} ({f['status'].lower()})"})
     for k, t in tpreds.items():
         if t.get("market") not in ("spread", "total") or t.get("status") != "pending" or t.get("skip"):
             continue
@@ -187,13 +227,14 @@ def build_slips(props: list[dict], games: list[dict]) -> list[dict]:
     used_players, used_keys = set(), set()
     # builder: safest qualifying rung per player, one per game
     best = {}
-    for l in props:
-        if l["chance"] < BUILDER_MIN or l["above"]:
+    for l in props + [g for g in games if g.get("proven")]:
+        if l["chance"] < BUILDER_MIN or l.get("above"):
             continue
         b = best.get(l["key"])
-        if b is None or (l["chance"], l["gap"]) > (b["chance"], b["gap"]):
+        if b is None or (bool(l.get("proven")), l["chance"], l["gap"]) > (bool(b.get("proven")), b["chance"], b["gap"]):
             best[l["key"]] = l
-    pool = sorted(best.values(), key=lambda l: (-l["chance"], -l["gap"]))
+    # v1's proven picks first (user, Dec 7: "they should be having more priority"), then highest chance
+    pool = sorted(best.values(), key=lambda l: (not l.get("proven"), -l["chance"], -l["gap"]))
     legs, games_used = [], set()
     for l in pool:
         if l["game_id"] in games_used:
@@ -212,9 +253,10 @@ def build_slips(props: list[dict], games: list[dict]) -> list[dict]:
         if l["player"] in used_players or l["key"] in used_keys:
             continue
         b = rest.get(l["key"])
-        if b is None or l["gap"] * l["chance"] > b["gap"] * b["chance"]:
+        sc = (bool(l.get("proven")), l["gap"] * l["chance"])
+        if b is None or sc > (bool(b.get("proven")), b["gap"] * b["chance"]):
             rest[l["key"]] = l
-    pool = sorted(rest.values(), key=lambda l: -(l["gap"] + 0.25 * l["chance"]))
+    pool = sorted(rest.values(), key=lambda l: (not l.get("proven"), -(l["gap"] + 0.25 * l["chance"])))
 
     def pick(n_max, target_cost, taken):
         legs, gs = [], set()
@@ -263,7 +305,7 @@ def first_tip(preds: dict, tpreds: dict) -> datetime | None:
     return min(tips) if tips else None
 
 
-def sync(date: str, preds: dict, tpreds: dict, now: datetime) -> dict:
+def sync(date: str, preds: dict, tpreds: dict, now: datetime, pv: dict | None = None) -> dict:
     """Build / lock tonight's slips (early + final)."""
     n = _load(_night_path(date), {"date": date})
     ft = first_tip(preds, tpreds)
@@ -272,15 +314,21 @@ def sync(date: str, preds: dict, tpreds: dict, now: datetime) -> dict:
     if date < START or not ft:
         return n
     bank = bankroll()["now"]
+    pmap, mls = proven_map(pv)
+    _inj = _load(ROOT / "data" / "injuries.json", {})
+    outs = {_norm(r.get("player")) for r in _inj.get("players") or [] if r.get("class") == "out"}
+
+    def legs_now():
+        return [l for l in prop_legs(preds, now, tpreds, pmap) if _norm(l["player"]) not in outs]
     now_ct = now.astimezone(CT)
     pre_tip = now < ft
     if not n.get("early") and pre_tip and (now_ct.hour >= EARLY_HOUR_CT or now_ct.date().isoformat() > date):
-        slips = build_slips(prop_legs(preds, now, tpreds), game_legs(tpreds, now))
+        slips = build_slips(legs_now(), game_legs(tpreds, now, mls))
         stakes(slips, bank)
         n["early"] = {"at": now.isoformat(), "slips": slips}
     if not n.get("final_locked"):
         if pre_tip:
-            slips = build_slips(prop_legs(preds, now, tpreds), game_legs(tpreds, now))
+            slips = build_slips(legs_now(), game_legs(tpreds, now, mls))
             stakes(slips, bank)
             n["final"] = {"at": now.isoformat(), "slips": slips}
             if now >= ft - timedelta(minutes=FINAL_LOCK_MIN):
@@ -519,14 +567,14 @@ def summary(today: str, now: datetime) -> dict:
             "lessons": lessons(graded), "day_no": (datetime.fromisoformat(today) - datetime.fromisoformat(START)).days + 1}
 
 
-def run(preds_by_date: dict, tpreds_by_date: dict, today: str, now: datetime) -> dict:
+def run(preds_by_date: dict, tpreds_by_date: dict, today: str, now: datetime, pv: dict | None = None) -> dict:
     """preds_by_date: {date: {key: pred}}. Grades open nights, syncs tonight, returns page data."""
     for n in all_nights():
         if n["date"] < today and (not n.get("graded") or not (n.get("journal") or {}).get("games")):
             grade(n["date"], preds_by_date.get(n["date"], {}), tpreds_by_date.get(n["date"], {}))
     if today >= START:
         grade(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}))
-        sync(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}), now)
+        sync(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}), now, pv)
     return summary(today, now)
 
 
@@ -613,3 +661,30 @@ def render(S: dict, tpreds_today: dict, preds_today: dict, now: datetime, docs: 
         p = out / fn
         if not p.exists() or p.read_text() != html:
             p.write_text(html)
+
+
+# ------------------------------------------------------------------ alerts (Discord, via alerts.py)
+def out_alerts(date: str, now: datetime) -> list[tuple[str, str]]:
+    """A player in tonight's LOCKED final slips is ruled out before his game tips (user, Dec 7: alert on this)."""
+    n = _load(_night_path(date), {})
+    if not n.get("final_locked"):
+        return []
+    inj = _load(ROOT / "data" / "injuries.json", {})
+    out = {_norm(r.get("player")): r for r in inj.get("players") or [] if r.get("class") == "out"}
+    msgs = []
+    for s in n["final"]["slips"]:
+        for l in s["legs"]:
+            if l.get("kind") != "prop":
+                continue
+            tip = _dt(l.get("tip"))
+            r = out.get(_norm(l["player"]))
+            if not r or not tip or tip <= now:
+                continue
+            name = {"builder": "Bankroll builder", "parlay": "Bigger parlay", "longshot": "Long shot"}[s["name"]]
+            others = ", ".join(f"{x['player']} {x['what']}" for x in s["legs"] if x is not l)
+            msgs.append((f"v2out|{date}|{_norm(l['player'])}",
+                         f"⚠️ **v2: {l['player']} is OUT** ({r.get('status')}), and he's in tonight's locked {name} "
+                         f"({l['what']}, tips {_ct(l['tip'])}).\nIf you haven't placed it yet, drop that leg and bet the rest: "
+                         f"{others or 'no other legs'}. v2 grades his leg void (the slip pays as the smaller one)."
+                         f"\n{(r.get('comment') or '')[:200]}\nhttps://llslumpll.github.io/nba-prop-board/v2/"))
+    return msgs

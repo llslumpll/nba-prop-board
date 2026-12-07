@@ -18,6 +18,7 @@
       <div class="who">
         <div class="name">{{ l.player }}</div>
         <div class="mkt">{{ l.what }}{% if l.kind == 'prop' %} · projects {{ l.proj }}{% endif %}{% if l.actual is defined and l.actual is not none %} · got {{ l.actual | int }}{% endif %}</div>
+        {% if l.proven %}<div class="pv">★ {{ l.proven }}</div>{% endif %}
         <div class="bar"><i style="width:{{ (l.chance * 100) | round | int }}%"></i></div>
       </div>
       <div class="chance">{{ pct(l.chance) }}</div>

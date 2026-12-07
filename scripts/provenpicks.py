@@ -106,7 +106,8 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
             tonight.append({"kind": m["tag"], "what": f"{l.get('player')} {'over' if l.get('side', 'over') == 'over' else 'under'} {l.get('line')} {T.LAB.get(l.get('stat'), l.get('stat'))}",
                             "p": yp.get("p") or _imp(r.get("odds")), "price_src": yp.get("src") or "posted odds",
                             "odds": yp.get("odds") or r.get("odds"), "src": r.get("who"), "game": l.get("game_id"),
-                            "note": f"our proj {m.get('proj')}" + (f", {m.get('pmin')} min" if m.get("pmin") else "")})
+                            "note": f"our proj {m.get('proj')}" + (f", {m.get('pmin')} min" if m.get("pmin") else ""),
+                            "player": l.get("player"), "stat": l.get("stat"), "side": l.get("side", "over"), "line": l.get("line")})
 
     # Sam legs: cushion / no cushion (Kalshi ask at his rung)
     ply, team = T._box_index(box)
@@ -125,7 +126,8 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
             elif pk["date"] == today and c["ok"]:
                 tonight.append({"kind": k, "what": f"{leg['player']} {c['rung']}+ {T.LAB.get(leg['stat'], leg['stat'])}",
                                 "p": c["ask"], "price_src": "Kalshi", "odds": T.p_to_am(c["ask"]), "src": "Sam",
-                                "game": c.get("game_id"), "note": f"our proj {c['proj']}"})
+                                "game": c.get("game_id"), "note": f"our proj {c['proj']}",
+                                "player": leg["player"], "stat": leg["stat"], "side": "over", "line": c["rung"] - 0.5})
 
     # cushion legs (the combo pools: every cushion leg the site built, one per player)
     for c in (tp or {}).get("combos") or []:
@@ -141,7 +143,8 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
                 tonight.append({"kind": "cushion", "what": f"{l['player']} {'' if l.get('side', 'over') == 'over' else 'NO '}{l['rung']}+ {T.LAB.get(l['stat'], l['stat'])}",
                                 "p": p, "price_src": "Kalshi", "odds": T.p_to_am(p),
                                 "src": l.get("tipster"), "game": l.get("game_id"),
-                                "note": f"their line {l.get('their_line')}" if l.get("their_line") else ""})
+                                "note": f"their line {l.get('their_line')}" if l.get("their_line") else "",
+                                "player": l["player"], "stat": l["stat"], "side": l.get("side", "over"), "line": l["rung"] - 0.5})
 
     # favorites 75%+
     for d in (fv or {}).get("days") or []:
@@ -153,7 +156,7 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
         b = r.get("best") or {}
         tonight.append({"kind": "fav75", "what": f"{r['fav']} to win", "p": b.get("p") or r["p"],
                         "price_src": b.get("book") or "fair", "odds": b.get("odds") or r.get("fair"), "src": None,
-                        "game": r.get("game_id"), "note": f"{r['away']} @ {r['home']}"})
+                        "game": r.get("game_id"), "note": f"{r['away']} @ {r['home']}", "team": r["fav"]})
 
     # safe lines at your price
     for d in (sf or {}).get("days") or []:
@@ -165,7 +168,8 @@ def build(box, tp: dict | None, sf: dict | None, fv: dict | None) -> dict:
         if r.get("tag") == "good" and r.get("cost"):
             tonight.append({"kind": "safe", "what": f"{r['player']} over {r['line']} {T.LAB.get(r['stat'], r['stat'])}",
                             "p": r["cost"], "price_src": (r.get("your") or {}).get("src") or "your price",
-                            "odds": r.get("your_odds"), "src": "Safe Lines", "game": None, "note": ""})
+                            "odds": r.get("your_odds"), "src": "Safe Lines", "game": None, "note": "",
+                            "player": r["player"], "stat": r["stat"], "side": "over", "line": r["line"]})
 
     # site ladder legs, step 1
     sx = (tp or {}).get("siteladder") or {}

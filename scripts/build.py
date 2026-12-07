@@ -646,7 +646,7 @@ def build(args) -> None:
         _d2 = sl.get("date") or now.strftime("%Y-%m-%d")
         _pd = {d: predictions.load_date(d) for d in {n["date"] for n in v2.all_nights()} | {_d2}}
         _td = {d: predictions.load_date(d, team=True) for d in _pd}
-        _S2 = v2.run(_pd, _td, _d2, now)
+        _S2 = v2.run(_pd, _td, _d2, now, pv)
         v2.render(_S2, _td[_d2], _pd[_d2], now, ROOT / "docs")
         print(f"v2: bankroll ${_S2['bank']['now']['yours']:.2f} (safe ${_S2['bank']['now']['safe']:.2f}), "
               f"{len(((_S2['tonight'].get('final') or {}).get('slips')) or [])} slips tonight")
