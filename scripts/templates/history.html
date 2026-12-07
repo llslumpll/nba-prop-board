@@ -169,6 +169,17 @@
   <h3 class="hv-h3">Only picks on a Best 5 / Best Value list at that moment</h3>{{ when_table(hv.when.games_b5) }}
 </div>
 <p class="small dim">A snapshot is skipped when its game had already tipped (a 3 PM game has no 5 PM copy) or when no build ran within 3 hours of that time. "Best so far" needs 20+ graded picks.</p>
+{% if lab %}
+<h3 class="hv-h3" id="lab">The Lab: ideas on trial (from Dec 7)</h3>
+{{ help('Ideas that looked good on past games get recorded the moment they qualify, at the line and price they had then, and are graded only on games played after that. New games can\'t be fooled by hindsight, so this is the honest test. <b>Believable edge</b> pulls small samples toward zero (it counts every pick as if 100 extra picks had hit exactly at their price), so a lucky week can\'t fake an edge. <b>Earns</b> is the stake the evidence would allow; the site\'s picks don\'t change until you say so.') }}
+<table class="stat-table lab-table"><thead><tr><th>Idea</th><th>Since Dec 7</th><th>Evidence</th></tr></thead><tbody>
+{% for r in lab %}<tr><td><b>{{ r.name }}</b><div class="small dim">{{ r.what }}</div></td>
+<td class="nw"><b>{{ r.w }}-{{ r.l }}</b> <span class="{{ 'pos' if r.u > 0 else 'neg' if r.u < 0 else '' }}">{{ '%+.1f'|format(r.u) }}U</span>
+  <div class="small dim">{% if r.n %}hit {{ r.hit }}% vs {{ r.price }}% price{% else %}no games graded yet{% endif %}{% if r.pending %} &middot; {{ r.pending }} pending{% endif %}</div></td>
+<td class="nw">{{ '%+.1f'|format(r.believe) }} pts<div class="small dim">{% if r.stake %}earns {{ r.stake }}U{% else %}no stake yet{% endif %}</div></td></tr>{% endfor %}
+</tbody></table>
+<p class="small dim">Also on trial in the weekly research (not here): the six player-situation leads (opponent's rim protector out, tired heavy-minute stars, star teammate returning, first games back, hot hand, high totals). Tested and dropped Dec 7: one combined model of every signal for player props. Walk-forward it barely beat the price (and lost at Kalshi's mid price), so it stays here only as a live check.</p>
+{% endif %}
 </section>
 
 {# ---------- PATTERNS ---------- #}
