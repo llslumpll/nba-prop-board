@@ -1,0 +1,572 @@
+"""
+PROP EDGE v2 (Dec 7 2026): a separate, simpler section of the site at /v2/.
+
+What it does each night
+  * Legs: for every player prop the site has priced on Kalshi, each Kalshi rung (YES = player gets N+) is a possible
+    leg. A rung is used only when the site's own projection gives it at least GAP_MIN more chance than Kalshi's
+    price (mid of bid/ask). Backtest Oct 31 - Dec 6 (46.9k rungs, pre-tip snapshots): rungs priced 70-95% with the
+    projection 5+ pts above the price hit 88.6% / 86.5% (1st / 2nd half) against a cost of 85.3% / 84.5% at the ask;
+    rungs with no gap lose about 1-2% at the ask. The market is close to right; the gap is the only edge we use.
+    Rungs above the player's main line ("plus-money" side) need a bigger gap (GAP_UP).
+  * Game legs: spreads / totals on the opening-line Game Best 5 list (the site's best record, +21.6U at the open),
+    Kalshi-priced only, still pending.
+  * Dry run Oct 31 - Dec 6 (32 nights): builder cashed 23 (22.0 expected). As one combo with 60% of the bankroll it went
+    $20 -> $0.91 (safe plan $20 -> $6.72); legs hit 110/119 (92.4% vs 90.3% priced); the same legs as limit-order singles went $20 -> $29.50. The user chose the combo
+    (Dec 7, 2:20 AM CT): it is tracked honestly as asked, with the safe plan beside it.
+  * Slips: one BANKROLL BUILDER (the safest qualifying rungs, one per game, until it pays about 1.4x+), then 0-2
+    parlays when enough good legs are left (a ~3x parlay, and a long shot when there are 5+ legs).
+  * Two stages: EARLY slips lock at the first build after 9 AM CT; FINAL slips rebuild every build and lock 40 minutes
+    before the first tip (after lineups). The record and bankroll use the FINAL slips.
+  * Bankroll: a $20 paper bankroll from Dec 7 2026, tracked twice: "your plan" (builder 60%, parlays 40%) and
+    "safe plan" (builder 25%, each parlay 5%).
+  * Journal: the morning after, every game gets a short write-up (score, blowout, who stepped up, minutes vs
+    projection for our legs, why each leg hit or missed). Situations are tallied as "lessons on trial"; a lesson
+    changes no pick until it has held up on enough new legs (LESSON_N, both halves).
+
+Display shows chances (what Kalshi's price implies), never cent prices.
+"""
+from __future__ import annotations
+
+import json
+import math
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+DIR = ROOT / "data" / "v2"
+NIGHTS = DIR / "nights"
+JOURNAL = DIR / "journal"
+START = "2026-12-07"
+BANK0 = 20.0
+CT = ZoneInfo("America/Chicago")
+EARLY_HOUR_CT = 9
+FINAL_LOCK_MIN = 40
+
+STATS = {"pts": "points", "reb": "rebounds", "ast": "assists", "fg3m": "threes"}
+GAP_MIN = 0.04          # projection must beat Kalshi's price by this much
+GAP_UP = 0.08           # ... and by this much on rungs above the player's main line
+BUILDER_MIN = 0.80      # builder legs: Kalshi says 80%+
+BUILDER_TARGET = 0.70   # stop adding builder legs once the slip costs <= 70% (pays ~1.43x+)
+BUILDER_MAX = 4
+PARLAY_MIN = 0.70      # legs priced under 70% lost even at the mid in the backtest
+PLAN = {"yours": {"builder": 0.60, "parlay": [0.25, 0.15]}, "safe": {"builder": 0.25, "parlay": [0.05, 0.05]}}
+LEVELS = [20, 50, 100, 250, 500, 1000, 2500, 5000, 10000]
+LESSON_N = 40
+
+
+# ------------------------------------------------------------------ helpers
+def _load(p: Path, default):
+    try:
+        return json.loads(p.read_text())
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def _save(p: Path, obj) -> None:
+    p.parent.mkdir(parents=True, exist_ok=True)
+    txt = json.dumps(obj, indent=1, sort_keys=True, default=str)
+    if not p.exists() or p.read_text() != txt:
+        p.write_text(txt)
+
+
+def _dt(s) -> datetime | None:
+    if not s:
+        return None
+    try:
+        d = datetime.fromisoformat(str(s).replace(" UTC", "+00:00").replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def fee(p: float) -> float:
+    return 0.07 * p * (1 - p)
+
+
+def p_atleast(mean: float, var: float, r: int) -> float:
+    """P(X >= r) for a count stat with this mean and variance (negative binomial; Poisson if var <= mean)."""
+    m = max(mean, 0.05)
+    if r <= 0:
+        return 1.0
+    if not var or var <= m * 1.01:
+        cdf = sum(math.exp(-m + k * math.log(m) - math.lgamma(k + 1)) for k in range(r))
+        return max(0.0, min(1.0, 1 - cdf))
+    p = m / var
+    n = m * p / (1 - p)
+    cdf = 0.0
+    for k in range(r):
+        cdf += math.exp(math.lgamma(k + n) - math.lgamma(n) - math.lgamma(k + 1) + n * math.log(p) + k * math.log(1 - p))
+    return max(0.0, min(1.0, 1 - cdf))
+
+
+def level(b: float) -> tuple[int, int, int]:
+    """(level number, floor, next goal)"""
+    i = 0
+    while i + 1 < len(LEVELS) and b >= LEVELS[i + 1]:
+        i += 1
+    return i + 1, LEVELS[i], LEVELS[min(i + 1, len(LEVELS) - 1)]
+
+
+def money(x: float) -> str:
+    return f"${x:,.2f}"
+
+
+# ------------------------------------------------------------------ legs
+def prop_legs(preds: dict, now: datetime) -> list[dict]:
+    out = []
+    for k, p in preds.items():
+        if p.get("stat") not in STATS or p.get("status") != "pending" or p.get("skip"):
+            continue
+        tip = _dt(p.get("tip_utc"))
+        if not tip or tip <= now or not p.get("kladder"):
+            continue
+        mean = p.get("blend_mean") or p.get("projected")
+        if mean is None:
+            continue
+        var = p.get("var") or mean
+        line = p.get("line")
+        for r, bid, ask in p["kladder"]:
+            if bid is None or ask is None or ask <= 0 or ask >= 1:
+                continue
+            mid = (bid + ask) / 2
+            if mid < PARLAY_MIN or mid > 0.96:
+                continue
+            pm = p_atleast(mean, var, int(r))
+            gap = pm - mid
+            above = line is not None and r > line + 0.5
+            if gap < (GAP_UP if above else GAP_MIN):
+                continue
+            out.append({"kind": "prop", "key": f"{p['player']}|{p['stat']}|{p['game_id']}", "rung": int(r),
+                        "player": p["player"], "team": p.get("team"), "opp": p.get("opp"), "game_id": p["game_id"],
+                        "tip": tip.isoformat(), "stat": p["stat"], "what": f"{int(r)}+ {STATS[p['stat']]}",
+                        "chance": round(mid, 4), "model": round(pm, 4), "gap": round(gap, 4),
+                        "cost": round(ask + fee(ask), 4), "proj": round(mean, 1), "proj_min": p.get("proj_min"),
+                        "line": line, "above": above})
+    return out
+
+
+def game_legs(tpreds: dict, now: datetime) -> list[dict]:
+    out = []
+    for k, t in tpreds.items():
+        if t.get("market") not in ("spread", "total") or t.get("status") != "pending" or t.get("skip"):
+            continue
+        sn = (t.get("snaps") or {}).get("open") or {}
+        if not any(str(x).endswith(":best5") for x in (sn.get("best5") or [])):
+            continue
+        if (t.get("source") or sn.get("source")) != "kalshi":
+            continue
+        tip = _dt(t.get("tip_utc"))
+        side = t.get("market_side") or t.get("break_even")
+        if not tip or tip <= now or not side or not t.get("break_even"):
+            continue
+        if t.get("pick_label") != sn.get("pick_label"):   # the pick flipped since the open: not the tested pick
+            continue
+        out.append({"kind": "game", "key": k, "player": t.get("pick_label"), "team": t.get("home"), "opp": t.get("away"),
+                    "game_id": t["game_id"], "tip": tip.isoformat(), "stat": t["market"],
+                    "what": f"{t.get('away')} @ {t.get('home')} · {t['market']}", "chance": round(side, 4),
+                    "model": round(t.get("chance") or side, 4), "gap": round((t.get("chance") or side) - side, 4),
+                    "cost": round(t["break_even"], 4)})
+    return out
+
+
+def _slip(name: str, legs: list[dict]) -> dict:
+    cost = math.prod(l["cost"] for l in legs)
+    ch = math.prod(l["chance"] for l in legs)
+    return {"name": name, "legs": legs, "pays": round(1 / cost, 2), "chance": round(ch, 4)}
+
+
+def build_slips(props: list[dict], games: list[dict]) -> list[dict]:
+    slips = []
+    used_players, used_keys = set(), set()
+    # builder: safest qualifying rung per player, one per game
+    best = {}
+    for l in props:
+        if l["chance"] < BUILDER_MIN or l["above"]:
+            continue
+        b = best.get(l["key"])
+        if b is None or (l["chance"], l["gap"]) > (b["chance"], b["gap"]):
+            best[l["key"]] = l
+    pool = sorted(best.values(), key=lambda l: (-l["chance"], -l["gap"]))
+    legs, games_used = [], set()
+    for l in pool:
+        if l["game_id"] in games_used:
+            continue
+        legs.append(l)
+        games_used.add(l["game_id"])
+        if math.prod(x["cost"] for x in legs) <= BUILDER_TARGET or len(legs) >= BUILDER_MAX:
+            break
+    if len(legs) >= 2:
+        slips.append(_slip("builder", legs))
+        used_players |= {l["player"] for l in legs}
+        used_keys |= {l["key"] for l in legs}
+    # parlays: best value legs left (one rung per player, one leg per game per slip)
+    rest = {}
+    for l in props + games:
+        if l["player"] in used_players or l["key"] in used_keys:
+            continue
+        b = rest.get(l["key"])
+        if b is None or l["gap"] * l["chance"] > b["gap"] * b["chance"]:
+            rest[l["key"]] = l
+    pool = sorted(rest.values(), key=lambda l: -(l["gap"] + 0.25 * l["chance"]))
+
+    def pick(n_max, target_cost, taken):
+        legs, gs = [], set()
+        for l in pool:
+            if l["key"] in taken or l["game_id"] in gs:
+                continue
+            legs.append(l)
+            gs.add(l["game_id"])
+            if math.prod(x["cost"] for x in legs) <= target_cost or len(legs) >= n_max:
+                break
+        return legs
+
+    p1 = pick(4, 1 / 2.8, set())
+    if len(p1) >= 3 and 1 / math.prod(x["cost"] for x in p1) >= 2.2:
+        slips.append(_slip("parlay", p1))
+        taken = {l["key"] for l in p1}
+        p2 = pick(6, 1 / 7.0, taken)
+        if len(p2) >= 5 and 1 / math.prod(x["cost"] for x in p2) >= 5:
+            slips.append(_slip("longshot", p2))
+    return slips
+
+
+def stakes(slips: list[dict], bank: dict) -> None:
+    for plan in ("yours", "safe"):
+        b = bank[plan]
+        pi = 0
+        for s in slips:
+            if s["name"] == "builder":
+                frac = PLAN[plan]["builder"]
+            else:
+                frac = PLAN[plan]["parlay"][min(pi, 1)]
+                pi += 1
+            amt = max(1.0, math.floor(b * frac)) if b >= 1 else 0.0
+            s.setdefault("stake", {})[plan] = amt
+            s.setdefault("returns", {})[plan] = round(amt * s["pays"], 2)
+
+
+# ------------------------------------------------------------------ nightly state
+def _night_path(date: str) -> Path:
+    return NIGHTS / f"{date}.json"
+
+
+def first_tip(preds: dict, tpreds: dict) -> datetime | None:
+    tips = [_dt(p.get("tip_utc")) for p in list(preds.values()) + list(tpreds.values())]
+    tips = [t for t in tips if t]
+    return min(tips) if tips else None
+
+
+def sync(date: str, preds: dict, tpreds: dict, now: datetime) -> dict:
+    """Build / lock tonight's slips (early + final)."""
+    n = _load(_night_path(date), {"date": date})
+    ft = first_tip(preds, tpreds)
+    if ft:
+        n["first_tip"] = ft.isoformat()
+    if date < START or not ft:
+        return n
+    bank = bankroll()["now"]
+    now_ct = now.astimezone(CT)
+    pre_tip = now < ft
+    if not n.get("early") and pre_tip and (now_ct.hour >= EARLY_HOUR_CT or now_ct.date().isoformat() > date):
+        slips = build_slips(prop_legs(preds, now), game_legs(tpreds, now))
+        stakes(slips, bank)
+        n["early"] = {"at": now.isoformat(), "slips": slips}
+    if not n.get("final_locked"):
+        if pre_tip:
+            slips = build_slips(prop_legs(preds, now), game_legs(tpreds, now))
+            stakes(slips, bank)
+            n["final"] = {"at": now.isoformat(), "slips": slips}
+            if now >= ft - timedelta(minutes=FINAL_LOCK_MIN):
+                n["final_locked"] = True
+        elif n.get("final"):
+            n["final_locked"] = True   # missed the lock window: keep the last pre-tip version
+    _save(_night_path(date), n)
+    return n
+
+
+# ------------------------------------------------------------------ grading
+def _grade_leg(l: dict, preds: dict, tpreds: dict) -> str | None:
+    if l["kind"] == "prop":
+        p = preds.get(l["key"])
+        if not p:
+            return None
+        if p.get("status") == "pending":
+            return None
+        a = p.get("actual")
+        if a is None:
+            return "void"
+        l["actual"] = a
+        return "hit" if a >= l["rung"] else "miss"
+    t = tpreds.get(l["key"])
+    if not t or t.get("status") == "pending":
+        return None
+    h = t.get("hit")
+    return "void" if h is None else ("hit" if h else "miss")
+
+
+def grade(date: str, preds: dict, tpreds: dict) -> dict:
+    n = _load(_night_path(date), None)
+    if not n or not n.get("final") or n.get("graded"):
+        return n or {}
+    if not n.get("final_locked"):
+        return n
+    done = True
+    for s in n["final"]["slips"]:
+        res = []
+        for l in s["legs"]:
+            g = _grade_leg(l, preds, tpreds)
+            l["result"] = g
+            res.append(g)
+        if any(r == "miss" for r in res):
+            s["result"] = "lost"
+        elif all(r in ("hit", "void") for r in res):
+            live = [l for l in s["legs"] if l["result"] == "hit"]
+            if not live:
+                s["result"] = "void"
+            else:
+                s["result"] = "cashed"
+                s["pays_final"] = round(1 / math.prod(l["cost"] for l in live), 2)
+        else:
+            s["result"] = None
+            done = False
+        for plan in ("yours", "safe"):
+            st = s.get("stake", {}).get(plan, 0)
+            r = s.get("result")
+            s.setdefault("profit", {})[plan] = (round(st * s["pays_final"] - st, 2) if r == "cashed" else
+                                                -st if r == "lost" else 0.0 if r == "void" else None)
+    if done:
+        n["graded"] = True
+        try:
+            n["journal"] = journal(date, n, preds, tpreds)
+        except Exception as e:  # noqa: BLE001
+            n["journal_error"] = str(e)
+    _save(_night_path(date), n)
+    return n
+
+
+def all_nights() -> list[dict]:
+    if not NIGHTS.exists():
+        return []
+    return [_load(p, {}) for p in sorted(NIGHTS.glob("*.json")) if p.stem >= START]
+
+
+def bankroll() -> dict:
+    b = {"yours": BANK0, "safe": BANK0}
+    path = [{"date": None, "yours": BANK0, "safe": BANK0}]
+    for n in all_nights():
+        if not n.get("graded"):
+            continue
+        for s in n["final"]["slips"]:
+            for plan in b:
+                b[plan] = round(b[plan] + (s.get("profit", {}).get(plan) or 0), 2)
+        path.append({"date": n["date"], **b})
+    return {"now": dict(b), "path": path}
+
+
+# ------------------------------------------------------------------ journal (memory)
+def journal(date: str, n: dict, preds: dict, tpreds: dict) -> dict:
+    import dataio
+    box = dataio.load_box()
+    import polars as pl
+    day = box.filter(pl.col("date").cast(pl.Utf8).str.slice(0, 10) == date) if "date" in box.columns else box.head(0)
+    games = {}
+    for r in day.iter_rows(named=True):
+        g = games.setdefault(r["game_id"], {"teams": {}, "players": {}})
+        g["teams"][r["team"]] = r.get("team_score")
+        g["players"][r["player"]] = r
+    # who stepped up: biggest points over projection per game (from all priced props)
+    step = {}
+    for p in preds.values():
+        if p.get("stat") != "pts" or p.get("actual") is None or p.get("projected") is None:
+            continue
+        d = p["actual"] - p["projected"]
+        cur = step.get(p["game_id"])
+        if cur is None or d > cur[1]:
+            step[p["game_id"]] = (p["player"], d, p["actual"], p["projected"])
+    out_games = []
+    for gid, g in games.items():
+        ts = [(t, s) for t, s in g["teams"].items() if s is not None]
+        if len(ts) != 2:
+            continue
+        (t1, s1), (t2, s2) = sorted(ts, key=lambda x: -x[1])
+        margin = s1 - s2
+        notes = []
+        if margin >= 20:
+            notes.append(f"Blowout: {t1} by {margin}. Starters likely sat late; bench minutes went up.")
+        elif margin <= 4:
+            notes.append(f"Close game ({margin}): starters played the full fourth quarter.")
+        sp = step.get(gid)
+        if sp and sp[1] >= 8:
+            notes.append(f"Stepped up: {sp[0]} scored {sp[2]:g} (projected {sp[3]:.1f}).")
+        outs = sorted({o for p in preds.values() if p.get("game_id") == gid for o in (p.get("out_ctx") or [])})
+        if outs:
+            notes.append("Out: " + ", ".join(outs[:6]) + ("…" if len(outs) > 6 else "") + ".")
+        out_games.append({"game_id": gid, "score": f"{t1} {s1} · {t2} {s2}", "margin": margin, "notes": notes})
+    legs = []
+    for s in n["final"]["slips"]:
+        for l in s["legs"]:
+            if l["kind"] != "prop":
+                legs.append({"slip": s["name"], "leg": f"{l['player']} ({l['what']})", "result": l.get("result"),
+                             "why": "", "tags": []})
+                continue
+            row = games.get(l["game_id"], {}).get("players", {}).get(l["player"])
+            mins = row.get("min") if row else None
+            g = next((x for x in out_games if x["game_id"] == l["game_id"]), None)
+            tags, why = [], []
+            if mins is not None and l.get("proj_min") and mins < l["proj_min"] - 6:
+                tags.append("short_minutes")
+                why.append(f"played {mins:g} min (projected {l['proj_min']:.0f})")
+            if g and g["margin"] >= 20:
+                tags.append("blowout")
+                why.append(f"{g['margin']}-point blowout")
+            a = l.get("actual")
+            if l.get("result") == "miss" and a is not None and l["rung"] - a == 1:
+                tags.append("one_short")
+                why.append(f"finished {a:g}, one short of {l['rung']}")
+            if l.get("result") == "hit" and a is not None:
+                why.insert(0, f"finished {a:g} (needed {l['rung']})")
+            legs.append({"slip": s["name"], "leg": f"{l['player']} {l['what']}", "result": l.get("result"),
+                         "why": "; ".join(why), "tags": tags, "chance": l["chance"]})
+    return {"games": out_games, "legs": legs}
+
+
+TAGS = {"short_minutes": "Leg player's minutes came in 6+ under projection",
+        "blowout": "Leg came from a 20+ point blowout",
+        "one_short": "Leg missed by exactly one"}
+
+
+def lessons(nights: list[dict]) -> list[dict]:
+    """Tally journal situations. Only after-the-fact tags so far: they explain misses; none changes a pick."""
+    rows = []
+    allegs = [l for n in nights for l in ((n.get("journal") or {}).get("legs") or [])]
+    for tag, what in TAGS.items():
+        ls = [l for l in allegs if tag in l["tags"]]
+        rows.append({"tag": tag, "what": what, "n": len(ls), "hits": sum(l["result"] == "hit" for l in ls),
+                     "status": "ON TRIAL" if len(ls) < LESSON_N else "REVIEW"})
+    return rows
+
+
+# ------------------------------------------------------------------ page data
+def summary(today: str, now: datetime) -> dict:
+    nights = all_nights()
+    bk = bankroll()
+    graded = [n for n in nights if n.get("graded")]
+    slips = [s for n in graded for s in n["final"]["slips"] if s.get("result") in ("cashed", "lost")]
+    cashed = [s for s in slips if s["result"] == "cashed"]
+    exp = sum(s["chance"] for s in slips)
+    nights_cashed = sum(any(s.get("result") == "cashed" for s in n["final"]["slips"]) for n in graded
+                        if n["final"]["slips"])
+    nights_played = sum(1 for n in graded if n["final"]["slips"])
+    streak, best_streak, cur = 0, 0, 0
+    for n in graded:
+        if not n["final"]["slips"]:
+            continue
+        cur = cur + 1 if any(s.get("result") == "cashed" for s in n["final"]["slips"]) else 0
+        best_streak = max(best_streak, cur)
+    streak = cur
+    b = bk["now"]["yours"]
+    lv, floor, goal = level(b)
+    tonight = next((n for n in nights if n["date"] == today), None) or _load(_night_path(today), {"date": today})
+    return {"today": today, "now": now, "bank": bk, "level": lv, "floor": floor, "goal": goal,
+            "level_fill": max(0, min(10, int(round(10 * (b - floor) / max(goal - floor, 1))))),
+            "nights": list(reversed(nights)), "tonight": tonight,
+            "tiles": {"nights": (nights_cashed, nights_played), "slips": (len(cashed), len(slips)),
+                      "vs_odds": (len(cashed) - exp) if slips else None, "streak": streak, "best": best_streak},
+            "lessons": lessons(graded), "day_no": (datetime.fromisoformat(today) - datetime.fromisoformat(START)).days + 1}
+
+
+def run(preds_by_date: dict, tpreds_by_date: dict, today: str, now: datetime) -> dict:
+    """preds_by_date: {date: {key: pred}}. Grades open nights, syncs tonight, returns page data."""
+    for n in all_nights():
+        if not n.get("graded") and n["date"] < today:
+            grade(n["date"], preds_by_date.get(n["date"], {}), tpreds_by_date.get(n["date"], {}))
+    if today >= START:
+        grade(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}))
+        sync(today, preds_by_date.get(today, {}), tpreds_by_date.get(today, {}), now)
+    return summary(today, now)
+
+
+# ------------------------------------------------------------------ render
+def _ct(iso, fmt="%-I:%M %p CT") -> str:
+    d = _dt(iso)
+    return d.astimezone(CT).strftime(fmt) if d else ""
+
+
+def chart(path: list[dict], goal: float) -> str:
+    W, H, PAD = 320, 130, 14
+    ys = [p["yours"] for p in path] + [p["safe"] for p in path] + [goal, BANK0]
+    lo, hi = 0.0, max(ys) * 1.08
+    n = max(len(path) - 1, 1)
+
+    def X(i):
+        return PAD + (W - 2 * PAD) * (i / n if len(path) > 1 else 0)
+
+    def Y(v):
+        return H - PAD - (H - 2 * PAD) * (v - lo) / (hi - lo)
+
+    def steps(key):
+        pts = []
+        for i, p in enumerate(path):
+            if i:
+                pts.append(f"{X(i):.1f},{Y(path[i - 1][key]):.1f}")
+            pts.append(f"{X(i):.1f},{Y(p[key]):.1f}")
+        return " ".join(pts)
+    s = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-label="Bankroll by night">',
+         f'<line x1="0" y1="{Y(goal):.1f}" x2="{W}" y2="{Y(goal):.1f}" stroke="#FFD23F" stroke-width="2" stroke-dasharray="6 6"/>',
+         f'<text x="{W - 6}" y="{Y(goal) - 5:.1f}" text-anchor="end" font-family="Press Start 2P" font-size="7" fill="#FFD23F">LVL UP · ${goal:g}</text>',
+         f'<line x1="0" y1="{Y(BANK0):.1f}" x2="{W}" y2="{Y(BANK0):.1f}" stroke="#26313F" stroke-width="2"/>',
+         f'<text x="{W - 6}" y="{Y(BANK0) + 13:.1f}" text-anchor="end" font-family="Inter" font-size="10" fill="#8C99A8">start $20</text>']
+    if len(path) > 1:
+        s.append(f'<polyline points="{steps("safe")}" fill="none" stroke="#8C99A8" stroke-width="2" stroke-dasharray="4 4"/>')
+        s.append(f'<polyline points="{steps("yours")}" fill="none" stroke="#28E07A" stroke-width="3"/>')
+    for i, p in enumerate(path):
+        s.append(f'<rect x="{X(i) - 4:.1f}" y="{Y(p["yours"]) - 4:.1f}" width="8" height="8" fill="#28E07A" stroke="#000" stroke-width="2"/>')
+    s.append("</svg>")
+    return "".join(s)
+
+
+def render(S: dict, tpreds_today: dict, preds_today: dict, now: datetime, docs: Path) -> None:
+    from jinja2 import Environment, FileSystemLoader
+    env = Environment(loader=FileSystemLoader(str(Path(__file__).parent / "templates")), autoescape=True,
+                      trim_blocks=True, lstrip_blocks=True)
+    out = docs / "v2"
+    out.mkdir(parents=True, exist_ok=True)
+    # per-night labels and bankroll lines
+    path = S["bank"]["path"]
+    after = {p["date"]: p for p in path if p["date"]}
+    prev = BANK0
+    for n in sorted(S["nights"], key=lambda x: x["date"]):
+        d = datetime.fromisoformat(n["date"])
+        n["day_no"] = (d - datetime.fromisoformat(START)).days + 1
+        n["label"] = d.strftime("%a %b %-d").upper()
+        if n["date"] in after:
+            n["bank_line"] = f"${prev:,.2f} → ${after[n['date']]['yours']:,.2f}"
+            prev = after[n["date"]]["yours"]
+        else:
+            n["bank_line"] = f"${prev:,.2f} → ?"
+    games = {}
+    for p in list(preds_today.values()) + list(tpreds_today.values()):
+        gid = p.get("game_id")
+        if gid and gid not in games:
+            home = p.get("team") if p.get("home") is True else p.get("opp") if p.get("home") is False else p.get("home")
+            away = p.get("opp") if p.get("home") is True else p.get("team") if p.get("home") is False else p.get("away")
+            games[gid] = {"home": home, "away": away, "tip": _ct(p.get("tip_utc")), "t": p.get("tip_utc") or ""}
+    ft = S["tonight"].get("first_tip")
+    common = {"S": S, "updated": now.astimezone(CT).strftime("%b %-d, %-I:%M %p CT"), "ver": now.strftime("%Y%m%d%H%M"),
+              "lesson_n": LESSON_N}
+    d = datetime.fromisoformat(S["today"])
+    pages = {
+        "index.html": ("v2/tonight.html", {"page": "tonight", "title": "Tonight",
+                                           "date_label": f"DAY {S['day_no']} · " + d.strftime("%a %b %-d").upper(),
+                                           "first_tip": _ct(ft), "lock_at": _ct((_dt(ft) - timedelta(minutes=FINAL_LOCK_MIN)).isoformat()) if ft else "",
+                                           "early_at": _ct((S["tonight"].get("early") or {}).get("at")),
+                                           "games": sorted(games.values(), key=lambda g: g["t"])}),
+        "record.html": ("v2/record.html", {"page": "record", "title": "Record", "chart": chart(path, S["goal"])}),
+        "journal.html": ("v2/journal.html", {"page": "journal", "title": "Journal"}),
+    }
+    for fn, (tpl, ctx) in pages.items():
+        html = env.get_template(tpl).render(**common, **ctx)
+        p = out / fn
+        if not p.exists() or p.read_text() != html:
+            p.write_text(html)

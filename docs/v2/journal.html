@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Journal · PROP EDGE v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css?v=202612070818">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand px" href="index.html">PROP<b>EDGE</b><span class="v2tag">V2</span></a>
+    <nav class="tabs">
+      <a class="tab" href="index.html">Tonight</a>
+      <a class="tab" href="record.html">Record</a>
+      <a class="tab on" href="journal.html">Journal</a>
+    </nav>
+  </div>
+  <div class="card acc">
+    <div class="px" style="font-size:11px">GAME JOURNAL</div>
+    <div class="sub" style="color:#C9D2DC">Every night, after the games, v2 writes down what happened: scores, blowouts, who stepped up, who sat, and why each of our legs hit or missed. That memory builds all season. A situation becomes a rule only after it holds up on new games.</div>
+  </div>
+
+  <div class="card">
+    <div class="px" style="font-size:10px;color:var(--par)">LESSONS ON TRIAL</div>
+    <table class="lt">
+      <tr><th>Situation</th><th>Legs</th><th>Hit</th><th>Status</th></tr>
+      <tr><td>Leg player&#39;s minutes came in 6+ under projection</td><td>0</td><td>0</td><td class="sub">ON TRIAL</td></tr>
+      <tr><td>Leg came from a 20+ point blowout</td><td>0</td><td>0</td><td class="sub">ON TRIAL</td></tr>
+      <tr><td>Leg missed by exactly one</td><td>0</td><td>0</td><td class="sub">ON TRIAL</td></tr>
+    </table>
+    <div class="sub">Changes no picks yet. A lesson goes to review after 40 legs, and becomes a rule only if it also holds on the next 40.</div>
+  </div>
+
+  <div class="card"><div class="empty">The first entry is written the morning after Day 1 (Tuesday, Dec 8).</div></div>
+  <div class="foot">Updated Dec 7, 2:18 AM CT · paper bankroll, Kalshi prices · <a href="../index.html">back to v1</a></div>
+</div>
+<script>
+document.querySelectorAll('[data-chips]').forEach(function(g){
+  g.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+      var f=c.getAttribute('data-f');
+      document.querySelectorAll('[data-kind]').forEach(function(el){
+        var k=el.getAttribute('data-kind');
+        el.classList.toggle('hide', !(f==='all' ? k!=='games' : k===f));
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>

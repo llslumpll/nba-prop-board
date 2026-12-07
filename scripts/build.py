@@ -641,6 +641,17 @@ def build(args) -> None:
         print(f"Lab: {_new} new shadow picks; " + ", ".join(f"{r['key']} {r['w']}-{r['l']}" for r in lab_rows))
     except Exception as e:  # noqa: BLE001
         print(f"Lab failed: {e}")
+    try:  # v2 (Dec 7): separate section at /v2/ (Tonight, Record, Journal); reads predictions, changes nothing in v1
+        import v2
+        _d2 = sl.get("date") or now.strftime("%Y-%m-%d")
+        _pd = {d: predictions.load_date(d) for d in {n["date"] for n in v2.all_nights()} | {_d2}}
+        _td = {d: predictions.load_date(d, team=True) for d in _pd}
+        _S2 = v2.run(_pd, _td, _d2, now)
+        v2.render(_S2, _td[_d2], _pd[_d2], now, ROOT / "docs")
+        print(f"v2: bankroll ${_S2['bank']['now']['yours']:.2f} (safe ${_S2['bank']['now']['safe']:.2f}), "
+              f"{len(((_S2['tonight'].get('final') or {}).get('slips')) or [])} slips tonight")
+    except Exception as e:  # noqa: BLE001
+        print(f"v2 failed: {e}")
     try:  # live progress on Tipsters / Your board legs once their games tip (same tracker as the Picks tab)
         print(f"Live tags on tipster legs: {tipsters.attach_live(tp, sl.get('date'))}")
     except Exception as e:  # noqa: BLE001

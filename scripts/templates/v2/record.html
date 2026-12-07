@@ -1,0 +1,57 @@
+{% extends "v2/base.html" %}
+{% from "v2/_macros.html" import levelbar %}
+{% block body %}
+  <div class="card acc">
+    <div class="hrow"><div class="lab">The journey · since Dec 7</div><div class="px" style="font-size:8px;color:var(--gold)">LVL {{ S.level }} ★</div></div>
+    <div class="hrow" style="justify-content:flex-start"><div class="px big">${{ '%.2f' % S.bank.now.yours }}</div><div class="sub" style="font-weight:700">started $20</div></div>
+    {{ chart | safe }}
+    <div class="sub">Green: your plan. Gray dashed: safe plan (now ${{ '%.2f' % S.bank.now.safe }}). Gold: next level at ${{ S.goal }}.</div>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><div class="lab">Nights cashed</div><div class="v">{{ S.tiles.nights[0] }} / {{ S.tiles.nights[1] }}</div><div class="sub">at least one slip paid</div></div>
+    <div class="tile"><div class="lab">Slips cashed</div><div class="v">{{ S.tiles.slips[0] }} / {{ S.tiles.slips[1] }}</div><div class="sub">builder and parlays</div></div>
+    <div class="tile"><div class="lab">Vs the odds</div><div class="v">{% if S.tiles.vs_odds is none %}—{% else %}<span class="{{ 'pos' if S.tiles.vs_odds >= 0 else 'neg' }}">{{ '%+.1f' % S.tiles.vs_odds }}</span>{% endif %}</div><div class="sub">slips cashed minus what the prices expected</div></div>
+    <div class="tile"><div class="lab">Streak</div><div class="v">{{ S.tiles.streak if S.tiles.nights[1] else '—' }}</div><div class="sub">best so far: {{ S.tiles.best if S.tiles.nights[1] else '—' }}</div></div>
+  </div>
+
+  <div class="chips" data-chips>
+    <button class="chip on" data-f="all">All nights</button>
+    <button class="chip" data-f="builder">Builder</button>
+    <button class="chip" data-f="parlay">Parlays</button>
+  </div>
+
+  {% for n in S.nights %}
+  {% set slips = n.final.slips if n.final else [] %}
+  <div class="card">
+    <div class="hrow">
+      <div><div class="px" style="font-size:10px">DAY {{ n.day_no }} · {{ n.label }}</div><div class="sub" style="margin-top:6px">{{ n.bank_line }}</div></div>
+      {% if not n.final %}<span class="tag t-wait">SOON</span>
+      {% elif not n.graded %}<span class="tag t-live">LIVE</span>
+      {% elif not slips %}<span class="tag t-wait">SAT OUT</span>
+      {% elif slips | selectattr('result', 'eq', 'cashed') | list %}<span class="tag t-cash">CASHED</span>
+      {% else %}<span class="tag t-lost">LOST</span>{% endif %}
+    </div>
+    {% for s in slips %}
+      <div class="leg" data-kind="{{ 'builder' if s.name == 'builder' else 'parlay' }}">
+        <span>{{ {'builder':'Bankroll builder','parlay':'Bigger parlay','longshot':'Long shot'}[s.name] }} · {{ s.legs | length }} legs · {{ '%.2f' % s.pays }}x</span>
+        {% if s.result == 'cashed' %}<span class="pos">+${{ '%.2f' % s.profit.yours }}</span>
+        {% elif s.result == 'lost' %}<span class="neg">−${{ '%.2f' % (s.profit.yours | abs) }} · {{ s.legs | selectattr('result', 'eq', 'hit') | list | length }} of {{ s.legs | length }}</span>
+        {% elif s.result == 'void' %}<span class="sub">void</span>
+        {% else %}<span class="sub">${{ s.stake.yours | int }} in</span>{% endif %}
+      </div>
+    {% endfor %}
+    {% if n.graded and n.journal %}<div class="sub"><a href="journal.html#{{ n.date }}">Game journal for this night →</a></div>
+    {% elif n.final %}<div class="sub">Graded the morning after; the game journal follows.</div>{% endif %}
+  </div>
+  {% else %}
+  <div class="card"><div class="empty">Day 1 starts tonight.</div></div>
+  {% endfor %}
+
+  <div class="card" style="border-style:dashed">
+    <div class="px" style="font-size:9px;color:var(--mute)">DRY RUN · OCT 31 – DEC 6</div>
+    <div class="sub" style="color:#C9D2DC">Before going live, the same rules ran over 32 past nights. The builder cashed 23 times, about what Kalshi's prices expected (22). With 60% of the bankroll on the builder each night, your plan went $20 → $0.91; the safe plan went $20 → $6.72. The legs themselves hit 92.4% vs 90.3% priced. The edge is real but thin, and big stakes on combos turn a losing streak into a wipeout. This record is forward only, from Dec 7.</div>
+  </div>
+
+  <div class="foot">Paper bankroll only. Every slip is recorded at the price when it was locked and graded forward. "Vs the odds" shows whether we cash more often than Kalshi's prices said we would, which is the real test of the picks.</div>
+{% endblock %}
