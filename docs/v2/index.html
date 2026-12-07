@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tonight · PROP EDGE v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css?v=202612070818">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand px" href="index.html">PROP<b>EDGE</b><span class="v2tag">V2</span></a>
+    <nav class="tabs">
+      <a class="tab on" href="index.html">Tonight</a>
+      <a class="tab" href="record.html">Record</a>
+      <a class="tab" href="journal.html">Journal</a>
+    </nav>
+  </div>
+  <div class="card acc">
+    <div class="hrow"><div class="lab">Bankroll · Day 1</div><div class="px" style="font-size:8px;color:var(--gold)">LVL 1 ★</div></div>
+    <div class="hrow" style="justify-content:flex-start"><div class="px big">$20.00</div>
+      <div class="sub" style="font-weight:700">safe plan $20.00</div></div>
+    <div class="lvl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="sub">You + me vs the world · next level at $50</div>
+  </div>
+
+  <div class="card">
+    <div class="hrow">
+      <div class="px" style="font-size:10px">DAY 1 · MON DEC 7</div>
+<span class="tag t-wait">UPDATING</span>    </div>
+    <div class="sub">
+Final slips update every 20 minutes and lock 5:20 PM CT (40 min before the first tip, after lineups).
+ First tip 6:00 PM CT.    </div>
+  </div>
+
+  <div class="chips" data-chips>
+    <button class="chip on" data-f="all">All slips</button>
+    <button class="chip" data-f="builder">Builder</button>
+    <button class="chip" data-f="parlay">Parlays</button>
+    <button class="chip" data-f="games">Games</button>
+  </div>
+
+<div class="card builder" data-kind="builder">
+  <div class="shead">
+    <div>
+      <div class="px sname">BANKROLL BUILDER</div>
+      <div class="sub" style="margin-top:6px">3 legs · Kalshi combo</div>
+    </div>
+    <div>
+      <div class="px pays">1.58x</div>
+      <div class="sub" style="margin-top:4px;text-align:right">59% to cash</div>
+    </div>
+  </div>
+  <div class="legs">
+    <div class="row">
+      <div class="who">
+        <div class="name">Kelly Oubre Jr.</div>
+        <div class="mkt">2+ rebounds · projects 4.2</div>
+        <div class="bar"><i style="width:86%"></i></div>
+      </div>
+      <div class="chance">86%</div>
+<div class="yes">YES</div>    </div>
+    <div class="row">
+      <div class="who">
+        <div class="name">Ryan Kalkbrenner</div>
+        <div class="mkt">2+ rebounds · projects 3.8</div>
+        <div class="bar"><i style="width:84%"></i></div>
+      </div>
+      <div class="chance">84%</div>
+<div class="yes">YES</div>    </div>
+    <div class="row">
+      <div class="who">
+        <div class="name">Julius Randle</div>
+        <div class="mkt">4+ rebounds · projects 6.2</div>
+        <div class="bar"><i style="width:82%"></i></div>
+      </div>
+      <div class="chance">82%</div>
+<div class="yes">YES</div>    </div>
+  </div>
+  <div class="stakes">
+    <div class="stake mine"><div class="lab">Your plan</div><div class="val">$12 → $18.96</div>
+</div>
+    <div class="stake"><div class="lab">Safe plan</div><div class="val">$5 → $7.90</div>
+</div>
+  </div>
+</div>
+    <div class="card" data-kind="parlay"><div class="px sname" style="font-size:11px;color:var(--par)">NO PARLAY TONIGHT</div>
+      <div class="sub">Not enough strong legs left after the builder (needs 3+ legs from different games, each priced 70%+ with our projection above the price).</div></div>
+
+
+  <div class="card hide" data-kind="games">
+    <div class="px" style="font-size:10px">TONIGHT'S GAMES</div>
+      <div class="leg"><span><b>MIA @ IND</b></span><span class="sub">6:00 PM CT</span></div>
+      <div class="leg"><span><b>CHA @ TOR</b></span><span class="sub">6:30 PM CT</span></div>
+      <div class="leg"><span><b>GSW @ NOP</b></span><span class="sub">7:00 PM CT</span></div>
+      <div class="leg"><span><b>BKN @ CHI</b></span><span class="sub">7:00 PM CT</span></div>
+  </div>
+
+  <div class="foot">Chances are what Kalshi's prices imply. A leg is used only when our projection beats Kalshi's price by 4+ points. "Pays" multiplies each leg's price, the way Kalshi prices a combo; its real combo quote can come in a little lower. Your plan: 60% of the bankroll on the builder, 40% on parlays. Safe plan: 25% on the builder, 5% per parlay.</div>
+  <div class="foot">Updated Dec 7, 2:18 AM CT · paper bankroll, Kalshi prices · <a href="../index.html">back to v1</a></div>
+</div>
+<script>
+document.querySelectorAll('[data-chips]').forEach(function(g){
+  g.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+      var f=c.getAttribute('data-f');
+      document.querySelectorAll('[data-kind]').forEach(function(el){
+        var k=el.getAttribute('data-kind');
+        el.classList.toggle('hide', !(f==='all' ? k!=='games' : k===f));
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>

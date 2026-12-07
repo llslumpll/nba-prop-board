@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }} · PROP EDGE v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="v2.css?v={{ ver }}">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand px" href="index.html">PROP<b>EDGE</b><span class="v2tag">V2</span></a>
+    <nav class="tabs">
+      <a class="tab{% if page == 'tonight' %} on{% endif %}" href="index.html">Tonight</a>
+      <a class="tab{% if page == 'record' %} on{% endif %}" href="record.html">Record</a>
+      <a class="tab{% if page == 'journal' %} on{% endif %}" href="journal.html">Journal</a>
+    </nav>
+  </div>
+{% block body %}{% endblock %}
+  <div class="foot">Updated {{ updated }} · paper bankroll, Kalshi prices · <a href="../index.html">back to v1</a></div>
+</div>
+<script>
+document.querySelectorAll('[data-chips]').forEach(function(g){
+  g.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      g.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+      var f=c.getAttribute('data-f');
+      document.querySelectorAll('[data-kind]').forEach(function(el){
+        var k=el.getAttribute('data-kind');
+        el.classList.toggle('hide', !(f==='all' ? k!=='games' : k===f));
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>

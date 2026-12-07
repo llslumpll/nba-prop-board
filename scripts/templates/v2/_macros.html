@@ -1,0 +1,37 @@
+{% macro slipname(n) %}{{ {'builder': 'BANKROLL BUILDER', 'parlay': 'BIGGER PARLAY', 'longshot': 'LONG SHOT'}[n] }}{% endmacro %}
+{% macro pct(x) %}{{ (x * 100) | round | int }}%{% endmacro %}
+{% macro slip(s, graded=false) %}
+<div class="card {{ s.name }}" data-kind="{{ 'builder' if s.name == 'builder' else 'parlay' }}">
+  <div class="shead">
+    <div>
+      <div class="px sname">{{ slipname(s.name) }}</div>
+      <div class="sub" style="margin-top:6px">{{ s.legs | length }} legs · Kalshi combo</div>
+    </div>
+    <div>
+      <div class="px pays">{{ '%.2f' % s.pays }}x</div>
+      <div class="sub" style="margin-top:4px;text-align:right">{{ pct(s.chance) }} to cash</div>
+    </div>
+  </div>
+  <div class="legs">
+  {% for l in s.legs %}
+    <div class="row">
+      <div class="who">
+        <div class="name">{{ l.player }}</div>
+        <div class="mkt">{{ l.what }}{% if l.kind == 'prop' %} · projects {{ l.proj }}{% endif %}{% if l.actual is defined and l.actual is not none %} · got {{ l.actual | int }}{% endif %}</div>
+        <div class="bar"><i style="width:{{ (l.chance * 100) | round | int }}%"></i></div>
+      </div>
+      <div class="chance">{{ pct(l.chance) }}</div>
+      {% if graded and l.result %}<div class="yes {{ l.result }}">{{ {'hit': 'HIT', 'miss': 'MISS', 'void': 'VOID'}[l.result] }}</div>
+      {% else %}<div class="yes">YES</div>{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  <div class="stakes">
+    <div class="stake mine"><div class="lab">Your plan</div><div class="val">${{ s.stake.yours | int }} → ${{ '%.2f' % s.returns.yours }}</div>
+      {% if graded and s.profit and s.profit.yours is not none %}<div class="{{ 'pos' if s.profit.yours >= 0 else 'neg' }}">{{ '+' if s.profit.yours >= 0 else '−' }}${{ '%.2f' % (s.profit.yours | abs) }}</div>{% endif %}</div>
+    <div class="stake"><div class="lab">Safe plan</div><div class="val">${{ s.stake.safe | int }} → ${{ '%.2f' % s.returns.safe }}</div>
+      {% if graded and s.profit and s.profit.safe is not none %}<div class="{{ 'pos' if s.profit.safe >= 0 else 'neg' }}">{{ '+' if s.profit.safe >= 0 else '−' }}${{ '%.2f' % (s.profit.safe | abs) }}</div>{% endif %}</div>
+  </div>
+</div>
+{% endmacro %}
+{% macro levelbar(fill) %}<div class="lvl">{% for i in range(10) %}<i{% if i < fill %} class="f"{% endif %}></i>{% endfor %}</div>{% endmacro %}

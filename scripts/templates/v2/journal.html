@@ -1,0 +1,34 @@
+{% extends "v2/base.html" %}
+{% block body %}
+  <div class="card acc">
+    <div class="px" style="font-size:11px">GAME JOURNAL</div>
+    <div class="sub" style="color:#C9D2DC">Every night, after the games, v2 writes down what happened: scores, blowouts, who stepped up, who sat, and why each of our legs hit or missed. That memory builds all season. A situation becomes a rule only after it holds up on new games.</div>
+  </div>
+
+  <div class="card">
+    <div class="px" style="font-size:10px;color:var(--par)">LESSONS ON TRIAL</div>
+    <table class="lt">
+      <tr><th>Situation</th><th>Legs</th><th>Hit</th><th>Status</th></tr>
+      {% for r in S.lessons %}
+      <tr><td>{{ r.what }}</td><td>{{ r.n }}</td><td>{{ r.hits }}</td><td class="sub">{{ r.status }}</td></tr>
+      {% endfor %}
+    </table>
+    <div class="sub">Changes no picks yet. A lesson goes to review after {{ lesson_n }} legs, and becomes a rule only if it also holds on the next {{ lesson_n }}.</div>
+  </div>
+
+  {% for n in S.nights if n.journal %}
+  <div class="card" id="{{ n.date }}">
+    <div class="px" style="font-size:10px">DAY {{ n.day_no }} · {{ n.label }}</div>
+    {% for l in n.journal.legs %}
+      <div class="leg"><span><b>{{ l.leg }}</b>{% if l.why %}<br><span class="sub">{{ l.why }}</span>{% endif %}</span>
+        <span class="tag {{ {'hit':'t-cash','miss':'t-lost'}.get(l.result, 't-wait') }}">{{ (l.result or 'open') | upper }}</span></div>
+    {% endfor %}
+    {% for g in n.journal.games %}
+      <div class="note"><div class="px" style="font-size:8px;color:var(--par)">{{ g.score }}</div>
+        {% for t in g.notes %}<div>{{ t }}</div>{% else %}<div class="sub">Nothing unusual.</div>{% endfor %}</div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="card"><div class="empty">The first entry is written the morning after Day 1 (Tuesday, Dec 8).</div></div>
+  {% endfor %}
+{% endblock %}
