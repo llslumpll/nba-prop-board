@@ -59,6 +59,8 @@ TIPSTERS = {
              "note": "His free daily 'boring straight' (one NBA prop, spread or moneyline). NBA ones only; his college and NFL straights aren't graded here. Usually posts the wins, rarely the misses. Added Nov 20 (backfilled from Oct 27)."},
     "samd": {"name": "Sam (Discord)", "handle": "Sam's ParlayScience Discord", "what": "straights + lotto ladders", "honest": True,
              "note": "From the user's screenshots of Sam's paid ParlayScience Discord (added Dec 4, from Dec 3). His straights and his lotto ladders, analyzed exactly like his free ones: the base (safest) slip is the graded pick at 1U, with the same MODEL CUSHION check on every leg, the +210 short-price split, the site-ladder race and the Sam + model best legs; the steps above it (his +900 to +50,000 slips) are shown and graded on each card but not added to the units, so one long shot doesn't swamp the record. His own stakes: 0.3U base, 0.15-0.25U step 2, 0.05-0.1U step 3, 0.5-1U straights. Logged only when screenshots are sent."},
+    "tommy": {"name": "TommyLocks", "handle": "@TommyLocks21", "what": "lotto slips + DD calls", "honest": None,
+              "note": "Sells defense-vs-position 'cheat sheets' (DubClub). Free X posts are long-shot slips and double-double singles, often off injury news. Graded at his posted odds, 1U per slip. Our softer-rung check (each leg 1-2 rungs lower) is in the weekly review. Added Dec 7, backfilled his pre-tip X slips from Nov 6."},
     "sam": {"name": "Sam", "handle": "@TheModelManSam", "what": "safest lotto slip", "honest": None,
             "note": "The lowest tier of his daily 3-tier lotto ladder (3 role players at low lines). Priced +210 or shorter it went 7 of 11 through Nov 17."},
 }
