@@ -1628,3 +1628,9 @@ b.lim { color: #8dffbf; }
 .lab-table .pos { color: #3dff8f; }
 .lab-table .neg { color: #ff3d57; }
 .lab-table td .small { font-weight: 400; }
+
+/* v2 link (Dec 7) */
+.site-nav a.nav-v2 { color: #06140D; background: #28E07A; border-color: #000; }
+.site-nav a.nav-v2:hover { background: #5CF09C; border-color: #000; color: #06140D; }
+.v2-mini { display: none; }
+@media (max-width: 760px) { .v2-mini { display: inline-block; font-family: var(--pixel); font-size: 1.1rem; padding: 3px 10px; margin-left: 10px; background: #28E07A; color: #06140D; border: 3px solid #000; box-shadow: 3px 3px 0 #000; text-decoration: none; transform: skewX(-8deg); vertical-align: middle; } }
