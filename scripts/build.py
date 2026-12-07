@@ -623,6 +623,24 @@ def build(args) -> None:
     except Exception as e:  # noqa: BLE001
         pv = None
         print(f"Proven picks failed: {e}")
+    lab_rows = None
+    try:  # the Lab (update 119): shadow strategies recorded live, graded forward only; changes no picks
+        import lab
+        import metamodel
+        _pa = predictions.load_all()
+        _ta = predictions.load_all(team=True)
+        _today = sl.get("date") or now.strftime("%Y-%m-%d")
+        try:
+            _ms = metamodel.score(_pa, _today)
+        except Exception as e:  # noqa: BLE001
+            _ms = {}
+            print(f"Combined model failed: {e}")
+        _dates = sorted({p["date"] for p in _pa + _ta if p["date"] >= _today})
+        _new = lab.record({d: ([p for p in _pa if p["date"] == d], [t for t in _ta if t["date"] == d]) for d in _dates}, _ms, now)
+        lab_rows = lab.summary(_pa, _ta)
+        print(f"Lab: {_new} new shadow picks; " + ", ".join(f"{r['key']} {r['w']}-{r['l']}" for r in lab_rows))
+    except Exception as e:  # noqa: BLE001
+        print(f"Lab failed: {e}")
     try:  # live progress on Tipsters / Your board legs once their games tip (same tracker as the Picks tab)
         print(f"Live tags on tipster legs: {tipsters.attach_live(tp, sl.get('date'))}")
     except Exception as e:  # noqa: BLE001
@@ -630,7 +648,7 @@ def build(args) -> None:
     pages.render_all({
         "now": now, "slate": sl, "res": res, "best": best, "edge": est, "cal": cal, "preds": preds_all,
         "tpreds": predictions.load_all(team=True), "sources": sources, "health": health, "lm": lm,
-        "season": dataio.season_status(now), "fit": fit, "box": box, "injuries": inj, "trust": trust, "espn": espn, "patterns": pat_out, "rankings": rankings.build(box), "edges": edge_found, "edges_sum": edges.summary(), "tuning": tune.load(), "parlays": parlays.summary(), "news": news.summary(sl.get("date")), "lag": market.lag_summary(sl.get("date")), "lineups": lineups, "mybets": mb, "tipsters": tp, "safelines": sf, "favorites": fv, "proven": pv,
+        "season": dataio.season_status(now), "fit": fit, "box": box, "injuries": inj, "trust": trust, "espn": espn, "patterns": pat_out, "rankings": rankings.build(box), "edges": edge_found, "edges_sum": edges.summary(), "tuning": tune.load(), "parlays": parlays.summary(), "news": news.summary(sl.get("date")), "lag": market.lag_summary(sl.get("date")), "lineups": lineups, "mybets": mb, "tipsters": tp, "safelines": sf, "favorites": fv, "proven": pv, "lab": lab_rows,
     })
     # consistency audit on what was just built; its result shows on History -> Pipeline next build
     import subprocess

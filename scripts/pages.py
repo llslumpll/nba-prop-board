@@ -918,7 +918,7 @@ def render_all(ctx: dict) -> None:
             vis["market_kalshi"] = svgchart.hbar_vs_need(rows, label="Kalshi hit rate vs price", need_label="what the price needs", lo=40, hi=80)
     except Exception as e:  # noqa: BLE001
         print(f"History visuals failed: {e}")
-    write("history.html", "history.html", "history", news=ctx.get("news") or {}, lag=ctx.get("lag") or {}, mtrust=mtrust, vis=vis, hv=hv, pat=ctx.get("patterns") or {}, espn=ctx.get("espn"), hc=hc, money=money, day_index=day_index, audit=audit, gmoney=grade.team_money(ctx["tpreds"]), months=mlist, retune_log=retune_log, tuning=ctx.get("tuning") or {}, lineups=ctx.get("lineups") or {}, scoreboard=grade.stat_scoreboard(preds), edge=edge,
+    write("history.html", "history.html", "history", lab=ctx.get("lab"), news=ctx.get("news") or {}, lag=ctx.get("lag") or {}, mtrust=mtrust, vis=vis, hv=hv, pat=ctx.get("patterns") or {}, espn=ctx.get("espn"), hc=hc, money=money, day_index=day_index, audit=audit, gmoney=grade.team_money(ctx["tpreds"]), months=mlist, retune_log=retune_log, tuning=ctx.get("tuning") or {}, lineups=ctx.get("lineups") or {}, scoreboard=grade.stat_scoreboard(preds), edge=edge,
           buckets=grade.chance_buckets(preds), best5_rec=b5rec, team_rec=grade.team_record(ctx["tpreds"]),
           maturity=grade.maturity(ctx["cal"]), bt=bt, bt_cal=bt_all.get("calibration") or {},
           bt_n=(bt.get("pts") or {}).get("n"), health=list(reversed(ctx["health"][-30:])),
