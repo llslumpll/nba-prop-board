@@ -138,6 +138,7 @@
      },
      {
       "above": false,
+      "actual": 3.0,
       "chance": 0.855,
       "cost": 0.8779,
       "ctx": {
@@ -157,7 +158,7 @@
       "proj": 4.2,
       "proj_min": 16.6,
       "proven": null,
-      "result": null,
+      "result": "hit",
       "rung": 2,
       "stat": "reb",
       "team": "GSW",
@@ -225,11 +226,12 @@
     ],
     "name": "builder",
     "pays": 1.67,
+    "pays_final": 1.67,
     "profit": {
-     "safe": null,
-     "yours": null
+     "safe": 3.35,
+     "yours": 8.04
     },
-    "result": null,
+    "result": "cashed",
     "returns": {
      "safe": 8.35,
      "yours": 20.04
@@ -242,5 +244,90 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-08T00:00:00+00:00"
+ "first_tip": "2026-12-08T00:00:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401937103,
+    "margin": 28,
+    "notes": [
+     "Blowout: IND by 28. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Tyrese Haliburton scored 33 (projected 15.9).",
+     "Out: Ben Sheppard, Giannis Antetokounmpo, Johnny Furphy, Keshad Johnson, Kobe Brown, Quenton Jackson and more."
+    ],
+    "score": "IND 138 \u00b7 MIA 110"
+   },
+   {
+    "game_id": 401937104,
+    "margin": 6,
+    "notes": [
+     "Stepped up: Scottie Barnes scored 54 (projected 24.4).",
+     "Out: Hannes Steinbach, Kawhi Leonard, Kevin McCullar Jr., Kon Knueppel, Kylan Boswell, Liam McNeeley and more."
+    ],
+    "score": "TOR 117 \u00b7 CHA 111"
+   },
+   {
+    "game_id": 401937105,
+    "margin": 27,
+    "notes": [
+     "Blowout: BKN by 27. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Danny Wolf scored 22 (projected 8.7).",
+     "Out: Ben Saraf, Caleb Wilson, Chaney Johnson, Drake Powell, Josh Giddey, Joshua Jefferson and more."
+    ],
+    "score": "BKN 118 \u00b7 CHI 91"
+   },
+   {
+    "game_id": 401937106,
+    "margin": 1,
+    "notes": [
+     "Close game (1): starters played the full fourth quarter.",
+     "Stepped up: Stephen Curry scored 47 (projected 19.2).",
+     "Out: AJ Johnson, Bennedict Mathurin, Gary Payton II, Jaron Pierre Jr., Jimmy Butler III, Julian Reese and more."
+    ],
+    "score": "GSW 120 \u00b7 NOP 119"
+   }
+  ],
+  "legs": [
+   {
+    "chance": 0.895,
+    "leg": "Immanuel Quickley 1+ threes",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [],
+    "why": "finished 1 (needed 1)"
+   },
+   {
+    "chance": 0.855,
+    "leg": "Al Horford 2+ rebounds",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "short_minutes"
+    ],
+    "why": "finished 3 (needed 2); played 7 min (projected 17)"
+   },
+   {
+    "chance": 0.855,
+    "leg": "Matas Buzelis 1+ threes",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "short_minutes",
+     "blowout"
+    ],
+    "why": "finished 2 (needed 1); played 21 min (projected 30); 27-point blowout"
+   },
+   {
+    "chance": 0.825,
+    "leg": "Obi Toppin 2+ rebounds",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "blowout"
+    ],
+    "why": "finished 6 (needed 2); 28-point blowout"
+   }
+  ]
+ }
 }
