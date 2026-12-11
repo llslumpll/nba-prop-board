@@ -3396,7 +3396,7 @@
   "why": "29.0 min (recent 30.2, \u22121.1 team-minutes adjustment with Quenton Jackson out); \u00d7 0.131 rebounds/min (62% this season's 0.122 over 20 games, 38% prior 0.144); context: road \u22121%, rest +1%, shared production on IND \u22121%; calibration +0.0; injury news: +0.5 with Kobe Brown ruled out today (half of how he's actually played without him)."
  },
  "Ace Bailey|ast|401937115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5574,
@@ -3417,7 +3417,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -3438,6 +3439,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -3453,6 +3457,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.0,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -3522,7 +3527,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -3533,7 +3538,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.068 assists/min (83% this season's 0.066 over 24 games, 17% prior 0.078); context: road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Ace Bailey|fg3m|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -3554,7 +3559,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -3585,6 +3591,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -3606,6 +3616,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -3670,7 +3681,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -3681,7 +3692,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.058 3-pointers made/min (89% this season's 0.054 over 24 games, 11% prior 0.068); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Ace Bailey|pa|401937115": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3702,11 +3713,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -3722,6 +3737,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 1.0,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -3791,7 +3807,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -3802,7 +3818,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.543 pts+ast/min (89% this season's 0.528 over 24 games, 11% prior 0.575); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Ace Bailey|pra|401937115": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -3825,7 +3841,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -3846,6 +3863,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -3867,6 +3888,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 4.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -3936,7 +3958,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -3947,7 +3969,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.730 pts+reb+ast/min (89% this season's 0.724 over 24 games, 11% prior 0.724); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Ace Bailey|pr|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3968,11 +3990,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -3988,6 +4014,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 3.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -4052,7 +4079,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -4063,7 +4090,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.662 pts+reb/min (89% this season's 0.658 over 24 games, 11% prior 0.647); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Ace Bailey|pts|401937115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5652173913043478,
@@ -4084,11 +4111,16 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 12.5,
@@ -4110,6 +4142,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -4174,7 +4207,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -4185,7 +4218,7 @@
   "why": "30.7 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.477 points/min (83% this season's 0.461 over 24 games, 17% prior 0.497); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Ace Bailey|reb|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -4206,7 +4239,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:14 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -4232,6 +4266,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -4247,6 +4284,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 3.4,
   "out_ctx": [
    "Harrison Ingram",
    "Jaren Jackson Jr.",
@@ -4314,7 +4352,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17160,7 +17198,7 @@
   "why": "32.7 min (recent 32.0, +0.7 team-minutes adjustment with Javonte Green, Paul Reed out); \u00d7 0.246 rebounds/min (64% this season's 0.273 over 21 games, 36% prior 0.211); context: road \u22121%, rest +1%, opponent defense +1%, shared production on DET +10%; calibration +0.0; injury news: +0.3 with Paul Reed ruled out today (half of how he's actually played without him)."
  },
  "Austin Reaves|ast|401937115": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5673,
@@ -17181,7 +17219,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:36 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -17212,6 +17251,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -17227,6 +17269,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17296,7 +17339,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17307,7 +17350,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.136 assists/min (77% this season's 0.126 over 17 games, 23% prior 0.157); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0; injury news: +0.7 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played without them)."
  },
  "Austin Reaves|fg3m|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -17328,7 +17371,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:54 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -17359,6 +17403,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 2.5,
@@ -17380,6 +17428,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17449,7 +17498,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17460,7 +17509,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.069 3-pointers made/min (85% this season's 0.069 over 17 games, 15% prior 0.071); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Austin Reaves|pa|401937115": {
-  "actual": null,
+  "actual": 41.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17481,11 +17530,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:46 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 35.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 35.5
@@ -17501,6 +17554,7 @@
   "move": 8.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 11.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17570,7 +17624,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17581,7 +17635,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.792 pts+ast/min (85% this season's 0.790 over 17 games, 15% prior 0.769); context: home +1%, rest +1%, shared production on LAL +7%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.8 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played wi"
  },
  "Austin Reaves|pra|401937115": {
-  "actual": null,
+  "actual": 44.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17603,7 +17657,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -17624,6 +17679,10 @@
   ],
   "label": "lean",
   "line": 40.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 39.5,
@@ -17645,6 +17704,7 @@
   "move": 9.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 10.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17714,7 +17774,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17725,7 +17785,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.906 pts+reb+ast/min (85% this season's 0.896 over 17 games, 15% prior 0.902); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.9 with Luka Doncic, Chris Manon ruled out today (half of how he's actually playe"
  },
  "Austin Reaves|pr|401937115": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [
    "no stake yet: picks like this are 10138/19732 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -17749,11 +17809,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:19 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 33.5
@@ -17769,6 +17833,7 @@
   "move": 7.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 9.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17840,7 +17905,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -17851,7 +17916,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.772 pts+reb/min (85% this season's 0.770 over 17 games, 15% prior 0.745); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0; injury news: -1.6 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played wi"
  },
  "Austin Reaves|pts|401937115": {
-  "actual": null,
+  "actual": 34.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5327102803738317,
@@ -17872,7 +17937,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:19 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -17903,6 +17969,11 @@
   ],
   "label": "lean",
   "line": 29.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 29.5,
@@ -17930,6 +18001,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 10.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -17999,7 +18071,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -18010,7 +18082,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.655 points/min (77% this season's 0.664 over 17 games, 23% prior 0.611); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -1.4 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played wit"
  },
  "Austin Reaves|ra|401937115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18031,11 +18103,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:54 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 10.0,
+  "line_errs": {
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.0
@@ -18051,6 +18127,7 @@
   "move": 1.5,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -18120,7 +18197,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "push",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -18131,7 +18208,7 @@
   "why": "35.4 min (recent 37.0, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.256 reb+ast/min (68% this season's 0.232 over 17 games, 32% prior 0.291); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +4%; calibration +0.0; injury news: +0.5 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played without them)."
  },
  "Austin Reaves|reb|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6365,
@@ -18152,7 +18229,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -18178,6 +18256,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -18193,6 +18274,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.0,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -18262,7 +18344,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -27852,7 +27934,7 @@
   "why": "22.8 min (recent 23.6, \u22120.9 team-minutes adjustment); \u00d7 0.210 rebounds/min (67% this season's 0.244 over 24 games, 33% prior 0.135); context: pace vs TOR \u22121%, home +1%, rest +1%, opponent defense \u22121%, shared production on MIL \u22124%; calibration +0.0."
  },
  "Brice Sensabaugh|ast|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -27873,7 +27955,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27894,6 +27977,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -27909,6 +27995,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.8,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -27954,7 +28041,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -27965,7 +28052,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.089 assists/min (83% this season's 0.092 over 24 games, 17% prior 0.081); context: road \u22121%, rest +1%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Brice Sensabaugh|fg3m|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5574,
@@ -27986,7 +28073,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28017,6 +28105,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -28032,6 +28123,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -28101,7 +28193,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28112,7 +28204,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.095 3-pointers made/min (89% this season's 0.097 over 24 games, 11% prior 0.092); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Brice Sensabaugh|pa|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28133,11 +28225,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -28153,6 +28249,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.8,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -28205,7 +28302,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28216,7 +28313,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.662 pts+ast/min (89% this season's 0.653 over 24 games, 11% prior 0.671); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Brice Sensabaugh|pra|401937115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28237,7 +28334,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28263,6 +28361,10 @@
   ],
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -28284,6 +28386,7 @@
   "move": -4.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 2.0,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -28348,7 +28451,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28359,7 +28462,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.821 pts+reb+ast/min (89% this season's 0.821 over 24 games, 11% prior 0.814); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Brice Sensabaugh|pr|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28380,11 +28483,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -28400,6 +28507,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 2.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -28457,7 +28565,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28468,7 +28576,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.731 pts+reb/min (89% this season's 0.729 over 24 games, 11% prior 0.733); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Brice Sensabaugh|pts|401937115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [
    "OVER chance -2.7 pts (pattern)"
   ],
@@ -28491,7 +28599,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28512,6 +28621,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -28533,6 +28646,7 @@
   "move": -3.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 1.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -28602,7 +28716,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28613,7 +28727,7 @@
   "why": "26.4 min (recent 27.1, \u22120.7 team-minutes adjustment with Josh Green out); \u00d7 0.573 points/min (83% this season's 0.561 over 24 games, 17% prior 0.590); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Brice Sensabaugh|ra|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28631,11 +28745,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 00:55 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -28651,6 +28769,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -28692,7 +28811,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -28702,7 +28821,7 @@
   "why": "26.6 min (recent 27.1, \u22120.5 team-minutes adjustment with Josh Green out); \u00d7 0.245 reb+ast/min (75% this season's 0.261 over 24 games, 25% prior 0.224); context: road \u22121%, rest +1%, shared production on UTA \u22124%; calibration +0.0."
  },
  "Brice Sensabaugh|reb|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4472,
@@ -28723,7 +28842,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:00 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28749,6 +28869,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -28764,6 +28887,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -28828,7 +28952,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -37477,7 +37601,7 @@
   "why": "20.8 min (recent 20.8, \u22127.5 team-minutes adjustment with Malachi Smith out; the model had him at 13.3, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.213 rebounds/min (61% this season's 0.216 over 19 games, 39% prior 0.222); context: road \u22121%, rest +1%, opponent defense +1%; calibration +0.0; injury news: +0.5 with Jaden Bradley ruled out today (half of h"
  },
  "Collin Sexton|ast|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3659,
@@ -37498,7 +37622,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -37519,6 +37644,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -37534,6 +37662,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.8,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -37603,7 +37732,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -37614,7 +37743,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.132 assists/min (90% this season's 0.127 over 22 games, 10% prior 0.141); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0."
  },
  "Collin Sexton|fg3m|401937115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [
    "no stake yet: picks like this are 1359/2210 (61%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
@@ -37637,7 +37766,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -37668,6 +37798,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -37683,6 +37816,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -37752,7 +37886,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -37763,7 +37897,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.052 3-pointers made/min (94% this season's 0.049 over 22 games, 6% prior 0.067); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points);"
  },
  "Collin Sexton|pa|401937115": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -37784,11 +37918,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -37804,6 +37942,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.8,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -37869,7 +38008,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -37880,7 +38019,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.710 pts+ast/min (94% this season's 0.694 over 22 games, 6% prior 0.772); context: home +1%, rest +1%, shared production on LAL +7%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibra"
  },
  "Collin Sexton|pra|401937115": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -37902,7 +38041,8 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -37923,6 +38063,10 @@
   ],
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -37944,6 +38088,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 3.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -38009,7 +38154,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -38020,7 +38165,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.815 pts+reb+ast/min (94% this season's 0.801 over 22 games, 6% prior 0.874); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); cal"
  },
  "Collin Sexton|pr|401937115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -38041,11 +38186,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -38061,6 +38210,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 4.5,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -38126,7 +38276,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -38137,7 +38287,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.683 pts+reb/min (94% this season's 0.674 over 22 games, 6% prior 0.732); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibra"
  },
  "Collin Sexton|pts|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.504950495049505,
@@ -38158,7 +38308,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -38179,6 +38330,11 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 13.5,
@@ -38206,6 +38362,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 3.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -38275,7 +38432,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -38286,7 +38443,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.581 points/min (90% this season's 0.567 over 22 games, 10% prior 0.631); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibra"
  },
  "Collin Sexton|ra|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -38307,11 +38464,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -38327,6 +38488,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -38392,7 +38554,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -38403,7 +38565,7 @@
   "why": "20.0 min (recent 15.4, \u22120.3 team-minutes adjustment with Luka Doncic out; the model had him at 15.1, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.237 reb+ast/min (85% this season's 0.233 over 22 games, 15% prior 0.243); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +5%; calibration +0.0."
  },
  "Collin Sexton|reb|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6463,
@@ -38424,7 +38586,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -38445,6 +38608,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -38460,6 +38626,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.0,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -38529,7 +38696,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45215,7 +45382,7 @@
   "why": "30.1 min (recent 31.3, \u22121.0 team-minutes adjustment, \u22120.2 blowout risk (market margin 10)); \u00d7 0.071 rebounds/min (79% this season's 0.065 over 22 games, 21% prior 0.093); context: pace vs HOU \u22121%, home +1%, rest +1%, opponent defense \u22122%, shared production on LAC +6%; calibration +0.0; injury news: +0.6 with Cam Christie, Nick Martinelli ruled out today (half of how he's actually played without th"
  },
  "Darryn Peterson|ast|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45236,7 +45403,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -45262,6 +45430,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -45283,6 +45455,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 1.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -45352,7 +45525,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45363,7 +45536,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.127 assists/min (83% this season's 0.126 over 24 games, 17% prior 0.133); context: road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Darryn Peterson|fg3m|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5275,
@@ -45384,7 +45557,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -45415,6 +45589,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -45430,6 +45607,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -45499,7 +45677,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45510,7 +45688,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.059 3-pointers made/min (89% this season's 0.057 over 24 games, 11% prior 0.065); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Darryn Peterson|pa|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45531,11 +45709,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -45551,6 +45733,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 8.6,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -45615,7 +45798,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45626,7 +45809,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.662 pts+ast/min (89% this season's 0.665 over 24 games, 11% prior 0.616); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Darryn Peterson|pra|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45647,7 +45830,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:24 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -45668,6 +45852,10 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "kalshi": 8.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -45689,6 +45877,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 7.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -45758,7 +45947,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45769,7 +45958,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.798 pts+reb+ast/min (89% this season's 0.800 over 24 games, 11% prior 0.751); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Darryn Peterson|pr|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45790,11 +45979,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -45810,6 +46003,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 8.9,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -45874,7 +46068,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -45885,7 +46079,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.672 pts+reb/min (89% this season's 0.674 over 24 games, 11% prior 0.618); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Darryn Peterson|pts|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5555555555555556,
@@ -45906,7 +46100,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -45932,6 +46127,11 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "fanduel": 9.5,
+   "kalshi": 8.5,
+   "prizepicks": 9.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 15.5,
@@ -45959,6 +46159,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 9.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -46028,7 +46229,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -46039,7 +46240,7 @@
   "why": "30.8 min (recent 31.6, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.533 points/min (83% this season's 0.539 over 24 games, 17% prior 0.483); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Darryn Peterson|ra|401937115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -46060,11 +46261,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 17:06 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -46080,6 +46285,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 2.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -46145,7 +46351,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -46156,7 +46362,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.262 reb+ast/min (75% this season's 0.260 over 24 games, 25% prior 0.268); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22124%; calibration +0.0."
  },
  "Darryn Peterson|reb|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -46177,11 +46383,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 4.0
@@ -46197,6 +46407,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 0.9,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -46261,7 +46472,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -87618,7 +87829,7 @@
   "why": "25.6 min (recent 26.6, \u22121.0 team-minutes adjustment); \u00d7 0.187 rebounds/min (79% this season's 0.188 over 22 games, 21% prior 0.186); context: pace vs TOR \u22121%, home +1%, rest +1%, shared production on MIL \u22124%; calibration +0.0; injury news: +0.5 with Gary Trent Jr. ruled out today (half of how he's actually played without him)."
  },
  "Jake LaRavia|ast|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5872,
@@ -87639,7 +87850,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -87660,6 +87872,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -87675,6 +87890,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -87720,7 +87936,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -87731,7 +87947,7 @@
   "why": "23.5 min (recent 24.6, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.075 assists/min (81% this season's 0.073 over 22 games, 19% prior 0.083); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +12%; calibration +0.0."
  },
  "Jake LaRavia|fg3m|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6757,
@@ -87752,7 +87968,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -87783,6 +88000,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -87798,6 +88018,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -87843,7 +88064,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -87854,7 +88075,7 @@
   "why": "23.5 min (recent 24.6, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.038 3-pointers made/min (88% this season's 0.039 over 22 games, 12% prior 0.041); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.3 with Luka Doncic, Chris Manon ruled out today (half "
  },
  "Jake LaRavia|pra|401937115": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -87875,7 +88096,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -87896,6 +88118,10 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -87917,6 +88143,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 3.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -87986,7 +88213,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -87997,7 +88224,7 @@
   "why": "23.5 min (recent 24.6, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.511 pts+reb+ast/min (88% this season's 0.494 over 22 games, 12% prior 0.599); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +4%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.6 with Luka Doncic, Chris Manon ruled out today (half of h"
  },
  "Jake LaRavia|pr|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -88020,11 +88247,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -88040,6 +88271,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 4.3,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -88109,7 +88341,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -88120,7 +88352,7 @@
   "why": "23.5 min (recent 24.6, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.437 pts+reb/min (88% this season's 0.421 over 22 games, 12% prior 0.517); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +3%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.5 with Luka Doncic, Chris Manon ruled out today (half of how h"
  },
  "Jake LaRavia|pts|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -88141,7 +88373,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:19 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -88162,6 +88395,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 7.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -88189,6 +88427,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 4.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -88258,7 +88497,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -88269,7 +88508,7 @@
   "why": "23.5 min (recent 24.6, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.273 points/min (81% this season's 0.250 over 22 games, 19% prior 0.347); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; injury news: -0.4 with Luka Doncic, Chris Manon ruled out today (half of how he"
  },
  "Jake LaRavia|reb|401937115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -88290,7 +88529,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -88316,6 +88556,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -88331,6 +88574,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -88400,7 +88644,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -98503,7 +98747,7 @@
   "why": "29.2 min (recent 30.3, \u22121.1 team-minutes adjustment with Meleek Thomas out); \u00d7 0.314 rebounds/min (62% this season's 0.310 over 20 games, 38% prior 0.325); context: pace vs MIA +1%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on CLE \u22121%; calibration +0.0."
  },
  "Jaxson Hayes|pra|401937115": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98524,11 +98768,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:19 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -98544,6 +98792,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 9.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -98589,7 +98838,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -98600,7 +98849,7 @@
   "why": "23.2 min (recent 23.9, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.752 pts+reb+ast/min (93% this season's 0.759 over 20 games, 7% prior 0.698); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22122%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration +0.0; injury news: -0.7 with Luka Doncic, Chris Manon ruled out today (half of how"
  },
  "Jaxson Hayes|pr|401937115": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -98623,11 +98872,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -98643,6 +98896,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 6.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -98712,7 +98966,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -98723,7 +98977,7 @@
   "why": "23.2 min (recent 23.9, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.685 pts+reb/min (93% this season's 0.690 over 20 games, 7% prior 0.644); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22122%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration -0.0; injury news: -0.6 with Luka Doncic, Chris Manon ruled out today (half of how he'"
  },
  "Jaxson Hayes|pts|401937115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -98746,7 +99000,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:19 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -98767,6 +99022,11 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 10.5,
+   "kalshi": 9.5,
+   "prizepicks": 10.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -98794,6 +99054,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 10.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -98863,7 +99124,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -98874,7 +99135,7 @@
   "why": "23.2 min (recent 23.9, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.407 points/min (89% this season's 0.403 over 20 games, 11% prior 0.402); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on UTA \u22123%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration -0.0; injury news: -0.4 with Luka Doncic, Chris Manon ruled out today (half of how he'"
  },
  "Jaxson Hayes|ra|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98895,11 +99156,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -98915,6 +99180,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.3,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -98960,7 +99226,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -98971,7 +99237,7 @@
   "why": "23.2 min (recent 23.9, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.340 reb+ast/min (83% this season's 0.357 over 20 games, 17% prior 0.296); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; calibration +0.0; injury news: -0.3 with Luka Doncic, Chris Manon ruled out today (half of how he's actually played without them)."
  },
  "Jaxson Hayes|reb|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98992,11 +99258,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.0
@@ -99012,6 +99282,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 4.0,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -99076,7 +99347,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110219,7 +110490,7 @@
   "why": "32.6 min (recent 33.1, \u22120.4 team-minutes adjustment); \u00d7 0.186 rebounds/min (79% this season's 0.179 over 22 games, 21% prior 0.207); context: pace vs NOP +1%, home +1%, rest +1%, opponent defense +3%, shared production on BKN \u22125%; calibration +0.0; injury news: +0.5 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Jusuf Nurkic|ast|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [
    "no stake yet: picks like this are 962/1874 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -110242,7 +110513,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -110268,6 +110540,10 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -110289,6 +110565,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -110358,7 +110635,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110369,7 +110646,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.259 assists/min (50% this season's 0.420 over 5 games, 50% prior 0.144); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Jusuf Nurkic|fg3m|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -110390,11 +110667,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 0.5
@@ -110410,6 +110691,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -110474,7 +110756,7 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110485,7 +110767,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.031 3-pointers made/min (62% this season's 0.040 over 5 games, 38% prior 0.026); context: road \u22121%, rest +1%, opponent defense \u22124%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Jusuf Nurkic|pa|401937115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -110506,11 +110788,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -110526,6 +110812,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 0.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -110590,7 +110877,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110601,7 +110888,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.656 pts+ast/min (62% this season's 0.770 over 5 games, 38% prior 0.570); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on UTA \u22124%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration +0.1."
  },
  "Jusuf Nurkic|pra|401937115": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -110622,7 +110909,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -110643,6 +110931,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -110664,6 +110956,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 2.9,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -110728,7 +111021,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110739,7 +111032,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 1.042 pts+reb+ast/min (62% this season's 1.150 over 5 games, 38% prior 0.942); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22122%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Jusuf Nurkic|pr|401937115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -110760,11 +111053,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -110780,6 +111077,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 2.8,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -110844,7 +111142,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110855,7 +111153,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.761 pts+reb/min (62% this season's 0.730 over 5 games, 38% prior 0.798); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Jusuf Nurkic|pts|401937115": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -110877,11 +111175,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5
@@ -110897,6 +111199,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -110961,7 +111264,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -110972,7 +111275,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.382 points/min (50% this season's 0.350 over 5 games, 50% prior 0.426); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on UTA \u22123%; shot-zone matchup \u22122% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Jusuf Nurkic|ra|401937115": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -110993,11 +111296,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.0
@@ -111013,6 +111320,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 3.6,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -111077,7 +111385,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -111088,7 +111396,7 @@
   "why": "22.5 min (recent 23.1, \u22120.6 team-minutes adjustment with Josh Green out); \u00d7 0.622 reb+ast/min (38% this season's 0.800 over 5 games, 62% prior 0.515); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22122%; calibration +0.0."
  },
  "Jusuf Nurkic|reb|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -111109,11 +111417,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.0
@@ -111129,6 +111441,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 2.6,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -111193,7 +111506,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -120714,7 +121027,7 @@
   "why": "29.8 min (recent 29.1, +0.6 team-minutes adjustment with Javonte Green, Paul Reed out); \u00d7 0.127 rebounds/min (78% this season's 0.116 over 21 games, 22% prior 0.142); context: road \u22121%, rest +1%, opponent defense +1%, shared production on DET +10%; calibration +0.0."
  },
  "Keyonte George|ast|401937115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -120735,7 +121048,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -120761,6 +121075,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 7.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -120782,6 +121100,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 6.8,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -120846,7 +121165,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -120857,7 +121176,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.185 assists/min (82% this season's 0.185 over 23 games, 18% prior 0.176); context: road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Keyonte George|fg3m|401937115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -120878,7 +121197,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -120909,6 +121229,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -120924,6 +121247,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -120993,7 +121317,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121004,7 +121328,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.071 3-pointers made/min (88% this season's 0.069 over 23 games, 12% prior 0.076); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Keyonte George|pa|401937115": {
-  "actual": null,
+  "actual": 39.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -121025,11 +121349,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "prizepicks": 14.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.5
@@ -121045,6 +121373,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 11.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -121109,7 +121438,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121120,7 +121449,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.817 pts+ast/min (88% this season's 0.798 over 23 games, 12% prior 0.799); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22124%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Keyonte George|pra|401937115": {
-  "actual": null,
+  "actual": 43.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -121141,7 +121470,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -121162,6 +121492,10 @@
   ],
   "label": "lean",
   "line": 29.0,
+  "line_errs": {
+   "kalshi": 13.5,
+   "prizepicks": 14.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -121183,6 +121517,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 11.8,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -121252,7 +121587,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121263,7 +121598,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.932 pts+reb+ast/min (88% this season's 0.914 over 23 games, 12% prior 0.917); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points)."
  },
  "Keyonte George|pr|401937115": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -121284,11 +121619,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -121304,6 +121643,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 5.0,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -121368,7 +121708,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121379,7 +121719,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.746 pts+reb/min (88% this season's 0.728 over 23 games, 12% prior 0.741); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Keyonte George|pts|401937115": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5454545454545454,
@@ -121401,11 +121741,16 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "prizepicks": 7.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 19.5,
@@ -121427,6 +121772,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 4.9,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -121491,7 +121837,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121502,7 +121848,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.631 points/min (82% this season's 0.613 over 23 games, 18% prior 0.623); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration -0.0."
  },
  "Keyonte George|ra|401937115": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -121525,11 +121871,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -121545,6 +121895,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 6.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -121614,7 +121965,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -121625,7 +121976,7 @@
   "why": "34.8 min (recent 35.7, \u22120.9 team-minutes adjustment with Josh Green out); \u00d7 0.301 reb+ast/min (74% this season's 0.301 over 23 games, 26% prior 0.294); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22124%; calibration +0.0."
  },
  "Keyonte George|reb|401937115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -121646,7 +121997,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:14 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -121672,6 +122024,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -121693,6 +122049,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.0,
   "out_ctx": [
    "Harrison Ingram",
    "Jaren Jackson Jr.",
@@ -121760,7 +122117,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -128541,7 +128898,7 @@
   "why": "29.9 min (recent 30.6, \u22120.7 team-minutes adjustment with OG Anunoby out); \u00d7 0.078 rebounds/min (66% this season's 0.073 over 23 games, 34% prior 0.088); context: pace vs CHA \u22122%, road \u22121%, rest +1%, shared production on NYK +1%; calibration +0.0; injury news: +0.2 with OG Anunoby ruled out today (half of how he's actually played without him)."
  },
  "Lauri Markkanen|ast|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -128562,7 +128919,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -128578,6 +128936,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -128599,6 +128961,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -128644,7 +129007,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -128655,7 +129018,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.065 assists/min (62% this season's 0.065 over 8 games, 38% prior 0.063); context: road \u22121%, rest +1%, shared production on UTA \u22126%; calibration +0.0."
  },
  "Lauri Markkanen|fg3m|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -128676,7 +129039,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:24 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -128707,6 +129071,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -128722,6 +129089,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 0.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -128767,7 +129135,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -128778,7 +129146,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.103 3-pointers made/min (73% this season's 0.117 over 8 games, 27% prior 0.078); context: road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Lauri Markkanen|pa|401937115": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -128796,11 +129164,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -128816,6 +129188,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 2.6,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -128856,7 +129229,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -128866,7 +129239,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.711 pts+ast/min (73% this season's 0.648 over 8 games, 27% prior 0.737); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.1."
  },
  "Lauri Markkanen|pra|401937115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -128884,7 +129257,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -128905,6 +129279,10 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -128926,6 +129304,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -128966,7 +129345,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -128976,7 +129355,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.916 pts+reb+ast/min (73% this season's 0.866 over 8 games, 27% prior 0.934); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Lauri Markkanen|pr|401937115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -128997,11 +129376,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 22.0,
+  "line_errs": {
+   "prizepicks": 7.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.0
@@ -129017,6 +129400,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "LAL",
+  "our_err": 3.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -129062,7 +129446,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -129073,7 +129457,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.852 pts+reb/min (73% this season's 0.802 over 8 games, 27% prior 0.871); context: road \u22121%, rest +1%, shared production on UTA \u22122%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Lauri Markkanen|pts|401937115": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5283018867924528,
@@ -129091,11 +129475,16 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "prizepicks": 7.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 17.5,
@@ -129117,6 +129506,7 @@
   "move": null,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 4.4,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -129157,7 +129547,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -129167,7 +129557,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.654 points/min (62% this season's 0.583 over 8 games, 38% prior 0.674); context: road \u22121%, rest +1%, shared production on UTA \u22123%; shot-zone matchup \u22121% (where he scores vs where LAL gives up points); calibration +0.0."
  },
  "Lauri Markkanen|ra|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -129188,11 +129578,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -129208,6 +129602,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 3.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -129253,7 +129648,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -129264,7 +129659,7 @@
   "why": "31.1 min (recent 32.0, \u22120.8 team-minutes adjustment with Josh Green out); \u00d7 0.266 reb+ast/min (50% this season's 0.283 over 8 games, 50% prior 0.259); context: road \u22121%, rest +1%, shared production on UTA \u22121%; calibration +0.0."
  },
  "Lauri Markkanen|reb|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -129285,7 +129680,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -129311,6 +129707,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -129326,6 +129725,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "LAL",
+  "our_err": 1.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -129359,7 +129759,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -130635,6 +131035,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -130719,13 +131120,14 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 8.81,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.217 assists/min (81% this season's 0.216 over 21 games, 19% prior 0.214); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +4%; calibration +0.0; listed Day-To-Day."
  },
  "Luka Doncic|fg3m|401937115": {
@@ -130747,6 +131149,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -130831,13 +131234,14 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 5.295,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.122 3-pointers made/min (88% this season's 0.125 over 21 games, 12% prior 0.102); context: home +1%, rest +1%, shared production on LAL \u22127%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Luka Doncic|pa|401937115": {
@@ -130859,6 +131263,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -130943,13 +131348,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 154.756,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 1.183 pts+ast/min (88% this season's 1.200 over 21 games, 12% prior 1.050); context: home +1%, rest +1%, shared production on LAL \u22122%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Luka Doncic|pra|401937115": {
@@ -130971,6 +131377,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -131055,13 +131462,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 199.646,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 1.375 pts+reb+ast/min (88% this season's 1.386 over 21 games, 12% prior 1.258); context: home +1%, rest +1%, shared production on LAL \u22122%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Luka Doncic|pr|401937115": {
@@ -131083,6 +131491,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -131167,13 +131576,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 169.91,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 1.158 pts+reb/min (88% this season's 1.170 over 21 games, 12% prior 1.045); context: home +1%, rest +1%, shared production on LAL \u22123%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Luka Doncic|pts|401937115": {
@@ -131197,6 +131607,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -131281,13 +131692,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 133.302,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.958 points/min (81% this season's 0.984 over 21 games, 19% prior 0.837); context: home +1%, rest +1%, shared production on LAL \u22123%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Luka Doncic|ra|401937115": {
@@ -131309,6 +131721,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -131393,13 +131806,14 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 24.238,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.411 reb+ast/min (72% this season's 0.401 over 21 games, 28% prior 0.422); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +1%; calibration +0.0; listed Day-To-Day."
  },
  "Luka Doncic|reb|401937115": {
@@ -131421,6 +131835,7 @@
   "flip": null,
   "frozen_at": "2026-12-09 15:01 UTC",
   "game_id": 401937115,
+  "graded_at": "2026-12-11 06:01 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -131505,13 +131920,14 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "void",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 10.715,
+  "void_reason": "did not play",
   "why": "35.6 min (recent 36.8, \u22120.7 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.196 rebounds/min (64% this season's 0.186 over 21 games, 36% prior 0.208); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL \u22122%; calibration +0.0; listed Day-To-Day."
  },
  "Marcus Smart|ast|401937117": {
@@ -133721,7 +134137,7 @@
   "why": "26.4 min (recent 27.3, \u22120.9 team-minutes adjustment with Jordan Hawkins, Jaylin Sellers out); \u00d7 0.180 rebounds/min (65% this season's 0.171 over 22 games, 35% prior 0.195); context: pace vs ORL \u22121%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on CHI +2%; calibration +0.0; injury news: +1.7 with Dailyn Swain, Tobe Awaka, Jaylin Sellers ruled out today (half of how he's actually play"
  },
  "Matisse Thybulle|ast|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -133742,7 +134158,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -133763,6 +134180,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -133778,6 +134198,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -133823,7 +134244,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -133834,7 +134255,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.045 assists/min (90% this season's 0.040 over 23 games, 10% prior 0.084); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0."
  },
  "Matisse Thybulle|fg3m|401937115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -133855,7 +134276,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:46 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -133886,6 +134308,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -133907,6 +134333,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -133976,7 +134403,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -133987,7 +134414,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.066 3-pointers made/min (94% this season's 0.065 over 23 games, 6% prior 0.072); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Matisse Thybulle|pra|401937115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -134008,7 +134435,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:46 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -134029,6 +134457,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 9.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -134050,6 +134482,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 8.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -134119,7 +134552,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -134130,7 +134563,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.448 pts+reb+ast/min (94% this season's 0.436 over 23 games, 6% prior 0.614); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points)."
  },
  "Matisse Thybulle|pr|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -134153,11 +134586,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -134173,6 +134610,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 6.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -134242,7 +134680,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -134253,7 +134691,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.405 pts+reb/min (94% this season's 0.396 over 23 games, 6% prior 0.530); context: home +1%, rest +1%, shared production on LAL +4%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Matisse Thybulle|pts|401937115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5454545454545454,
@@ -134274,7 +134712,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -134295,6 +134734,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 0.5,
+   "prizepicks": 3.0
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -134322,6 +134766,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -134391,7 +134836,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -134402,7 +134847,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.305 points/min (90% this season's 0.296 over 23 games, 10% prior 0.396); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Matisse Thybulle|reb|401937115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -134423,11 +134868,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 2.5
@@ -134443,6 +134892,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 3.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -134508,7 +134958,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -157387,7 +157837,7 @@
   "why": "23.2 min (recent 24.1, \u22120.5 team-minutes adjustment); \u00d7 0.252 rebounds/min (61% this season's 0.235 over 19 games, 39% prior 0.268); context: home +1%, rest +1%, shared production on SAC \u22123%; calibration +0.0; injury news: -0.8 with Jonathan Mogbo ruled out today (half of how he's actually played without him)."
  },
  "Quentin Grimes|ast|401937115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5872,
@@ -157408,7 +157858,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -157434,6 +157885,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -157449,6 +157903,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -157518,7 +157973,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -157529,7 +157984,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.106 assists/min (89% this season's 0.105 over 21 games, 11% prior 0.114); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0."
  },
  "Quentin Grimes|fg3m|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -157550,7 +158005,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -157581,6 +158037,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -157596,6 +158055,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.4,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -157665,7 +158125,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -157676,7 +158136,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.062 3-pointers made/min (93% this season's 0.063 over 21 games, 7% prior 0.065); context: home +1%, rest +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Quentin Grimes|pa|401937115": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -157697,11 +158157,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -157717,6 +158181,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 12.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -157786,7 +158251,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -157797,7 +158262,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.529 pts+ast/min (93% this season's 0.526 over 21 games, 7% prior 0.596); context: home +1%, rest +1%, shared production on LAL +7%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Quentin Grimes|pra|401937115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -157818,7 +158283,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 01:36 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -157844,6 +158310,10 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -157865,6 +158335,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 12.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -157930,7 +158401,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -157941,7 +158412,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.632 pts+reb+ast/min (93% this season's 0.628 over 21 games, 7% prior 0.731); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Quentin Grimes|pr|401937115": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [
    "no stake yet: picks like this are 10261/19967 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -157969,11 +158440,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:46 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -157989,6 +158464,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 12.1,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -158066,7 +158542,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -158077,7 +158553,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.526 pts+reb/min (93% this season's 0.523 over 21 games, 7% prior 0.617); context: home +1%, rest +1%, shared production on LAL +4%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points)."
  },
  "Quentin Grimes|pts|401937115": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [
    "no stake: 51% is a coin flip, even at a cheap price"
   ],
@@ -158101,11 +158577,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 15:12 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "fanduel": 9.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 14.5
@@ -158121,6 +158601,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 12.6,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -158186,7 +158667,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -158197,7 +158678,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.425 points/min (89% this season's 0.421 over 21 games, 11% prior 0.482); context: home +1%, rest +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Quentin Grimes|ra|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -158218,11 +158699,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -158238,6 +158723,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.5,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -158307,7 +158793,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -158318,7 +158804,7 @@
   "why": "25.0 min (recent 26.1, \u22120.6 team-minutes adjustment with Luka Doncic out); \u00d7 0.213 reb+ast/min (84% this season's 0.206 over 21 games, 16% prior 0.249); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +4%; calibration +0.0."
  },
  "Quentin Grimes|reb|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -158339,7 +158825,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -158365,6 +158852,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -158386,6 +158877,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -158455,7 +158947,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -166686,7 +167178,7 @@
   "why": "24.3 min (recent 24.9, \u22120.6 team-minutes adjustment); \u00d7 0.109 rebounds/min (59% this season's 0.117 over 17 games, 41% prior 0.107); context: pace vs MIA +1%, road \u22121%, rest +1%, opponent defense +1%, shared production on CLE +2%; calibration +0.0."
  },
  "Sandro Mamukelashvili|fg3m|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4067,
@@ -166707,7 +167199,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -166738,6 +167231,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -166753,6 +167249,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.0,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -166786,7 +167283,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -166797,7 +167294,7 @@
   "why": "17.4 min (recent 18.2, \u22120.4 team-minutes adjustment with Luka Doncic out); \u00d7 0.058 3-pointers made/min (94% this season's 0.059 over 23 games, 6% prior 0.067); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Sandro Mamukelashvili|pra|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -166818,11 +167315,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -166838,6 +167339,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.8,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -166903,7 +167405,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -166914,7 +167416,7 @@
   "why": "17.4 min (recent 18.2, \u22120.4 team-minutes adjustment with Luka Doncic out); \u00d7 0.695 pts+reb+ast/min (94% this season's 0.674 over 23 games, 6% prior 0.827); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +4%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Sandro Mamukelashvili|pr|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -166935,11 +167437,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.0
@@ -166955,6 +167461,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.4,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -167000,7 +167507,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -167011,7 +167518,7 @@
   "why": "17.4 min (recent 18.2, \u22120.4 team-minutes adjustment with Luka Doncic out); \u00d7 0.624 pts+reb/min (94% this season's 0.603 over 23 games, 6% prior 0.743); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +3%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Sandro Mamukelashvili|pts|401937115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [
    "OVER chance -2.8 pts (pattern)"
   ],
@@ -167034,11 +167541,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -167054,6 +167565,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -167119,7 +167631,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -167130,7 +167642,7 @@
   "why": "17.4 min (recent 18.2, \u22120.4 team-minutes adjustment with Luka Doncic out); \u00d7 0.421 points/min (90% this season's 0.403 over 23 games, 10% prior 0.514); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Sandro Mamukelashvili|reb|401937115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -167151,7 +167663,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:50 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -167177,6 +167690,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -167192,6 +167708,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -167261,7 +167778,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187145,7 +187662,7 @@
   "why": "33.9 min (recent 34.7, \u22120.8 team-minutes adjustment with Rayan Rupert out); \u00d7 0.169 rebounds/min (66% this season's 0.176 over 23 games, 34% prior 0.157); context: pace vs DET \u22121%, home +1%, rest +1%, opponent defense \u22123%, shared production on PHI \u22121%; calibration +0.0; injury news: +0.6 with Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without them)."
  },
  "Walker Kessler|ast|401937115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6463,
@@ -187166,7 +187683,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -187187,6 +187705,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -187202,6 +187723,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.9,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -187247,7 +187769,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187258,7 +187780,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.062 assists/min (90% this season's 0.060 over 22 games, 10% prior 0.069); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0."
  },
  "Walker Kessler|pa|401937115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [
    "-2.5 pts: pick follows the line's move (pattern)"
   ],
@@ -187281,11 +187803,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -187301,6 +187827,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.4,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -187346,7 +187873,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187357,7 +187884,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.474 pts+ast/min (94% this season's 0.471 over 22 games, 6% prior 0.478); context: home +1%, rest +1%, opponent defense \u22122%, shared production on LAL +7%; shot-zone matchup \u22121% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Walker Kessler|pra|401937115": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -187378,11 +187905,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 23:44 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 26.5
@@ -187398,6 +187929,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -187463,7 +187995,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187474,7 +188006,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.827 pts+reb+ast/min (94% this season's 0.823 over 22 games, 6% prior 0.847); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL +2%; shot-zone matchup \u22121% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Walker Kessler|pr|401937115": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -187495,11 +188027,15 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.5
@@ -187515,6 +188051,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 1.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -187584,7 +188121,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187595,7 +188132,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.765 pts+reb/min (94% this season's 0.763 over 22 games, 6% prior 0.778); context: home +1%, rest +1%, opponent defense \u22122%, shared production on LAL +2%; shot-zone matchup \u22121% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Walker Kessler|pts|401937115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5238095238095238,
@@ -187616,11 +188153,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 15:12 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "fanduel": 1.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 13.5
@@ -187636,6 +188177,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.5,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -187701,7 +188243,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187712,7 +188254,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.412 points/min (90% this season's 0.411 over 22 games, 10% prior 0.409); context: home +1%, rest +1%, opponent defense \u22122%, shared production on LAL +6%; shot-zone matchup \u22121% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Walker Kessler|ra|401937115": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -187733,11 +188275,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -187753,6 +188299,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -187818,7 +188365,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -187829,7 +188376,7 @@
   "why": "31.0 min (recent 32.4, \u22120.7 team-minutes adjustment with Luka Doncic out); \u00d7 0.417 reb+ast/min (85% this season's 0.412 over 22 games, 15% prior 0.438); context: home +1%, rest +1%, opponent defense \u22121%, shared production on LAL \u22121%; calibration +0.0."
  },
  "Walker Kessler|reb|401937115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -187850,7 +188397,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -187881,6 +188429,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 11.5,
@@ -187902,6 +188454,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.2,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -187971,7 +188524,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -192459,7 +193012,7 @@
   "why": "22.5 min (recent 23.3, \u22120.8 team-minutes adjustment); \u00d7 0.187 rebounds/min (79% this season's 0.198 over 22 games, 21% prior 0.166); context: home +1%, rest +1%, opponent defense +1%, shared production on DAL \u22123%; calibration +0.0."
  },
  "Ziaire Williams|ast|401937115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4673,
@@ -192480,7 +193033,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -192501,6 +193055,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -192516,6 +193073,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.6,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -192561,7 +193119,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -192572,7 +193130,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.066 assists/min (89% this season's 0.068 over 20 games, 11% prior 0.056); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +12%; calibration +0.0."
  },
  "Ziaire Williams|fg3m|401937115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -192593,7 +193151,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:41 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -192624,6 +193183,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -192645,6 +193208,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.8,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -192714,7 +193278,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -192725,7 +193289,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.078 3-pointers made/min (93% this season's 0.079 over 20 games, 7% prior 0.065); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +5%; shot-zone matchup \u22123% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Ziaire Williams|pra|401937115": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -192746,11 +193310,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 12:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -192766,6 +193334,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 7.3,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -192831,7 +193400,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -192842,7 +193411,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.608 pts+reb+ast/min (93% this season's 0.596 over 20 games, 7% prior 0.640); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +5%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Ziaire Williams|pr|401937115": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -192863,11 +193432,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 10:01 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -192883,6 +193456,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 5.7,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -192948,7 +193522,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -192959,7 +193533,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.542 pts+reb/min (93% this season's 0.528 over 20 games, 7% prior 0.584); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +4%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "Ziaire Williams|pts|401937115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -192980,11 +193554,15 @@
   "flip": null,
   "frozen_at": "2026-12-10 15:12 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "fanduel": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 9.5
@@ -193000,6 +193578,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 5.1,
   "out_ctx": [
    "Jaren Jackson Jr.",
    "Josh Green",
@@ -193065,7 +193644,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
@@ -193076,7 +193655,7 @@
   "why": "22.0 min (recent 23.0, \u22120.5 team-minutes adjustment with Luka Doncic out); \u00d7 0.425 points/min (89% this season's 0.411 over 20 games, 11% prior 0.440); context: home +1%, rest +1%, opponent defense +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "Ziaire Williams|reb|401937115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3761,
@@ -193097,7 +193676,8 @@
   "flip": null,
   "frozen_at": "2026-12-11 02:59 UTC",
   "game_id": 401937115,
-  "hit": null,
+  "graded_at": "2026-12-11 06:01 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -193123,6 +193703,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -193138,6 +193721,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.7,
   "out_ctx": [
    "Arthur Kaluma",
    "Chris Manon",
@@ -193207,7 +193791,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "LAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-11T03:00:00+00:00",
