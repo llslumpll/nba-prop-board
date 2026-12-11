@@ -4777,51 +4777,53 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5971,
-  "be_under": 0.4472,
+  "be_over": 0.5772,
+  "be_under": 0.4673,
   "best5": [
-   "ast:best5"
+   "ast:best5",
+   "ast:value"
   ],
   "best5_at": {
-   "ast:best5": "2026-12-11 15:41:05 UTC"
+   "ast:best5": "2026-12-11 15:41:05 UTC",
+   "ast:value": "2026-12-11 23:36:23 UTC"
   },
-  "blend_mean": 6.29,
+  "blend_mean": 6.18,
   "blend_w": 0.225,
-  "break_even": 0.5971,
+  "break_even": 0.5772,
   "call": "OVER",
-  "chance": 0.57,
-  "close_at": "2026-12-11 22:01 UTC",
+  "chance": 0.5545,
+  "close_at": "2026-12-11 23:36 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.575,
+  "close_mkt": 0.555,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-11 22:01 UTC",
+  "frozen_at": "2026-12-11 23:36 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": [
    [
     4,
-    0.84,
-    0.85
+    0.85,
+    0.86
    ],
    [
     6,
-    0.57,
-    0.58
+    0.55,
+    0.56
    ],
    [
     8,
-    0.28,
-    0.29
+    0.29,
+    0.3
    ],
    [
     10,
-    0.1,
-    0.11
+    0.11,
+    0.12
    ]
   ],
   "label": "lean",
@@ -4830,12 +4832,12 @@
   "lines": {
    "kalshi": 5.5
   },
-  "market_side": 0.575,
+  "market_side": 0.555,
   "mkt": {
    "kalshi": [
     5.5,
-    0.5971,
-    0.4472
+    0.5772,
+    0.4673
    ]
   },
   "move": null,
@@ -4919,7 +4921,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 10,
+  "updates": 11,
   "var": 8.372,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 0.183 assists/min (81% this season's 0.192 over 22 games, 19% prior 0.147); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22123%; calibration +0.0."
  },
@@ -8760,13 +8762,13 @@
  "Paul George|fg3m|401909456": {
   "actual": null,
   "adj": [],
-  "anchor": "kalshi",
-  "be_over": 0.542,
-  "be_under": 0.542,
+  "anchor": null,
+  "be_over": 0.4975,
+  "be_under": 0.5474,
   "best5": [],
   "blend_mean": 2.77,
   "blend_w": 0.225,
-  "break_even": 0.542,
+  "break_even": 0.5474,
   "call": "UNDER",
   "chance": 0.519,
   "close_at": "2026-12-11 22:56 UTC",
@@ -8777,14 +8779,14 @@
   "first_frozen_at": "2026-12-11 15:41 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-11 23:27 UTC",
+  "frozen_at": "2026-12-11 23:36 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.89,
+    0.9,
     0.91
    ],
    [
@@ -8810,10 +8812,9 @@
   ],
   "label": "lean",
   "line": 2.5,
-  "line_source": "prizepicks",
+  "line_source": "kalshi",
   "lines": {
-   "kalshi": 2.5,
-   "prizepicks": 2.5
+   "kalshi": 2.5
   },
   "market_side": 0.525,
   "mkt": {
@@ -8821,14 +8822,9 @@
     2.5,
     0.4975,
     0.5474
-   ],
-   "prizepicks": [
-    2.5,
-    0.542,
-    0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
@@ -8842,7 +8838,7 @@
   "proj_min": 31.0,
   "projected": 2.9,
   "role_gap": false,
-  "skip": "fg3m|prizepicks+kalshi",
+  "skip": "fg3m|kalshi|UNDER",
   "snaps": {
    "10am": {
     "at": "2026-12-11 16:01 UTC",
@@ -8893,7 +8889,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks+kalshi",
+  "src_key": "kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "BOS",
@@ -8901,7 +8897,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 7,
+  "updates": 8,
   "var": 4.532,
   "why": "31.0 min (recent 31.8, \u22120.8 team-minutes adjustment); \u00d7 0.095 3-pointers made/min (93% this season's 0.097 over 20 games, 7% prior 0.076); context: home +1%, rest +1%, shared production on BOS \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0."
  },
