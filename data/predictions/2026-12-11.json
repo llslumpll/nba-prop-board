@@ -72,6 +72,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6267,
+    "call": "OVER",
+    "chance": 0.5993,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.605,
+    "projected": 1.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -148,6 +160,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5174,
+    "line": 7.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 9.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -233,6 +257,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5145631067961165,
+    "call": "OVER",
+    "chance": 0.5065,
+    "line": 4.5,
+    "line_source": "fanduel",
+    "market_side": 0.4808,
+    "projected": 5.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -326,6 +362,18 @@
   "role_gap": false,
   "skip": "reb|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6561,
+    "call": "UNDER",
+    "chance": 0.6285,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.635,
+    "projected": 3.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -353,41 +401,71 @@
  "De'Aaron Fox|ast|401909456": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 5.66,
+  "blend_mean": 5.69,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5136,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5097,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.5,
+  "close_mkt": 0.495,
   "date": "2026-12-11",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-11 06:21 UTC",
+  "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-11 06:21 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    2,
+    0.94,
+    0.98
+   ],
+   [
+    4,
+    0.76,
+    0.81
+   ],
+   [
+    6,
+    0.5,
+    0.51
+   ],
+   [
+    8,
+    0.18,
+    0.23
+   ]
+  ],
   "label": "lean",
   "line": 5.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 5.5,
    "prizepicks": 5.5
   },
-  "market_side": null,
+  "market_side": 0.495,
   "mkt": {
+   "kalshi": [
+    5.5,
+    0.5275,
+    0.5175
+   ],
    "prizepicks": [
     5.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -403,6 +481,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5097,
+    "line": 5.5,
+    "line_source": "prizepicks",
+    "market_side": 0.495,
+    "projected": 5.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -418,7 +508,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "ast",
   "status": "pending",
   "team": "SAS",
@@ -426,6 +516,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 6.637,
   "why": "29.7 min (recent 30.8); \u00d7 0.194 assists/min (81% this season's 0.194 over 22 games, 19% prior 0.185); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on SAS \u22121%; calibration +0.0."
  },
@@ -434,42 +525,45 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
-  "be_under": 0.6561,
+  "be_under": 0.6463,
   "best5": [],
-  "blend_mean": 1.22,
+  "blend_mean": 1.24,
   "blend_w": 0.225,
-  "break_even": 0.6561,
+  "break_even": 0.6463,
   "call": "UNDER",
-  "chance": 0.6526,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.6487,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.63,
+  "close_mkt": 0.625,
   "date": "2026-12-11",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-11 15:41 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.66,
-    0.7
+    0.69,
+    0.71
    ],
    [
     2,
-    0.36,
+    0.37,
     0.38
    ],
    [
     3,
-    0.13,
-    0.17
+    0.12,
+    0.16
    ],
    [
     4,
-    0.02,
-    0.07
+    0.05,
+    0.06
    ],
    [
     5,
@@ -483,15 +577,15 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.63,
+  "market_side": 0.625,
   "mkt": {
    "kalshi": [
     1.5,
     0.3965,
-    0.6561
+    0.6463
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -507,6 +601,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6463,
+    "call": "UNDER",
+    "chance": 0.6487,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.625,
+    "projected": 1.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -528,6 +634,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 0.961,
   "why": "29.7 min (recent 30.8); \u00d7 0.036 3-pointers made/min (88% this season's 0.029 over 22 games, 12% prior 0.058); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on SAS \u22124%; calibration -0.0."
  },
@@ -586,6 +693,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5109,
+    "line": 19.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 18.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -663,6 +782,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5096,
+    "line": 23.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 22.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -693,12 +824,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "combos:best5"
-  ],
-  "best5_at": {
-   "combos:best5": "2026-12-11 15:01:11 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 16.94,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -744,6 +871,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5029,
+    "line": 17.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 16.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -829,6 +968,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.576271186440678,
+    "call": "UNDER",
+    "chance": 0.533,
+    "line": 13.5,
+    "line_source": "fanduel",
+    "market_side": 0.5379,
+    "projected": 13.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -906,6 +1057,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5022,
+    "line": 9.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 9.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1013,6 +1176,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5038,
+    "line": 3.5,
+    "line_source": "prizepicks",
+    "market_side": 0.505,
+    "projected": 3.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1091,6 +1266,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5004,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 07:58 UTC",
     "best5": [
@@ -1195,6 +1382,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6267,
+    "call": "OVER",
+    "chance": 0.6005,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.605,
+    "projected": 2.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -1274,6 +1473,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5125,
+    "line": 17.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 18.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1351,6 +1562,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.512,
+    "line": 20.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 21.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1430,6 +1653,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5098,
+    "line": 16.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 16.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1516,6 +1751,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5652173913043478,
+    "call": "UNDER",
+    "chance": 0.5045,
+    "line": 12.5,
+    "line_source": "fanduel",
+    "market_side": 0.5282,
+    "projected": 13.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -1593,6 +1840,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5103,
+    "line": 7.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 8.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 12:01 UTC",
     "best5": [],
@@ -1622,19 +1881,22 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4874,
-  "be_under": 0.5673,
+  "be_under": 0.5574,
   "best5": [],
-  "blend_mean": 3.47,
+  "blend_mean": 3.49,
   "blend_w": 0.225,
-  "break_even": 0.5673,
+  "break_even": 0.5574,
   "call": "UNDER",
-  "chance": 0.5421,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5382,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.54,
+  "close_mkt": 0.535,
   "date": "2026-12-11",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-11 15:41 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -1646,12 +1908,12 @@
    ],
    [
     4,
-    0.45,
+    0.46,
     0.47
    ],
    [
     6,
-    0.12,
+    0.13,
     0.16
    ],
    [
@@ -1666,15 +1928,15 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.54,
+  "market_side": 0.535,
   "mkt": {
    "kalshi": [
     3.5,
     0.4874,
-    0.5673
+    0.5574
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
@@ -1690,6 +1952,18 @@
   "role_gap": false,
   "skip": "reb|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5574,
+    "call": "UNDER",
+    "chance": 0.5382,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.535,
+    "projected": 3.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -1711,6 +1985,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 3.227,
   "why": "30.1 min (recent 30.9, \u22120.8 team-minutes adjustment); \u00d7 0.116 rebounds/min (66% this season's 0.106 over 23 games, 34% prior 0.131); context: home +1%, rest +1%, shared production on BOS \u22124%; calibration +0.0."
  },
@@ -1789,6 +2064,21 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "ast:best5",
+     "ast:value"
+    ],
+    "break_even": 0.7244,
+    "call": "OVER",
+    "chance": 0.7068,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.695,
+    "projected": 2.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [
@@ -1894,6 +2184,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6168,
+    "call": "OVER",
+    "chance": 0.5783,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.595,
+    "projected": 1.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -1970,6 +2272,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5017,
+    "line": 14.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 14.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2049,6 +2363,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5003,
+    "line": 18.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 18.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2131,6 +2457,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "combos:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5098,
+    "line": 16.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 15.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -2218,6 +2558,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.576271186440678,
+    "call": "OVER",
+    "chance": 0.5357,
+    "line": 11.5,
+    "line_source": "fanduel",
+    "market_side": 0.5379,
+    "projected": 12.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2295,6 +2647,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5023,
+    "line": 6.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2376,6 +2740,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5169,
+    "line": 4.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 3.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -2454,6 +2832,18 @@
   "role_gap": false,
   "skip": "ast|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5052,
+    "line": 4.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2555,6 +2945,18 @@
   "role_gap": false,
   "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5847,
+    "line": 1.5,
+    "line_source": "prizepicks",
+    "market_side": 0.555,
+    "projected": 1.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2635,6 +3037,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5002,
+    "line": 21.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 21.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2667,33 +3081,33 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 26.46,
+  "blend_mean": 27.24,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5016,
-  "close_at": "2026-12-11 15:41 UTC",
-  "close_line": 26.5,
+  "chance": 0.5109,
+  "close_at": "2026-12-11 16:01 UTC",
+  "close_line": 27.5,
   "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 28.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
   "kladder": [
    [
     25,
-    0.61,
-    0.63
+    0.54,
+    0.59
    ],
    [
     30,
-    0.38,
-    0.43
+    0.37,
+    0.39
    ],
    [
     35,
@@ -2702,26 +3116,26 @@
    ]
   ],
   "label": "lean",
-  "line": 26.5,
+  "line": 27.5,
   "line_source": "prizepicks",
   "lines": {
-   "kalshi": 29.5,
-   "prizepicks": 26.5
+   "kalshi": 24.5,
+   "prizepicks": 27.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
-    29.5,
-    0.4472,
-    0.6365
+    24.5,
+    0.6069,
+    0.4774
    ],
    "prizepicks": [
-    26.5,
+    27.5,
     0.542,
     0.542
    ]
   },
-  "move": -2.0,
+  "move": -1.0,
   "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
@@ -2737,6 +3151,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5109,
+    "line": 27.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 26.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2758,7 +3184,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 79.282,
   "why": "31.4 min (recent 22.4; the model had him at 22.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.910 pts+reb+ast/min (87% this season's 0.935 over 20 games, 13% prior 0.828); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22122%; shot-zone matchup \u22127% (where he scores vs where BOS gives up points); listed Day-To-Day."
  },
@@ -2817,6 +3243,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5052,
+    "line": 22.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 21.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2903,6 +3341,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5454545454545454,
+    "call": "UNDER",
+    "chance": 0.526,
+    "line": 18.5,
+    "line_source": "fanduel",
+    "market_side": 0.5101,
+    "projected": 16.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -2980,6 +3430,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5193,
+    "line": 5.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 13:40 UTC",
     "best5": [],
@@ -3008,28 +3470,28 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6069,
-  "be_under": 0.4572,
+  "be_over": 0.6168,
+  "be_under": 0.4472,
   "best5": [
    "ast:best5"
   ],
   "best5_at": {
    "ast:best5": "2026-12-11 15:41:05 UTC"
   },
-  "blend_mean": 6.29,
+  "blend_mean": 6.35,
   "blend_w": 0.225,
-  "break_even": 0.6069,
+  "break_even": 0.6168,
   "call": "OVER",
-  "chance": 0.57,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5778,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.575,
+  "close_mkt": 0.585,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -3037,22 +3499,22 @@
    [
     4,
     0.84,
-    0.86
+    0.87
    ],
    [
     6,
-    0.56,
-    0.59
+    0.57,
+    0.6
    ],
    [
     8,
-    0.28,
+    0.29,
     0.31
    ],
    [
     10,
-    0.1,
-    0.14
+    0.11,
+    0.12
    ]
   ],
   "label": "lean",
@@ -3061,12 +3523,12 @@
   "lines": {
    "kalshi": 5.5
   },
-  "market_side": 0.575,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     5.5,
-    0.6069,
-    0.4572
+    0.6168,
+    0.4472
    ]
   },
   "move": null,
@@ -3085,6 +3547,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "ast:best5"
+    ],
+    "break_even": 0.6168,
+    "call": "OVER",
+    "chance": 0.5778,
+    "line": 5.5,
+    "line_source": "kalshi",
+    "market_side": 0.585,
+    "projected": 6.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -3108,7 +3584,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 8.372,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 0.183 assists/min (81% this season's 0.192 over 22 games, 19% prior 0.147); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22123%; calibration +0.0."
  },
@@ -3116,42 +3592,42 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5772,
-  "be_under": 0.4673,
+  "be_over": 0.5673,
+  "be_under": 0.4774,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 2.93,
+  "blend_mean": 2.9,
   "blend_w": 0.225,
-  "break_even": 0.5772,
+  "break_even": 0.5673,
   "call": "OVER",
-  "chance": 0.5435,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5357,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.555,
+  "close_mkt": 0.545,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.88,
+    0.9,
     0.96
    ],
    [
     2,
-    0.71,
+    0.72,
     0.77
    ],
    [
     3,
-    0.55,
-    0.56
+    0.54,
+    0.55
    ],
    [
     4,
@@ -3161,7 +3637,7 @@
    [
     5,
     0.16,
-    0.18
+    0.17
    ]
   ],
   "label": "lean",
@@ -3170,12 +3646,12 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.555,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     2.5,
-    0.5772,
-    0.4673
+    0.5673,
+    0.4774
    ]
   },
   "move": null,
@@ -3194,6 +3670,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5673,
+    "call": "OVER",
+    "chance": 0.5357,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.545,
+    "projected": 2.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -3217,7 +3705,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 3.253,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 0.081 3-pointers made/min (88% this season's 0.081 over 22 games, 12% prior 0.085); context: home +1%, rest +1%, shared production on BOS \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0."
  },
@@ -3273,6 +3761,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5056,
+    "line": 31.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 32.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -3303,21 +3803,26 @@
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 39.47,
+  "best5": [
+   "combos:best5"
+  ],
+  "best5_at": {
+   "combos:best5": "2026-12-11 16:01:22 UTC"
+  },
+  "blend_mean": 39.18,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5011,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.512,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 39.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.52,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 39.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -3329,12 +3834,12 @@
    ],
    [
     40,
-    0.49,
-    0.5
+    0.47,
+    0.49
    ],
    [
     45,
-    0.29,
+    0.28,
     0.3
    ]
   ],
@@ -3345,12 +3850,12 @@
    "kalshi": 39.5,
    "prizepicks": 39.5
   },
-  "market_side": 0.505,
+  "market_side": 0.52,
   "mkt": {
    "kalshi": [
     39.5,
-    0.5175,
-    0.5275
+    0.5075,
+    0.5474
    ],
    "prizepicks": [
     39.5,
@@ -3374,6 +3879,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "combos:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.512,
+    "line": 39.5,
+    "line_source": "prizepicks",
+    "market_side": 0.52,
+    "projected": 39.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -3395,7 +3914,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 102.668,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 1.141 pts+reb+ast/min (88% this season's 1.155 over 22 games, 12% prior 1.054); context: home +1%, rest +1%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points)."
  },
@@ -3451,6 +3970,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5092,
+    "line": 32.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 33.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -3536,6 +4067,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5614035087719298,
+    "call": "OVER",
+    "chance": 0.5329,
+    "line": 24.5,
+    "line_source": "fanduel",
+    "market_side": 0.5241,
+    "projected": 25.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -3617,6 +4160,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5022,
+    "line": 13.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 13.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -3648,24 +4203,28 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4975,
-  "be_under": 0.5474,
-  "best5": [],
-  "best5_at": {},
-  "blend_mean": 7.64,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2026-12-11 16:01:22 UTC"
+  },
+  "blend_mean": 7.4,
   "blend_w": 0.225,
-  "break_even": 0.5474,
-  "call": "UNDER",
-  "chance": 0.5209,
-  "close_at": "2026-12-11 15:41 UTC",
-  "close_line": 7.5,
-  "close_mkt": 0.525,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5143,
+  "close_at": "2026-12-11 16:01 UTC",
+  "close_line": 7.0,
+  "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -3677,8 +4236,8 @@
    ],
    [
     6,
-    0.72,
-    0.73
+    0.73,
+    0.74
    ],
    [
     8,
@@ -3687,7 +4246,7 @@
    ],
    [
     10,
-    0.23,
+    0.24,
     0.26
    ],
    [
@@ -3697,21 +4256,27 @@
    ]
   ],
   "label": "lean",
-  "line": 7.5,
-  "line_source": "kalshi",
+  "line": 7.0,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 7.5
+   "kalshi": 7.5,
+   "prizepicks": 7.0
   },
-  "market_side": 0.525,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     7.5,
     0.4975,
     0.5474
+   ],
+   "prizepicks": [
+    7.0,
+    0.542,
+    0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -0.5,
+  "move_dir": "against",
   "opp": "SAS",
   "out_ctx": [
    "Jayden Quaintance",
@@ -3724,8 +4289,22 @@
   "proj_min": 34.8,
   "projected": 7.7,
   "role_gap": false,
-  "skip": "reb|kalshi|UNDER",
+  "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5143,
+    "line": 7.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 7.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -3739,7 +4318,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "reb",
   "status": "pending",
   "team": "BOS",
@@ -3747,7 +4326,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 10.954,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 0.225 rebounds/min (65% this season's 0.208 over 22 games, 35% prior 0.244); context: home +1%, rest +1%, shared production on BOS \u22124%; calibration +0.0."
  },
@@ -3755,37 +4334,37 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5474,
-  "be_under": 0.4975,
+  "be_over": 0.5574,
+  "be_under": 0.4874,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 0.82,
+  "blend_mean": 0.84,
   "blend_w": 0.225,
-  "break_even": 0.5474,
+  "break_even": 0.5574,
   "call": "OVER",
-  "chance": 0.5045,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5126,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 0.5,
-  "close_mkt": 0.525,
+  "close_mkt": 0.535,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 0.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.52,
-    0.53
+    0.53,
+    0.54
    ],
    [
     2,
-    0.2,
-    0.23
+    0.22,
+    0.24
    ],
    [
     3,
@@ -3804,12 +4383,12 @@
   "lines": {
    "kalshi": 0.5
   },
-  "market_side": 0.525,
+  "market_side": 0.535,
   "mkt": {
    "kalshi": [
     0.5,
-    0.5474,
-    0.4975
+    0.5574,
+    0.4874
    ]
   },
   "move": null,
@@ -3828,6 +4407,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5574,
+    "call": "OVER",
+    "chance": 0.5126,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.535,
+    "projected": 0.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -3851,7 +4442,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 0.895,
   "why": "13.7 min (recent 14.1, \u22120.4 team-minutes adjustment); \u00d7 0.050 3-pointers made/min (88% this season's 0.052 over 22 games, 12% prior 0.043); context: home +1%, rest +1%, opponent defense \u22121%, shared production on BOS \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0."
  },
@@ -3912,6 +4503,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "combos:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5052,
+    "line": 7.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 7.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -3999,6 +4604,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.576271186440678,
+    "call": "UNDER",
+    "chance": 0.5301,
+    "line": 4.5,
+    "line_source": "fanduel",
+    "market_side": 0.5379,
+    "projected": 4.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4081,6 +4698,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5331,
+    "line": 3.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 2.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 13:40 UTC",
     "best5": [
@@ -4164,6 +4795,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5093,
+    "line": 2.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 2.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -4242,6 +4887,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5181,
+    "line": 16.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 17.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4320,6 +4977,18 @@
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5043,
+    "line": 9.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 11.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4397,6 +5066,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5098,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -4478,6 +5159,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5158,
+    "line": 13.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 12.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4559,6 +5252,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5115,
+    "line": 12.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 11.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -4647,6 +5352,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5689655172413793,
+    "call": "UNDER",
+    "chance": 0.5327,
+    "line": 5.5,
+    "line_source": "fanduel",
+    "market_side": 0.5323,
+    "projected": 5.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4729,6 +5446,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "combos:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5169,
+    "line": 8.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 7.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -4813,6 +5544,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.52,
+    "line": 7.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.7,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -4845,36 +5590,39 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.5673,
-  "be_under": 0.4874,
+  "be_under": 0.4774,
   "best5": [
    "ast:best5"
   ],
   "best5_at": {
    "ast:best5": "2026-12-11 15:41:05 UTC"
   },
-  "blend_mean": 1.93,
+  "blend_mean": 1.94,
   "blend_w": 0.225,
   "break_even": 0.5673,
   "call": "OVER",
-  "chance": 0.534,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5379,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.54,
+  "close_mkt": 0.545,
   "date": "2026-12-11",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-11 15:41 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.53,
+    0.54,
     0.55
    ],
    [
     4,
-    0.11,
+    0.09,
     0.14
    ],
    [
@@ -4889,15 +5637,15 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.54,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     1.5,
     0.5673,
-    0.4874
+    0.4774
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
@@ -4913,6 +5661,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "ast:best5"
+    ],
+    "break_even": 0.5673,
+    "call": "OVER",
+    "chance": 0.5379,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.545,
+    "projected": 1.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [
@@ -4936,6 +5698,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 2.502,
   "why": "24.4 min (recent 25.0, \u22120.6 team-minutes adjustment); \u00d7 0.076 assists/min (82% this season's 0.081 over 23 games, 18% prior 0.066); context: home +1%, rest +1%, shared production on BOS \u22123%; calibration +0.0."
  },
@@ -4991,6 +5754,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5107,
+    "line": 11.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 12.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5067,6 +5842,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5149,
+    "line": 18.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 19.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5143,6 +5930,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5151,
+    "line": 16.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 18.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5228,6 +6027,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5495495495495496,
+    "call": "OVER",
+    "chance": 0.5271,
+    "line": 9.5,
+    "line_source": "fanduel",
+    "market_side": 0.5142,
+    "projected": 10.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5305,6 +6116,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5105,
+    "line": 8.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 9.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5333,41 +6156,61 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2026-12-11 13:21:17 UTC"
-  },
-  "blend_mean": 7.13,
+  "be_over": 0.4371,
+  "be_under": 0.6069,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 7.26,
   "blend_w": 0.225,
-  "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5112,
-  "close_at": "2026-12-11 10:21 UTC",
-  "close_line": 6.5,
-  "close_mkt": null,
+  "break_even": 0.6069,
+  "call": "UNDER",
+  "chance": 0.5779,
+  "close_at": "2026-12-11 16:01 UTC",
+  "close_line": 7.5,
+  "close_mkt": 0.585,
   "date": "2026-12-11",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-11 10:21 UTC",
+  "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-11 10:21 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    4,
+    0.87,
+    0.89
+   ],
+   [
+    6,
+    0.66,
+    0.68
+   ],
+   [
+    8,
+    0.41,
+    0.42
+   ],
+   [
+    10,
+    0.22,
+    0.24
+   ]
+  ],
   "label": "lean",
-  "line": 6.5,
-  "line_source": "prizepicks",
+  "line": 7.5,
+  "line_source": "kalshi",
   "lines": {
-   "prizepicks": 6.5
+   "kalshi": 7.5
   },
-  "market_side": null,
+  "market_side": 0.585,
   "mkt": {
-   "prizepicks": [
-    6.5,
-    0.542,
-    0.542
+   "kalshi": [
+    7.5,
+    0.4371,
+    0.6069
    ]
   },
   "move": null,
@@ -5384,8 +6227,20 @@
   "proj_min": 24.4,
   "projected": 7.5,
   "role_gap": false,
-  "skip": null,
+  "skip": "reb|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6069,
+    "call": "UNDER",
+    "chance": 0.5779,
+    "line": 7.5,
+    "line_source": "kalshi",
+    "market_side": 0.585,
+    "projected": 7.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 10:21 UTC",
     "best5": [
@@ -5401,7 +6256,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "reb",
   "status": "pending",
   "team": "BOS",
@@ -5409,6 +6264,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 15.624,
   "why": "24.4 min (recent 25.0, \u22120.6 team-minutes adjustment); \u00d7 0.315 rebounds/min (66% this season's 0.308 over 23 games, 34% prior 0.318); context: home +1%, rest +1%, opponent defense \u22121%, shared production on BOS \u22124%; calibration +0.0."
  },
@@ -5416,7 +6272,7 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4874,
+  "be_over": 0.4774,
   "be_under": 0.5673,
   "best5": [
    "ast:best5"
@@ -5424,20 +6280,20 @@
   "best5_at": {
    "ast:best5": "2026-12-11 15:41:05 UTC"
   },
-  "blend_mean": 3.59,
+  "blend_mean": 3.58,
   "blend_w": 0.225,
   "break_even": 0.5673,
   "call": "UNDER",
-  "chance": 0.5248,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5286,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.54,
+  "close_mkt": 0.545,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 12:01 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -5450,17 +6306,17 @@
    [
     4,
     0.45,
-    0.47
+    0.46
    ],
    [
     6,
-    0.15,
-    0.16
+    0.14,
+    0.15
    ],
    [
     8,
     0.02,
-    0.05
+    0.04
    ]
   ],
   "label": "lean",
@@ -5469,11 +6325,11 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.54,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     3.5,
-    0.4874,
+    0.4774,
     0.5673
    ]
   },
@@ -5493,6 +6349,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "ast:best5"
+    ],
+    "break_even": 0.5673,
+    "call": "UNDER",
+    "chance": 0.5286,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.545,
+    "projected": 3.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 12:01 UTC",
     "best5": [],
@@ -5514,7 +6384,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 4.404,
   "why": "31.0 min (recent 31.8, \u22120.8 team-minutes adjustment); \u00d7 0.126 assists/min (89% this season's 0.128 over 20 games, 11% prior 0.117); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22123%; calibration +0.0."
  },
@@ -5596,6 +6466,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5673,
+    "call": "UNDER",
+    "chance": 0.5305,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.54,
+    "projected": 2.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -5627,40 +6509,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 21.86,
+  "blend_mean": 21.08,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5113,
-  "close_at": "2026-12-11 15:41 UTC",
-  "close_line": 21.5,
+  "chance": 0.5187,
+  "close_at": "2026-12-11 16:01 UTC",
+  "close_line": 20.5,
   "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 20.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 21.5,
+  "line": 20.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 21.5
+   "prizepicks": 20.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    21.5,
+    20.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "agree",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
    "Jayden Quaintance",
@@ -5675,6 +6557,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5187,
+    "line": 20.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 23.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5696,7 +6590,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 86.047,
   "why": "31.0 min (recent 31.8, \u22120.8 team-minutes adjustment); \u00d7 0.730 pts+ast/min (93% this season's 0.736 over 20 games, 7% prior 0.645); context: home +1%, rest +1%, shared production on BOS +1%; calibration -0.0."
  },
@@ -5777,6 +6671,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5162,
+    "line": 26.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 28.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5854,6 +6760,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5166,
+    "line": 22.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 24.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -5939,6 +6857,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5652173913043478,
+    "call": "OVER",
+    "chance": 0.5483,
+    "line": 16.5,
+    "line_source": "fanduel",
+    "market_side": 0.5282,
+    "projected": 19.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6016,6 +6946,18 @@
   "role_gap": false,
   "skip": "ra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.51,
+    "line": 8.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 9.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6093,6 +7035,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5028,
+    "line": 5.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -6171,6 +7125,18 @@
   "role_gap": false,
   "skip": "ast|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5037,
+    "line": 4.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6273,6 +7239,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6069,
+    "call": "UNDER",
+    "chance": 0.5875,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.585,
+    "projected": 2.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -6349,6 +7327,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5134,
+    "line": 17.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 19.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6425,6 +7415,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5179,
+    "line": 20.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 22.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6504,6 +7506,18 @@
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5142,
+    "line": 16.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 18.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6590,6 +7604,18 @@
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5283018867924528,
+    "call": "OVER",
+    "chance": 0.5122,
+    "line": 13.5,
+    "line_source": "fanduel",
+    "market_side": 0.4939,
+    "projected": 15.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6667,6 +7693,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5064,
+    "line": 3.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 3.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 13:40 UTC",
     "best5": [],
@@ -6748,6 +7786,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5021,
+    "line": 1.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 1.8,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -6828,6 +7880,18 @@
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5063,
+    "line": 5.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -6909,6 +7973,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "ast:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5209,
+    "line": 6.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -6940,26 +8018,29 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
-  "be_under": 0.6365,
+  "be_under": 0.6267,
   "best5": [],
-  "blend_mean": 2.25,
+  "blend_mean": 2.26,
   "blend_w": 0.225,
-  "break_even": 0.6365,
+  "break_even": 0.6267,
   "call": "UNDER",
-  "chance": 0.6172,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.6133,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.61,
+  "close_mkt": 0.605,
   "date": "2026-12-11",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-11 15:41 UTC",
+  "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.85,
+    0.86,
     0.88
    ],
    [
@@ -6969,7 +8050,7 @@
    ],
    [
     3,
-    0.38,
+    0.39,
     0.4
    ],
    [
@@ -6979,7 +8060,7 @@
    ],
    [
     5,
-    0.09,
+    0.07,
     0.13
    ]
   ],
@@ -6989,15 +8070,15 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.61,
+  "market_side": 0.605,
   "mkt": {
    "kalshi": [
     2.5,
     0.4168,
-    0.6365
+    0.6267
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -7013,6 +8094,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6267,
+    "call": "UNDER",
+    "chance": 0.6133,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.605,
+    "projected": 2.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -7034,6 +8127,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 2.621,
   "why": "31.1 min (recent 32.3); \u00d7 0.073 3-pointers made/min (89% this season's 0.081 over 24 games, 11% prior 0.044); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on SAS \u22124%; calibration -0.0."
  },
@@ -7092,6 +8186,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5184,
+    "line": 24.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 22.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7169,6 +8275,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5223,
+    "line": 30.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 27.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7253,6 +8371,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "combos:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.517,
+    "line": 23.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 21.5,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7339,6 +8471,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.5454545454545454,
+    "call": "UNDER",
+    "chance": 0.5248,
+    "line": 17.5,
+    "line_source": "fanduel",
+    "market_side": 0.5101,
+    "projected": 16.1,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7417,6 +8561,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.509,
+    "line": 12.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 11.4,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -7455,20 +8611,20 @@
   "best5_at": {
    "reb:best5": "2026-12-11 06:21:16 UTC"
   },
-  "blend_mean": 5.69,
+  "blend_mean": 5.75,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5215,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.5137,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.495,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
@@ -7476,22 +8632,22 @@
    [
     2,
     0.95,
-    0.96
+    0.97
    ],
    [
     4,
-    0.76,
+    0.77,
     0.8
    ],
    [
     6,
-    0.49,
-    0.5
+    0.5,
+    0.51
    ],
    [
     8,
     0.22,
-    0.24
+    0.25
    ]
   ],
   "label": "lean",
@@ -7501,12 +8657,12 @@
    "kalshi": 5.5,
    "prizepicks": 5.5
   },
-  "market_side": 0.505,
+  "market_side": 0.495,
   "mkt": {
    "kalshi": [
     5.5,
-    0.5175,
-    0.5275
+    0.5275,
+    0.5175
    ],
    "prizepicks": [
     5.5,
@@ -7530,6 +8686,20 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5137,
+    "line": 5.5,
+    "line_source": "prizepicks",
+    "market_side": 0.495,
+    "projected": 5.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [
@@ -7553,7 +8723,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 8.053,
   "why": "31.1 min (recent 32.3); \u00d7 0.175 rebounds/min (67% this season's 0.179 over 24 games, 33% prior 0.161); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on SAS \u22121%; calibration +0.0."
  },
@@ -7609,6 +8779,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5146,
+    "line": 3.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 2.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7637,38 +8819,41 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4371,
-  "be_under": 0.6069,
+  "be_over": 0.4269,
+  "be_under": 0.6168,
   "best5": [],
-  "blend_mean": 2.39,
+  "blend_mean": 2.35,
   "blend_w": 0.225,
-  "break_even": 0.6069,
+  "break_even": 0.6168,
   "call": "UNDER",
-  "chance": 0.5968,
-  "close_at": "2026-12-11 15:41 UTC",
+  "chance": 0.6045,
+  "close_at": "2026-12-11 16:01 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.585,
+  "close_mkt": 0.595,
   "date": "2026-12-11",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-11 15:41 UTC",
+  "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-11 15:41 UTC",
+  "frozen_at": "2026-12-11 16:01 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.85,
-    0.92
+    0.87,
+    0.9
    ],
    [
     2,
-    0.6,
+    0.62,
     0.67
    ],
    [
     3,
-    0.41,
-    0.42
+    0.4,
+    0.41
    ],
    [
     4,
@@ -7677,8 +8862,8 @@
    ],
    [
     5,
-    0.02,
-    0.11
+    0.05,
+    0.13
    ]
   ],
   "label": "lean",
@@ -7687,15 +8872,15 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.585,
+  "market_side": 0.595,
   "mkt": {
    "kalshi": [
     2.5,
-    0.4371,
-    0.6069
+    0.4269,
+    0.6168
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -7711,6 +8896,18 @@
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.6168,
+    "call": "UNDER",
+    "chance": 0.6045,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.595,
+    "projected": 2.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 15:41 UTC",
     "best5": [],
@@ -7732,6 +8929,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 3.439,
   "why": "32.0 min (recent 33.2); \u00d7 0.070 3-pointers made/min (88% this season's 0.071 over 23 games, 12% prior 0.070); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense +4%, shared production on SAS \u22124%; calibration -0.0; listed Day-To-Day."
  },
@@ -7787,6 +8985,18 @@
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5097,
+    "line": 33.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 31.9,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7863,6 +9073,18 @@
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5086,
+    "line": 45.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 44.2,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -7939,6 +9161,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5071,
+    "line": 42.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 41.3,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -8024,6 +9258,18 @@
   "role_gap": false,
   "skip": "pts|fanduel",
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.576271186440678,
+    "call": "UNDER",
+    "chance": 0.5441,
+    "line": 30.5,
+    "line_source": "fanduel",
+    "market_side": 0.5379,
+    "projected": 28.6,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -8101,6 +9347,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5056,
+    "line": 15.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 15.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
@@ -8177,6 +9435,18 @@
   "role_gap": false,
   "skip": null,
   "snaps": {
+   "10am": {
+    "at": "2026-12-11 16:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5065,
+    "line": 12.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 12.0,
+    "units": 0.0
+   },
    "open": {
     "at": "2026-12-11 06:21 UTC",
     "best5": [],
