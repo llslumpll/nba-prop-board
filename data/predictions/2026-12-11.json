@@ -407,22 +407,22 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.3659,
-  "be_under": 0.6855,
+  "be_under": 0.705,
   "best5": [],
-  "blend_mean": 2.96,
+  "blend_mean": 2.91,
   "blend_w": 0.225,
-  "break_even": 0.6855,
+  "break_even": 0.705,
   "call": "UNDER",
-  "chance": 0.663,
-  "close_at": "2026-12-12 00:31 UTC",
+  "chance": 0.6707,
+  "close_at": "2026-12-12 00:41 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.66,
+  "close_mkt": 0.67,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 15:41 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-12 00:31 UTC",
+  "frozen_at": "2026-12-12 00:41 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -434,12 +434,12 @@
    ],
    [
     4,
-    0.33,
+    0.31,
     0.35
    ],
    [
     6,
-    0.1,
+    0.09,
     0.12
    ]
   ],
@@ -449,12 +449,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.66,
+  "market_side": 0.67,
   "mkt": {
    "kalshi": [
     3.5,
     0.3659,
-    0.6855
+    0.705
    ]
   },
   "move": 0.0,
@@ -532,7 +532,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 21,
+  "updates": 22,
   "var": 5.931,
   "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.189 rebounds/min (67% this season's 0.196 over 24 games, 33% prior 0.178); context: home +1%, rest +1%, shared production on BOS \u22124%; calibration +0.0; injury news: -0.4 with Amari Williams ruled out today (half of how he's actually played without him)."
  },
@@ -3265,12 +3265,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "combos:best5"
-  ],
-  "best5_at": {
-   "combos:best5": "2026-12-12 00:27:47 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 15.99,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -3810,7 +3806,12 @@
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
+  "best5": [
+   "ast:best5"
+  ],
+  "best5_at": {
+   "ast:best5": "2026-12-12 00:41:16 UTC"
+  },
   "blend_mean": 3.77,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -4212,24 +4213,24 @@
  "Dylan Harper|pra|401909456": {
   "actual": null,
   "adj": [],
-  "anchor": "kalshi",
+  "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 23.63,
+  "blend_mean": 23.35,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5388,
-  "close_at": "2026-12-12 00:36 UTC",
-  "close_line": 24.5,
-  "close_mkt": 0.53,
+  "chance": 0.5068,
+  "close_at": "2026-12-12 00:41 UTC",
+  "close_line": 23.5,
+  "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 28.5,
   "flip": null,
-  "frozen_at": "2026-12-12 00:36 UTC",
+  "frozen_at": "2026-12-12 00:41 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": false,
@@ -4247,7 +4248,7 @@
    [
     30,
     0.25,
-    0.27
+    0.26
    ],
    [
     35,
@@ -4256,13 +4257,13 @@
    ]
   ],
   "label": "lean",
-  "line": 24.5,
+  "line": 23.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
-   "prizepicks": 24.5
+   "prizepicks": 23.5
   },
-  "market_side": 0.53,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     24.5,
@@ -4270,12 +4271,12 @@
     0.5574
    ],
    "prizepicks": [
-    24.5,
+    23.5,
     0.542,
     0.542
    ]
   },
-  "move": -4.0,
+  "move": -5.0,
   "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
@@ -4291,7 +4292,7 @@
   "proj_min": 27.2,
   "projected": 22.8,
   "role_gap": false,
-  "skip": null,
+  "skip": "pra|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-11 16:01 UTC",
@@ -4342,7 +4343,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks+kalshi",
+  "src_key": "prizepicks",
   "stat": "pra",
   "status": "pending",
   "team": "SAS",
@@ -4350,9 +4351,9 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 33,
+  "updates": 34,
   "var": 68.729,
-  "why": "27.2 min (recent 22.4; the model had him at 22.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.910 pts+reb+ast/min (87% this season's 0.935 over 20 games, 13% prior 0.828); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22122%; shot-zone matchup \u22127% (where he scores vs where BOS gives up points); listed Day-To-Day."
+  "why": "27.2 min (recent 22.4; the model had him at 22.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.910 pts+reb+ast/min (87% this season's 0.935 over 20 games, 13% prior 0.828); context: pace vs BOS \u22122%, road \u22121%, rest +1%, opponent defense \u22122%; shot-zone matchup \u22127% (where he scores vs where BOS gives up points)."
  },
  "Dylan Harper|pr|401909456": {
   "actual": null,
@@ -4360,7 +4361,12 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
+  "best5": [
+   "combos:best5"
+  ],
+  "best5_at": {
+   "combos:best5": "2026-12-12 00:41:16 UTC"
+  },
   "blend_mean": 20.16,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -4888,12 +4894,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "ast:best5"
-  ],
-  "best5_at": {
-   "ast:best5": "2026-12-11 15:41:05 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 6.27,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -5194,40 +5196,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 31.6,
+  "blend_mean": 32.38,
   "blend_w": 0.225,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5032,
-  "close_at": "2026-12-12 00:21 UTC",
-  "close_line": 31.5,
+  "call": "UNDER",
+  "chance": 0.5039,
+  "close_at": "2026-12-12 00:41 UTC",
+  "close_line": 32.5,
   "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 31.5,
   "flip": null,
-  "frozen_at": "2026-12-12 00:21 UTC",
+  "frozen_at": "2026-12-12 00:41 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 31.5,
+  "line": 32.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 31.5
+   "prizepicks": 32.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    31.5,
+    32.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "SAS",
   "out_ctx": [
    "Amari Williams",
@@ -5242,7 +5244,7 @@
   "proj_min": 34.8,
   "projected": 31.9,
   "role_gap": false,
-  "skip": "pa|prizepicks|OVER",
+  "skip": "pa|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-11 16:01 UTC",
@@ -5301,7 +5303,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 9,
+  "updates": 10,
   "var": 81.521,
   "why": "34.8 min (recent 35.8, \u22120.9 team-minutes adjustment); \u00d7 0.924 pts+ast/min (88% this season's 0.948 over 22 games, 12% prior 0.811); context: home +1%, rest +1%, shared production on BOS +1%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); calibration -0.0; injury news: -0.3 with Amari Williams ruled out today (half of how he's actually played without him)."
  },
@@ -7111,8 +7113,12 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "best5_at": {},
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2026-12-12 00:41:16 UTC"
+  },
   "blend_mean": 4.89,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -7897,12 +7903,8 @@
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "ast:best5"
-  ],
-  "best5_at": {
-   "ast:best5": "2026-12-12 00:27:47 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 1.81,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -10330,20 +10332,20 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 21.69,
+  "blend_mean": 20.92,
   "blend_w": 0.225,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5081,
-  "close_at": "2026-12-12 00:27 UTC",
-  "close_line": 21.5,
+  "chance": 0.518,
+  "close_at": "2026-12-12 00:41 UTC",
+  "close_line": 20.5,
   "close_mkt": null,
   "date": "2026-12-11",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-11 06:21 UTC",
   "first_line": 20.5,
   "flip": null,
-  "frozen_at": "2026-12-12 00:27 UTC",
+  "frozen_at": "2026-12-12 00:41 UTC",
   "game_id": 401909456,
   "hit": null,
   "home": true,
@@ -10355,8 +10357,8 @@
    ],
    [
     20,
-    0.59,
-    0.6
+    0.58,
+    0.59
    ],
    [
     25,
@@ -10365,27 +10367,27 @@
    ]
   ],
   "label": "lean",
-  "line": 21.5,
+  "line": 20.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
-   "prizepicks": 21.5
+   "prizepicks": 20.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     19.5,
-    0.6168,
-    0.4269
+    0.6069,
+    0.4371
    ],
    "prizepicks": [
-    21.5,
+    20.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "agree",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
    "Amari Williams",
@@ -10459,7 +10461,7 @@
   "tip_utc": "2026-12-12T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 26,
+  "updates": 27,
   "var": 81.018,
   "why": "29.7 min (recent 30.5, \u22120.8 team-minutes adjustment); \u00d7 0.745 pts+reb+ast/min (89% this season's 0.735 over 24 games, 11% prior 0.788); context: home +1%, rest +1%, opponent defense \u22121%."
  },
@@ -11259,12 +11261,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2026-12-12 00:27:47 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 2.59,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -12474,7 +12472,12 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
+  "best5": [
+   "ast:best5"
+  ],
+  "best5_at": {
+   "ast:best5": "2026-12-12 00:41:16 UTC"
+  },
   "blend_mean": 3.13,
   "blend_w": 0.225,
   "break_even": 0.542,
@@ -13019,7 +13022,12 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
+  "best5": [
+   "combos:best5"
+  ],
+  "best5_at": {
+   "combos:best5": "2026-12-12 00:41:16 UTC"
+  },
   "blend_mean": 42.41,
   "blend_w": 0.225,
   "break_even": 0.542,
