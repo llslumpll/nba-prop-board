@@ -3043,7 +3043,7 @@
   "why": "24.3 min (recent 24.8, \u22120.5 team-minutes adjustment); \u00d7 0.178 rebounds/min (64% this season's 0.170 over 21 games, 36% prior 0.193); context: road \u22121%, opponent defense +1%, shared production on DEN +3%; calibration +0.0; injury news: +0.8 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
  "Aaron Wiggins|ast|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6757,
@@ -3064,7 +3064,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:53 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -3085,6 +3086,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -3100,6 +3104,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3171,7 +3176,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3182,7 +3187,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.088 assists/min (90% this season's 0.089 over 23 games, 10% prior 0.084); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on ATL +3%; calibration +0.0."
  },
  "Aaron Wiggins|fg3m|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -3203,7 +3208,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:34 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -3234,6 +3240,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 2.5,
@@ -3255,6 +3265,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3326,7 +3337,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3337,7 +3348,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.102 3-pointers made/min (94% this season's 0.107 over 23 games, 6% prior 0.070); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Aaron Wiggins|pa|401910097": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3358,11 +3369,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:25 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -3378,6 +3393,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 3.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3449,7 +3465,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3460,7 +3476,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.619 pts+ast/min (94% this season's 0.633 over 23 games, 6% prior 0.552); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Aaron Wiggins|pra|401910097": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3481,7 +3497,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:25 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -3502,6 +3519,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -3523,6 +3544,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3594,7 +3616,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3605,7 +3627,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.752 pts+reb+ast/min (94% this season's 0.762 over 23 games, 6% prior 0.701); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +2%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Aaron Wiggins|pr|401910097": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3623,11 +3645,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 04:25 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -3643,6 +3669,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3712,7 +3739,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3722,7 +3749,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.663 pts+reb/min (94% this season's 0.673 over 23 games, 6% prior 0.617); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +2%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Aaron Wiggins|pts|401910097": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -3745,7 +3772,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -3771,6 +3799,10 @@
   ],
   "label": "lean",
   "line": 15.0,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 3.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -3792,6 +3824,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 2.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3863,7 +3896,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3874,7 +3907,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.528 points/min (90% this season's 0.544 over 23 games, 10% prior 0.468); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Aaron Wiggins|ra|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3892,11 +3925,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 12:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.0
@@ -3912,6 +3949,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 2.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -3981,7 +4019,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -3991,7 +4029,7 @@
   "why": "27.4 min (recent 27.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.222 reb+ast/min (85% this season's 0.218 over 23 games, 15% prior 0.233); context: road \u22121%, rest +1%, opponent defense \u22122%; calibration +0.0."
  },
  "Aaron Wiggins|reb|401910097": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -4012,7 +4050,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -4038,6 +4077,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -4059,6 +4102,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 3.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -4130,7 +4174,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -26822,7 +26866,7 @@
   "why": "25.8 min (recent 26.5, \u22120.8 team-minutes adjustment with Luke Kennard out); \u00d7 0.135 rebounds/min (66% this season's 0.129 over 23 games, 34% prior 0.144); context: home +1%; calibration +0.0."
  },
  "Corey Kispert|ast|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4472,
@@ -26844,7 +26888,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26865,6 +26910,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -26880,6 +26928,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -26951,7 +27000,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -26962,7 +27011,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.075 assists/min (76% this season's 0.070 over 16 games, 24% prior 0.078); context: road \u22121%, rest +1%, shared production on ATL +3%; calibration +0.0."
  },
  "Corey Kispert|fg3m|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5872,
@@ -26984,7 +27033,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27015,6 +27065,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -27030,6 +27083,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27101,7 +27155,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27112,7 +27166,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.112 3-pointers made/min (84% this season's 0.127 over 16 games, 16% prior 0.074); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Corey Kispert|pa|401910097": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27133,11 +27187,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -27153,6 +27211,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27224,7 +27283,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27235,7 +27294,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.659 pts+ast/min (84% this season's 0.707 over 16 games, 16% prior 0.549); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.1."
  },
  "Corey Kispert|pra|401910097": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -27256,7 +27315,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 01:05 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -27277,6 +27337,10 @@
   ],
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -27298,6 +27362,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 4.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27367,7 +27432,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27378,7 +27443,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.824 pts+reb+ast/min (84% this season's 0.886 over 16 games, 16% prior 0.679); context: road \u22121%, rest +1%, shared production on ATL +2%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Corey Kispert|pr|401910097": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27399,11 +27464,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 22:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -27419,6 +27488,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 4.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27488,7 +27558,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27499,7 +27569,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.749 pts+reb/min (84% this season's 0.817 over 16 games, 16% prior 0.601); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Corey Kispert|pts|401910097": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -27522,6 +27592,7 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
+  "graded_at": "2026-12-13 05:41 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -27543,6 +27614,10 @@
   ],
   "label": "lean",
   "line": 10.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -27564,6 +27639,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 0.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27635,7 +27711,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "push",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27646,7 +27722,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.574 points/min (76% this season's 0.638 over 16 games, 24% prior 0.471); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Corey Kispert|ra|401910097": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27664,11 +27740,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 22:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 4.5
@@ -27684,6 +27764,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 4.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27729,7 +27810,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -27739,7 +27820,7 @@
   "why": "18.1 min (recent 18.4, \u22120.3 team-minutes adjustment with Luguentz Dort out); \u00d7 0.233 reb+ast/min (67% this season's 0.249 over 16 games, 33% prior 0.208); context: road \u22121%, rest +1%, opponent defense +1%, shared production on ATL \u22121%; calibration +0.0."
  },
  "Corey Kispert|reb|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.7147,
@@ -27765,7 +27846,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27786,6 +27868,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 6.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -27801,6 +27886,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 5.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -27872,7 +27958,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33194,7 +33280,7 @@
   "why": "24.9 min (recent 25.7, \u22120.7 team-minutes adjustment with Luke Kennard out); \u00d7 0.159 rebounds/min (62% this season's 0.143 over 10 games, 38% prior 0.175); context: home +1%; calibration -0.0."
  },
  "Deni Avdija|ast|401910097": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -33215,7 +33301,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -33241,6 +33328,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -33262,6 +33353,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 4.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -33333,7 +33425,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33344,7 +33436,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.182 assists/min (81% this season's 0.183 over 22 games, 19% prior 0.166); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR +2%; calibration +0.0; injury news: +0.1 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|fg3m|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6463,
@@ -33365,7 +33457,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -33396,6 +33489,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -33411,6 +33507,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 0.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -33482,7 +33579,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33493,7 +33590,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.067 3-pointers made/min (88% this season's 0.068 over 22 games, 12% prior 0.057); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -0.1 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|pa|401910097": {
-  "actual": null,
+  "actual": 36.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -33514,11 +33611,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 31.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 31.5
@@ -33534,6 +33635,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 6.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -33605,7 +33707,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33616,7 +33718,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.910 pts+ast/min (88% this season's 0.919 over 22 games, 12% prior 0.814); context: pace vs ATL +1%, home +1%, shared production on POR +2%; shot-zone matchup +1% (where he scores vs where ATL gives up points); calibration -0.1; injury news: -1.0 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|pra|401910097": {
-  "actual": null,
+  "actual": 44.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -33637,7 +33739,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -33658,6 +33761,10 @@
   ],
   "label": "lean",
   "line": 39.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 39.5,
@@ -33679,6 +33786,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 8.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -33750,7 +33858,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33761,7 +33869,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 1.131 pts+reb+ast/min (88% this season's 1.142 over 22 games, 12% prior 1.029); context: pace vs ATL +1%, home +1%; shot-zone matchup +1% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -1.1 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|pr|401910097": {
-  "actual": null,
+  "actual": 33.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -33782,11 +33890,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 33.5
@@ -33802,6 +33914,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 3.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -33873,7 +33986,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -33884,7 +33997,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.948 pts+reb/min (88% this season's 0.960 over 22 games, 12% prior 0.863); context: pace vs ATL +1%, home +1%; shot-zone matchup +1% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -1.3 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|pts|401910097": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -33907,7 +34020,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -33933,6 +34047,10 @@
   ],
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -33954,6 +34072,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 2.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -34025,7 +34144,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -34036,7 +34155,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.722 points/min (81% this season's 0.736 over 22 games, 19% prior 0.648); context: pace vs ATL +1%, home +1%, shared production on POR +2%; shot-zone matchup +1% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -1.2 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|ra|401910097": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -34057,11 +34176,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.0,
+  "line_errs": {
+   "prizepicks": 5.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.0
@@ -34077,6 +34200,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 6.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -34148,7 +34272,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -34159,7 +34283,7 @@
   "why": "31.8 min (recent 32.9); \u00d7 0.401 reb+ast/min (73% this season's 0.406 over 22 games, 27% prior 0.381); context: pace vs ATL +1%, home +1%, shared production on POR \u22123%; calibration +0.0."
  },
  "Deni Avdija|reb|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [
    "no stake yet: picks like this are 1009/1974 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -34182,7 +34306,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -34213,6 +34338,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -34234,6 +34363,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -34305,7 +34435,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -39441,7 +39571,7 @@
   "why": "21.3 min (recent 22.0, \u22120.7 team-minutes adjustment with Rayan Rupert out); \u00d7 0.222 rebounds/min (37% this season's 0.295 over 7 games, 63% prior 0.203); context: pace vs ORL \u22121%, home +1%, opponent defense \u22121%, shared production on PHI +3%; calibration -0.0."
  },
  "Donovan Clingan|ast|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6855,
@@ -39463,7 +39593,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -39484,6 +39615,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -39499,6 +39633,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -39570,7 +39705,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -39581,7 +39716,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.078 assists/min (83% this season's 0.078 over 24 games, 17% prior 0.074); context: pace vs ATL +1%, home +1%, opponent defense +5%, shared production on POR +2%; calibration +0.0."
  },
  "Donovan Clingan|fg3m|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
@@ -39602,7 +39737,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:53 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -39633,6 +39769,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -39648,6 +39787,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -39719,7 +39859,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -39730,7 +39870,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.034 3-pointers made/min (89% this season's 0.034 over 24 games, 11% prior 0.032); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.1 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Donovan Clingan|pa|401910097": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -39751,11 +39891,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -39771,6 +39915,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 2.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -39842,7 +39987,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -39853,7 +39998,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.498 pts+ast/min (89% this season's 0.493 over 24 games, 11% prior 0.498); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +2%; shot-zone matchup +2% (where he scores vs where ATL gives up points); calibration -0.1; injury news: +0.5 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Donovan Clingan|pra|401910097": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -39874,7 +40019,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -39900,6 +40046,10 @@
   ],
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -39921,6 +40071,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -39992,7 +40143,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -40003,7 +40154,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.909 pts+reb+ast/min (89% this season's 0.902 over 24 games, 11% prior 0.904); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR \u22122%; shot-zone matchup +2% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.6 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Donovan Clingan|pr|401910097": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -40024,11 +40175,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 24.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.0
@@ -40044,6 +40199,7 @@
   "move": 1.5,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -40115,7 +40271,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -40126,7 +40282,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.831 pts+reb/min (89% this season's 0.824 over 24 games, 11% prior 0.830); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR \u22122%; shot-zone matchup +2% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.7 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Donovan Clingan|pts|401910097": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -40149,7 +40305,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -40170,6 +40327,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -40191,6 +40352,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 2.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -40262,7 +40424,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -40273,7 +40435,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.420 points/min (83% this season's 0.415 over 24 games, 17% prior 0.424); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +2%; shot-zone matchup +2% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.6 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Donovan Clingan|ra|401910097": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -40294,11 +40456,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.0,
+  "line_errs": {
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.0
@@ -40314,6 +40480,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -40385,7 +40552,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -40396,7 +40563,7 @@
   "why": "27.4 min (recent 28.4); \u00d7 0.488 reb+ast/min (75% this season's 0.487 over 24 games, 25% prior 0.480); context: pace vs ATL +1%, home +1%, opponent defense +2%, shared production on POR \u22125%; calibration +0.0."
  },
  "Donovan Clingan|reb|401910097": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -40417,7 +40584,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -40453,6 +40621,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 11.5,
@@ -40474,6 +40646,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -40545,7 +40718,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -42517,7 +42690,7 @@
   "why": "25.1 min (recent 25.8, \u22120.7 team-minutes adjustment); \u00d7 0.196 rebounds/min (61% this season's 0.186 over 19 games, 39% prior 0.203); context: road \u22121%, opponent defense \u22121%, shared production on GSW \u22123%; calibration +0.0; listed Day-To-Day."
  },
  "Dyson Daniels|ast|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -42538,7 +42711,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 18:01 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -42564,6 +42738,10 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -42585,6 +42763,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 2.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -42654,7 +42833,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -42665,7 +42844,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.171 assists/min (82% this season's 0.172 over 23 games, 18% prior 0.158); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on ATL +3%; calibration +0.0."
  },
  "Dyson Daniels|fg3m|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [
    "no stake yet: picks like this are 1397/2269 (62%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
@@ -42689,7 +42868,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -42715,6 +42895,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -42730,6 +42913,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -42803,7 +42987,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -42814,7 +42998,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.012 3-pointers made/min (88% this season's 0.012 over 23 games, 12% prior 0.022); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Dyson Daniels|pa|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -42835,11 +43019,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 11:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -42855,6 +43043,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 11.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -42924,7 +43113,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -42935,7 +43124,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.488 pts+ast/min (88% this season's 0.473 over 23 games, 12% prior 0.548); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Dyson Daniels|pra|401910097": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -42956,7 +43145,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 21:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -42977,6 +43167,10 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "kalshi": 15.5,
+   "prizepicks": 15.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -42998,6 +43192,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 15.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -43067,7 +43262,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -43078,7 +43273,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.727 pts+reb+ast/min (88% this season's 0.722 over 23 games, 12% prior 0.736); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +1%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Dyson Daniels|pr|401910097": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43099,11 +43294,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -43119,6 +43318,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 12.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -43190,7 +43390,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -43201,7 +43401,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.555 pts+reb/min (88% this season's 0.550 over 23 games, 12% prior 0.578); context: road \u22121%, rest +1%, opponent defense \u22121%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Dyson Daniels|pts|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
@@ -43223,7 +43423,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -43244,6 +43445,9 @@
   ],
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "kalshi": 7.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 9.5
@@ -43259,6 +43463,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 8.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -43330,7 +43535,7 @@
   },
   "src_key": "kalshi",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -43341,7 +43546,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.321 points/min (82% this season's 0.300 over 23 games, 18% prior 0.390); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Dyson Daniels|ra|401910097": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43362,11 +43567,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 00:25 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -43382,6 +43591,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 5.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -43451,7 +43661,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -43462,7 +43672,7 @@
   "why": "34.2 min (recent 34.8, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.401 reb+ast/min (74% this season's 0.422 over 23 games, 26% prior 0.347); context: road \u22121%, rest +1%, opponent defense \u22122%; calibration +0.0."
  },
  "Dyson Daniels|reb|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43483,11 +43693,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 12:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.0
@@ -43503,6 +43717,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 3.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -43572,7 +43787,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -51753,7 +51968,7 @@
   "why": "19.1 min (recent 19.6, \u22120.5 team-minutes adjustment with Ty Jerome out); \u00d7 0.226 rebounds/min (76% this season's 0.219 over 19 games, 24% prior 0.250); context: home +1%, rest +1%, opponent defense +1%, shared production on MEM \u22123%; calibration +0.0; injury news: +0.3 with Karim Lopez ruled out today (half of how he's actually played without him)."
  },
  "Ja Morant|ast|401910097": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -51774,7 +51989,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -51805,6 +52021,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -51826,6 +52046,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -51897,7 +52118,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -51908,7 +52129,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.191 assists/min (78% this season's 0.159 over 9 games, 22% prior 0.227); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR +2%; calibration +0.0."
  },
  "Ja Morant|fg3m|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -51929,7 +52150,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -51960,6 +52182,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -51981,6 +52207,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52052,7 +52279,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52063,7 +52290,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.055 3-pointers made/min (86% this season's 0.060 over 9 games, 14% prior 0.052); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration +0.0."
  },
  "Ja Morant|pa|401910097": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -52084,11 +52311,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 25.5
@@ -52104,6 +52335,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 3.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52175,7 +52407,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52186,7 +52418,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.812 pts+ast/min (86% this season's 0.758 over 9 games, 14% prior 0.896); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration +0.1."
  },
  "Ja Morant|pra|401910097": {
-  "actual": null,
+  "actual": 28.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -52207,7 +52439,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -52228,6 +52461,10 @@
   ],
   "label": "lean",
   "line": 28.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -52249,6 +52486,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 1.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52320,7 +52558,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52331,7 +52569,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.912 pts+reb+ast/min (86% this season's 0.853 over 9 games, 14% prior 1.024); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +1%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration +0.0."
  },
  "Ja Morant|pr|401910097": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -52352,11 +52590,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -52372,6 +52614,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 0.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52443,7 +52686,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52454,7 +52697,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.725 pts+reb/min (86% this season's 0.694 over 9 games, 14% prior 0.797); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +1%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration +0.0."
  },
  "Ja Morant|pts|401910097": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -52476,7 +52719,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -52507,6 +52751,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -52528,6 +52776,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 1.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52599,7 +52848,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52610,7 +52859,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.628 points/min (78% this season's 0.599 over 9 games, 22% prior 0.669); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration +0.0."
  },
  "Ja Morant|ra|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -52631,11 +52880,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -52651,6 +52904,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52722,7 +52976,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -52733,7 +52987,7 @@
   "why": "28.5 min (recent 29.5); \u00d7 0.301 reb+ast/min (69% this season's 0.254 over 9 games, 31% prior 0.356); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR \u22121%; calibration +0.0."
  },
  "Ja Morant|reb|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -52754,7 +53008,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -52780,6 +53035,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -52795,6 +53053,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -52866,7 +53125,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56204,7 +56463,7 @@
   "why": "34.9 min (recent 36.1, \u22121.2 team-minutes adjustment with Miles McBride out); \u00d7 0.090 rebounds/min (67% this season's 0.086 over 24 games, 33% prior 0.096); context: pace vs MIA +1%, road \u22121%, opponent defense +1%; calibration +0.0."
  },
  "Jalen Johnson|ast|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5673,
@@ -56225,7 +56484,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 22:31 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -56256,6 +56516,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -56271,6 +56534,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 4.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -56340,7 +56604,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56351,7 +56615,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.193 assists/min (80% this season's 0.187 over 20 games, 20% prior 0.190); context: road \u22121%, rest +1%, shared production on ATL +3%; calibration +0.0."
  },
  "Jalen Johnson|fg3m|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -56372,7 +56636,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:53 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -56403,6 +56668,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -56418,6 +56686,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -56489,7 +56758,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56500,7 +56769,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.032 3-pointers made/min (87% this season's 0.028 over 20 games, 13% prior 0.046); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Jalen Johnson|pa|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -56521,11 +56790,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 28.5,
+  "line_errs": {
+   "prizepicks": 23.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 28.5
@@ -56541,6 +56814,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 22.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -56612,7 +56886,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56623,7 +56897,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.794 pts+ast/min (87% this season's 0.785 over 20 games, 13% prior 0.787); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.1."
  },
  "Jalen Johnson|pra|401910097": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -56644,7 +56918,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -56665,6 +56940,10 @@
   ],
   "label": "lean",
   "line": 37.5,
+  "line_errs": {
+   "kalshi": 33.5,
+   "prizepicks": 31.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 39.5,
@@ -56686,6 +56965,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 30.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -56755,7 +57035,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56766,7 +57046,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 1.066 pts+reb+ast/min (87% this season's 1.055 over 20 games, 13% prior 1.063); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Jalen Johnson|pr|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -56787,11 +57067,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 20:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 31.5,
+  "line_errs": {
+   "prizepicks": 27.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 31.5
@@ -56807,6 +57091,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 26.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -56876,7 +57161,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -56887,7 +57172,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.874 pts+reb/min (87% this season's 0.869 over 20 games, 13% prior 0.873); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Jalen Johnson|pts|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -56910,7 +57195,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -56936,6 +57222,10 @@
   ],
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "kalshi": 16.5,
+   "prizepicks": 18.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -56957,6 +57247,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 17.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -57028,7 +57319,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -57039,7 +57330,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.601 points/min (80% this season's 0.599 over 20 games, 20% prior 0.597); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22122% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Jalen Johnson|ra|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -57060,11 +57351,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:34 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -57080,6 +57375,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 12.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -57151,7 +57447,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -57162,7 +57458,7 @@
   "why": "34.5 min (recent 35.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.467 reb+ast/min (71% this season's 0.457 over 20 games, 29% prior 0.466); context: road \u22121%, rest +1%, opponent defense +1%; calibration +0.0."
  },
  "Jalen Johnson|reb|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4673,
@@ -57184,7 +57480,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 01:05 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -57220,6 +57517,9 @@
   ],
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "kalshi": 8.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 9.5
@@ -57235,6 +57535,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 8.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -57304,7 +57605,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -64203,7 +64504,7 @@
   "why": "25.8 min (recent 26.5, \u22120.7 team-minutes adjustment); \u00d7 0.163 rebounds/min (56% this season's 0.141 over 15 games, 44% prior 0.184); context: home +1%, opponent defense \u22121%, shared production on CLE +2%; calibration +0.0."
  },
  "Jayson Kent|reb|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -64221,11 +64522,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 2.5
@@ -64241,6 +64546,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -64276,7 +64582,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -75955,7 +76261,7 @@
   "why": "21.4 min (recent 22.0, \u22120.6 team-minutes adjustment with Luke Kennard out); \u00d7 0.320 rebounds/min (66% this season's 0.320 over 23 games, 34% prior 0.320); context: home +1%, opponent defense \u22121%; calibration +0.0; injury news: -0.5 with Duop Reath ruled out today (half of how he's actually played without him)."
  },
  "Kingston Flemings|ast|401910097": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -75976,7 +76282,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 14:01 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -76002,6 +76309,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 13.5,
+   "prizepicks": 13.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -76023,6 +76334,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 13.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76092,7 +76404,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76103,7 +76415,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.176 assists/min (79% this season's 0.188 over 19 games, 21% prior 0.133); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on ATL +3%; calibration +0.0."
  },
  "Kingston Flemings|fg3m|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -76124,7 +76436,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -76150,6 +76463,10 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 0.5,
@@ -76171,6 +76488,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76242,7 +76560,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76253,7 +76571,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.031 3-pointers made/min (86% this season's 0.025 over 19 games, 14% prior 0.065); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Kingston Flemings|pa|401910097": {
-  "actual": null,
+  "actual": 33.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -76274,11 +76592,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 20.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -76294,6 +76616,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 21.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76365,7 +76688,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76376,7 +76699,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.508 pts+ast/min (86% this season's 0.484 over 19 games, 14% prior 0.616); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.1."
  },
  "Kingston Flemings|pra|401910097": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -76397,7 +76720,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -76418,6 +76742,10 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "kalshi": 22.5,
+   "prizepicks": 21.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -76439,6 +76767,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 22.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76510,7 +76839,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76521,7 +76850,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.634 pts+reb+ast/min (86% this season's 0.609 over 19 games, 14% prior 0.751); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +2%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Kingston Flemings|pr|401910097": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -76539,11 +76868,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -76559,6 +76892,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 9.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76628,7 +76962,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76638,7 +76972,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.454 pts+reb/min (86% this season's 0.421 over 19 games, 14% prior 0.618); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +1%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Kingston Flemings|pts|401910097": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -76662,7 +76996,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 12:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -76683,6 +77018,10 @@
   ],
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 8.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -76704,6 +77043,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 7.8,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76773,7 +77113,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76784,7 +77124,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.340 points/min (79% this season's 0.296 over 19 games, 21% prior 0.483); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Kingston Flemings|ra|401910097": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -76802,11 +77142,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 03:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -76822,6 +77166,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 14.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -76891,7 +77236,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -76901,7 +77246,7 @@
   "why": "24.5 min (recent 24.9, \u22120.5 team-minutes adjustment with Luguentz Dort out); \u00d7 0.300 reb+ast/min (70% this season's 0.312 over 19 games, 30% prior 0.268); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on ATL +1%; calibration +0.0."
  },
  "Kingston Flemings|reb|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -76922,7 +77267,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -76948,6 +77294,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -76963,6 +77312,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -77034,7 +77384,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -90569,7 +90919,7 @@
   "why": "33.6 min (recent 34.3, \u22120.7 team-minutes adjustment); \u00d7 0.248 rebounds/min (79% this season's 0.252 over 22 games, 21% prior 0.239); context: road \u22121%, opponent defense +3%, shared production on CHA \u22121%; calibration +0.0; injury news: +0.4 with Liam McNeeley, Hannes Steinbach ruled out today (half of how he's actually played without them)."
  },
  "Nickeil Alexander-Walker|ast|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -90590,7 +90940,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -90611,6 +90962,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -90632,6 +90987,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -90701,7 +91057,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -90712,7 +91068,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.096 assists/min (82% this season's 0.091 over 23 games, 18% prior 0.112); context: road \u22121%, rest +1%, opponent defense \u22123%, shared production on ATL +3%; calibration +0.0."
  },
  "Nickeil Alexander-Walker|fg3m|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5872,
@@ -90733,7 +91089,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:34 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -90764,6 +91121,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -90779,6 +91139,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -90850,7 +91211,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -90861,7 +91222,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.098 3-pointers made/min (88% this season's 0.099 over 23 games, 12% prior 0.086); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Nickeil Alexander-Walker|pa|401910097": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -90879,11 +91240,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 03:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 23.5
@@ -90899,6 +91264,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 3.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -90968,7 +91334,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -90978,7 +91344,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.727 pts+ast/min (88% this season's 0.736 over 23 games, 12% prior 0.656); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Nickeil Alexander-Walker|pra|401910097": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -90999,7 +91365,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -91020,6 +91387,10 @@
   ],
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -91041,6 +91412,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 2.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -91110,7 +91482,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -91121,7 +91493,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.835 pts+reb+ast/min (88% this season's 0.844 over 23 games, 12% prior 0.769); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +2%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Nickeil Alexander-Walker|pr|401910097": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -91142,11 +91514,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 15:01 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 23.5
@@ -91162,6 +91538,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 3.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -91231,7 +91608,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -91242,7 +91619,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.741 pts+reb/min (88% this season's 0.753 over 23 games, 12% prior 0.657); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +2%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Nickeil Alexander-Walker|pts|401910097": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -91265,7 +91642,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -91296,6 +91674,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -91317,6 +91699,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 4.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -91388,7 +91771,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -91399,7 +91782,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.627 points/min (82% this season's 0.645 over 23 games, 18% prior 0.545); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Nickeil Alexander-Walker|ra|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -91420,11 +91803,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 14:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.0
@@ -91440,6 +91827,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 1.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -91509,7 +91897,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -91520,7 +91908,7 @@
   "why": "32.5 min (recent 33.1, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.206 reb+ast/min (74% this season's 0.200 over 23 games, 26% prior 0.225); context: road \u22121%, rest +1%, opponent defense \u22122%; calibration +0.0."
  },
  "Nickeil Alexander-Walker|reb|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -91541,7 +91929,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -91567,6 +91956,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -91582,6 +91974,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -91653,7 +92046,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -93894,7 +94287,7 @@
   "why": "34.0 min (recent 35.2, \u22121.1 team-minutes adjustment with Miles McBride out); \u00d7 0.158 rebounds/min (60% this season's 0.161 over 18 games, 40% prior 0.155); context: pace vs MIA +1%, road \u22121%; calibration +0.0; listed Day-To-Day."
  },
  "Onyeka Okongwu|ast|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.7147,
@@ -93916,7 +94309,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:53 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -93937,6 +94331,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -93952,6 +94349,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94023,7 +94421,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94034,7 +94432,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.086 assists/min (82% this season's 0.084 over 23 games, 18% prior 0.094); context: road \u22121%, rest +1%, shared production on ATL +3%; calibration +0.0."
  },
  "Onyeka Okongwu|fg3m|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
@@ -94055,7 +94453,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 00:33 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -94086,6 +94485,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -94101,6 +94503,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 0.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94170,7 +94573,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94181,7 +94584,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.057 3-pointers made/min (88% this season's 0.056 over 23 games, 12% prior 0.051); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Onyeka Okongwu|pa|401910097": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -94202,11 +94605,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -94222,6 +94629,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 7.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94291,7 +94699,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94302,7 +94710,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.540 pts+ast/min (88% this season's 0.527 over 23 games, 12% prior 0.579); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Onyeka Okongwu|pra|401910097": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -94323,7 +94731,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -94344,6 +94753,10 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -94365,6 +94778,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 4.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94436,7 +94850,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94447,7 +94861,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.799 pts+reb+ast/min (88% this season's 0.789 over 23 games, 12% prior 0.838); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Onyeka Okongwu|pr|401910097": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -94468,11 +94882,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 21:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -94488,6 +94906,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 4.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94557,7 +94976,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94568,7 +94987,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.713 pts+reb/min (88% this season's 0.705 over 23 games, 12% prior 0.744); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Onyeka Okongwu|pts|401910097": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -94592,7 +95011,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -94618,6 +95038,10 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -94639,6 +95063,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 7.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94710,7 +95135,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94721,7 +95146,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.457 points/min (82% this season's 0.443 over 23 games, 18% prior 0.485); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22123% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Onyeka Okongwu|ra|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -94739,11 +95164,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 03:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -94759,6 +95188,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 3.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94828,7 +95258,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -94838,7 +95268,7 @@
   "why": "32.6 min (recent 33.2, \u22120.6 team-minutes adjustment with Luguentz Dort out); \u00d7 0.346 reb+ast/min (74% this season's 0.345 over 23 games, 26% prior 0.353); context: road \u22121%, rest +1%, opponent defense +1%, shared production on ATL \u22121%; calibration +0.0."
  },
  "Onyeka Okongwu|reb|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -94860,7 +95290,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -94891,6 +95322,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -94912,6 +95347,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "POR",
+  "our_err": 3.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -94983,7 +95419,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -97915,7 +98351,7 @@
   "why": "25.2 min (recent 25.9, \u22120.7 team-minutes adjustment); \u00d7 0.161 rebounds/min (77% this season's 0.162 over 20 games, 23% prior 0.154); context: home +1%, opponent defense \u22121%, shared production on CLE +2%; calibration +0.0."
  },
  "Robert Williams III|ast|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3659,
@@ -97941,7 +98377,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -97962,6 +98399,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -97977,6 +98417,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98052,7 +98493,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98063,7 +98504,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.058 assists/min (78% this season's 0.056 over 18 games, 22% prior 0.064); context: pace vs ATL +1%, home +1%, opponent defense +5%, shared production on POR +2%; calibration +0.0."
  },
  "Robert Williams III|pa|401910097": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98084,11 +98525,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -98104,6 +98549,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 7.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98175,7 +98621,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98186,7 +98632,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.425 pts+ast/min (86% this season's 0.412 over 18 games, 14% prior 0.463); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +2%; shot-zone matchup +5% (where he scores vs where ATL gives up points); calibration -0.1; injury news: +0.7 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Robert Williams III|pra|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98207,7 +98653,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -98228,6 +98675,10 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "kalshi": 11.5,
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -98249,6 +98700,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 11.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98320,7 +98772,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98331,7 +98783,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.822 pts+reb+ast/min (86% this season's 0.807 over 18 games, 14% prior 0.846); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR \u22122%; shot-zone matchup +5% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.1 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Robert Williams III|pr|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98352,11 +98804,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -98372,6 +98828,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 11.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98443,7 +98900,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98454,7 +98911,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.764 pts+reb/min (86% this season's 0.751 over 18 games, 14% prior 0.782); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR \u22122%; shot-zone matchup +5% (where he scores vs where ATL gives up points); calibration -0.0."
  },
  "Robert Williams III|pts|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [
    "no stake yet: picks like this are 1397/2269 (62%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
@@ -98482,7 +98939,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -98503,6 +98961,9 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 4.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 4.5
@@ -98518,6 +98979,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 7.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98595,7 +99057,7 @@
   },
   "src_key": "kalshi",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98606,7 +99068,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.370 points/min (78% this season's 0.355 over 18 games, 22% prior 0.399); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +2%; shot-zone matchup +5% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.6 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Robert Williams III|ra|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -98627,11 +99089,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -98647,6 +99113,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 4.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98718,7 +99185,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -98729,7 +99196,7 @@
   "why": "17.1 min (recent 17.7); \u00d7 0.454 reb+ast/min (69% this season's 0.452 over 18 games, 31% prior 0.447); context: pace vs ATL +1%, home +1%, opponent defense +2%, shared production on POR \u22125%; calibration +0.0; injury news: -0.5 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Robert Williams III|reb|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -98751,7 +99218,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -98777,6 +99245,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -98792,6 +99263,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 4.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -98863,7 +99335,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -102816,7 +103288,7 @@
   "why": "21.7 min (recent 22.3, \u22120.6 team-minutes adjustment); \u00d7 0.107 rebounds/min (60% this season's 0.114 over 18 games, 40% prior 0.107); context: home +1%, opponent defense \u22121%, shared production on CLE +2%; calibration +0.0."
  },
  "Scoot Henderson|ast|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [
    "no stake yet: picks like this are 553/799 (69%); a stake needs 30+ graded at 71%+ (2 points over the 69% their prices need)"
   ],
@@ -102844,7 +103316,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:49 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -102865,6 +103338,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -102880,6 +103356,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -102953,7 +103430,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -102964,7 +103441,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.099 assists/min (83% this season's 0.080 over 24 games, 17% prior 0.164); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR +2%; calibration +0.0; injury news: -0.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|fg3m|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -102985,7 +103462,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -103016,6 +103494,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -103031,6 +103512,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 4.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103102,7 +103584,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103113,7 +103595,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.056 3-pointers made/min (89% this season's 0.055 over 24 games, 11% prior 0.067); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -0.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|pa|401910097": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -103134,11 +103616,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -103154,6 +103640,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 9.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103225,7 +103712,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103236,7 +103723,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.567 pts+ast/min (89% this season's 0.544 over 24 games, 11% prior 0.677); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.1; injury news: -2.2 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|pra|401910097": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -103257,7 +103744,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -103278,6 +103766,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -103299,6 +103791,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 10.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103370,7 +103863,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103381,7 +103874,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.674 pts+reb+ast/min (89% this season's 0.651 over 24 games, 11% prior 0.792); context: pace vs ATL +1%, home +1%, opponent defense \u22122%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -2.8 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|pr|401910097": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [
    "no stake yet: picks like this are 349/695 (50%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -103405,11 +103898,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -103425,6 +103922,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 10.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103496,7 +103994,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103507,7 +104005,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.580 pts+reb/min (89% this season's 0.571 over 24 games, 11% prior 0.627); context: pace vs ATL +1%, home +1%, opponent defense \u22122%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -2.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|pts|401910097": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [
    "no stake yet: picks like this are 116/231 (50%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -103531,7 +104029,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -103557,6 +104056,10 @@
   ],
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -103578,6 +104081,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 9.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103651,7 +104155,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103662,7 +104166,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.475 points/min (83% this season's 0.464 over 24 games, 17% prior 0.513); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0; injury news: -1.8 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Scoot Henderson|ra|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -103680,11 +104184,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 14:21 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -103700,6 +104208,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103769,7 +104278,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103779,7 +104288,7 @@
   "why": "25.4 min (recent 25.7, \u22120.3 team-minutes adjustment with Jrue Holiday out); \u00d7 0.213 reb+ast/min (75% this season's 0.187 over 24 games, 25% prior 0.279); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR \u22122%; calibration +0.0."
  },
  "Scoot Henderson|reb|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3557,
@@ -103800,7 +104309,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -103821,6 +104331,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -103836,6 +104349,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -103907,7 +104421,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -103918,7 +104432,7 @@
   "why": "24.8 min (recent 25.7); \u00d7 0.109 rebounds/min (67% this season's 0.107 over 24 games, 33% prior 0.115); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR \u22126%; calibration +0.0; injury news: -0.6 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|ast|401910097": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5474,
@@ -103939,7 +104453,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -103960,6 +104475,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -103975,6 +104493,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 3.3,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104046,7 +104565,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104057,7 +104576,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.073 assists/min (83% this season's 0.072 over 24 games, 17% prior 0.087); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR +2%; calibration +0.0; injury news: -0.2 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|fg3m|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -104078,7 +104597,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:45 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -104109,6 +104629,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -104124,6 +104647,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.6,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104195,7 +104719,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104206,7 +104730,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.055 3-pointers made/min (89% this season's 0.055 over 24 games, 11% prior 0.044); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.2 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|pa|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104227,11 +104751,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -104247,6 +104775,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 2.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104318,7 +104847,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104329,7 +104858,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.387 pts+ast/min (89% this season's 0.388 over 24 games, 11% prior 0.387); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; calibration -0.1; injury news: +0.5 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|pra|401910097": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104350,7 +104879,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -104371,6 +104901,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -104392,6 +104926,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104463,7 +104998,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104474,7 +105009,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.525 pts+reb+ast/min (89% this season's 0.533 over 24 games, 11% prior 0.507); context: pace vs ATL +1%, home +1%, opponent defense \u22122%; calibration -0.0; injury news: +0.3 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|pr|401910097": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104495,11 +105030,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -104515,6 +105054,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 1.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104586,7 +105126,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104597,7 +105137,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.453 pts+reb/min (89% this season's 0.462 over 24 games, 11% prior 0.420); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR \u22121%; calibration -0.0; injury news: +0.6 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|pts|401910097": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -104621,7 +105161,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -104642,6 +105183,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -104663,6 +105208,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 5.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104734,7 +105280,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104745,7 +105291,7 @@
   "why": "25.3 min (recent 26.2); \u00d7 0.314 points/min (83% this season's 0.316 over 24 games, 17% prior 0.300); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on POR +2%; calibration -0.0; injury news: +0.7 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|ra|401910097": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104766,11 +105312,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:05 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -104786,6 +105336,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 7.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -104857,7 +105408,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -104868,7 +105419,7 @@
   "why": "26.2 min (recent 26.2); \u00d7 0.210 reb+ast/min (75% this season's 0.217 over 24 games, 25% prior 0.207); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR \u22123%; calibration +0.0; injury news: -0.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Sidy Cissoko|reb|401910097": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -104889,7 +105440,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:53 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -104915,6 +105467,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -104930,6 +105485,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 3.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -105001,7 +105557,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108131,7 +108687,7 @@
   "why": "24.9 min (recent 25.4, \u22120.6 team-minutes adjustment); \u00d7 0.119 rebounds/min (65% this season's 0.123 over 22 games, 35% prior 0.109); context: pace vs PHX \u22121%, road \u22121%, shared production on MIN \u22123%; calibration +0.0; listed Day-To-Day."
  },
  "Toumani Camara|ast|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -108152,7 +108708,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -108173,6 +108730,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -108194,6 +108755,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108265,7 +108827,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108276,7 +108838,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.056 assists/min (83% this season's 0.050 over 24 games, 17% prior 0.074); context: pace vs ATL +1%, home +1%, opponent defense \u22121%, shared production on POR +2%; calibration +0.0; injury news: -0.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Toumani Camara|fg3m|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4874,
@@ -108297,7 +108859,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -108328,6 +108891,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -108343,6 +108909,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 1.2,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108414,7 +108981,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108425,7 +108992,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.082 3-pointers made/min (89% this season's 0.083 over 24 games, 11% prior 0.069); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on POR +5%; shot-zone matchup \u22124% (where he scores vs where ATL gives up points); calibration -0.0."
  },
  "Toumani Camara|pa|401910097": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -108446,11 +109013,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -108466,6 +109037,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 7.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108537,7 +109109,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108548,7 +109120,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.458 pts+ast/min (89% this season's 0.452 over 24 games, 11% prior 0.469); context: pace vs ATL +1%, home +1%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.1."
  },
  "Toumani Camara|pra|401910097": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -108569,7 +109141,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -108590,6 +109163,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -108611,6 +109188,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 6.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108682,7 +109260,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108693,7 +109271,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.602 pts+reb+ast/min (89% this season's 0.591 over 24 games, 11% prior 0.634); context: pace vs ATL +1%, home +1%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0."
  },
  "Toumani Camara|pr|401910097": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -108714,11 +109292,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 18.0,
+  "line_errs": {
+   "prizepicks": 6.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.0
@@ -108734,6 +109316,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "ATL",
+  "our_err": 6.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108805,7 +109388,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108816,7 +109399,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.547 pts+reb/min (89% this season's 0.541 over 24 games, 11% prior 0.560); context: pace vs ATL +1%, home +1%, shared production on POR \u22121%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.4 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Toumani Camara|pts|401910097": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -108839,7 +109422,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -108860,6 +109444,10 @@
   ],
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -108881,6 +109469,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "ATL",
+  "our_err": 6.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -108952,7 +109541,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -108963,7 +109552,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.403 points/min (83% this season's 0.403 over 24 games, 17% prior 0.395); context: pace vs ATL +1%, home +1%, shared production on POR +2%; shot-zone matchup \u22121% (where he scores vs where ATL gives up points); calibration -0.0; injury news: +0.5 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Toumani Camara|ra|401910097": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -108984,11 +109573,15 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -109004,6 +109597,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -109075,7 +109669,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -109086,7 +109680,7 @@
   "why": "31.7 min (recent 32.8); \u00d7 0.205 reb+ast/min (75% this season's 0.188 over 24 games, 25% prior 0.239); context: pace vs ATL +1%, home +1%, shared production on POR \u22124%; calibration +0.0; injury news: -0.5 with John Tonje ruled out today (half of how he's actually played without him)."
  },
  "Toumani Camara|reb|401910097": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4067,
@@ -109107,7 +109701,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -109133,6 +109728,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -109148,6 +109746,7 @@
   "move": null,
   "move_dir": null,
   "opp": "ATL",
+  "our_err": 0.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -109219,7 +109818,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "POR",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -119428,7 +120027,7 @@
   "why": "19.4 min (recent 19.9, \u22120.5 team-minutes adjustment with Ty Jerome out); \u00d7 0.360 rebounds/min (61% this season's 0.355 over 19 games, 39% prior 0.375); context: home +1%, rest +1%, opponent defense +1%, shared production on MEM \u22123%; calibration +0.0; injury news: +0.2 with Karim Lopez ruled out today (half of how he's actually played without him)."
  },
  "Zuby Ejiofor|ast|401910097": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4472,
@@ -119449,7 +120048,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -119470,6 +120070,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -119485,6 +120088,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.4,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -119556,7 +120160,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -119567,7 +120171,7 @@
   "why": "13.7 min (recent 14.0); \u00d7 0.099 assists/min (77% this season's 0.099 over 17 games, 23% prior 0.090); context: road \u22121%, rest +1%, shared production on ATL +3%; calibration +0.0."
  },
  "Zuby Ejiofor|fg3m|401910097": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4269,
@@ -119588,7 +120192,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -119614,6 +120219,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -119629,6 +120237,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 1.5,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -119700,7 +120309,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -119711,7 +120320,7 @@
   "why": "13.7 min (recent 14.0); \u00d7 0.037 3-pointers made/min (85% this season's 0.034 over 17 games, 15% prior 0.053); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; shot-zone matchup \u22125% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Zuby Ejiofor|pa|401910097": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -119729,11 +120338,15 @@
   "flip": null,
   "frozen_at": "2026-12-12 04:25 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -119749,6 +120362,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 6.9,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -119818,7 +120432,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -119828,7 +120442,7 @@
   "why": "13.7 min (recent 14.0); \u00d7 0.461 pts+ast/min (85% this season's 0.438 over 17 games, 15% prior 0.569); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22126% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Zuby Ejiofor|pra|401910097": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -119849,7 +120463,8 @@
   "flip": null,
   "frozen_at": "2026-12-12 05:41 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -119865,6 +120480,10 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "kalshi": 11.5,
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -119886,6 +120505,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 11.7,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -119955,7 +120575,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -119966,7 +120586,7 @@
   "why": "13.7 min (recent 14.0); \u00d7 0.690 pts+reb+ast/min (85% this season's 0.670 over 17 games, 15% prior 0.765); context: road \u22121%, rest +1%, shared production on ATL +1%; shot-zone matchup \u22126% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Zuby Ejiofor|pts|401910097": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [
    "OVER chance -2.5 pts (pattern)"
   ],
@@ -119989,7 +120609,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:38 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -120010,6 +120631,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 8.5,
+   "prizepicks": 8.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 4.5,
@@ -120031,6 +120656,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "POR",
+  "our_err": 8.1,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -120102,7 +120728,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
@@ -120113,7 +120739,7 @@
   "why": "13.7 min (recent 14.0); \u00d7 0.371 points/min (77% this season's 0.339 over 17 games, 23% prior 0.478); context: road \u22121%, rest +1%, shared production on ATL +3%; shot-zone matchup \u22126% (where he scores vs where POR gives up points); calibration -0.0."
  },
  "Zuby Ejiofor|reb|401910097": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4774,
@@ -120134,7 +120760,8 @@
   "flip": null,
   "frozen_at": "2026-12-13 02:56 UTC",
   "game_id": 401910097,
-  "hit": null,
+  "graded_at": "2026-12-13 05:41 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -120155,6 +120782,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 4.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -120170,6 +120800,7 @@
   "move": null,
   "move_dir": null,
   "opp": "POR",
+  "our_err": 5.0,
   "out_ctx": [
    "Asa Newell",
    "CJ McCollum",
@@ -120241,7 +120872,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "ATL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-13T03:00:00+00:00",
