@@ -87,6 +87,7 @@
      },
      {
       "above": false,
+      "actual": 2.0,
       "chance": 0.75,
       "cost": 0.8016,
       "ctx": {
@@ -106,7 +107,7 @@
       "proj": 8.6,
       "proj_min": 22.5,
       "proven": null,
-      "result": null,
+      "result": "miss",
       "rung": 5,
       "stat": "pts",
       "team": "MIN",
@@ -117,10 +118,10 @@
     "name": "parlay",
     "pays": 2.4,
     "profit": {
-     "safe": null,
-     "yours": null
+     "safe": -1.0,
+     "yours": -3
     },
-    "result": null,
+    "result": "lost",
     "returns": {
      "safe": 2.4,
      "yours": 7.2
@@ -133,5 +134,97 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-12T22:00:00+00:00"
+ "first_tip": "2026-12-12T22:00:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401910090,
+    "margin": 33,
+    "notes": [
+     "Blowout: MEM by 33. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Zach Edey scored 19 (projected 6.7).",
+     "Out: Bogoljub Markovic, Cameron Boozer, GG Jackson, Gary Trent Jr., Kam Jones, Karim Lopez and more."
+    ],
+    "score": "MEM 136 \u00b7 MIL 103"
+   },
+   {
+    "game_id": 401910091,
+    "margin": 6,
+    "notes": [
+     "Out: Felix Okpara, Hannes Steinbach, Jamir Watkins, Justin Champagnie, Kon Knueppel, Kylan Boswell and more."
+    ],
+    "score": "CHA 96 \u00b7 WAS 90"
+   },
+   {
+    "game_id": 401910092,
+    "margin": 18,
+    "notes": [
+     "Stepped up: Jalen Suggs scored 22 (projected 10.8).",
+     "Out: Alex Morales, Ariel Hukporti, Caleb Love, Colin Castleton, Dean Wade, Izaiyah Nelson and more."
+    ],
+    "score": "ORL 118 \u00b7 PHI 100"
+   },
+   {
+    "game_id": 401910093,
+    "margin": 10,
+    "notes": [
+     "Stepped up: Donovan Mitchell scored 38 (projected 23.9).",
+     "Out: Draymond Green, Ernest Udeh Jr., Jimmy Butler III, Khalifa Diop, Kristaps Porzingis, Moses Moody and more."
+    ],
+    "score": "GSW 116 \u00b7 CLE 106"
+   },
+   {
+    "game_id": 401910094,
+    "margin": 6,
+    "notes": [
+     "Stepped up: Ryan Conwell scored 17 (projected 8.3).",
+     "Out: Jaden Akins, Jordan Clarkson, Miles McBride, Pelle Larsson, Tyler Nickel, Vladislav Goldin."
+    ],
+    "score": "MIA 104 \u00b7 NYK 98"
+   },
+   {
+    "game_id": 401910095,
+    "margin": 12,
+    "notes": [
+     "Stepped up: Miles Bridges scored 26 (projected 13.2).",
+     "Out: Anthony Edwards, Donte DiVincenzo, Drew Timme, Duop Reath, Jaylen Clark, Joan Beringer and more."
+    ],
+    "score": "MIN 131 \u00b7 PHX 119"
+   }
+  ],
+  "legs": [
+   {
+    "leg": "MEM to win (MIL @ MEM \u00b7 moneyline)",
+    "result": "hit",
+    "slip": "parlay",
+    "tags": [],
+    "why": ""
+   },
+   {
+    "chance": 0.785,
+    "leg": "Myron Gardner 2+ rebounds",
+    "result": "hit",
+    "slip": "parlay",
+    "tags": [],
+    "why": "finished 7 (needed 2)"
+   },
+   {
+    "chance": 0.795,
+    "leg": "Wendell Carter Jr. 6+ rebounds",
+    "result": "hit",
+    "slip": "parlay",
+    "tags": [],
+    "why": "finished 10 (needed 6)"
+   },
+   {
+    "chance": 0.75,
+    "leg": "Trey Lyles 5+ points",
+    "result": "miss",
+    "slip": "parlay",
+    "tags": [],
+    "why": ""
+   }
+  ]
+ }
 }
