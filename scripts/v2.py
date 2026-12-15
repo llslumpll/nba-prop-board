@@ -122,11 +122,11 @@ def _norm(x: str) -> str:
 
 
 def proven_map(pv: dict | None) -> tuple[dict, dict]:
-    """v1's 'Proven picks tonight' (PROVEN / PROMISING kinds only, same list v1 shows). Returns
+    """v1's 'Proven picks tonight', PROVEN kinds only (was PROVEN + PROMISING until Dec 15). Returns
     ({(player, stat): row} for player overs, {game_id: row} for 75%+ moneyline favorites)."""
     props, mls = {}, {}
     for t in (pv or {}).get("tonight") or []:
-        if t.get("status") not in ("PROVEN", "PROMISING"):
+        if t.get("status") != "PROVEN":   # Dec 15 (user): PROVEN only; 75%+ ML favorites (then PROMISING) lost 2 of 2 builder legs
             continue
         if t.get("kind") == "fav75" and t.get("team") and t.get("game"):
             mls[t["game"]] = t

@@ -14,6 +14,10 @@ Strategies:
   meta          The combined "beat the price" model (metamodel.py), predicted edge > 4 pts. Walk-forward Nov 2-Dec 6:
                 869 picks +16.3U (+1.9%), but not monotonic (edge > 8: -13.2U) and Brier 0.2475 vs 0.2485 for the price
                 alone, i.e. close to no edge. Kept as a live check, not trusted.
+  reb10_bench   (added Dec 15, user: "watch 1 more week") Kalshi rebounds rungs a bench player (projected under 24 min)
+                cleared in all of his last 10 games, asks 45-97%, no MINUTES DOWN, 5+ games. Found Oct 28-Nov 29 (+4.6 / +8.4
+                pts); out of sample Dec 1-14: 64/70, +3.3 pts vs the middle (+6.2 then +2.0). One entry per rung, graded at
+                the middle price + maker fee (posting a limit order). Decide on Best 5 around Dec 22.
 
 Evidence-based stake (display only): believable edge = (wins - expected wins) / (n + 100) shrinks small samples toward
 zero; stake 0 until it's above +0.5 pts, 0.1U up to +1.5 pts, 0.25U above that. Real staking needs the user's OK.
@@ -32,6 +36,7 @@ STRATS = {
     "g5_open_st": ("Game Best 5 spreads & totals at the open", "Spread and total picks on the Best 5 lists when the site first made them"),
     "pv_open_kal": ("Best Value Kalshi props at the open", "Best Value player props priced on Kalshi when the site first made them"),
     "p5_open_over": ("Best 5 prop overs at the open", "Best 5 player-prop OVERS when the site first made them"),
+    "reb10_bench": ("Bench rebounds rungs cleared 10/10", "Kalshi rebounds rungs a player under 24 projected minutes cleared in each of his last 10 games (graded at the middle price)"),
     "meta": ("Combined model, edge 4+", "One model of every signal (price, projection, line moves, other books, Kalshi ladder); sides it rates 4+ points above the price"),
 }
 SHRINK = 100
@@ -78,6 +83,31 @@ def candidates(preds: list[dict], tpreds: list[dict], meta_scores: dict | None) 
     return out
 
 
+def _reb_bench(preds: list[dict], date: str, now: datetime) -> dict:
+    import tipsters as T
+    import siteladder as SL
+    import dataio
+    from datetime import date as _date
+    D = _date.fromisoformat(date)
+    logs = SL._logs(dataio.load_box())
+    out = {}
+    for r in preds:
+        if r.get("stat") != "reb" or not r.get("kladder") or (r.get("proj_min") or 99) >= 24 or T.minutes_flag(r):
+            continue
+        lg = [x for x in logs.get(T._norm(r["player"]), []) if x["date"] < D][-10:]
+        if len(lg) < 5:
+            continue
+        for rung, bid, ask in r["kladder"]:
+            if bid is None or ask is None or not 0.45 <= ask <= 0.97:
+                continue
+            if all(x["reb"] >= rung for x in lg):
+                mid = (bid + ask) / 2
+                out[f"reb|{r.get('game_id')}|{r.get('player', '')}|{int(rung)}"] = {
+                    "call": "OVER", "line": int(rung) - 0.5, "ask": ask, "mid": round(mid, 4),
+                    "break_even": round(mid + 0.0175 * mid * (1 - mid), 4), "at": now.strftime("%Y-%m-%d %H:%M UTC")}
+    return out
+
+
 def record(date_preds: dict[str, tuple[list, list]], meta_scores: dict | None, now: datetime | None = None) -> int:
     """Store newly qualifying picks for slates whose games haven't started. Never overwrites an entry."""
     now = now or datetime.now(timezone.utc)
@@ -89,6 +119,10 @@ def record(date_preds: dict[str, tuple[list, list]], meta_scores: dict | None, n
         live_p = [p for p in preds if not _started(p, now) and p.get("status") != "graded"]
         live_t = [p for p in tpreds if not _started(p, now) and p.get("status") != "graded"]
         cand = candidates(live_p, live_t, (meta_scores or {}).get(date))
+        try:
+            cand["reb10_bench"] = _reb_bench(live_p, date, now)
+        except Exception as e:  # noqa: BLE001
+            print(f"Lab reb10_bench failed: {e}")
         day = st["entries"].setdefault(date, {})
         for s, rows in cand.items():
             bucket = day.setdefault(s, {})
@@ -112,7 +146,7 @@ def summary(preds: list[dict], tpreds: list[dict]) -> list[dict]:
         pend = 0
         for date, day in st.get("entries", {}).items():
             for k, e in (day.get(s) or {}).items():
-                p = idx.get((date, k))
+                p = idx.get((date, "|".join(k.split("|")[:3]) if s == "reb10_bench" else k))
                 if not p or p.get("status") not in ("graded", "push"):
                     pend += 1
                     continue
