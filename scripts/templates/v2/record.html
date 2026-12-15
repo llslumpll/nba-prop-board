@@ -34,9 +34,9 @@
     </div>
     {% for s in slips %}
       <div class="leg" data-kind="{{ 'builder' if s.name == 'builder' else 'parlay' }}">
-        <span>{{ {'builder':'Bankroll builder','parlay':'Bigger parlay','longshot':'Long shot'}[s.name] }} · {{ s.legs | length }} legs · {{ '%.2f' % s.pays }}x</span>
+        <span>{{ {'builder':'Bankroll builder','parlay':'Bigger parlay','longshot':'Long shot'}[s.name] }} · {% if s.mode == 'singles' %}{{ s.legs | length }} singles{% else %}{{ s.legs | length }} legs · {{ '%.2f' % s.pays }}x{% endif %}</span>
         {% if s.result == 'cashed' %}<span class="pos">+${{ '%.2f' % s.profit.yours }}</span>
-        {% elif s.result == 'lost' %}<span class="neg">−${{ '%.2f' % (s.profit.yours | abs) }} · {{ s.legs | selectattr('result', 'eq', 'hit') | list | length }} of {{ s.legs | length }}</span>
+        {% elif s.result == 'lost' %}<span class="neg">−${{ '%.2f' % (s.profit.yours | abs) }} · {{ s.legs | selectattr('result', 'eq', 'hit') | list | length }} of {{ s.legs | length }} hit</span>
         {% elif s.result == 'void' %}<span class="sub">void</span>
         {% else %}<span class="sub">${{ s.stake.yours | int }} in</span>{% endif %}
       </div>
@@ -50,7 +50,7 @@
 
   <div class="card" style="border-style:dashed">
     <div class="px" style="font-size:9px;color:var(--mute)">DRY RUN · OCT 31 – DEC 6</div>
-    <div class="sub" style="color:#C9D2DC">Before going live, the same rules ran over 32 past nights. The builder cashed 23 times, about what Kalshi's prices expected (22). With 60% of the bankroll on the builder each night, your plan went $20 → $0.91; the safe plan went $20 → $6.72. The legs themselves hit 92.4% vs 90.3% priced. The edge is real but thin, and big stakes on combos turn a losing streak into a wipeout. This record is forward only, from Dec 7.</div>
+    <div class="sub" style="color:#C9D2DC">Before going live, the same rules ran over 32 past nights. The builder cashed 23 times, about what Kalshi's prices expected (22). As one combo with 60% of the bankroll, your plan went $20 → $0.91. The legs themselves hit 92.4% vs 90.3% priced: the edge is real but thin, and only survives when each leg is bought at the middle price. Since Dec 16 the builder is bet as separate limit orders (replay Oct 31–Dec 14: $20 → $31.94 at 60%). This record is forward only, from Dec 7.</div>
   </div>
 
   <div class="foot">Paper bankroll only. Every slip is recorded at the price when it was locked and graded forward. "Vs the odds" shows whether we cash more often than Kalshi's prices said we would, which is the real test of the picks.</div>
