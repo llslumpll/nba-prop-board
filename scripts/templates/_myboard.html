@@ -21,12 +21,7 @@
   <h2 class="h2x">Your board tonight</h2>
   <p class="small dim">Everything that fits how you bet, in one place: <b>75%+ favorites</b>, picks from the tipsters with a <b>proven record</b>, and <b>safe lines</b> you can get cheaper than they really hit. Tracking only &middot; prices update with every build until tip.</p>
 
-  {% set mb = board.main %}
-  {% if mb %}<h3 class="hv-h3" id="main">Main bets tonight</h3>
-  <p class="small dim">Tipster props our model agrees with: the only picks on the site beating the price over time{% for k in mb.kinds %} &middot; <b>{{ k.name }}</b> {{ k.w }}-{{ k.n - k.w }}, {{ mu(k.u) }} ({{ k.status }}){% endfor %}. Strong spot 1U, model agrees 0.5U, staked only while the kind stays PROVEN. <b>Post</b> = put in a Kalshi limit order at that price instead of buying at the ask: on 7,276 past picks, buying at the ask lost 7.4% a bet after Kalshi's fee, posting at the middle broke even. It may not fill; if the price runs away, skip it.</p>
-  {% if mb.rows %}<div class="pz-grid">{% for r in mb.rows %}{{ pick_card(r, (r.who.name or r.tipster)|upper ~ (' · STRONG SPOT' if r.tag == 'strong' else ' · MODEL AGREES')) }}{% endfor %}</div>
-  <p class="small dim">Tonight: {{ mb.rows|length }} pick{{ 's' if mb.rows|length != 1 }} &middot; {{ mb.u|fmtu }}U total.</p>
-  {% else %}<p class="small dim">None yet tonight. These fill in as tipster picks are logged (hourly until 6 PM CT) and our projections come in, until each game tips.</p>{% endif %}{% endif %}
+  <p class="small"><b>Main bets tonight</b> (strong spot 1U, model agrees 0.5U) are on the <a href="tipsters.html#main">Tipsters page &rarr;</a></p>
 
   {% set tx = board.tx %}
   {% if tx %}<h3 class="hv-h3" id="triple">3x slip tonight</h3>
