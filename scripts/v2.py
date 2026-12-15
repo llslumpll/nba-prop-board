@@ -241,10 +241,18 @@ def build_slips(props: list[dict], games: list[dict]) -> list[dict]:
             continue
         legs.append(l)
         games_used.add(l["game_id"])
-        if math.prod(x["cost"] for x in legs) <= BUILDER_TARGET or len(legs) >= BUILDER_MAX:
+        if len(legs) >= BUILDER_MAX:
             break
-    if len(legs) >= 2:
-        slips.append(_slip("builder", legs))
+    if legs:
+        # Dec 15 (user): the builder is now SINGLES bet with limit orders at the middle price, not one combo.
+        # Replay Oct 31-Dec 14 (37 nights): every combo version lost ($20 -> $0.92 at 60%); the same legs as singles at
+        # the middle with 60% of the bankroll split across them went $20 -> $31.94 (lowest $15.20).
+        for l in legs:
+            l["limit"] = round(l["chance"], 2)
+            l["lcost"] = round(l["chance"] + 0.0175 * l["chance"] * (1 - l["chance"]), 4)
+        sl = _slip("builder", legs)
+        sl["mode"] = "singles"
+        slips.append(sl)
         used_players |= {l["player"] for l in legs}
         used_keys |= {l["key"] for l in legs}
     # parlays: best value legs left (one rung per player, one leg per game per slip)
@@ -291,7 +299,12 @@ def stakes(slips: list[dict], bank: dict) -> None:
                 pi += 1
             amt = max(1.0, math.floor(b * frac)) if b >= 1 else 0.0
             s.setdefault("stake", {})[plan] = amt
-            s.setdefault("returns", {})[plan] = round(amt * s["pays"], 2)
+            if s.get("mode") == "singles":
+                per = round(amt / len(s["legs"]), 2)
+                s.setdefault("per", {})[plan] = per
+                s.setdefault("returns", {})[plan] = round(sum(per / l["lcost"] for l in s["legs"]), 2)
+            else:
+                s.setdefault("returns", {})[plan] = round(amt * s["pays"], 2)
 
 
 # ------------------------------------------------------------------ nightly state
@@ -378,6 +391,18 @@ def grade(date: str, preds: dict, tpreds: dict) -> dict:
                 g = "void"   # postponed / never graded: drop the leg like a book would
             l["result"] = g
             res.append(g)
+        if s.get("mode") == "singles":
+            if any(r is None for r in res):
+                s["result"] = None
+                done = False
+                continue
+            for plan in ("yours", "safe"):
+                per = s.get("per", {}).get(plan, 0)
+                s.setdefault("profit", {})[plan] = round(sum(per * (1 / l["lcost"] - 1) if l["result"] == "hit" else
+                                                             -per if l["result"] == "miss" else 0.0 for l in s["legs"]), 2)
+            pr = s["profit"]["yours"] if s["stake"].get("yours") else s["profit"]["safe"]
+            s["result"] = "void" if all(r == "void" for r in res) else ("cashed" if pr > 0 else "lost")
+            continue
         if any(r == "miss" for r in res):
             s["result"] = "lost"
         elif all(r in ("hit", "void") for r in res):

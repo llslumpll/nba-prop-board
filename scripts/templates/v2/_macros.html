@@ -5,11 +5,16 @@
   <div class="shead">
     <div>
       <div class="px sname">{{ slipname(s.name) }}</div>
-      <div class="sub" style="margin-top:6px">{{ s.legs | length }} legs · Kalshi combo</div>
+      <div class="sub" style="margin-top:6px">{% if s.mode == 'singles' %}{{ s.legs | length }} separate bets · limit orders on Kalshi{% else %}{{ s.legs | length }} legs · Kalshi combo{% endif %}</div>
     </div>
     <div>
+      {% if s.mode == 'singles' %}
+      <div class="px pays">{{ s.legs | length }} BETS</div>
+      <div class="sub" style="margin-top:4px;text-align:right">{{ pct(s.chance) }} all hit</div>
+      {% else %}
       <div class="px pays">{{ '%.2f' % s.pays }}x</div>
       <div class="sub" style="margin-top:4px;text-align:right">{{ pct(s.chance) }} to cash</div>
+      {% endif %}
     </div>
   </div>
   <div class="legs">
@@ -18,6 +23,7 @@
       <div class="who">
         <div class="name">{{ l.player }}</div>
         <div class="mkt">{{ l.what }}{% if l.kind == 'prop' %} · projects {{ l.proj }}{% endif %}{% if l.actual is defined and l.actual is not none %} · got {{ l.actual | int }}{% endif %}</div>
+        {% if l.limit %}<div class="lim">Post a limit order at {{ pct(l.chance) }}</div>{% endif %}
         {% if l.proven %}<div class="pv">★ {{ l.proven }}</div>{% endif %}
         <div class="bar"><i style="width:{{ (l.chance * 100) | round | int }}%"></i></div>
       </div>
@@ -29,8 +35,10 @@
   </div>
   <div class="stakes">
     <div class="stake mine"><div class="lab">Your plan</div><div class="val">${{ s.stake.yours | int }} → ${{ '%.2f' % s.returns.yours }}</div>
+      {% if s.mode == 'singles' %}<div class="sub">${{ '%.2f' % s.per.yours }} on each · if all hit</div>{% endif %}
       {% if graded and s.profit and s.profit.yours is not none %}<div class="{{ 'pos' if s.profit.yours >= 0 else 'neg' }}">{{ '+' if s.profit.yours >= 0 else '−' }}${{ '%.2f' % (s.profit.yours | abs) }}</div>{% endif %}</div>
     <div class="stake"><div class="lab">Safe plan</div><div class="val">${{ s.stake.safe | int }} → ${{ '%.2f' % s.returns.safe }}</div>
+      {% if s.mode == 'singles' %}<div class="sub">${{ '%.2f' % s.per.safe }} on each · if all hit</div>{% endif %}
       {% if graded and s.profit and s.profit.safe is not none %}<div class="{{ 'pos' if s.profit.safe >= 0 else 'neg' }}">{{ '+' if s.profit.safe >= 0 else '−' }}${{ '%.2f' % (s.profit.safe | abs) }}</div>{% endif %}</div>
   </div>
 </div>
