@@ -23,6 +23,7 @@
 </div>
 
 <section data-tab-panel="tp:tonight">
+  {% if mainbets %}{% include "_mainbets.html" %}{% endif %}
   {% set tx = tp.triple %}{% set bk = tp.bestk %}{% set rs = tp.role %}
   {% if (tx and tx.tonight) or (bk and bk.tonight) %}
   <h2 class="hv-h3" id="site-picks">The site's picks tonight</h2>
