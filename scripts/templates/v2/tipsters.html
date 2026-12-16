@@ -1,0 +1,84 @@
+{% extends "v2/base.html" %}
+{% macro am(o) %}{% if o is string %}{{ o }}{% elif o is not none %}{{ ('+' ~ o) if o > 0 else o }}{% endif %}{% endmacro %}
+{% macro legtxt(l) %}{{ 'OVER' if l.side != 'under' else 'UNDER' }} {{ '%g' % l.line }} {{ (stat_names.get(l.stat) or l.stat)|upper }}{% endmacro %}
+{% macro resicon(res) %}{% if res == 'hit' %}<span class="tag t-cash">HIT</span>{% elif res == 'miss' %}<span class="tag t-lost">MISS</span>{% elif res in ('void', 'push') %}<span class="tag t-wait">VOID</span>{% else %}<span class="yes">YES</span>{% endif %}{% endmacro %}
+{% macro mtag(t) %}{% if t == 'strong' %}<span class="pv">★ STRONG SPOT</span>{% elif t == 'agree' %}<span class="lim">MODEL AGREES</span>{% elif t == 'disagree' %}<span class="sub">model disagrees</span>{% endif %}{% endmacro %}
+{% macro soft(s) %}{% if s %}<div class="sub" style="margin-top:3px">Softer: <b style="color:var(--ink)">{{ s.what }}</b> · post at {{ (s.chance * 100)|round|int }}%{% if s.res %} · {{ 'hit' if s.res == 'hit' else 'missed' }}{% endif %}</div>{% endif %}{% endmacro %}
+{% block body %}
+  <div class="card acc">
+    <div class="px" style="font-size:11px">MAIN BETS TONIGHT</div>
+    <div class="sub" style="color:#C9D2DC">Tipster props our model agrees with: the picks beating the price over time.{% for k in T.kinds %} {{ k.name }} {{ k.w }}-{{ k.n - k.w }} ({{ k.status }}).{% endfor %} Strong spot 1U, model agrees 0.5U, only while the kind stays PROVEN.</div>
+    {% if T.main %}
+    <div class="legs">
+    {% for r in T.main %}{% set l = r.legs[0] %}
+      <div class="row">
+        <div class="who">
+          <div class="name">{{ l.player }}</div>
+          <div class="mkt">{{ legtxt(l) }} · {{ r.who.name or r.tipster }} · {{ am(r.your.odds if r.your else r.odds) }}{% if r.tip %} · {{ r.tip }}{% endif %}</div>
+          {{ mtag(r.tag) }}{% if r.out %} <span class="neg">PLAYER OUT · skip</span>{% endif %}
+          {{ soft(r.soft) }}
+        </div>
+        <div class="chance">{% if r.stake %}{{ '%g' % r.stake }}U{% else %}–{% endif %}</div>
+        {{ resicon(l.res) }}
+      </div>
+    {% endfor %}
+    </div>
+    <div class="sub">Tonight: {{ T.main|length }} pick{{ 's' if T.main|length != 1 }} · {{ '%g' % T.main_u }}U total.</div>
+    {% else %}<div class="empty">None yet tonight. They fill in as tipster picks are logged (hourly until 6 PM CT).</div>{% endif %}
+  </div>
+
+  {% if T.agree %}
+  <div class="card">
+    <div class="px" style="font-size:10px;color:var(--gold)">TIPSTERS AGREE</div>
+    <div class="sub">Two or more tracked tipsters on the same player tonight.</div>
+    <div class="legs">
+    {% for a in T.agree %}
+      <div class="row"><div class="who"><div class="name">{{ a.player }}</div><div class="mkt">{{ a.what|upper }} · {{ a.who|join(', ') }}</div>{{ mtag(a.model) }}{{ soft(a.soft) }}</div>{{ resicon(a.res) }}</div>
+    {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="chips" data-chips>
+    <button class="chip on" data-f="all">All picks</button>
+    <button class="chip" data-f="builder">Strong spots</button>
+    <button class="chip" data-f="parlay">Ladders</button>
+    <button class="chip" data-f="games">Scoreboard</button>
+  </div>
+
+  <div class="card">
+    <div class="px" style="font-size:10px">EVERY PICK TONIGHT · {{ T.all|length }}</div>
+    <div class="legs">
+    {% for r in T.all %}
+      <div class="row" data-kind="{{ 'builder' if (r.model or {}).tag == 'strong' else ('parlay' if r.ladder else 'x') }}">
+        <div class="who">
+          {% if r.kind == 'prop' %}
+            <div class="name">{% for l in r.legs %}{{ l.player }}{{ ' + ' if not loop.last }}{% endfor %}</div>
+            <div class="mkt">{% for l in r.legs %}{{ legtxt(l) }}{% if l.actual is not none %} (got {{ l.actual|int }}){% endif %}{{ ' · ' if not loop.last }}{% endfor %}</div>
+          {% else %}
+            <div class="name">{{ r.team_name or r.team }}</div><div class="mkt">{{ r.kind|upper }} {{ '%+g' % r.line if r.line else '' }}</div>
+          {% endif %}
+          <div class="sub">{{ r.who or r.tipster }} · {{ am(r.odds) }}{% if r.your %} · your price {{ r.your.odds }}{% endif %}{% if r.tip %} · {{ r.tip }}{% endif %}</div>
+          {{ mtag((r.model or {}).tag) }}
+          {% if r.tiers %}<div class="sub">Ladder: {% for t in r.tiers %}step {{ loop.index + 1 }} {{ am(t.odds) }}{% if t.res %} {{ '✔' if t.res == 'hit' else '✘' }}{% endif %}{{ ' · ' if not loop.last }}{% endfor %}</div>{% endif %}
+          {{ soft(r.soft) }}
+        </div>
+        {{ resicon(r.res if r.status == 'graded' else (r.legs[0].res if r.legs and r.legs|length == 1 else none)) }}
+      </div>
+    {% else %}<div class="empty">No tipster picks logged yet today.</div>{% endfor %}
+    </div>
+  </div>
+
+  <div class="card hide" data-kind="games">
+    <div class="px" style="font-size:10px">SCOREBOARD · SEASON</div>
+    <div class="sub">1U per pick at the odds each account posted.{% if T.agree_rec.strong %} Strong spots (tipster + model agree strongly): {{ T.agree_rec.strong.w }}-{{ T.agree_rec.strong.l }}, {{ '%+.1f' % T.agree_rec.strong.u }}U.{% endif %}</div>
+    <div class="tiles">
+    {% for t in T.board %}
+      <div class="tile"><div class="lab">{{ t.name }}</div><div class="v">{{ t.w }}-{{ t.l }}</div>
+        <div class="{{ 'pos' if t.u >= 0 else 'neg' }}">{{ '%+.1f' % t.u }}U</div><div class="sub">last 10: {{ t.last10 or '—' }}</div></div>
+    {% endfor %}
+    </div>
+  </div>
+
+  <div class="foot">Softer = the same player at the next Kalshi rung under his number; "post at" is Kalshi's chance for it (the middle of bid and ask), the price for a limit order. It hits more often but pays less, so it only helps when it beats its price: tracked in the Monday review. Full history and day-by-day records stay on <a href="../tipsters.html">v1's Tipsters page</a>.</div>
+{% endblock %}
