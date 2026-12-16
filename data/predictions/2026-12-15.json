@@ -1130,7 +1130,7 @@
   ],
   "anchor": null,
   "be_over": 0.6463,
-  "be_under": 0.4067,
+  "be_under": 0.3965,
   "best5": [
    "ast:best5",
    "ast:value"
@@ -1139,32 +1139,32 @@
    "ast:best5": "2026-12-15 23:28:04 UTC",
    "ast:value": "2026-12-16 03:05:23 UTC"
   },
-  "blend_mean": 2.42,
+  "blend_mean": 2.43,
   "blend_w": 0.25,
   "break_even": 0.6463,
   "call": "OVER",
-  "chance": 0.6558,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.6593,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.62,
+  "close_mkt": 0.625,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.61,
+    0.62,
     0.63
    ],
    [
     4,
-    0.2,
+    0.19,
     0.21
    ],
    [
@@ -1179,12 +1179,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.62,
+  "market_side": 0.625,
   "mkt": {
    "kalshi": [
     1.5,
     0.6463,
-    0.4067
+    0.3965
    ]
   },
   "move": 0.0,
@@ -1273,7 +1273,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 21,
+  "updates": 22,
   "var": 3.753,
   "why": "25.6 min (recent 26.4, \u22120.8 team-minutes adjustment); \u00d7 0.091 assists/min (80% this season's 0.090 over 20 games, 20% prior 0.090); context: road \u22121%, rest +1%; calibration +0.0; injury news: +0.7 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
@@ -2098,12 +2098,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2026-12-16 03:25:19 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 3.4,
   "blend_w": 0.25,
   "break_even": 0.542,
@@ -2248,7 +2244,7 @@
   "why": "25.6 min (recent 26.4, \u22120.8 team-minutes adjustment); \u00d7 0.123 rebounds/min (62% this season's 0.118 over 20 games, 38% prior 0.140); context: road \u22121%, rest +1%, opponent defense +2%, shared production on DEN +3%; calibration +0.0; injury news: +0.8 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
  "Carter Bryant|fg3m|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4774,
@@ -2269,7 +2265,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -2300,6 +2297,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -2315,6 +2315,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -2360,7 +2361,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -2371,7 +2372,7 @@
   "why": "28.6 min (recent 21.8, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out; the model had him at 22.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.067 3-pointers made/min (90% this season's 0.067 over 26 games, 10% prior 0.062); context: road \u22121%, opponent defense +2%, shared production on SAS \u221210%; shot-zone matchup +5% (w"
  },
  "Carter Bryant|pra|401910115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -2392,11 +2393,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -2412,6 +2417,7 @@
   "move": 3.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 5.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -2457,7 +2463,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -2468,7 +2474,7 @@
   "why": "28.6 min (recent 21.8, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out; the model had him at 22.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.523 pts+reb+ast/min (90% this season's 0.488 over 26 games, 10% prior 0.662); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); injury news"
  },
  "Carter Bryant|pr|401910115": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -2489,11 +2495,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -2509,6 +2519,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 6.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -2554,7 +2565,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -2565,7 +2576,7 @@
   "why": "28.6 min (recent 21.8, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out; the model had him at 22.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.464 pts+reb/min (90% this season's 0.432 over 26 games, 10% prior 0.599); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration -0."
  },
  "Carter Bryant|pts|401910115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -2588,7 +2599,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -2609,6 +2621,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -2630,6 +2646,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 4.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -2675,7 +2692,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -2686,7 +2703,7 @@
   "why": "28.6 min (recent 21.8, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out; the model had him at 22.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.302 points/min (84% this season's 0.277 over 26 games, 16% prior 0.385); context: road \u22121%, opponent defense +1%; shot-zone matchup +3% (where he scores vs where CLE gives up poi"
  },
  "Carter Bryant|reb|401910115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -2708,7 +2725,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -2734,6 +2752,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -2755,6 +2777,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 2.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -2800,7 +2823,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -4577,42 +4600,42 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6267,
-  "be_under": 0.4371,
+  "be_over": 0.6365,
+  "be_under": 0.4269,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 1.79,
+  "blend_mean": 1.82,
   "blend_w": 0.25,
-  "break_even": 0.6267,
+  "break_even": 0.6365,
   "call": "OVER",
-  "chance": 0.5292,
-  "close_at": "2026-12-16 03:45 UTC",
+  "chance": 0.5376,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.595,
+  "close_mkt": 0.605,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 09:01 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:45 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.58,
-    0.61
+    0.59,
+    0.62
    ],
    [
     4,
     0.16,
-    0.18
+    0.19
    ],
    [
     6,
     0.03,
-    0.04
+    0.05
    ]
   ],
   "label": "lean",
@@ -4621,12 +4644,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.595,
+  "market_side": 0.605,
   "mkt": {
    "kalshi": [
     1.5,
-    0.6267,
-    0.4371
+    0.6365,
+    0.4269
    ]
   },
   "move": 0.0,
@@ -4715,7 +4738,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 24,
+  "updates": 25,
   "var": 1.12,
   "why": "21.1 min (recent 21.7, \u22120.6 team-minutes adjustment); \u00d7 0.096 rebounds/min (78% this season's 0.094 over 21 games, 22% prior 0.103); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on DEN +3%; calibration +0.0; injury news: -1.0 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
@@ -4724,22 +4747,22 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
-  "be_under": 0.6168,
+  "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 7.08,
+  "blend_mean": 7.11,
   "blend_w": 0.25,
-  "break_even": 0.6168,
+  "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5925,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5888,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 7.5,
-  "close_mkt": 0.59,
+  "close_mkt": 0.585,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -4751,12 +4774,12 @@
    ],
    [
     6,
-    0.67,
-    0.68
+    0.68,
+    0.69
    ],
    [
     8,
-    0.4,
+    0.41,
     0.42
    ],
    [
@@ -4776,12 +4799,12 @@
   "lines": {
    "kalshi": 7.5
   },
-  "market_side": 0.59,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     7.5,
     0.4371,
-    0.6168
+    0.6069
    ]
   },
   "move": null,
@@ -4862,7 +4885,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 38,
+  "updates": 39,
   "var": 11.442,
   "why": "33.1 min (recent 33.6, \u22120.5 team-minutes adjustment); \u00d7 0.187 assists/min (82% this season's 0.189 over 23 games, 18% prior 0.166); context: home +1%, rest +1%, opponent defense +4%, shared production on POR \u22122%; calibration +0.0."
  },
@@ -5835,7 +5858,7 @@
   "why": "33.1 min (recent 33.6, \u22120.5 team-minutes adjustment); \u00d7 0.219 rebounds/min (66% this season's 0.223 over 23 games, 34% prior 0.215); context: home +1%, rest +1%, opponent defense +1%, shared production on POR \u22125%; calibration +0.0; injury news: -0.1 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Devin Vassell|ast|401910115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4673,
@@ -5856,7 +5879,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -5882,6 +5906,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -5897,6 +5924,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 3.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -5966,7 +5994,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -5977,7 +6005,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.094 assists/min (83% this season's 0.097 over 25 games, 17% prior 0.091); context: road \u22121%, opponent defense +1%, shared production on SAS +3%; calibration +0.0."
  },
  "Devin Vassell|fg3m|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -5998,7 +6026,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -6029,6 +6058,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -6044,6 +6076,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6113,7 +6146,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6124,7 +6157,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.063 3-pointers made/min (89% this season's 0.060 over 25 games, 11% prior 0.078); context: road \u22121%, opponent defense +1%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points)."
  },
  "Devin Vassell|pa|401910115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -6145,11 +6178,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -6165,6 +6202,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 1.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6234,7 +6272,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6245,7 +6283,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.489 pts+ast/min (89% this season's 0.476 over 25 games, 11% prior 0.569); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.1 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Devin Vassell|pra|401910115": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -6267,7 +6305,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -6288,6 +6327,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -6309,6 +6352,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 3.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6382,7 +6426,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6393,7 +6437,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.614 pts+reb+ast/min (89% this season's 0.601 over 25 games, 11% prior 0.700); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); injury news: -0.1 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Devin Vassell|pr|401910115": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -6414,11 +6458,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -6434,6 +6482,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6503,7 +6552,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6514,7 +6563,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.520 pts+reb/min (89% this season's 0.504 over 25 games, 11% prior 0.609); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0; injury news: -0.2 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Devin Vassell|pts|401910115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5283018867924528,
@@ -6535,7 +6584,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -6556,6 +6606,11 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 1.5,
+   "prizepicks": 3.0
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 11.5,
@@ -6583,6 +6638,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 1.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6652,7 +6708,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6663,7 +6719,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.399 points/min (83% this season's 0.379 over 25 games, 17% prior 0.478); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0."
  },
  "Devin Vassell|ra|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -6684,11 +6740,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -6704,6 +6764,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 5.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6773,7 +6834,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6784,7 +6845,7 @@
   "why": "34.6 min (recent 34.0, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.220 reb+ast/min (76% this season's 0.221 over 25 games, 24% prior 0.223); context: road \u22121%, shared production on SAS +1%; calibration +0.0; injury news: -0.2 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Devin Vassell|reb|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -6806,7 +6867,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -6832,6 +6894,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -6853,6 +6919,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 2.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -6924,7 +6991,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -6939,44 +7006,44 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.7244,
-  "be_under": 0.325,
+  "be_under": 0.3147,
   "best5": [
    "ast:best5"
   ],
   "best5_at": {
    "ast:best5": "2026-12-16 02:31:24 UTC"
   },
-  "blend_mean": 2.58,
+  "blend_mean": 2.6,
   "blend_w": 0.25,
   "break_even": 0.7244,
   "call": "OVER",
-  "chance": 0.6924,
-  "close_at": "2026-12-16 03:36 UTC",
+  "chance": 0.6962,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.7,
+  "close_mkt": 0.705,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 06:01 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:36 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.69,
+    0.7,
     0.71
    ],
    [
     4,
-    0.23,
-    0.26
+    0.26,
+    0.27
    ],
    [
     6,
-    0.04,
+    0.03,
     0.06
    ]
   ],
@@ -6986,12 +7053,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.7,
+  "market_side": 0.705,
   "mkt": {
    "kalshi": [
     1.5,
     0.7244,
-    0.325
+    0.3147
    ]
   },
   "move": 0.0,
@@ -7078,7 +7145,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 46,
+  "updates": 47,
   "var": 3.085,
   "why": "29.1 min (recent 29.6, \u22120.5 team-minutes adjustment); \u00d7 0.078 assists/min (83% this season's 0.079 over 25 games, 17% prior 0.074); context: home +1%, rest +1%, opponent defense +2%, shared production on POR \u22122%; calibration +0.0."
  },
@@ -8049,7 +8116,7 @@
   "why": "29.1 min (recent 29.6, \u22120.5 team-minutes adjustment); \u00d7 0.410 rebounds/min (68% this season's 0.408 over 25 games, 32% prior 0.406); context: home +1%, rest +1%, shared production on POR \u22125%; calibration +0.0."
  },
  "Donovan Mitchell|ast|401910115": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8071,7 +8138,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -8097,6 +8165,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -8118,6 +8190,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8190,7 +8263,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8201,7 +8274,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.155 assists/min (83% this season's 0.152 over 24 games, 17% prior 0.162); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: +0.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|fg3m|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4874,
@@ -8222,7 +8295,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -8253,6 +8327,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -8268,6 +8345,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8337,7 +8415,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8348,7 +8426,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.081 3-pointers made/min (89% this season's 0.077 over 24 games, 11% prior 0.094); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: -0.4 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|pa|401910115": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8369,11 +8447,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:28 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 29.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 29.5
@@ -8389,6 +8471,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8458,7 +8541,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8469,7 +8552,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.928 pts+ast/min (89% this season's 0.913 over 24 games, 11% prior 0.932); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; calibration -0.0; injury news: -0.8 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|pra|401910115": {
-  "actual": null,
+  "actual": 36.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -8491,7 +8574,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:44 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -8512,6 +8596,10 @@
   ],
   "label": "lean",
   "line": 34.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -8533,6 +8621,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "SAS",
+  "our_err": 1.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8602,7 +8691,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8613,7 +8702,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 1.061 pts+reb+ast/min (89% this season's 1.046 over 24 games, 11% prior 1.070); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; injury news: -1.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|pr|401910115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8634,11 +8723,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 29.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 29.5
@@ -8654,6 +8747,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8723,7 +8817,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8734,7 +8828,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.907 pts+reb/min (89% this season's 0.894 over 24 games, 11% prior 0.908); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; calibration -0.0; injury news: -1.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|pts|401910115": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5412844036697247,
@@ -8756,7 +8850,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -8787,6 +8882,11 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 24.5,
@@ -8814,6 +8914,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -8885,7 +8986,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -8896,7 +8997,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.774 points/min (83% this season's 0.761 over 24 games, 17% prior 0.770); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; calibration -0.0; injury news: -1.0 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Donovan Mitchell|ra|401910115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8917,11 +9018,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.0
@@ -8937,6 +9042,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -9006,7 +9112,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9017,7 +9123,7 @@
   "why": "33.5 min (recent 34.9, \u22121.4 team-minutes adjustment); \u00d7 0.289 reb+ast/min (75% this season's 0.285 over 24 games, 25% prior 0.300); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0."
  },
  "Donovan Mitchell|reb|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -9039,7 +9145,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -9065,6 +9172,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -9086,6 +9197,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -9155,7 +9267,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9187,6 +9299,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:37 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -9293,7 +9406,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9301,6 +9414,7 @@
   "units_raw": 0.0,
   "updates": 24,
   "var": 6.757,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.153 assists/min (81% this season's 0.146 over 21 games, 19% prior 0.161); context: road \u22121%, opponent defense +1%, shared production on SAS \u22122%; calibration +0.0; listed Day-To-Day."
  },
  "Dylan Harper|fg3m|401910115": {
@@ -9325,6 +9439,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:37 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -9436,7 +9551,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9444,6 +9559,7 @@
   "units_raw": 0.0,
   "updates": 27,
   "var": 1.177,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.037 3-pointers made/min (88% this season's 0.035 over 21 games, 12% prior 0.046); context: road \u22121%, opponent defense +1%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points); listed Day-To-Day."
  },
  "Dylan Harper|pa|401910115": {
@@ -9468,6 +9584,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:28 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -9553,7 +9670,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9561,6 +9678,7 @@
   "units_raw": 0.0,
   "updates": 7,
   "var": 61.556,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.750 pts+ast/min (88% this season's 0.761 over 21 games, 12% prior 0.679); context: road \u22121%, shared production on SAS \u22123%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Dylan Harper|pra|401910115": {
@@ -9585,6 +9703,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:31 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -9691,7 +9810,7 @@
   },
   "src_key": "kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9699,6 +9818,7 @@
   "units_raw": 0.0,
   "updates": 26,
   "var": 75.452,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.910 pts+reb+ast/min (88% this season's 0.922 over 21 games, 12% prior 0.828); context: road \u22121%, shared production on SAS \u22122%; shot-zone matchup +2% (where he scores vs where CLE gives up points); listed Day-To-Day."
  },
  "Dylan Harper|pr|401910115": {
@@ -9723,6 +9843,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 16:01 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -9808,7 +9929,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9816,6 +9937,7 @@
   "units_raw": 0.0,
   "updates": 7,
   "var": 61.873,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.758 pts+reb/min (88% this season's 0.777 over 21 games, 12% prior 0.667); context: road \u22121%, shared production on SAS \u22122%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Dylan Harper|pts|401910115": {
@@ -9840,6 +9962,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 11:59 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -9958,7 +10081,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -9966,6 +10089,7 @@
   "units_raw": 0.0,
   "updates": 2,
   "var": 51.946,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.593 points/min (81% this season's 0.616 over 21 games, 19% prior 0.518); context: road \u22121%, shared production on SAS \u22123%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Dylan Harper|ra|401910115": {
@@ -9987,6 +10111,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 05:41 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -10072,13 +10197,14 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 14.845,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.312 reb+ast/min (72% this season's 0.307 over 21 games, 28% prior 0.310); context: road \u22121%; calibration +0.0; listed Day-To-Day."
  },
  "Dylan Harper|reb|401910115": {
@@ -10103,6 +10229,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:37 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -10209,7 +10336,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "void",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10217,10 +10344,11 @@
   "units_raw": 0.0,
   "updates": 24,
   "var": 4.42,
+  "void_reason": "did not play",
   "why": "28.0 min (recent 28.9, \u22120.8 team-minutes adjustment with De'Aaron Fox, Keldon Johnson, Luke Kornet out); \u00d7 0.157 rebounds/min (64% this season's 0.161 over 21 games, 36% prior 0.149); context: road \u22121%, shared production on SAS +1%; calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|ast|401910115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -10241,7 +10369,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -10267,6 +10396,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -10282,6 +10414,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -10351,7 +10484,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10362,7 +10495,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.111 assists/min (74% this season's 0.108 over 14 games, 26% prior 0.106); context: home +1%, rest +1%, shared production on CLE +1%; calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|fg3m|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3761,
@@ -10383,7 +10516,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -10414,6 +10548,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -10429,6 +10566,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -10498,7 +10636,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10509,7 +10647,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.046 3-pointers made/min (82% this season's 0.054 over 14 games, 18% prior 0.032); context: home +1%, rest +1%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|pa|401910115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10530,11 +10668,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -10550,6 +10692,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -10619,7 +10762,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10630,7 +10773,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.643 pts+ast/min (82% this season's 0.623 over 14 games, 18% prior 0.673); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22123% (where he scores vs where SAS gives up points); calibration +0.1; listed Day-To-Day."
  },
  "Evan Mobley|pra|401910115": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10651,7 +10794,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -10672,6 +10816,10 @@
   ],
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -10693,6 +10841,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -10762,7 +10911,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10773,7 +10922,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.894 pts+reb+ast/min (82% this season's 0.857 over 14 games, 18% prior 0.964); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22123% (where he scores vs where SAS gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|pr|401910115": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10794,11 +10943,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:48 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 23.5
@@ -10814,6 +10967,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -10883,7 +11037,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -10894,7 +11048,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.783 pts+reb/min (82% this season's 0.749 over 14 games, 18% prior 0.858); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22123% (where he scores vs where SAS gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|pts|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5327102803738317,
@@ -10915,7 +11069,8 @@
   "flip": null,
   "frozen_at": "2026-12-15 19:44 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -10941,6 +11096,11 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "fanduel": 3.5,
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 15.5,
@@ -10968,6 +11128,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -11033,7 +11194,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11044,7 +11205,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.535 points/min (74% this season's 0.516 over 14 games, 26% prior 0.566); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22123% (where he scores vs where SAS gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Evan Mobley|ra|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11065,11 +11226,15 @@
   "flip": null,
   "frozen_at": "2026-12-15 14:01 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 11.0,
+  "line_errs": {
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.0
@@ -11085,6 +11250,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 0.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -11150,7 +11316,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11161,7 +11327,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.370 reb+ast/min (64% this season's 0.341 over 14 games, 36% prior 0.398); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0."
  },
  "Evan Mobley|reb|401910115": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11183,6 +11349,7 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:28 UTC",
   "game_id": 401910115,
+  "graded_at": "2026-12-16 03:53 UTC",
   "hit": null,
   "home": true,
   "kladder": [
@@ -11214,6 +11381,10 @@
   ],
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -11235,6 +11406,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 0.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -11300,7 +11472,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "push",
   "team": "CLE",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11311,7 +11483,7 @@
   "why": "30.9 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.264 rebounds/min (54% this season's 0.233 over 14 games, 46% prior 0.291); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration -0.0; listed Day-To-Day."
  },
  "Harrison Barnes|fg3m|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6659,
@@ -11337,7 +11509,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -11368,6 +11541,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -11383,6 +11559,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "CLE",
+  "our_err": 0.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -11428,7 +11605,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11439,7 +11616,7 @@
   "why": "16.1 min (recent 15.8, +0.4 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.061 3-pointers made/min (89% this season's 0.059 over 24 games, 11% prior 0.068); context: road \u22121%, opponent defense +2%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points); injury news: +0.2 with Dylan Harper ruled out today (half of how h"
  },
  "Harrison Barnes|pra|401910115": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11460,11 +11637,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:31 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -11480,6 +11661,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 3.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -11525,7 +11707,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11536,7 +11718,7 @@
   "why": "16.2 min (recent 15.8, +0.4 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.489 pts+reb+ast/min (89% this season's 0.476 over 24 games, 11% prior 0.617); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); injury news: +1.9 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Harrison Barnes|pr|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11557,11 +11739,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -11577,6 +11763,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "CLE",
+  "our_err": 2.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -11622,7 +11809,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11633,7 +11820,7 @@
   "why": "16.1 min (recent 15.8, +0.4 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.428 pts+reb/min (89% this season's 0.417 over 24 games, 11% prior 0.545); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +1.8 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Harrison Barnes|pts|401910115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -11656,7 +11843,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -11677,6 +11865,10 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 4.5,
@@ -11698,6 +11890,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 2.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -11743,7 +11936,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -11754,7 +11947,7 @@
   "why": "16.1 min (recent 15.8, +0.4 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.338 points/min (83% this season's 0.325 over 24 games, 17% prior 0.417); context: road \u22121%, opponent defense +1%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +1.3 with Dylan Harper ruled out today (half of how he's actually played wi"
  },
  "Harrison Barnes|reb|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6069,
@@ -11780,7 +11973,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -11801,6 +11995,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -11816,6 +12013,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -11865,7 +12063,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -12028,42 +12226,42 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5574,
-  "be_under": 0.4874,
+  "be_over": 0.5474,
+  "be_under": 0.4975,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 1.85,
+  "blend_mean": 1.82,
   "blend_w": 0.25,
-  "break_even": 0.5574,
+  "break_even": 0.5474,
   "call": "OVER",
-  "chance": 0.5272,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5197,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.535,
+  "close_mkt": 0.525,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:43 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.79,
-    0.82
+    0.8,
+    0.83
    ],
    [
     2,
-    0.53,
-    0.54
+    0.52,
+    0.53
    ],
    [
     3,
-    0.28,
-    0.29
+    0.27,
+    0.28
    ],
    [
     4,
@@ -12072,8 +12270,8 @@
    ],
    [
     5,
-    0.04,
-    0.06
+    0.03,
+    0.05
    ]
   ],
   "label": "lean",
@@ -12082,12 +12280,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.535,
+  "market_side": 0.525,
   "mkt": {
    "kalshi": [
     1.5,
-    0.5574,
-    0.4874
+    0.5474,
+    0.4975
    ]
   },
   "move": 0.0,
@@ -12170,7 +12368,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 41,
+  "updates": 42,
   "var": 2.131,
   "why": "31.7 min (recent 32.2, \u22120.5 team-minutes adjustment); \u00d7 0.054 3-pointers made/min (87% this season's 0.058 over 10 games, 13% prior 0.052); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0."
  },
@@ -12572,20 +12770,20 @@
   "best5_at": {
    "pts:best5": "2026-12-16 02:11:27 UTC"
   },
-  "blend_mean": 19.85,
+  "blend_mean": 20.0,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5172,
-  "close_at": "2026-12-16 03:41 UTC",
+  "chance": 0.5246,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 19.5,
-  "close_mkt": 0.515,
+  "close_mkt": 0.525,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:41 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -12602,17 +12800,17 @@
    ],
    [
     20,
-    0.51,
-    0.52
+    0.52,
+    0.53
    ],
    [
     25,
-    0.24,
-    0.26
+    0.25,
+    0.27
    ],
    [
     30,
-    0.09,
+    0.08,
     0.11
    ]
   ],
@@ -12623,12 +12821,12 @@
    "kalshi": 19.5,
    "prizepicks": 19.5
   },
-  "market_side": 0.515,
+  "market_side": 0.525,
   "mkt": {
    "kalshi": [
     19.5,
-    0.5375,
-    0.5075
+    0.5474,
+    0.4975
    ],
    "prizepicks": [
     19.5,
@@ -12720,7 +12918,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 41,
+  "updates": 42,
   "var": 63.955,
   "why": "31.7 min (recent 32.2, \u22120.5 team-minutes adjustment); \u00d7 0.617 points/min (80% this season's 0.588 over 10 games, 20% prior 0.669); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22121%; shot-zone matchup +3% (where he scores vs where DEN gives up points); calibration +0.0."
  },
@@ -13148,23 +13346,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5574,
-  "be_under": 0.4874,
+  "be_over": 0.5673,
+  "be_under": 0.4774,
   "best5": [],
-  "blend_mean": 3.16,
+  "blend_mean": 3.2,
   "blend_w": 0.25,
-  "break_even": 0.5574,
+  "break_even": 0.5673,
   "call": "OVER",
-  "chance": 0.535,
-  "close_at": "2026-12-16 03:36 UTC",
+  "chance": 0.5424,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.535,
+  "close_mkt": 0.545,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:36 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
@@ -13176,23 +13374,23 @@
    ],
    [
     2,
-    0.73,
+    0.74,
     0.76
    ],
    [
     3,
-    0.53,
-    0.54
+    0.54,
+    0.55
    ],
    [
     4,
-    0.32,
-    0.33
+    0.31,
+    0.32
    ],
    [
     5,
     0.15,
-    0.16
+    0.17
    ]
   ],
   "label": "lean",
@@ -13201,12 +13399,12 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.535,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     2.5,
-    0.5574,
-    0.4874
+    0.5673,
+    0.4774
    ]
   },
   "move": 0.0,
@@ -13287,7 +13485,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 31,
+  "updates": 32,
   "var": 5.893,
   "why": "33.6 min (recent 34.6, \u22121.0 team-minutes adjustment); \u00d7 0.086 3-pointers made/min (88% this season's 0.087 over 22 games, 12% prior 0.081); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on DEN +12%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); injury news: +0.1 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played with"
  },
@@ -13420,20 +13618,20 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 34.36,
+  "blend_mean": 34.26,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5047,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5083,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 34.5,
-  "close_mkt": 0.52,
+  "close_mkt": 0.525,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 34.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
@@ -13446,12 +13644,12 @@
    [
     35,
     0.47,
-    0.49
+    0.48
    ],
    [
     40,
     0.27,
-    0.29
+    0.28
    ]
   ],
   "label": "lean",
@@ -13461,11 +13659,11 @@
    "kalshi": 34.5,
    "prizepicks": 34.5
   },
-  "market_side": 0.52,
+  "market_side": 0.525,
   "mkt": {
    "kalshi": [
     34.5,
-    0.5075,
+    0.4975,
     0.5474
    ],
    "prizepicks": [
@@ -13558,7 +13756,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 40,
+  "updates": 41,
   "var": 128.546,
   "why": "33.6 min (recent 34.6, \u22121.0 team-minutes adjustment); \u00d7 0.985 pts+reb+ast/min (88% this season's 0.984 over 22 games, 12% prior 0.960); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on DEN +1%; shot-zone matchup \u22121% (where he scores vs where POR gives up points); injury news: +3.1 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without t"
  },
@@ -14109,7 +14307,7 @@
   "why": "33.6 min (recent 34.6, \u22121.0 team-minutes adjustment); \u00d7 0.123 rebounds/min (65% this season's 0.123 over 22 games, 35% prior 0.121); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on DEN +3%; calibration +0.0; injury news: -0.2 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
  "James Harden|ast|401910115": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -14131,7 +14329,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -14162,6 +14361,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 3.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -14183,6 +14386,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 2.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14254,7 +14458,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14265,7 +14469,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.196 assists/min (90% this season's 0.189 over 23 games, 10% prior 0.222); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: -0.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|fg3m|401910115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4874,
@@ -14286,7 +14490,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -14317,6 +14522,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -14332,6 +14540,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14401,7 +14610,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14412,7 +14621,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.084 3-pointers made/min (94% this season's 0.084 over 23 games, 6% prior 0.084); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: -0.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|pa|401910115": {
-  "actual": null,
+  "actual": 33.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -14433,11 +14642,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 23.5
@@ -14453,6 +14666,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 7.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14522,7 +14736,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14533,7 +14747,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.769 pts+ast/min (94% this season's 0.745 over 23 games, 6% prior 0.866); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.7 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|pra|401910115": {
-  "actual": null,
+  "actual": 38.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -14554,7 +14768,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -14575,6 +14790,10 @@
   ],
   "label": "lean",
   "line": 28.5,
+  "line_errs": {
+   "kalshi": 8.5,
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -14596,6 +14815,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 7.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14665,7 +14885,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14676,7 +14896,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.906 pts+reb+ast/min (94% this season's 0.882 over 23 games, 6% prior 1.011); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); injury news: +0.8 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|pr|401910115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -14697,11 +14917,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 21.5
@@ -14717,6 +14941,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 4.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14786,7 +15011,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14797,7 +15022,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.712 pts+reb/min (94% this season's 0.693 over 23 games, 6% prior 0.789); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.9 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|pts|401910115": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5614035087719298,
@@ -14818,7 +15043,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -14844,6 +15070,11 @@
   ],
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "fanduel": 7.5,
+   "kalshi": 4.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 16.5,
@@ -14871,6 +15102,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 4.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -14940,7 +15172,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -14951,7 +15183,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.577 points/min (90% this season's 0.556 over 23 games, 10% prior 0.643); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.9 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|ra|401910115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -14972,11 +15204,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -14992,6 +15228,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "SAS",
+  "our_err": 2.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15061,7 +15298,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15072,7 +15309,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.335 reb+ast/min (85% this season's 0.326 over 23 games, 15% prior 0.368); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: -0.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "James Harden|reb|401910115": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -15094,7 +15331,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -15120,6 +15358,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -15141,6 +15383,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15212,7 +15455,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15223,7 +15466,7 @@
   "why": "33.2 min (recent 34.6, \u22121.4 team-minutes adjustment); \u00d7 0.139 rebounds/min (79% this season's 0.137 over 23 games, 21% prior 0.146); context: home +1%, rest +1%, shared production on CLE +1%; calibration +0.0."
  },
  "Jarrett Allen|ast|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -15244,7 +15487,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -15265,6 +15509,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -15286,6 +15534,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15355,7 +15604,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15366,7 +15615,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.065 assists/min (81% this season's 0.062 over 22 games, 19% prior 0.069); context: home +1%, rest +1%, shared production on CLE +1%; calibration +0.0; injury news: +0.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|pa|401910115": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -15387,11 +15636,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -15407,6 +15660,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 2.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15476,7 +15730,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15487,7 +15741,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.540 pts+ast/min (88% this season's 0.517 over 22 games, 12% prior 0.590); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.5 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|pra|401910115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -15509,7 +15763,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -15535,6 +15790,10 @@
   ],
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "kalshi": 9.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -15556,6 +15815,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 6.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15627,7 +15887,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15638,7 +15898,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.843 pts+reb+ast/min (88% this season's 0.814 over 22 games, 12% prior 0.915); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: +1.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|pr|401910115": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -15659,11 +15919,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:31 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -15679,6 +15943,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 5.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15748,7 +16013,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15759,7 +16024,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.778 pts+reb/min (88% this season's 0.752 over 22 games, 12% prior 0.845); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +1.0 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|pts|401910115": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5283018867924528,
@@ -15780,7 +16045,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -15801,6 +16067,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 5.5,
+   "prizepicks": 3.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -15828,6 +16099,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 2.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -15897,7 +16169,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -15908,7 +16180,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.479 points/min (81% this season's 0.455 over 22 games, 19% prior 0.520); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.4 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|ra|401910115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -15929,11 +16201,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -15949,6 +16225,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -16018,7 +16295,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -16029,7 +16306,7 @@
   "why": "26.2 min (recent 27.3, \u22121.1 team-minutes adjustment); \u00d7 0.372 reb+ast/min (73% this season's 0.359 over 22 games, 27% prior 0.394); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: +0.7 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Jarrett Allen|reb|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -16050,7 +16327,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -16081,6 +16359,10 @@
   ],
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -16102,6 +16384,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 3.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -16171,7 +16454,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -16189,11 +16472,11 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 1.76,
+  "blend_mean": 1.68,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5012,
+  "chance": 0.5226,
   "close_at": "2026-12-15 05:41 UTC",
   "close_line": 1.5,
   "close_mkt": null,
@@ -16202,7 +16485,7 @@
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-15 19:17 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -16225,6 +16508,9 @@
   "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
+   "Bryce Hopkins",
+   "Cam Whitmore",
+   "DaRon Holmes II",
    "Damian Lillard",
    "Jrue Holiday",
    "Shaedon Sharpe",
@@ -16234,8 +16520,8 @@
   ],
   "player": "Jayson Kent",
   "player_id": 4703889,
-  "proj_min": 18.4,
-  "projected": 1.7,
+  "proj_min": 14.8,
+  "projected": 1.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -16298,9 +16584,9 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 4,
-  "var": 2.179,
-  "why": "18.4 min (recent 15.1; the model had him at 14.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.082 3-pointers made/min (82% this season's 0.088 over 14 games, 18% prior 0.059); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury ne"
+  "updates": 5,
+  "var": 1.801,
+  "why": "14.8 min (recent 15.1); \u00d7 0.082 3-pointers made/min (82% this season's 0.088 over 14 games, 18% prior 0.059); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury news: +0.2 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Jayson Kent|pra|401910116": {
   "actual": null,
@@ -16309,42 +16595,45 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.15,
+  "blend_mean": 9.92,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5213,
-  "close_at": "2026-12-16 03:01 UTC",
-  "close_line": 11.5,
+  "chance": 0.5372,
+  "close_at": "2026-12-16 03:53 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:01 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "DEN",
   "out_ctx": [
+   "Bryce Hopkins",
+   "Cam Whitmore",
+   "DaRon Holmes II",
    "Damian Lillard",
    "Jrue Holiday",
    "Shaedon Sharpe",
@@ -16354,8 +16643,8 @@
   ],
   "player": "Jayson Kent",
   "player_id": 4703889,
-  "proj_min": 18.4,
-  "projected": 10.1,
+  "proj_min": 14.8,
+  "projected": 8.2,
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
@@ -16416,9 +16705,9 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 6,
-  "var": 36.685,
-  "why": "18.4 min (recent 15.1; the model had him at 14.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.527 pts+reb+ast/min (82% this season's 0.488 over 14 games, 18% prior 0.726); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury news: "
+  "updates": 7,
+  "var": 29.715,
+  "why": "14.8 min (recent 15.1); \u00d7 0.527 pts+reb+ast/min (82% this season's 0.488 over 14 games, 18% prior 0.726); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury news: +0.2 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Jayson Kent|pts|401910116": {
   "actual": null,
@@ -16429,42 +16718,45 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 7.45,
+  "blend_mean": 6.36,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5301,
-  "close_at": "2026-12-15 19:17 UTC",
-  "close_line": 7.5,
+  "chance": 0.5383,
+  "close_at": "2026-12-16 03:53 UTC",
+  "close_line": 6.5,
   "close_mkt": null,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-15 19:17 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 7.5,
+  "line": 6.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 7.5
+   "prizepicks": 6.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    7.5,
+    6.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
+   "Bryce Hopkins",
+   "Cam Whitmore",
+   "DaRon Holmes II",
    "Damian Lillard",
    "Jrue Holiday",
    "Shaedon Sharpe",
@@ -16474,8 +16766,8 @@
   ],
   "player": "Jayson Kent",
   "player_id": 4703889,
-  "proj_min": 18.4,
-  "projected": 7.3,
+  "proj_min": 14.8,
+  "projected": 5.9,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -16536,9 +16828,9 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 5,
-  "var": 25.482,
-  "why": "18.4 min (recent 15.1; the model had him at 14.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.370 points/min (74% this season's 0.335 over 14 games, 26% prior 0.471); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22121%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury news: +0.2 "
+  "updates": 6,
+  "var": 20.693,
+  "why": "14.8 min (recent 15.1); \u00d7 0.370 points/min (74% this season's 0.335 over 14 games, 26% prior 0.471); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22121%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration +0.0; injury news: +0.2 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Jayson Kent|reb|401910116": {
   "actual": null,
@@ -16548,13 +16840,17 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "best5_at": {},
-  "blend_mean": 3.43,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2026-12-16 03:53:30 UTC"
+  },
+  "blend_mean": 3.31,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5596,
+  "chance": 0.5833,
   "close_at": "2026-12-15 05:41 UTC",
   "close_line": 3.5,
   "close_mkt": null,
@@ -16563,7 +16859,7 @@
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-15 19:17 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -16586,6 +16882,9 @@
   "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
+   "Bryce Hopkins",
+   "Cam Whitmore",
+   "DaRon Holmes II",
    "Damian Lillard",
    "Jrue Holiday",
    "Shaedon Sharpe",
@@ -16595,8 +16894,8 @@
   ],
   "player": "Jayson Kent",
   "player_id": 4703889,
-  "proj_min": 18.4,
-  "projected": 2.5,
+  "proj_min": 14.8,
+  "projected": 2.1,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -16661,12 +16960,12 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 4,
-  "var": 2.898,
-  "why": "18.4 min (recent 15.1; the model had him at 14.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.137 rebounds/min (54% this season's 0.129 over 14 games, 46% prior 0.156); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22125%; calibration -0.0; injury news: +0.1 with Yang Hansen ruled out today (half of how he's actually played w"
+  "updates": 5,
+  "var": 2.339,
+  "why": "14.8 min (recent 15.1); \u00d7 0.137 rebounds/min (54% this season's 0.129 over 14 games, 46% prior 0.156); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22125%; calibration -0.0; injury news: +0.1 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Julian Champagnie|ast|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -16687,7 +16986,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -16708,6 +17008,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -16723,6 +17026,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -16792,7 +17096,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -16803,7 +17107,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.060 assists/min (84% this season's 0.060 over 27 games, 16% prior 0.060); context: road \u22121%, opponent defense +1%, shared production on SAS +3%; calibration +0.0."
  },
  "Julian Champagnie|fg3m|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5474,
@@ -16824,7 +17128,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -16855,6 +17160,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -16870,6 +17178,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 1.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -16939,7 +17248,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -16950,7 +17259,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.091 3-pointers made/min (90% this season's 0.092 over 27 games, 10% prior 0.084); context: road \u22121%, opponent defense +2%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points); injury news: +0.1 with Dylan Harper ruled out today (half of how h"
  },
  "Julian Champagnie|pa|401910115": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -16971,11 +17280,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -16991,6 +17304,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 6.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17060,7 +17374,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17071,7 +17385,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.436 pts+ast/min (90% this season's 0.428 over 27 games, 10% prior 0.473); context: road \u22121%, opponent defense +1%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.7 with Dylan Harper ruled out today (half of how he's actually played w"
  },
  "Julian Champagnie|pra|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17093,7 +17407,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -17119,6 +17434,10 @@
   ],
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -17140,6 +17459,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 6.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17209,7 +17529,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17220,7 +17540,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.606 pts+reb+ast/min (90% this season's 0.592 over 27 games, 10% prior 0.668); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); injury news: +0.2 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Julian Champagnie|pr|401910115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17241,11 +17561,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -17261,6 +17585,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 6.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17330,7 +17655,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17341,7 +17666,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.546 pts+reb/min (90% this season's 0.532 over 27 games, 10% prior 0.608); context: road \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.2 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Julian Champagnie|pts|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.49019607843137253,
@@ -17363,7 +17688,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -17389,6 +17715,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 3.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -17416,6 +17747,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 6.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17485,7 +17817,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17496,7 +17828,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.378 points/min (84% this season's 0.368 over 27 games, 16% prior 0.413); context: road \u22121%, opponent defense +1%; shot-zone matchup +4% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.7 with Dylan Harper ruled out today (half of how he's actually played wi"
  },
  "Julian Champagnie|ra|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17517,11 +17849,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -17537,6 +17873,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "CLE",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17606,7 +17943,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17617,7 +17954,7 @@
   "why": "29.8 min (recent 29.3, +0.7 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.234 reb+ast/min (77% this season's 0.223 over 27 games, 23% prior 0.255); context: road \u22121%, shared production on SAS +1%; calibration +0.0; injury news: -0.5 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Julian Champagnie|reb|401910115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -17639,7 +17976,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -17665,6 +18003,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -17686,6 +18028,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -17757,7 +18100,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -17909,22 +18252,22 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
-  "be_under": 0.6365,
+  "be_under": 0.6267,
   "best5": [],
-  "blend_mean": 1.48,
+  "blend_mean": 1.49,
   "blend_w": 0.25,
-  "break_even": 0.6365,
+  "break_even": 0.6267,
   "call": "UNDER",
-  "chance": 0.6202,
-  "close_at": "2026-12-16 03:45 UTC",
+  "chance": 0.6164,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.61,
+  "close_mkt": 0.605,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 09:01 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:45 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
@@ -17936,23 +18279,23 @@
    ],
    [
     2,
-    0.38,
+    0.39,
     0.4
    ],
    [
     3,
-    0.17,
+    0.16,
     0.19
    ],
    [
     4,
     0.06,
-    0.09
+    0.08
    ],
    [
     5,
-    0.02,
-    0.04
+    0.01,
+    0.03
    ]
   ],
   "label": "lean",
@@ -17961,12 +18304,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.61,
+  "market_side": 0.605,
   "mkt": {
    "kalshi": [
     1.5,
     0.4168,
-    0.6365
+    0.6267
    ]
   },
   "move": 0.0,
@@ -18047,7 +18390,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 22,
+  "updates": 23,
   "var": 2.394,
   "why": "17.1 min (recent 17.6, \u22120.5 team-minutes adjustment); \u00d7 0.081 3-pointers made/min (70% this season's 0.100 over 7 games, 30% prior 0.067); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on DEN +12%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); calibration +0.0; injury news: -0.1 with DaRon Holmes II ruled out today (half of how he's actually played wi"
  },
@@ -18811,7 +19154,7 @@
   "why": "17.1 min (recent 17.6, \u22120.5 team-minutes adjustment); \u00d7 0.151 rebounds/min (37% this season's 0.192 over 7 games, 63% prior 0.121); context: road \u22121%, rest +1%, opponent defense \u22122%, shared production on DEN +3%; calibration -0.0; injury news: -0.1 with DaRon Holmes II ruled out today (half of how he's actually played without him)."
  },
  "Meleek Thomas|ast|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18829,11 +19172,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 1.5
@@ -18849,6 +19196,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -18894,7 +19242,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -18904,7 +19252,7 @@
   "why": "20.9 min (recent 21.8, \u22120.9 team-minutes adjustment); \u00d7 0.088 assists/min (80% this season's 0.079 over 20 games, 20% prior 0.133); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0."
  },
  "Meleek Thomas|fg3m|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18922,11 +19270,15 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:01 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 1.5
@@ -18942,6 +19294,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -18983,7 +19336,7 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -18993,7 +19346,7 @@
   "why": "20.9 min (recent 21.8, \u22120.9 team-minutes adjustment); \u00d7 0.093 3-pointers made/min (87% this season's 0.097 over 20 games, 13% prior 0.065); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points)."
  },
  "Meleek Thomas|pra|401910115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -19014,11 +19367,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:44 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -19034,6 +19391,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -19103,7 +19461,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -19114,7 +19472,7 @@
   "why": "20.9 min (recent 21.8, \u22120.9 team-minutes adjustment); \u00d7 0.723 pts+reb+ast/min (87% this season's 0.720 over 20 games, 13% prior 0.751); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points)."
  },
  "Meleek Thomas|pts|401910115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5412844036697247,
@@ -19135,11 +19493,16 @@
   "flip": null,
   "frozen_at": "2026-12-15 11:59 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -19161,6 +19524,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 2.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -19226,7 +19590,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -19237,7 +19601,7 @@
   "why": "20.9 min (recent 21.8, \u22120.9 team-minutes adjustment); \u00d7 0.519 points/min (80% this season's 0.526 over 20 games, 20% prior 0.483); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22121% (where he scores vs where SAS gives up points); calibration -0.0."
  },
  "Meleek Thomas|reb|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -19255,11 +19619,15 @@
   "flip": null,
   "frozen_at": "2026-12-15 05:43 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 2.5
@@ -19275,6 +19643,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Jayden Quaintance",
@@ -19340,7 +19709,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -19515,38 +19884,38 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 1.64,
+  "blend_mean": 1.62,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5157,
-  "close_at": "2026-12-16 03:41 UTC",
+  "chance": 0.5232,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.515,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:41 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.79,
-    0.8
+    0.76,
+    0.78
    ],
    [
     2,
-    0.49,
-    0.5
+    0.48,
+    0.49
    ],
    [
     3,
     0.24,
-    0.26
+    0.25
    ],
    [
     4,
@@ -19566,12 +19935,12 @@
    "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": 0.505,
+  "market_side": 0.515,
   "mkt": {
    "kalshi": [
     1.5,
-    0.5175,
-    0.5275
+    0.5075,
+    0.5375
    ],
    "prizepicks": [
     1.5,
@@ -19657,7 +20026,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 49,
+  "updates": 50,
   "var": 1.616,
   "why": "33.1 min (recent 34.1, \u22121.0 team-minutes adjustment); \u00d7 0.038 3-pointers made/min (88% this season's 0.036 over 23 games, 12% prior 0.048); context: road \u22121%, rest +1%, opponent defense +1%, shared production on DEN +12%; shot-zone matchup \u22124% (where he scores vs where POR gives up points); injury news: +0.2 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played with"
  },
@@ -20356,20 +20725,20 @@
   "best5_at": {
    "reb:best5": "2026-12-16 03:05:23 UTC"
   },
-  "blend_mean": 11.07,
+  "blend_mean": 10.96,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5727,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5841,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 11.5,
-  "close_mkt": 0.525,
+  "close_mkt": 0.54,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": false,
@@ -20387,21 +20756,21 @@
    [
     10,
     0.68,
-    0.7
+    0.69
    ],
    [
     12,
-    0.47,
-    0.48
+    0.45,
+    0.47
    ],
    [
     14,
     0.25,
-    0.28
+    0.27
    ],
    [
     16,
-    0.12,
+    0.13,
     0.14
    ]
   ],
@@ -20412,12 +20781,12 @@
    "kalshi": 11.5,
    "prizepicks": 11.5
   },
-  "market_side": 0.525,
+  "market_side": 0.54,
   "mkt": {
    "kalshi": [
     11.5,
-    0.4975,
-    0.5474
+    0.4874,
+    0.5673
    ],
    "prizepicks": [
     11.5,
@@ -20503,12 +20872,12 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 38,
+  "updates": 39,
   "var": 12.342,
   "why": "33.1 min (recent 34.1, \u22121.0 team-minutes adjustment); \u00d7 0.319 rebounds/min (66% this season's 0.293 over 23 games, 34% prior 0.354); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on DEN +3%; calibration +0.0; injury news: -1.0 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
  "Peyton Watson|ast|401910115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [
    "no stake yet: picks like this are 2003/3412 (59%); a stake needs 30+ graded at 62%+ (2 points over the 60% their prices need)"
   ],
@@ -20536,7 +20905,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -20557,6 +20927,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -20572,6 +20945,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 2.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -20645,7 +21019,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -20656,7 +21030,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.082 assists/min (89% this season's 0.084 over 21 games, 11% prior 0.075); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: +0.3 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Peyton Watson|fg3m|401910115": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4269,
@@ -20677,7 +21051,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:28 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -20708,6 +21083,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -20723,6 +21101,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -20792,7 +21171,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -20803,7 +21182,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.045 3-pointers made/min (93% this season's 0.045 over 21 games, 7% prior 0.046); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points)."
  },
  "Peyton Watson|pa|401910115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -20824,11 +21203,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:31 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -20844,6 +21227,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -20913,7 +21297,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -20924,7 +21308,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.491 pts+ast/min (93% this season's 0.483 over 21 games, 7% prior 0.520); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Peyton Watson|pra|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -20946,7 +21330,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -20972,6 +21357,10 @@
   ],
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -20993,6 +21382,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 5.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -21062,7 +21452,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -21073,7 +21463,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.650 pts+reb+ast/min (93% this season's 0.643 over 21 games, 7% prior 0.674); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: +0.4 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Peyton Watson|pr|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -21094,11 +21484,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -21114,6 +21508,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -21183,7 +21578,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -21194,7 +21589,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.568 pts+reb/min (93% this season's 0.558 over 21 games, 7% prior 0.599); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Peyton Watson|pts|401910115": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -21217,7 +21612,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -21243,6 +21639,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -21270,6 +21671,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -21339,7 +21741,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -21350,7 +21752,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.411 points/min (89% this season's 0.399 over 21 games, 11% prior 0.445); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0."
  },
  "Peyton Watson|ra|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -21371,11 +21773,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "prizepicks": 4.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.0
@@ -21391,6 +21797,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 5.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -21460,7 +21867,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -21471,7 +21878,7 @@
   "why": "27.4 min (recent 28.5, \u22121.2 team-minutes adjustment); \u00d7 0.240 reb+ast/min (84% this season's 0.244 over 21 games, 16% prior 0.229); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: +0.5 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Peyton Watson|reb|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -21493,7 +21900,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -21519,6 +21927,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -21540,6 +21952,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 2.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -21611,7 +22024,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22161,7 +22574,7 @@
   "why": "15.5 min (recent 15.8); \u00d7 0.387 rebounds/min (61% this season's 0.385 over 19 games, 39% prior 0.383); context: home +1%, rest +1%, shared production on POR \u22125%; calibration +0.0; injury news: +0.5 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|ast|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -22183,7 +22596,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -22204,6 +22618,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -22219,6 +22636,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 0.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22296,7 +22714,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22307,7 +22725,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.088 assists/min (79% this season's 0.085 over 19 games, 21% prior 0.093); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: -0.2 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|fg3m|401910115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -22333,7 +22751,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -22364,6 +22783,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -22379,6 +22801,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22448,7 +22871,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22459,7 +22882,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.077 3-pointers made/min (86% this season's 0.067 over 19 games, 14% prior 0.102); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22123%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: +0.4 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|pa|401910115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22480,11 +22903,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -22500,6 +22927,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 3.3,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22569,7 +22997,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22580,7 +23008,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.454 pts+ast/min (86% this season's 0.421 over 19 games, 14% prior 0.540); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0."
  },
  "Sam Merrill|pra|401910115": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22602,7 +23030,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:44 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -22623,6 +23052,10 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -22644,6 +23077,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 2.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22713,7 +23147,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22724,7 +23158,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.565 pts+reb+ast/min (86% this season's 0.537 over 19 games, 14% prior 0.647); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); injury news: +0.4 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|pr|401910115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22745,11 +23179,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -22765,6 +23203,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 2.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22834,7 +23273,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22845,7 +23284,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.477 pts+reb/min (86% this season's 0.452 over 19 games, 14% prior 0.554); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.7 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|pts|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.49019607843137253,
@@ -22866,7 +23305,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:13 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -22887,6 +23327,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 2.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -22914,6 +23359,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 3.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -22983,7 +23429,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -22994,7 +23440,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.373 points/min (79% this season's 0.336 over 19 games, 21% prior 0.447); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22122%; shot-zone matchup \u22122% (where he scores vs where SAS gives up points); calibration -0.0; injury news: +0.3 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|ra|401910115": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -23015,11 +23461,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:44 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 4.5
@@ -23035,6 +23485,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "SAS",
+  "our_err": 1.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -23104,7 +23555,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -23115,7 +23566,7 @@
   "why": "24.2 min (recent 25.2, \u22121.0 team-minutes adjustment); \u00d7 0.199 reb+ast/min (70% this season's 0.200 over 19 games, 30% prior 0.199); context: home +1%, rest +1%, opponent defense \u22121%, shared production on CLE +1%; calibration +0.0; injury news: +0.1 with Zack Austin ruled out today (half of how he's actually played without him)."
  },
  "Sam Merrill|reb|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -23137,7 +23588,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -23158,6 +23610,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -23179,6 +23635,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAS",
+  "our_err": 1.1,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -23258,7 +23715,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "CLE",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -23272,23 +23729,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.3659,
-  "be_under": 0.6757,
+  "be_over": 0.542,
+  "be_under": 0.542,
   "best5": [],
-  "blend_mean": 2.89,
+  "blend_mean": 2.69,
   "blend_w": 0.25,
-  "break_even": 0.6757,
+  "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.6706,
-  "close_at": "2026-12-16 03:49 UTC",
-  "close_line": 3.5,
-  "close_mkt": 0.655,
+  "chance": 0.5008,
+  "close_at": "2026-12-16 03:53 UTC",
+  "close_line": 2.5,
+  "close_mkt": null,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:43 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -23300,8 +23757,8 @@
    ],
    [
     4,
-    0.34,
-    0.35
+    0.33,
+    0.34
    ],
    [
     6,
@@ -23310,20 +23767,26 @@
    ]
   ],
   "label": "lean",
-  "line": 3.5,
-  "line_source": "kalshi",
+  "line": 2.5,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 3.5
+   "kalshi": 3.5,
+   "prizepicks": 2.5
   },
-  "market_side": 0.655,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     3.5,
-    0.3659,
-    0.6757
+    0.3557,
+    0.6855
+   ],
+   "prizepicks": [
+    2.5,
+    0.542,
+    0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
@@ -23342,7 +23805,7 @@
   "proj_min": 26.1,
   "projected": 2.7,
   "role_gap": false,
-  "skip": "ast|kalshi|UNDER",
+  "skip": null,
   "snaps": {
    "10am": {
     "at": "2026-12-15 16:01 UTC",
@@ -23393,7 +23856,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "ast",
   "status": "pending",
   "team": "POR",
@@ -23401,7 +23864,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 44,
+  "updates": 45,
   "var": 2.821,
   "why": "26.1 min (recent 26.5, \u22120.4 team-minutes adjustment); \u00d7 0.097 assists/min (83% this season's 0.080 over 25 games, 17% prior 0.164); context: home +1%, rest +1%, shared production on POR \u22122%; calibration +0.0."
  },
@@ -24525,23 +24988,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4673,
-  "be_under": 0.5772,
+  "be_over": 0.4472,
+  "be_under": 0.5971,
   "best5": [],
-  "blend_mean": 1.57,
+  "blend_mean": 1.52,
   "blend_w": 0.25,
-  "break_even": 0.5772,
+  "break_even": 0.5971,
   "call": "UNDER",
-  "chance": 0.5746,
-  "close_at": "2026-12-16 03:41 UTC",
+  "chance": 0.5898,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.555,
+  "close_mkt": 0.575,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:41 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -24549,12 +25012,12 @@
    [
     1,
     0.72,
-    0.73
+    0.74
    ],
    [
     2,
-    0.44,
-    0.45
+    0.42,
+    0.43
    ],
    [
     3,
@@ -24578,12 +25041,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.555,
+  "market_side": 0.575,
   "mkt": {
    "kalshi": [
     1.5,
-    0.4673,
-    0.5772
+    0.4472,
+    0.5971
    ]
   },
   "move": null,
@@ -24664,7 +25127,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 55,
+  "updates": 56,
   "var": 2.073,
   "why": "26.6 min (recent 27.0, \u22120.4 team-minutes adjustment); \u00d7 0.053 3-pointers made/min (89% this season's 0.053 over 25 games, 11% prior 0.044); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points)."
  },
@@ -25051,61 +25514,61 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 8.01,
+  "blend_mean": 7.64,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5255,
-  "close_at": "2026-12-16 02:11 UTC",
-  "close_line": 8.0,
+  "chance": 0.5172,
+  "close_at": "2026-12-16 03:53 UTC",
+  "close_line": 7.5,
   "close_mkt": null,
   "date": "2026-12-15",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 8.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:33 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": [
    [
     5,
-    0.74,
-    0.75
+    0.73,
+    0.74
    ],
    [
     10,
-    0.35,
-    0.36
+    0.32,
+    0.33
    ],
    [
     15,
     0.1,
-    0.12
+    0.11
    ]
   ],
   "label": "lean",
-  "line": 8.0,
+  "line": 7.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
-   "prizepicks": 8.0
+   "prizepicks": 7.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     9.5,
-    0.3761,
-    0.6659
+    0.3455,
+    0.6952
    ],
    "prizepicks": [
-    8.0,
+    7.5,
     0.542,
     0.542
    ]
   },
-  "move": -0.5,
+  "move": -1.0,
   "move_dir": "agree",
   "opp": "DEN",
   "out_ctx": [
@@ -25183,7 +25646,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 31,
+  "updates": 32,
   "var": 37.427,
   "why": "26.6 min (recent 27.0, \u22120.4 team-minutes adjustment); \u00d7 0.306 points/min (83% this season's 0.307 over 25 games, 17% prior 0.300); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22121%; shot-zone matchup +4% (where he scores vs where DEN gives up points); calibration -0.0; injury news: -0.3 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
@@ -25440,7 +25903,7 @@
   "why": "26.6 min (recent 27.0, \u22120.4 team-minutes adjustment); \u00d7 0.137 rebounds/min (68% this season's 0.150 over 25 games, 32% prior 0.121); context: home +1%, rest +1%, opponent defense \u22121%, shared production on POR \u22125%; calibration +0.0; injury news: -0.1 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
  "Stephon Castle|ast|401910115": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25462,7 +25925,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -25493,6 +25957,10 @@
   ],
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 6.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -25514,6 +25982,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 5.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -25583,7 +26052,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -25594,7 +26063,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.206 assists/min (84% this season's 0.202 over 26 games, 16% prior 0.206); context: road \u22121%, opponent defense +1%, shared production on SAS +3%; calibration +0.0; injury news: +0.8 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Stephon Castle|fg3m|401910115": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -25620,7 +26089,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -25651,6 +26121,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -25666,6 +26139,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -25743,7 +26217,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -25754,7 +26228,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.071 3-pointers made/min (90% this season's 0.078 over 26 games, 10% prior 0.044); context: road \u22121%, opponent defense +1%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points)."
  },
  "Stephon Castle|pa|401910115": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25775,11 +26249,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 27.5,
+  "line_errs": {
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 27.5
@@ -25795,6 +26273,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 7.8,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -25864,7 +26343,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -25875,7 +26354,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.758 pts+ast/min (90% this season's 0.758 over 26 games, 10% prior 0.750); context: road \u22121%, shared production on SAS +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +1.2 with Dylan Harper ruled out today (half of how he's actually "
  },
  "Stephon Castle|pra|401910115": {
-  "actual": null,
+  "actual": 43.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25897,7 +26376,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -25923,6 +26403,10 @@
   ],
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "kalshi": 8.5,
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -25944,6 +26428,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 7.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26013,7 +26498,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26024,7 +26509,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.933 pts+reb+ast/min (90% this season's 0.934 over 26 games, 10% prior 0.911); context: road \u22121%, shared production on SAS +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); injury news: +1.4 with Dylan Harper ruled out today (half of how he's actually played without"
  },
  "Stephon Castle|pr|401910115": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26045,11 +26530,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.5
@@ -26065,6 +26554,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 2.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26134,7 +26624,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26145,7 +26635,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.727 pts+reb/min (90% this season's 0.732 over 26 games, 10% prior 0.705); context: road \u22121%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.7 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Stephon Castle|pts|401910115": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5283018867924528,
@@ -26166,7 +26656,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26192,6 +26683,11 @@
   ],
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 3.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 17.5,
@@ -26219,6 +26715,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 2.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26288,7 +26785,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26299,7 +26796,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.551 points/min (84% this season's 0.556 over 26 games, 16% prior 0.544); context: road \u22121%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +0.4 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Stephon Castle|ra|401910115": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26320,11 +26817,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.0,
+  "line_errs": {
+   "prizepicks": 6.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.0
@@ -26340,6 +26841,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 4.7,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26409,7 +26911,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26420,7 +26922,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.380 reb+ast/min (76% this season's 0.378 over 26 games, 24% prior 0.366); context: road \u22121%, shared production on SAS +2%; calibration +0.0; injury news: +1.0 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Stephon Castle|reb|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -26441,7 +26943,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26467,6 +26970,10 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -26488,6 +26995,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26557,7 +27065,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26568,7 +27076,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.173 rebounds/min (68% this season's 0.176 over 26 games, 32% prior 0.161); context: road \u22121%; calibration +0.0; injury news: +0.3 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Tobias Harris|ast|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [
    "no stake yet: picks like this are 1299/2498 (52%); a stake needs 30+ graded at 58%+ (2 points over the 56% their prices need)"
   ],
@@ -26592,7 +27100,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26613,6 +27122,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -26628,6 +27140,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.5,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26673,7 +27186,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26684,7 +27197,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.096 assists/min (29% this season's 0.067 over 1 games, 71% prior 0.083); context: road \u22121%, opponent defense +1%, shared production on SAS +3%; calibration +0.1."
  },
  "Tobias Harris|fg3m|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -26706,7 +27219,8 @@
   "flip": null,
   "frozen_at": "2026-12-15 23:41 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26732,6 +27246,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -26747,6 +27264,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26821,7 +27339,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26832,7 +27350,7 @@
   "why": "23.7 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.051 3-pointers made/min (40% this season's 0.067 over 1 games, 60% prior 0.045); context: road \u22121%, opponent defense +2%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points); calibration +0.0."
  },
  "Tobias Harris|pa|401910115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26853,11 +27371,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -26873,6 +27395,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "CLE",
+  "our_err": 0.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -26918,7 +27441,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -26929,7 +27452,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.561 pts+ast/min (40% this season's 0.467 over 1 games, 60% prior 0.546); context: road \u22121%, opponent defense +1%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.2."
  },
  "Tobias Harris|pra|401910115": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -26955,7 +27478,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26976,6 +27500,10 @@
   ],
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -26997,6 +27525,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -27066,7 +27595,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -27077,7 +27606,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.757 pts+reb+ast/min (40% this season's 0.733 over 1 games, 60% prior 0.733); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.3."
  },
  "Tobias Harris|pr|401910115": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27098,11 +27627,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -27118,6 +27651,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 1.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -27187,7 +27721,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -27198,7 +27732,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.662 pts+reb/min (40% this season's 0.667 over 1 games, 60% prior 0.650); context: road \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.2."
  },
  "Tobias Harris|pts|401910115": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.49504950495049505,
@@ -27219,7 +27753,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27240,6 +27775,11 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -27267,6 +27807,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -27336,7 +27877,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -27347,7 +27888,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.469 points/min (29% this season's 0.400 over 1 games, 71% prior 0.463); context: road \u22121%, opponent defense +1%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.1."
  },
  "Tobias Harris|ra|401910115": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27368,11 +27909,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -27388,6 +27933,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 1.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -27433,7 +27979,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -27444,7 +27990,7 @@
   "why": "23.5 min (recent 23.1, +0.5 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.286 reb+ast/min (20% this season's 0.333 over 1 games, 80% prior 0.270); context: road \u22121%, shared production on SAS +1%; calibration +0.2."
  },
  "Tobias Harris|reb|401910115": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -27466,7 +28012,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:51 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27492,6 +28039,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -27513,6 +28064,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 1.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -27582,7 +28134,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "1-4 games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -27597,35 +28149,40 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.5872,
-  "be_under": 0.4975,
+  "be_under": 0.4572,
   "best5": [],
-  "blend_mean": 1.88,
+  "blend_mean": 1.93,
   "blend_w": 0.25,
   "break_even": 0.5872,
   "call": "OVER",
-  "chance": 0.5612,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5759,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.545,
+  "close_mkt": 0.565,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.52,
+    0.56,
     0.57
    ],
    [
     4,
-    0.07,
-    0.17
+    0.08,
+    0.13
+   ],
+   [
+    6,
+    0.01,
+    0.03
    ]
   ],
   "label": "lean",
@@ -27634,12 +28191,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.545,
+  "market_side": 0.565,
   "mkt": {
    "kalshi": [
     1.5,
     0.5872,
-    0.4975
+    0.4572
    ]
   },
   "move": null,
@@ -27720,7 +28277,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 5,
+  "updates": 6,
   "var": 1.919,
   "why": "33.9 min (recent 34.4, \u22120.5 team-minutes adjustment); \u00d7 0.056 assists/min (83% this season's 0.050 over 25 games, 17% prior 0.074); context: home +1%, rest +1%, opponent defense +4%, shared production on POR \u22122%; calibration +0.0."
  },
@@ -27731,20 +28288,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 2.99,
+  "blend_mean": 3.01,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5392,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5429,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.53,
+  "close_mkt": 0.535,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 23:28 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
@@ -27755,9 +28312,24 @@
     0.95
    ],
    [
+    2,
+    0.73,
+    0.78
+   ],
+   [
     3,
-    0.51,
-    0.55
+    0.53,
+    0.54
+   ],
+   [
+    4,
+    0.3,
+    0.32
+   ],
+   [
+    5,
+    0.15,
+    0.17
    ]
   ],
   "label": "lean",
@@ -27767,12 +28339,12 @@
    "kalshi": 2.5,
    "prizepicks": 2.5
   },
-  "market_side": 0.53,
+  "market_side": 0.535,
   "mkt": {
    "kalshi": [
     2.5,
-    0.5673,
-    0.5075
+    0.5574,
+    0.4874
    ],
    "prizepicks": [
     2.5,
@@ -27834,7 +28406,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 4.324,
   "why": "33.9 min (recent 34.4, \u22120.5 team-minutes adjustment); \u00d7 0.082 3-pointers made/min (89% this season's 0.084 over 25 games, 11% prior 0.069); context: home +1%, rest +1%, opponent defense +4%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); injury news: +0.1 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
@@ -27961,37 +28533,66 @@
  },
  "Toumani Camara|pra|401910116": {
   "actual": null,
-  "adj": [],
-  "anchor": null,
+  "adj": [
+   "no stake yet: picks like this are 139/267 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
+  ],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 20.23,
+  "best5": [
+   "combos:best5"
+  ],
+  "best5_at": {
+   "combos:best5": "2026-12-16 03:53:30 UTC"
+  },
+  "blend_mean": 20.5,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5382,
-  "close_at": "2026-12-16 03:49 UTC",
+  "chance": 0.5521,
+  "close_at": "2026-12-16 03:53 UTC",
   "close_line": 19.5,
-  "close_mkt": null,
+  "close_mkt": 0.52,
   "date": "2026-12-15",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-15 05:41 UTC",
   "first_line": 20.5,
   "flip": null,
-  "frozen_at": "2026-12-16 03:49 UTC",
+  "frozen_at": "2026-12-16 03:53 UTC",
   "game_id": 401910116,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    15,
+    0.77,
+    0.79
+   ],
+   [
+    20,
+    0.51,
+    0.53
+   ],
+   [
+    25,
+    0.26,
+    0.28
+   ]
+  ],
   "label": "lean",
   "line": 19.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 19.5,
    "prizepicks": 19.5
   },
-  "market_side": null,
+  "market_side": 0.52,
   "mkt": {
+   "kalshi": [
+    19.5,
+    0.5474,
+    0.5075
+   ],
    "prizepicks": [
     19.5,
     0.542,
@@ -28017,7 +28618,7 @@
   "proj_min": 33.9,
   "projected": 22.4,
   "role_gap": false,
-  "skip": "pra|prizepicks|OVER",
+  "skip": null,
   "snaps": {
    "10am": {
     "at": "2026-12-15 16:01 UTC",
@@ -28068,7 +28669,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pra",
   "status": "pending",
   "team": "POR",
@@ -28076,7 +28677,7 @@
   "tip_utc": "2026-12-16T04:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 8,
+  "updates": 9,
   "var": 59.124,
   "why": "33.9 min (recent 34.4, \u22120.5 team-minutes adjustment); \u00d7 0.603 pts+reb+ast/min (89% this season's 0.596 over 25 games, 11% prior 0.634); context: home +1%, rest +1%, opponent defense +3%, shared production on POR \u22122%; shot-zone matchup +4% (where he scores vs where DEN gives up points); injury news: +0.8 with Yang Hansen ruled out today (half of how he's actually played without him)."
  },
@@ -28814,12 +29415,8 @@
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "combos:best5"
-  ],
-  "best5_at": {
-   "combos:best5": "2026-12-16 03:33:32 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 9.23,
   "blend_w": 0.25,
   "break_even": 0.542,
@@ -29182,7 +29779,7 @@
   "why": "17.7 min (recent 18.2, \u22120.5 team-minutes adjustment); \u00d7 0.229 rebounds/min (66% this season's 0.251 over 23 games, 34% prior 0.197); context: road \u22121%, rest +1%, opponent defense +2%, shared production on DEN +3%; calibration +0.0; injury news: -2.0 with DaRon Holmes II, Bryce Hopkins ruled out today (half of how he's actually played without them)."
  },
  "Victor Wembanyama|ast|401910115": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -29204,7 +29801,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -29230,6 +29828,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -29251,6 +29853,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 3.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -29320,7 +29923,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -29331,7 +29934,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.100 assists/min (83% this season's 0.099 over 25 games, 17% prior 0.104); context: road \u22121%, opponent defense +1%, shared production on SAS +3%; calibration +0.0; injury news: +0.5 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Victor Wembanyama|fg3m|401910115": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -29352,7 +29955,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:56 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -29383,6 +29987,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -29398,6 +30005,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 0.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -29467,7 +30075,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -29478,7 +30086,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.069 3-pointers made/min (89% this season's 0.069 over 25 games, 11% prior 0.070); context: road \u22121%, opponent defense +2%, shared production on SAS \u221210%; shot-zone matchup +5% (where he scores vs where CLE gives up points); injury news: +0.3 with Dylan Harper ruled out today (half of how h"
  },
  "Victor Wembanyama|pa|401910115": {
-  "actual": null,
+  "actual": 40.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29499,11 +30107,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 37.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 37.5
@@ -29519,6 +30131,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 1.2,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -29588,7 +30201,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -29599,7 +30212,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 1.063 pts+ast/min (89% this season's 1.101 over 25 games, 11% prior 0.874); context: road \u22121%, opponent defense +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +2.3 with Dylan Harper ruled out today (half of how he's actually played w"
  },
  "Victor Wembanyama|pra|401910115": {
-  "actual": null,
+  "actual": 52.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29621,7 +30234,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -29642,6 +30256,10 @@
   ],
   "label": "lean",
   "line": 50.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 49.5,
@@ -29663,6 +30281,7 @@
   "move": 2.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 3.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -29736,7 +30355,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -29747,7 +30366,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 1.446 pts+reb+ast/min (89% this season's 1.490 over 25 games, 11% prior 1.223); context: road \u22121%; shot-zone matchup +2% (where he scores vs where CLE gives up points); injury news: +2.9 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Victor Wembanyama|pr|401910115": {
-  "actual": null,
+  "actual": 51.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29768,11 +30387,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 46.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 46.5
@@ -29788,6 +30411,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 0.0,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -29857,7 +30481,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -29868,7 +30492,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 1.346 pts+reb/min (89% this season's 1.391 over 25 games, 11% prior 1.118); context: road \u22121%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +2.4 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Victor Wembanyama|pts|401910115": {
-  "actual": null,
+  "actual": 39.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5283018867924528,
@@ -29889,7 +30513,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -29915,6 +30540,11 @@
   ],
   "label": "lean",
   "line": 31.5,
+  "line_errs": {
+   "fanduel": 7.5,
+   "kalshi": 4.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 31.5,
@@ -29942,6 +30572,7 @@
   "move": null,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 2.6,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -30011,7 +30642,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -30022,7 +30653,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.951 points/min (83% this season's 1.002 over 25 games, 17% prior 0.770); context: road \u22121%, opponent defense +1%; shot-zone matchup +2% (where he scores vs where CLE gives up points); calibration -0.0; injury news: +1.8 with Dylan Harper ruled out today (half of how he's actually played wi"
  },
  "Victor Wembanyama|ra|401910115": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30043,11 +30674,15 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -30063,6 +30698,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "CLE",
+  "our_err": 5.4,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -30132,7 +30768,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
@@ -30143,7 +30779,7 @@
   "why": "35.9 min (recent 35.3, +0.8 team-minutes adjustment with De'Aaron Fox, Dylan Harper, Keldon Johnson out); \u00d7 0.479 reb+ast/min (76% this season's 0.487 over 25 games, 24% prior 0.453); context: road \u22121%, shared production on SAS +1%; calibration +0.0; injury news: +1.2 with Dylan Harper ruled out today (half of how he's actually played without him)."
  },
  "Victor Wembanyama|reb|401910115": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30165,7 +30801,8 @@
   "flip": null,
   "frozen_at": "2026-12-16 00:36 UTC",
   "game_id": 401910115,
-  "hit": null,
+  "graded_at": "2026-12-16 03:53 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -30201,6 +30838,10 @@
   ],
   "label": "lean",
   "line": 13.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 13.5,
@@ -30222,6 +30863,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "CLE",
+  "our_err": 1.9,
   "out_ctx": [
    "De'Aaron Fox",
    "Dylan Harper",
@@ -30291,7 +30933,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAS",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-16T01:00:00+00:00",
