@@ -17,3 +17,7 @@ They expect the repo at /home/claude/nba-prop-board, the venv with polars, and w
 
 Rules used: a lead counts only if it beats the price in BOTH halves of the sample, survives a 3-season box-score
 check, and then holds on games it was not found on (out of sample). Many cells are scanned, so expect shrinkage.
+
+**Warning (Dec 16, 2026):** `out_ctx` in data/predictions lists the absences of BOTH teams. ideas3.py and ideas4.py treat it as one
+team's list, so their rim-protector and teammate-out results are contaminated. Use oos_leads.py, which splits it by team. Weekly
+results are in LOG.md.
