@@ -648,6 +648,12 @@ def build(args) -> None:
         _td = {d: predictions.load_date(d, team=True) for d in _pd}
         _S2 = v2.run(_pd, _td, _d2, now, pv)
         v2.render(_S2, _td[_d2], _pd[_d2], now, ROOT / "docs")
+        try:  # v2 Tipsters tab (Dec 15)
+            import myboard
+            _mb2 = myboard.main_bets(tp, pv, inj)
+            v2.render_tipsters(v2.tipsters_page(tp, _mb2, _pd[_d2]), now, ROOT / "docs")
+        except Exception as e:  # noqa: BLE001
+            print(f"v2 tipsters failed: {e}")
         print(f"v2: bankroll ${_S2['bank']['now']['yours']:.2f} (safe ${_S2['bank']['now']['safe']:.2f}), "
               f"{len(((_S2['tonight'].get('final') or {}).get('slips')) or [])} slips tonight")
     except Exception as e:  # noqa: BLE001

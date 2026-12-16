@@ -713,3 +713,74 @@ def out_alerts(date: str, now: datetime) -> list[tuple[str, str]]:
                          f"{others or 'no other legs'}. v2 grades his leg void (the slip pays as the smaller one)."
                          f"\n{(r.get('comment') or '')[:200]}\nhttps://llslumpll.github.io/nba-prop-board/v2/"))
     return msgs
+
+
+# ------------------------------------------------------------------ Tipsters page (Dec 15)
+SOFT_STEP = {"pts": 5, "reb": 2, "ast": 2, "fg3m": 1}
+
+
+def softer(leg: dict, preds: dict) -> dict | None:
+    """The 1-rung-softer Kalshi version of a tipster's OVER (TommyLocks test, Dec 7): the next Kalshi rung under his number."""
+    if leg.get("side", "over") != "over" or leg.get("stat") not in SOFT_STEP or leg.get("line") is None:
+        return None
+    his = int(float(leg["line"]) + 0.5)   # his number as an "N+" rung
+    for p in preds.values():
+        if p.get("stat") == leg["stat"] and _norm(p.get("player")) == _norm(leg.get("player")) and p.get("kladder"):
+            below = [int(r) for r, b, a in p["kladder"] if int(r) < his and b is not None and a is not None]
+            if not below:
+                return None
+            want = max(below)   # the next Kalshi rung under his number
+            for r, bid, ask in p["kladder"]:
+                if int(r) == want and bid is not None and ask is not None:
+                    mid = (bid + ask) / 2
+                    a = leg.get("actual")
+                    return {"what": f"{want}+ {STATS[leg['stat']]}", "chance": round(mid, 3),
+                            "res": None if a is None else ("hit" if a >= want else "miss")}
+    return None
+
+
+def tipsters_page(tp: dict, mb: dict | None, preds: dict) -> dict:
+    tonight = tp.get("tonight") or []
+    names = {t["key"]: t for t in tp.get("tipsters") or []}
+    main = []
+    for r in (mb or {}).get("rows") or []:
+        l = r["legs"][0]
+        main.append({**r, "soft": softer(l, preds)})
+    # agreement: 2+ different tipsters on the same player / stat / side tonight
+    groups = {}
+    for r in tonight:
+        if r.get("kind") != "prop" or len(r.get("legs") or []) != 1:
+            continue
+        l = r["legs"][0]
+        groups.setdefault((_norm(l["player"]), l["stat"], l.get("side", "over")), []).append(r)
+    agree = []
+    for (_, st, side), rs in groups.items():
+        who = sorted({x.get("who") or x["tipster"] for x in rs})
+        if len(who) >= 2:
+            l = rs[0]["legs"][0]
+            agree.append({"player": l["player"], "what": f"{side} {min(x['legs'][0]['line'] for x in rs):g} {st}",
+                          "who": who, "model": (rs[0].get("model") or {}).get("tag"), "res": l.get("res"),
+                          "soft": softer(l, preds)})
+    allp = []
+    for r in tonight:
+        legs = r.get("legs") or []
+        allp.append({**r, "soft": softer(legs[0], preds) if len(legs) == 1 else None,
+                     "ladder": bool(r.get("tiers") or (legs and legs[0].get("rungs")) or r.get("rungs"))})
+    allp.sort(key=lambda r: ((r.get("model") or {}).get("tag") != "strong", r.get("tip") or "", r.get("who") or ""))
+    board = sorted((t for t in tp.get("tipsters") or [] if t.get("n")), key=lambda t: -(t.get("u") or 0))
+    ladders = [r for r in allp if r["ladder"]]
+    return {"main": main, "main_u": (mb or {}).get("u"), "kinds": (mb or {}).get("kinds") or [], "agree": agree,
+            "all": allp, "board": board, "ladders": ladders, "today": tp.get("today"), "agree_rec": tp.get("agree_rec") or {}}
+
+
+def render_tipsters(T: dict, now: datetime, docs: Path) -> None:
+    from jinja2 import Environment, FileSystemLoader
+    env = Environment(loader=FileSystemLoader(str(Path(__file__).parent / "templates")), autoescape=True,
+                      trim_blocks=True, lstrip_blocks=True)
+    html = env.get_template("v2/tipsters.html").render(
+        T=T, page="tipsters", title="Tipsters", updated=now.astimezone(CT).strftime("%b %-d, %-I:%M %p CT"),
+        ver=now.strftime("%Y%m%d%H%M"), stat_names=STATS)
+    p = docs / "v2" / "tipsters.html"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    if not p.exists() or p.read_text() != html:
+        p.write_text(html)
