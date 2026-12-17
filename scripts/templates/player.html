@@ -34,13 +34,6 @@
 <details class="fold" id="breakdown"><summary><span class="fold-t">Why &amp; stats</span><span class="fold-s">our projection, the reasons, and every factor</span></summary><div class="fold-in">
 {% if pc.cd and pc.cd.games %}
 <script type="application/json" id="pcdata">{{ pc.cd|tojson }}</script>
-<div class="pcx-ctl" id="pcx-ctl">
-  <div class="pcx-row"><span class="pcx-lab">Games</span>
-    <button data-r="l15" class="on">Last 15</button><button data-r="season">This season</button><button data-r="all">This + last season</button></div>
-  <div class="pcx-row"><span class="pcx-lab">Without</span><span id="pcx-mates"></span><button data-clear="1" class="pcx-clear">clear</button></div>
-  <p class="small dim">Pick one or more teammates: the chart shows only games where <b>all</b> of them were out. Numbers under each bar = minutes played. <span class="pcx-key">&#8617;N</span> = first game back after missing N+ team games (2 or more; hover or tap a bar for the days out). The site can't tell injury from rest, so check the news for why.</p>
-</div>
-{% endif %}
 <div class="seg" data-tabs="pchart" data-hash="1" data-hash-scroll="breakdown">
   {% for s in box_stats %}<button data-tab="{{ s }}" class="{{ 'active' if loop.first }}">{{ stat_short[s] }}</button>{% endfor %}
 </div>
@@ -59,12 +52,6 @@
     <div class="factor"><div class="fval {{ 'stat-good' if x > 1.005 else 'stat-bad' if x < 0.995 }}">{{ '%.2f'|format(x) }}&times;</div><div class="flabel">{{ lab }}{% if key == 'rest' and f.rest_days is not none %} ({{ f.rest_days }}d){% endif %}</div></div>
     {% endfor %}
     {% set tmf = (f.team or {}).get(s) %}{% if tmf is not none %}<div class="factor"><div class="fval {{ 'stat-good' if tmf > 1.005 else 'stat-bad' if tmf < 0.995 }}">{{ '%.2f'|format(tmf) }}&times;</div><div class="flabel">shared production</div></div>{% endif %}
-  </div>
-  <div class="chart-panel">
-    <h3>Last {{ c.n }} games{% if c.line is not none %} vs tonight's line {{ c.line|fmtline }}{% endif %}</h3>
-    <p class="sub">{% if c.line is not none %}Green = went over tonight's line, red = under. Over in <strong>{{ c.over_n }} of {{ c.n }}</strong>.{% else %}No line tonight; bars are colored against our projection.{% endif %} Dashed outline = our projection; dotted line = season average; white tick = the line we graded that game against.</p>
-    <div class="pcx-sum" data-stat="{{ s }}"></div>
-    <div class="pcx" data-stat="{{ s }}">{{ c.svg|safe }}</div>
   </div>
 </section>
 {% endfor %}
@@ -101,6 +88,5 @@
 {% if pc.log|length > 10 %}<button class="fold-more" onclick="this.closest('details').querySelectorAll('.gl-more').forEach(function(r){r.hidden=false});this.remove();">Show all {{ pc.log|length }} games</button>{% endif %}
 <p class="small dim">Last 20 regular-season games. When we had a graded pick that game, its line is shown (o = over, u = under) and the number is green if the pick hit, red if it missed.</p>
 </div></details>
-<script src="static/pchart.js?v=4" defer></script>
 <script>(function(){var h=(location.hash||'').slice(1);if(!h)return;var id=/^pchart/.test(h)?'breakdown':h.split('=')[0];var d=document.getElementById(id);if(d&&d.tagName==='DETAILS'){d.open=true;}})();</script>
 {% endblock %}
