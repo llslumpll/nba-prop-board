@@ -218,6 +218,72 @@ def _games_index(box) -> dict:
     return idx
 
 
+def _team_ctx(box) -> dict:
+    """For the player chart's 'without' filter and back-from-absence markers (Dec 17): each team-season's games in
+    order, who played each game, and each player's first/last game for a team in a season."""
+    import polars as pl
+    if box is None or not box.height:
+        return {"games": {}, "played": {}, "span": {}, "name": {}, "min": {}}
+    reg = box.filter(pl.col("season_type") == model.REGULAR).select(
+        "player_id", "player", "team", "game_id", "date", "season", "played", "min")
+    games, played, span, name, mins = {}, {}, {}, {}, {}
+    for r in reg.iter_rows(named=True):
+        d = r["date"].date() if hasattr(r["date"], "hour") else r["date"]
+        games.setdefault((r["team"], r["season"]), {})[r["game_id"]] = d
+        if r["played"] and (r["min"] or 0) > 0:
+            played.setdefault(r["game_id"], set()).add(r["player_id"])
+            k = (r["player_id"], r["team"], r["season"])
+            a = span.get(k)
+            span[k] = (min(a[0], d), max(a[1], d)) if a else (d, d)
+            name[r["player_id"]] = r["player"]
+            mins.setdefault(k, []).append(r["min"] or 0)
+    games = {k: sorted(v.items(), key=lambda x: x[1]) for k, v in games.items()}
+    return {"games": games, "played": played, "span": span, "name": name, "min": mins}
+
+
+def chart_data(r: dict, gidx: dict, tc: dict) -> dict:
+    """Every game this season and last for the interactive player chart: stats, minutes, which listed teammates were
+    out, and how many team games he missed before it (back-from-absence marker)."""
+    from dataio import CURRENT_SEASON
+    pid = r["player_id"]
+    mine = [g for g in gidx.get(pid, []) if g["season"] >= CURRENT_SEASON - 1]
+    team = r.get("team")
+    mates = []
+    for (q, t, se), mm in tc["min"].items():
+        if t == team and se == CURRENT_SEASON and q != pid and len(mm) >= 3:
+            mates.append((q, sum(mm) / len(mm)))
+    mates = sorted(mates, key=lambda x: -x[1])[:14]
+    ids = {q for q, _ in mates}
+    rows, prev = [], {}
+    for g in mine:
+        key = (g["team"], g["season"])
+        tg = tc["games"].get(key, [])
+        pos = next((i for i, (gid, _) in enumerate(tg) if gid == g["game_id"]), None)
+        d = g["date"].date() if hasattr(g["date"], "hour") else g["date"]
+        miss, days = 0, None
+        if pos is not None:
+            if key in prev:
+                ppos, pdate = prev[key]
+                miss = pos - ppos - 1
+                days = (d - pdate).days
+            else:
+                miss = pos   # team games before his first one with this team this season
+                if miss and g["season"] > min(x["season"] for x in mine) and (pid, g["team"], g["season"] - 1) not in tc["span"]:
+                    miss = 0  # new team / rookie: not an absence
+            prev[key] = (pos, d)
+        out = []
+        pl_ = tc["played"].get(g["game_id"], set())
+        for q in ids:
+            sp = tc["span"].get((q, g["team"], g["season"]))
+            if sp and sp[0] <= d <= sp[1] and q not in pl_:
+                out.append(q)
+        rows.append({"d": f"{d.month}/{d.day}", "y": g["season"], "o": g["opp"], "h": bool(g["home"]),
+                     "m": int(round(g["min"] or 0)), "miss": miss, "days": days, "out": out,
+                     **{s: g[s] for s in BOX_STATS}})
+    return {"games": rows, "mates": [{"id": q, "n": tc["name"].get(q, str(q)), "m": round(mm, 1)} for q, mm in mates],
+            "season": CURRENT_SEASON}
+
+
 def _graded_lines(preds) -> dict:
     return {(p["player"], p["stat"], p["game_id"]): p["line"] for p in preds
             if p.get("status") in ("graded", "push") and p.get("line") is not None}
@@ -649,6 +715,11 @@ def render_all(ctx: dict) -> None:
     rk = ctx.get("rankings") or {}
     games_by_id = {g["game_id"]: g for g in sl["games"]}
     gidx = _games_index(ctx.get("box"))
+    try:
+        tctx = _team_ctx(ctx.get("box"))
+    except Exception as e:  # noqa: BLE001
+        tctx = None
+        print(f"Player chart team context failed: {e}")
     graded_lines = _graded_lines(ctx["preds"])
     prow_by = {(r["player"], r["game_id"]): r for r in res["players"]}
     def card_mu(p):  # update 90: every prop card shows where the opponent ranks for that stat, and its zones
@@ -725,6 +796,13 @@ def render_all(ctx: dict) -> None:
         for tm in gm["teams"]:
             for r in tm["rows"]:
                 pc = player_page(r, gm["g"], gidx, by_player_preds.get(r["player_id"], []))
+                try:
+                    pc["cd"] = chart_data(r, gidx, tctx) if tctx else None
+                    if pc["cd"]:
+                        pc["cd"]["lines"] = {s: {"line": pc["charts"][s]["line"], "proj": r["stats"][s]["proj"]} for s in BOX_STATS}
+                except Exception as e:  # noqa: BLE001
+                    pc["cd"] = None
+                    print(f"chart_data failed for {r.get('player')}: {e}")
                 team = r.get("team")
                 opp = gm["g"]["home"] if team == gm["g"]["away"] else gm["g"]["away"]
                 lab = labctx.for_player(r["player_id"], opp, [p for p in by_player_preds.get(r["player_id"], [])
