@@ -34,6 +34,7 @@
 <details class="fold" id="breakdown"><summary><span class="fold-t">Why &amp; stats</span><span class="fold-s">our projection, the reasons, and every factor</span></summary><div class="fold-in">
 {% if pc.cd and pc.cd.games %}
 <script type="application/json" id="pcdata">{{ pc.cd|tojson }}</script>
+{% endif %}
 <div class="seg" data-tabs="pchart" data-hash="1" data-hash-scroll="breakdown">
   {% for s in box_stats %}<button data-tab="{{ s }}" class="{{ 'active' if loop.first }}">{{ stat_short[s] }}</button>{% endfor %}
 </div>
