@@ -2,7 +2,12 @@
 (function () {
   var D = JSON.parse(document.getElementById('lab-data').textContent), root = document.getElementById('lab2');
   var LAB = {pts: 'PTS', reb: 'REB', ast: 'AST', fg3m: '3PM', pra: 'PRA', pa: 'P+A', pr: 'P+R', ra: 'R+A'};
-  var S = {stat: D.first || 'pts', n: 15, venue: 'all', vs: false, b2b: false, margin: 'all', min: 0, court: 'player', part: '', wo: '', more: false};
+  var S = {stat: D.first || 'pts', n: 15, venue: 'all', vs: false, b2b: false, margin: 'all', min: 0, court: 'player', part: '', wo: [], more: false};
+  /* Back-from-absence info per game (from the player chart data): iso date -> {miss, days} */
+  var BACK = {}; try { (JSON.parse(document.getElementById('pcdata').textContent).games || []).forEach(function (g) { if (g.iso && g.miss >= 2) BACK[g.iso] = g; }); } catch (e) {}
+  function mateOf(pid) { return (D.mates || []).filter(function (x) { return String(x.pid) === String(pid); })[0]; }
+  function allOut(g) { return S.wo.every(function (p) { var mt = mateOf(p); return mt && mt.missed.indexOf(g.d) >= 0; }); }
+  function noneOut(g) { return S.wo.every(function (p) { var mt = mateOf(p); return !mt || mt.missed.indexOf(g.d) < 0; }); }
   function $(q) { return root.querySelector(q); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function avg(a) { return a.length ? a.reduce(function (x, y) { return x + y; }, 0) / a.length : null; }
@@ -14,7 +19,7 @@
       if (S.venue === 'home' && !g.home) return false; if (S.venue === 'away' && g.home) return false;
       if (S.vs && g.opp !== D.opp_raw) return false; if (S.b2b && !g.b2b) return false;
       if (S.margin === 'won' && g.m < 10) return false; if (S.margin === 'lost' && g.m > -10) return false;
-      if (S.wo) { var mt = (D.mates || []).filter(function (x) { return String(x.pid) === String(S.wo); })[0]; if (mt && mt.missed.indexOf(g.d) < 0) return false; }
+      if (S.wo.length && !allOut(g)) return false;
       return g.min >= S.min; });
     return S.n ? r.slice(-S.n) : r;
   }
@@ -72,15 +77,28 @@
   }
 
   function chart(r) {
-    var ln = T().line, W = 820, H = 300, pad = 34, step = (W - pad * 2) / Math.max(1, r.length), bw = Math.max(10, Math.min(40, step - 8));
+    var ln = T().line, W = 820, H = 330, B = H - 58, pad = 34, step = (W - pad * 2) / Math.max(1, r.length), bw = Math.max(10, Math.min(40, step - 8));
     var mx = Math.max.apply(null, [ln || 0].concat(r.map(function (g) { return g.v[S.stat]; }))) * 1.15 || 1;
-    var y = function (v) { return H - 40 - (H - 70) * v / mx; }, s = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="v2-svg">';
-    r.forEach(function (g, i) { var v = g.v[S.stat], x = pad + i * step + (step - bw) / 2, ov = ln != null && v > ln, h = Math.max(3, (H - 40) - y(v));
-      s += '<rect x="' + x + '" y="' + (H - 40 - h) + '" width="' + bw + '" height="' + h + '" rx="3" fill="' + (ln == null ? '#8a8f98' : ov ? '#2fd47a' : '#e8344e') + '"/>';
-      s += '<text x="' + (x + bw / 2) + '" y="' + (H - 44 - h) + '" class="v2-val">' + v + '</text><text x="' + (x + bw / 2) + '" y="' + (H - 22) + '" class="v2-ax">' + esc(g.opp) + '</text><text x="' + (x + bw / 2) + '" y="' + (H - 6) + '" class="v2-ax2">' + g.d.slice(5).replace('-', '/') + '</text>';
+    var y = function (v) { return B - (B - 34) * v / mx; }, s = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="v2-svg">';
+    r.forEach(function (g, i) { var v = g.v[S.stat], x = pad + i * step + (step - bw) / 2, ov = ln != null && v > ln, h = Math.max(3, B - y(v)), bk = BACK[g.d];
+      s += '<rect x="' + x + '" y="' + (B - h) + '" width="' + bw + '" height="' + h + '" rx="3" fill="' + (ln == null ? '#8a8f98' : ov ? '#2fd47a' : '#e8344e') + '"/>';
+      s += '<text x="' + (x + bw / 2) + '" y="' + (B - 4 - h) + '" class="v2-val">' + v + '</text><text x="' + (x + bw / 2) + '" y="' + (H - 40) + '" class="v2-ax">' + esc(g.opp) + '</text><text x="' + (x + bw / 2) + '" y="' + (H - 23) + '" class="v2-ax2">' + g.d.slice(5).replace('-', '/') + '</text><text x="' + (x + bw / 2) + '" y="' + (H - 5) + '" class="v2-min' + (g.min < 20 ? ' lo' : '') + '">' + Math.round(g.min) + 'm</text>';
+      if (bk) s += '<text x="' + (x + bw / 2) + '" y="' + (B - 24 - h) + '" class="v2-back">\u21A9' + bk.miss + '</text>';
+      s += '<title>' + esc(g.opp) + ' ' + g.d.slice(5).replace('-', '/') + ': ' + v + ' in ' + Math.round(g.min) + ' min' + (bk ? ' \u00b7 first game back after missing ' + bk.miss + ' games (' + bk.days + ' days)' : '') + '</title>';
       if (g.ln[S.stat] != null) s += '<line x1="' + (x - 2) + '" x2="' + (x + bw + 2) + '" y1="' + y(g.ln[S.stat]) + '" y2="' + y(g.ln[S.stat]) + '" class="v2-tick"/>'; });
     if (ln != null) s += '<line x1="' + pad + '" x2="' + (W - pad) + '" y1="' + y(ln) + '" y2="' + y(ln) + '" class="v2-line"/><text x="2" y="' + (y(ln) + 5) + '" class="v2-lnl">' + ln + '</text>';
     return s + '</svg>';
+  }
+
+  function woLine(r) {
+    if (!S.wo.length) return '';
+    var st = S.stat, wi = D.log.filter(function (g) { return g.min >= S.min && noneOut(g); }), f = function (gs) { return f1(avg(gs.map(function (g) { return g.v[st]; }))) + ' ' + LAB[st] + ' in ' + f1(avg(gs.map(function (g) { return g.min; }))) + ' min'; };
+    return '<p class="v2-cap" style="margin:4px 0 0">All of them out: <b>' + (r.length ? f(r) : '-') + '</b> (' + r.length + 'g) &middot; all of them playing: <b>' + (wi.length ? f(wi) : '-') + '</b> (' + wi.length + 'g, this season)</p>';
+  }
+  function backLine(r) {
+    var b = r.filter(function (g) { return BACK[g.d]; });
+    if (!b.length) return '';
+    return '<p class="v2-cap" style="margin:4px 0 0"><b class="v2-backk">\u21A9</b> Back after missing games: ' + b.map(function (g) { var k = BACK[g.d]; return g.d.slice(5).replace('-', '/') + ' (missed ' + k.miss + ', ' + k.days + ' days: ' + g.v[S.stat] + ' in ' + Math.round(g.min) + 'm)'; }).join(' &middot; ') + '</p>';
   }
 
   /* Without teammates (update 95): his numbers in games a key teammate missed vs games they played (game level). */
@@ -171,21 +189,23 @@
 
   function render() {
     var r = rows(), b = function (g, v, l) { return '<button data-g="' + g + '" data-v="' + v + '" class="' + (String(S[g]) === String(v) ? 'on' : '') + '">' + l + '</button>'; },
+        bw = function (p, l) { return '<button data-w="' + p + '" class="' + (S.wo.indexOf(String(p)) >= 0 ? 'on' : '') + '">' + l + '</button>'; },
         t = function (g, l) { return '<button data-t="' + g + '" class="' + (S[g] ? 'on' : '') + '">' + l + '</button>'; };
     $('#v2-verdict').innerHTML = verdict(r);
     $('#v2-ctrl').innerHTML = '<div class="v2-tabs">' + Object.keys(LAB).map(function (s) { return b('stat', s, LAB[s]); }).join('') + '</div>' +
       '<div class="v2-tabs">' + b('n', 5, 'L5') + b('n', 10, 'L10') + b('n', 15, 'L15') + b('n', 0, 'Season') + '</div>' +
-      ((D.mates || []).length ? '<div class="v2-tabs v2-wo"><span class="v2-wol">Without:</span>' + b('wo', '', 'Anyone') + D.mates.map(function (x) { return b('wo', x.pid, esc(x.name.split(' ').slice(-1)[0]) + ' <span class="dim">' + x.missed.length + 'g</span>' + (x.out ? ' <em class="v2-outt">OUT TONIGHT</em>' : '')); }).join('') + '</div>' : '') +
+      ((D.mates || []).length ? '<div class="v2-tabs v2-wo"><span class="v2-wol">Without:</span>' + '<button data-w="" class="' + (S.wo.length ? '' : 'on') + '">Anyone</button>' + D.mates.map(function (x) { return bw(x.pid, esc(x.name.split(' ').slice(-1)[0]) + ' <span class="dim">' + x.missed.length + 'g</span>' + (x.out ? ' <em class="v2-outt">OUT TONIGHT</em>' : '')); }).join('') + '</div>' : '') +
       '<button data-t="more" class="v2-more ' + (S.more ? 'on' : '') + '">More filters' + ((S.venue !== 'all' || S.vs || S.b2b || S.margin !== 'all' || S.min) ? ' &bull;' : '') + '</button>' +
       (S.more ? '<div class="v2-morebox"><div class="v2-tabs">' + b('venue', 'all', 'Home+Away') + b('venue', 'home', 'Home') + b('venue', 'away', 'Away') + '</div><div class="v2-tabs">' + t('vs', 'Only vs ' + esc(D.opp)) + t('b2b', 'Back-to-backs') + '</div><div class="v2-tabs">' + b('margin', 'all', 'Any margin') + b('margin', 'won', 'Won by 10+') + b('margin', 'lost', 'Lost by 10+') + '</div><div class="v2-tabs">' + b('min', 0, 'Any min') + b('min', 25, '25+ min') + b('min', 30, '30+ min') + '</div></div>' : '');
     var ln = T().line, ov = r.filter(function (g) { return ln != null && g.v[S.stat] > ln; }).length;
-    $('#v2-chart').innerHTML = '<div class="v2-ch"><b>' + LAB[S.stat] + ', last ' + r.length + ' games' + (ln != null ? ' vs ' + ln : '') + '</b><span class="v2-chs">' + (ln != null ? '<b>' + ov + '/' + r.length + ' over</b> &middot; avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; }))) : 'avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; })))) + '</span></div>' + (r.length ? chart(r) : '<p class="v2-cap">No games match these filters.</p>') +
+    var woN = S.wo.map(function (p) { var m = mateOf(p); return m ? m.name.split(' ').slice(-1)[0] : ''; }).join(' + ');
+    $('#v2-chart').innerHTML = '<div class="v2-ch"><b>' + LAB[S.stat] + ', ' + (S.wo.length ? 'without ' + esc(woN) + ', ' : '') + 'last ' + r.length + ' games' + (ln != null ? ' vs ' + ln : '') + '</b><span class="v2-chs">' + (ln != null ? '<b>' + ov + '/' + r.length + ' over</b> &middot; avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; }))) : 'avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; })))) + '</span></div>' + woLine(r) + backLine(r) + (r.length ? chart(r) : '<p class="v2-cap">No games match these filters.</p>') + '<p class="v2-cap">Under each bar: opponent, date, minutes (red = under 20). <b class="v2-backk">\u21A9N</b> = first game back after missing N team games (tap a bar for days out; injury or rest, check the news).</p>' +
       '<div class="v2-mini">' + [['MIN', 'min'], ['FGA', 'fga'], ['3PA', 'fg3a'], ['FTA', 'fta'], ['USG', 'usg']].map(function (c) { return '<div><b>' + f1(avg(r.map(function (g) { return g[c[1]]; }))) + '</b><span>' + c[0] + '</span></div>'; }).join('') + '</div>';
     var wt = woTable(); if (wt) $('#v2-chart').innerHTML += wt;
     $('#v2-match').innerHTML = matchup();
     $('#v2-sim').innerHTML = similar();
   }
   root.addEventListener('click', function (e) { var x = e.target.closest('button'); if (!x) return;
-    if (x.dataset.g) { var v = x.dataset.v; S[x.dataset.g] = /^\d+$/.test(v) ? +v : v; render(); } else if (x.dataset.t) { S[x.dataset.t] = !S[x.dataset.t]; render(); } });
+    if (x.dataset.w != null) { var w = x.dataset.w, i = S.wo.indexOf(w); if (!w) S.wo = []; else if (i >= 0) S.wo.splice(i, 1); else S.wo.push(w); render(); } else if (x.dataset.g) { var v = x.dataset.v; S[x.dataset.g] = /^\d+$/.test(v) ? +v : v; render(); } else if (x.dataset.t) { S[x.dataset.t] = !S[x.dataset.t]; render(); } });
   render();
 })();

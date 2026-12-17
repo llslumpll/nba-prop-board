@@ -277,7 +277,7 @@ def chart_data(r: dict, gidx: dict, tc: dict) -> dict:
             sp = tc["span"].get((q, g["team"], g["season"]))
             if sp and sp[0] <= d <= sp[1] and q not in pl_:
                 out.append(q)
-        rows.append({"d": f"{d.month}/{d.day}", "y": g["season"], "o": g["opp"], "h": bool(g["home"]),
+        rows.append({"d": f"{d.month}/{d.day}", "iso": d.isoformat(), "y": g["season"], "o": g["opp"], "h": bool(g["home"]),
                      "m": int(round(g["min"] or 0)), "miss": miss, "days": days, "out": out,
                      **{s: g[s] for s in BOX_STATS}})
     return {"games": rows, "mates": [{"id": q, "n": tc["name"].get(q, str(q)), "m": round(mm, 1)} for q, mm in mates],
