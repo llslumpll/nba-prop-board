@@ -185,6 +185,7 @@
     "legs": [
      {
       "above": false,
+      "actual": 7.0,
       "chance": 0.9,
       "cost": 0.9157,
       "ctx": {
@@ -206,7 +207,7 @@
       "proj": 4.6,
       "proj_min": 16.0,
       "proven": null,
-      "result": null,
+      "result": "hit",
       "rung": 2,
       "stat": "ast",
       "team": "IND",
@@ -215,6 +216,7 @@
      },
      {
       "above": false,
+      "actual": 2.0,
       "chance": 0.835,
       "cost": 0.8494,
       "ctx": {
@@ -236,7 +238,7 @@
       "proj": 2.2,
       "proj_min": 34.9,
       "proven": null,
-      "result": null,
+      "result": "hit",
       "rung": 1,
       "stat": "fg3m",
       "team": "PHX",
@@ -282,7 +284,11 @@
      "safe": 1.0,
      "yours": 0.67
     },
-    "result": null,
+    "profit": {
+     "safe": 0.53,
+     "yours": 0.35
+    },
+    "result": "cashed",
     "returns": {
      "safe": 3.53,
      "yours": 2.36
@@ -295,5 +301,70 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-17T00:00:00+00:00"
+ "first_tip": "2026-12-17T00:00:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401910118,
+    "margin": 23,
+    "notes": [
+     "Blowout: CHA by 23. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Christian Anderson scored 14 (projected 5.1).",
+     "Out: Bradley Beal, Hannes Steinbach, Jordan Miller, Kon Knueppel, Kylan Boswell, Liam McNeeley and more."
+    ],
+    "score": "CHA 109 \u00b7 LAC 86"
+   },
+   {
+    "game_id": 401910119,
+    "margin": 12,
+    "notes": [
+     "Stepped up: Devin Booker scored 40 (projected 24.0).",
+     "Out: Cade Cunningham, Collin Gillespie, Isaiah Joe, Jalen Duren, Javonte Green, Koa Peat and more."
+    ],
+    "score": "PHX 120 \u00b7 DET 108"
+   },
+   {
+    "game_id": 401910120,
+    "margin": 23,
+    "notes": [
+     "Blowout: IND by 23. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Kelly Oubre Jr. scored 33 (projected 13.1).",
+     "Out: Ben Sheppard, Braden Smith, De'Anthony Melton, Jimmy Butler III, Johnny Furphy, Kobe Brown and more."
+    ],
+    "score": "IND 129 \u00b7 GSW 106"
+   }
+  ],
+  "legs": [
+   {
+    "chance": 0.9,
+    "leg": "T.J. McConnell 2+ assists",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "blowout"
+    ],
+    "why": "finished 7 (needed 2); 23-point blowout"
+   },
+   {
+    "chance": 0.835,
+    "leg": "Devin Booker 1+ threes",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [],
+    "why": "finished 2 (needed 1)"
+   },
+   {
+    "chance": 0.815,
+    "leg": "Rui Hachimura 1+ threes",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "short_minutes",
+     "blowout"
+    ],
+    "why": "finished 2 (needed 1); played 19 min (projected 30); 23-point blowout"
+   }
+  ]
+ }
 }
