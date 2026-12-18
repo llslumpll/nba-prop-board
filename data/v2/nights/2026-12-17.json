@@ -12,6 +12,7 @@
     "legs": [
      {
       "above": false,
+      "actual": 0.0,
       "chance": 0.865,
       "cost": 0.8779,
       "ctx": {
@@ -33,7 +34,7 @@
       "proj": 4.1,
       "proj_min": 26.5,
       "proven": null,
-      "result": null,
+      "result": "miss",
       "rung": 2,
       "stat": "reb",
       "team": "ATL",
@@ -48,7 +49,11 @@
      "safe": 3.0,
      "yours": 2.0
     },
-    "result": null,
+    "profit": {
+     "safe": -3.0,
+     "yours": -2.0
+    },
+    "result": "lost",
     "returns": {
      "safe": 3.46,
      "yours": 2.31
@@ -61,5 +66,50 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-18T00:00:00+00:00"
+ "first_tip": "2026-12-18T00:00:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401910130,
+    "margin": 8,
+    "notes": [
+     "Stepped up: Aaron Nesmith scored 22 (projected 11.2).",
+     "Out: Ben Sheppard, Damian Lillard, Johnny Furphy, Jrue Holiday, Quenton Jackson, Shaedon Sharpe and more."
+    ],
+    "score": "POR 108 \u00b7 IND 100"
+   },
+   {
+    "game_id": 401910131,
+    "margin": 3,
+    "notes": [
+     "Close game (3): starters played the full fourth quarter.",
+     "Stepped up: Santi Aldama scored 23 (projected 8.5).",
+     "Out: Ariel Hukporti, Caleb Love, Dean Wade, Dereck Lively II, Jabari Walker, Jaylen Brown and more."
+    ],
+    "score": "PHI 111 \u00b7 DAL 108"
+   },
+   {
+    "game_id": 401910132,
+    "margin": 7,
+    "notes": [
+     "Stepped up: Nickeil Alexander-Walker scored 32 (projected 20.3).",
+     "Out: Asa Newell, CJ McCollum, Cam Whitmore, Derrick Jones Jr., Henri Veesaar, Jalen Johnson and more."
+    ],
+    "score": "ATL 122 \u00b7 DEN 115"
+   }
+  ],
+  "legs": [
+   {
+    "chance": 0.865,
+    "leg": "Aaron Wiggins 2+ rebounds",
+    "result": "miss",
+    "slip": "builder",
+    "tags": [
+     "short_minutes"
+    ],
+    "why": "played 11 min (projected 26)"
+   }
+  ]
+ }
 }
