@@ -3336,7 +3336,7 @@
   "why": "28.3 min (recent 31.0, \u22121.1 team-minutes adjustment with Tyrese Haliburton out, \u22121.2 back-to-back); \u00d7 0.084 rebounds/min (65% this season's 0.073 over 22 games, 35% prior 0.104); context: home +1%, rest \u22122%, opponent defense \u22122%, shared production on IND \u22121%; calibration -0.0; injury news: +0.1 with Tyrese Haliburton ruled out today (half of how he's actually played without him)."
  },
  "Anfernee Simons|ast|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -3357,7 +3357,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -3373,6 +3374,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -3388,6 +3392,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -3436,7 +3441,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -3447,7 +3452,7 @@
   "why": "20.8 min (recent 21.8, \u22121.0 team-minutes adjustment with Jabari Walker out); \u00d7 0.060 assists/min (92% this season's 0.052 over 27 games, 8% prior 0.122); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0; injury news: +0.2 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Anfernee Simons|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -3469,7 +3474,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -3500,6 +3506,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -3521,6 +3531,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -3595,7 +3606,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -3606,7 +3617,7 @@
   "why": "20.8 min (recent 21.8, \u22121.0 team-minutes adjustment with Jabari Walker out); \u00d7 0.100 3-pointers made/min (95% this season's 0.099 over 27 games, 5% prior 0.096); context: home +1%, rest +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: -0.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually playe"
  },
  "Anfernee Simons|pa|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3627,11 +3638,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -3647,6 +3662,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 6.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -3696,7 +3712,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -3707,7 +3723,7 @@
   "why": "21.0 min (recent 21.8, \u22120.8 team-minutes adjustment with Jabari Walker out); \u00d7 0.512 pts+ast/min (95% this season's 0.492 over 27 games, 5% prior 0.688); context: home +1%, rest +1%, shared production on PHI \u22124%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.1 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "Anfernee Simons|pra|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3728,7 +3744,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -3744,6 +3761,10 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -3765,6 +3786,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 7.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -3837,7 +3859,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -3848,7 +3870,7 @@
   "why": "20.8 min (recent 21.8, \u22121.0 team-minutes adjustment with Jabari Walker out); \u00d7 0.588 pts+reb+ast/min (95% this season's 0.564 over 27 games, 5% prior 0.786); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -1.8 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's "
  },
  "Anfernee Simons|pr|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -3869,11 +3891,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -3889,6 +3915,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 6.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -3938,7 +3965,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -3949,7 +3976,7 @@
   "why": "21.0 min (recent 21.8, \u22120.8 team-minutes adjustment with Jabari Walker out); \u00d7 0.530 pts+reb/min (95% this season's 0.512 over 27 games, 5% prior 0.663); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.0 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "Anfernee Simons|pts|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -3970,7 +3997,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -3991,6 +4019,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 7.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -4018,6 +4051,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 5.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -4090,7 +4124,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -4101,7 +4135,7 @@
   "why": "20.8 min (recent 21.8, \u22121.0 team-minutes adjustment with Jabari Walker out); \u00d7 0.457 points/min (92% this season's 0.440 over 27 games, 8% prior 0.566); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.3 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actua"
  },
  "Anfernee Simons|reb|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [
    "no stake: 50% is a coin flip, even at a cheap price"
   ],
@@ -4129,7 +4163,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -4150,6 +4185,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -4165,6 +4203,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -4213,7 +4252,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -4522,7 +4561,7 @@
   "why": "16.0 min (recent 13.9, \u22120.5 team-minutes adjustment with Tyrese Haliburton out; the model had him at 13.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.325 points/min (75% this season's 0.283 over 15 games, 25% prior 0.483); context: home +1%, rest \u22122%, shared production on IND +2%; shot-zone matchup \u22121% (where he scores vs where POR gives up points); c"
  },
  "Caleb Martin|ast|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4544,6 +4583,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -4570,6 +4610,10 @@
   ],
   "label": "lean",
   "line": 3.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -4591,6 +4635,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -4662,7 +4707,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "push",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -4673,7 +4718,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.110 assists/min (78% this season's 0.120 over 18 games, 22% prior 0.088); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0; injury news: +0.2 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Caleb Martin|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -4694,7 +4739,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -4725,6 +4771,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -4740,6 +4789,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -4812,7 +4862,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -4823,7 +4873,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.052 3-pointers made/min (86% this season's 0.056 over 18 games, 14% prior 0.030); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Caleb Martin|pa|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4844,11 +4894,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -4864,6 +4918,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 7.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -4935,7 +4990,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -4946,7 +5001,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.417 pts+ast/min (86% this season's 0.412 over 18 games, 14% prior 0.395); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; shot-zone matchup +1% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.2 with Kyrie Irving ruled out today (half of how "
  },
  "Caleb Martin|pra|401910131": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4968,7 +5023,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:59 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -4989,6 +5045,10 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -5010,6 +5070,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 8.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -5081,7 +5142,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -5092,7 +5153,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.570 pts+reb+ast/min (86% this season's 0.563 over 18 games, 14% prior 0.559); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +1% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.3 with Kyrie Irving ruled out today (half of "
  },
  "Caleb Martin|pr|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -5113,11 +5174,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -5133,6 +5198,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 8.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -5204,7 +5270,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -5215,7 +5281,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.458 pts+reb/min (86% this season's 0.444 over 18 games, 14% prior 0.471); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +1% (where he scores vs where PHI gives up points); calibration -0.0."
  },
  "Caleb Martin|pts|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5652173913043478,
@@ -5236,7 +5302,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -5257,6 +5324,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 7.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -5284,6 +5356,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 6.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -5355,7 +5428,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -5366,7 +5439,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.306 points/min (78% this season's 0.293 over 18 games, 22% prior 0.308); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; shot-zone matchup +1% (where he scores vs where PHI gives up points); calibration -0.0."
  },
  "Caleb Martin|ra|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -5387,11 +5460,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -5407,6 +5484,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -5478,7 +5556,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -5489,7 +5567,7 @@
   "why": "28.2 min (recent 26.7, +1.5 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.263 reb+ast/min (69% this season's 0.271 over 18 games, 31% prior 0.252); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%; injury news: +0.3 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Caleb Martin|reb|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -5511,7 +5589,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -5537,6 +5616,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -5558,6 +5641,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -5631,7 +5715,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -7881,7 +7965,7 @@
   "why": "31.6 min (recent 32.0, \u22120.4 team-minutes adjustment); \u00d7 0.141 rebounds/min (66% this season's 0.137 over 23 games, 34% prior 0.149); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on DEN +3%; calibration -0.0."
  },
  "Cooper Flagg|ast|401910131": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -7903,7 +7987,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -7934,6 +8019,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -7955,6 +8044,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 5.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -8027,7 +8117,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8038,7 +8128,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.194 assists/min (83% this season's 0.214 over 24 games, 17% prior 0.127); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0."
  },
  "Cooper Flagg|fg3m|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4774,
@@ -8059,7 +8149,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -8090,6 +8181,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -8105,6 +8199,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -8177,7 +8272,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8188,7 +8283,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.041 3-pointers made/min (89% this season's 0.043 over 24 games, 11% prior 0.035); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Cooper Flagg|pa|401910131": {
-  "actual": null,
+  "actual": 32.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8209,11 +8304,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 35.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 35.5
@@ -8229,6 +8328,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -8301,7 +8401,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8312,7 +8412,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.923 pts+ast/min (89% this season's 0.962 over 24 games, 11% prior 0.728); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0; injury news: -0.1 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Cooper Flagg|pra|401910131": {
-  "actual": null,
+  "actual": 45.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8334,7 +8434,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -8360,6 +8461,10 @@
   ],
   "label": "lean",
   "line": 41.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 44.5,
@@ -8381,6 +8486,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 2.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -8453,7 +8559,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8464,7 +8570,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 1.114 pts+reb+ast/min (89% this season's 1.151 over 24 games, 11% prior 0.926); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0; injury news: -0.4 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Cooper Flagg|pr|401910131": {
-  "actual": null,
+  "actual": 32.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8485,11 +8591,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 33.5
@@ -8505,6 +8615,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 3.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -8577,7 +8688,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8588,7 +8699,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.916 pts+reb/min (89% this season's 0.937 over 24 games, 11% prior 0.799); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0; injury news: -0.4 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Cooper Flagg|pts|401910131": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -8609,7 +8720,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -8635,6 +8747,11 @@
   ],
   "label": "lean",
   "line": 27.5,
+  "line_errs": {
+   "fanduel": 8.5,
+   "kalshi": 10.5,
+   "prizepicks": 8.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 27.5,
@@ -8662,6 +8779,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 9.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -8733,7 +8851,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8744,7 +8862,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.717 points/min (83% this season's 0.748 over 24 games, 17% prior 0.601); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; calibration -0.0."
  },
  "Cooper Flagg|ra|401910131": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8765,11 +8883,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -8785,6 +8907,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "PHI",
+  "our_err": 11.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -8856,7 +8979,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -8867,7 +8990,7 @@
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with Kyrie Irving, P.J. Washington out, \u22121.5 back-to-back); \u00d7 0.380 reb+ast/min (75% this season's 0.403 over 24 games, 25% prior 0.325); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%; injury news: -0.4 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Cooper Flagg|reb|401910131": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -8889,7 +9012,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -8915,6 +9039,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -8936,6 +9064,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 6.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -9007,7 +9136,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -9684,7 +9813,7 @@
   "why": "17.1 min (recent 17.7, \u22120.5 team-minutes adjustment with Jalen Johnson out); \u00d7 0.161 rebounds/min (60% this season's 0.190 over 18 games, 40% prior 0.130); context: road \u22121%, rest +1%, opponent defense +1%, shared production on ATL +3%; calibration -0.0."
  },
  "Daniel Gafford|ast|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -9705,7 +9834,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -9726,6 +9856,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -9741,6 +9874,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 2.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -9813,7 +9947,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -9824,7 +9958,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.079 assists/min (83% this season's 0.087 over 25 games, 17% prior 0.060); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0; injury news: -0.2 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Daniel Gafford|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3044,
@@ -9845,7 +9979,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -9866,6 +10001,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -9881,6 +10019,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -9954,7 +10093,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -9965,7 +10104,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.012 3-pointers made/min (89% this season's 0.013 over 25 games, 11% prior 0.008); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Daniel Gafford|pa|401910131": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -9986,11 +10125,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -10006,6 +10149,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -10077,7 +10221,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -10088,7 +10232,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.515 pts+ast/min (89% this season's 0.512 over 25 games, 11% prior 0.543); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; shot-zone matchup +6% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.2 with Kyrie Irving ruled out today (half of how "
  },
  "Daniel Gafford|pra|401910131": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10110,7 +10254,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -10136,6 +10281,10 @@
   ],
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -10157,6 +10306,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -10228,7 +10378,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -10239,7 +10389,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.780 pts+reb+ast/min (89% this season's 0.765 over 25 games, 11% prior 0.841); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +6% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.7 with Kyrie Irving ruled out today (half of "
  },
  "Daniel Gafford|pr|401910131": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10260,11 +10410,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 20.5
@@ -10280,6 +10434,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -10352,7 +10507,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -10363,7 +10518,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.699 pts+reb/min (89% this season's 0.678 over 25 games, 11% prior 0.781); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +6% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.9 with Kyrie Irving ruled out today (half of how "
  },
  "Daniel Gafford|pts|401910131": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5412844036697247,
@@ -10384,7 +10539,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -10405,6 +10561,11 @@
   ],
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 3.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 12.5,
@@ -10432,6 +10593,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -10503,7 +10665,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -10514,7 +10676,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.437 points/min (83% this season's 0.425 over 25 games, 17% prior 0.483); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; shot-zone matchup +6% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.5 with Kyrie Irving ruled out today (half of how h"
  },
  "Daniel Gafford|ra|401910131": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -10535,11 +10697,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -10555,6 +10721,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 2.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -10626,7 +10793,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -10637,7 +10804,7 @@
   "why": "28.9 min (recent 27.4, +1.6 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.348 reb+ast/min (76% this season's 0.340 over 25 games, 24% prior 0.358); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%; injury news: +0.2 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Daniel Gafford|reb|401910131": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -10658,7 +10825,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -10689,6 +10857,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -10710,6 +10882,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -10782,7 +10955,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -11058,7 +11231,7 @@
   "why": "21.5 min (recent 22.0, \u22120.4 team-minutes adjustment); \u00d7 0.099 rebounds/min (79% this season's 0.098 over 22 games, 21% prior 0.103); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on DEN +2%; calibration -0.0."
  },
  "Dean Wade|fg3m|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11081,11 +11254,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 0.5
@@ -11101,6 +11278,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -11153,7 +11331,7 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -11163,7 +11341,7 @@
   "why": "25.1 min (recent 26.3, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.039 3-pointers made/min (91% this season's 0.035 over 15 games, 9% prior 0.056); context: home +1%, rest +1%, opponent defense +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: -0.2 with Jabari Walker ruled out today (half of how he's actually played "
  },
  "Dean Wade|reb|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -11181,11 +11359,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 3.5
@@ -11201,6 +11383,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -11249,7 +11432,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -12375,7 +12558,7 @@
   "why": "34.5 min (recent 34.5); \u00d7 0.215 rebounds/min (67% this season's 0.217 over 24 games, 33% prior 0.215); context: road \u22121%, opponent defense +1%, shared production on POR \u22124%; calibration -0.0."
  },
  "Dominick Barlow|pra|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -12396,11 +12579,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 10:01 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -12416,6 +12603,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 7.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -12485,7 +12673,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -12496,7 +12684,7 @@
   "why": "18.2 min (recent 18.5, \u22120.4 team-minutes adjustment); \u00d7 0.717 pts+reb+ast/min (75% this season's 0.826 over 9 games, 25% prior 0.612); context: home +1%, rest +1%; shot-zone matchup \u22121% (where he scores vs where DAL gives up points); calibration +0.0."
  },
  "Dominick Barlow|pts|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -12519,11 +12707,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 12:41 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -12539,6 +12731,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 5.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -12608,7 +12801,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -12619,7 +12812,7 @@
   "why": "18.2 min (recent 18.5, \u22120.4 team-minutes adjustment); \u00d7 0.426 points/min (64% this season's 0.521 over 9 games, 36% prior 0.352); context: home +1%, rest +1%; shot-zone matchup \u22121% (where he scores vs where DAL gives up points)."
  },
  "Dominick Barlow|reb|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [
    "no stake yet: picks like this are 425/833 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -12642,11 +12835,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:31 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 2.5
@@ -12662,6 +12859,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 0.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -12736,7 +12934,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18178,7 +18376,7 @@
   "why": "34.1 min (recent 34.6, \u22120.4 team-minutes adjustment); \u00d7 0.122 rebounds/min (66% this season's 0.121 over 23 games, 34% prior 0.121); context: pace vs ATL +1%, home +1%, opponent defense \u22122%, shared production on DEN +3%; calibration -0.0."
  },
  "Jaylen Brown|ast|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3557,
@@ -18206,7 +18404,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -18227,6 +18426,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -18242,6 +18444,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18294,7 +18497,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18305,7 +18508,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.111 assists/min (86% this season's 0.103 over 16 games, 14% prior 0.143); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0."
  },
  "Jaylen Brown|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -18326,7 +18529,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -18357,6 +18561,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -18372,6 +18579,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18420,7 +18628,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18431,7 +18639,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.054 3-pointers made/min (91% this season's 0.053 over 16 games, 9% prior 0.057); context: home +1%, rest +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points)."
  },
  "Jaylen Brown|pa|401910131": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18452,11 +18660,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -18472,6 +18684,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 12.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18520,7 +18733,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18531,7 +18744,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.790 pts+ast/min (91% this season's 0.746 over 16 games, 9% prior 0.882); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0."
  },
  "Jaylen Brown|pra|401910131": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -18552,7 +18765,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -18573,6 +18787,10 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "kalshi": 13.5,
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -18594,6 +18812,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 15.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18642,7 +18861,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18653,7 +18872,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.972 pts+reb+ast/min (91% this season's 0.927 over 16 games, 9% prior 1.066); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0."
  },
  "Jaylen Brown|pr|401910131": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18674,11 +18893,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "prizepicks": 12.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 21.5
@@ -18694,6 +18917,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 14.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18742,7 +18966,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18753,7 +18977,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.862 pts+reb/min (91% this season's 0.823 over 16 games, 9% prior 0.924); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0."
  },
  "Jaylen Brown|pts|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.576271186440678,
@@ -18774,7 +18998,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -18800,6 +19025,11 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "fanduel": 9.5,
+   "kalshi": 8.5,
+   "prizepicks": 10.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 15.5,
@@ -18827,6 +19057,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 12.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18875,7 +19106,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18886,7 +19117,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.684 points/min (86% this season's 0.643 over 16 games, 14% prior 0.739); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0."
  },
  "Jaylen Brown|ra|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -18907,11 +19138,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "prizepicks": 3.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.0
@@ -18927,6 +19162,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 3.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -18975,7 +19211,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -18986,7 +19222,7 @@
   "why": "26.6 min (recent 27.8, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.296 reb+ast/min (80% this season's 0.284 over 16 games, 20% prior 0.327); context: home +1%, rest +1%."
  },
  "Jaylen Brown|reb|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -19004,7 +19240,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:28 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -19030,6 +19267,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -19051,6 +19292,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 2.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -19100,7 +19342,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -19609,7 +19851,7 @@
   "why": "16.5 min (recent 16.5); \u00d7 0.143 rebounds/min (56% this season's 0.138 over 15 games, 44% prior 0.156); context: road \u22121%, shared production on POR \u22124%; calibration -0.0."
  },
  "Joel Embiid|ast|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -19630,7 +19872,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -19656,6 +19899,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 3.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -19677,6 +19924,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 3.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -19749,7 +19997,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -19760,7 +20008,7 @@
   "why": "29.6 min (recent 31.1, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.133 assists/min (80% this season's 0.141 over 20 games, 20% prior 0.119); context: home +1%, rest +1%, opponent defense +2%, shared production on PHI \u22125%; calibration +0.0; injury news: +0.2 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Joel Embiid|fg3m|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -19781,7 +20029,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -19807,6 +20056,10 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 0.5,
@@ -19828,6 +20081,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -19900,7 +20154,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -19911,7 +20165,7 @@
   "why": "29.6 min (recent 31.1, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.020 3-pointers made/min (87% this season's 0.014 over 20 games, 13% prior 0.039); context: home +1%, rest +1%, opponent defense \u22125%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: +0.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of "
  },
  "Joel Embiid|pa|401910131": {
-  "actual": null,
+  "actual": 31.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -19932,11 +20186,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.5
@@ -19952,6 +20210,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 7.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20025,7 +20284,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -20036,7 +20295,7 @@
   "why": "29.9 min (recent 31.1, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 0.790 pts+ast/min (87% this season's 0.757 over 20 games, 13% prior 0.870); context: home +1%, rest +1%, opponent defense \u22121%, shared production on PHI \u22124%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +0.7 with Jabari Walker, Tacko Fall, Caleb Love ruled out today"
  },
  "Joel Embiid|pra|401910131": {
-  "actual": null,
+  "actual": 34.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -20058,7 +20317,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -20079,6 +20339,10 @@
   ],
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -20100,6 +20364,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 0.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20173,7 +20438,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -20184,7 +20449,7 @@
   "why": "29.9 min (recent 31.1, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 1.070 pts+reb+ast/min (87% this season's 1.042 over 20 games, 13% prior 1.133); context: home +1%, rest +1%, opponent defense \u22121%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +2.8 with Jabari Walker, Tacko Fall, Caleb Love ruled out t"
  },
  "Joel Embiid|pr|401910131": {
-  "actual": null,
+  "actual": 33.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -20205,11 +20470,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 28.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 28.5
@@ -20225,6 +20494,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 2.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20297,7 +20567,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -20308,7 +20578,7 @@
   "why": "29.6 min (recent 31.1, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.936 pts+reb/min (87% this season's 0.901 over 20 games, 13% prior 1.014); context: home +1%, rest +1%, opponent defense \u22121%, shared production on PHI \u22121%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +2.6 with Jabari Walker, Tacko Fall, Caleb Love ruled out today"
  },
  "Joel Embiid|pts|401910131": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5689655172413793,
@@ -20330,7 +20600,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -20361,6 +20632,11 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "fanduel": 10.5,
+   "kalshi": 10.5,
+   "prizepicks": 10.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 19.5,
@@ -20388,6 +20664,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 10.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20460,7 +20737,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -20471,7 +20748,7 @@
   "why": "29.6 min (recent 31.1, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.663 points/min (80% this season's 0.615 over 20 games, 20% prior 0.751); context: home +1%, rest +1%, opponent defense \u22122%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +0.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today "
  },
  "Joel Embiid|ra|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -20492,11 +20769,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -20512,6 +20793,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 10.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20584,7 +20866,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -20595,7 +20877,7 @@
   "why": "29.6 min (recent 31.1, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.409 reb+ast/min (71% this season's 0.427 over 20 games, 29% prior 0.382); context: home +1%, rest +1%; injury news: +2.2 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Joel Embiid|reb|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [
    "no stake yet: picks like this are 425/833 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -20619,7 +20901,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -20650,6 +20933,10 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -20671,6 +20958,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 7.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -20744,7 +21032,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22148,7 +22436,7 @@
   "why": "26.5 min (recent 29.0, \u22121.0 team-minutes adjustment with Tyrese Haliburton out, \u22121.2 back-to-back); \u00d7 0.146 rebounds/min (80% this season's 0.138 over 24 games, 20% prior 0.162); context: home +1%, rest \u22122%, opponent defense \u22122%, shared production on IND \u22121%; calibration -0.0; injury news: +0.1 with Tyrese Haliburton ruled out today (half of how he's actually played without him)."
  },
  "Kentavious Caldwell-Pope|ast|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -22169,7 +22457,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -22185,6 +22474,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -22200,6 +22492,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22272,7 +22565,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22283,7 +22576,7 @@
   "why": "24.2 min (recent 25.3, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 0.071 assists/min (92% this season's 0.063 over 27 games, 8% prior 0.099); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0; injury news: -0.2 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Kentavious Caldwell-Pope|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6561,
@@ -22304,7 +22597,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -22335,6 +22629,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -22350,6 +22647,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 0.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22422,7 +22720,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22433,7 +22731,7 @@
   "why": "24.2 min (recent 25.3, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 0.058 3-pointers made/min (95% this season's 0.058 over 27 games, 5% prior 0.052); context: home +1%, rest +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: -0.7 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually playe"
  },
  "Kentavious Caldwell-Pope|pa|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22454,11 +22752,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -22474,6 +22776,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 3.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22547,7 +22850,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22558,7 +22861,7 @@
   "why": "24.4 min (recent 25.3, \u22120.9 team-minutes adjustment with Jabari Walker out); \u00d7 0.349 pts+ast/min (95% this season's 0.321 over 27 games, 5% prior 0.463); context: home +1%, rest +1%, shared production on PHI \u22124%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.9 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "Kentavious Caldwell-Pope|pra|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22580,7 +22883,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -22596,6 +22900,10 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -22617,6 +22925,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 4.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22690,7 +22999,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22701,7 +23010,7 @@
   "why": "24.4 min (recent 25.3, \u22120.9 team-minutes adjustment with Jabari Walker out); \u00d7 0.453 pts+reb+ast/min (95% this season's 0.424 over 27 games, 5% prior 0.563); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -3.4 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's "
  },
  "Kentavious Caldwell-Pope|pr|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22722,11 +23031,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -22742,6 +23055,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 5.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22815,7 +23129,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22826,7 +23140,7 @@
   "why": "24.4 min (recent 25.3, \u22120.9 team-minutes adjustment with Jabari Walker out); \u00d7 0.383 pts+reb/min (95% this season's 0.362 over 27 games, 5% prior 0.464); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -3.3 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "Kentavious Caldwell-Pope|pts|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.504950495049505,
@@ -22847,7 +23161,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -22868,6 +23183,10 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 5.5,
@@ -22889,6 +23208,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 4.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -22961,7 +23281,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -22972,7 +23292,7 @@
   "why": "24.2 min (recent 25.3, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 0.282 points/min (92% this season's 0.258 over 27 games, 8% prior 0.364); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.7 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actua"
  },
  "Kentavious Caldwell-Pope|ra|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -22990,11 +23310,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 16:21 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 3.5
@@ -23010,6 +23334,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -23077,7 +23402,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -23087,7 +23412,7 @@
   "why": "24.8 min (recent 25.3, \u22120.5 team-minutes adjustment); \u00d7 0.176 reb+ast/min (87% this season's 0.166 over 27 games, 13% prior 0.199); context: home +1%, rest +1%, shared production on PHI \u22122%."
  },
  "Kentavious Caldwell-Pope|reb|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -23109,7 +23434,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -23130,6 +23456,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -23145,6 +23474,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -23225,7 +23555,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24349,6 +24679,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -24438,7 +24769,7 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24446,6 +24777,7 @@
   "units_raw": 0.0,
   "updates": 11,
   "var": 3.147,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.083 3-pointers made/min (87% this season's 0.085 over 20 games, 13% prior 0.074); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +5%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points); listed Day-To-Day."
  },
  "Kyrie Irving|pa|401910131": {
@@ -24470,6 +24802,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -24557,7 +24890,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24565,6 +24898,7 @@
   "units_raw": 0.0,
   "updates": 11,
   "var": 64.067,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.782 pts+ast/min (87% this season's 0.792 over 20 games, 13% prior 0.739); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +1%; shot-zone matchup \u22121% (where he scores vs where PHI gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Kyrie Irving|pra|401910131": {
@@ -24589,6 +24923,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -24676,7 +25011,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24684,6 +25019,7 @@
   "units_raw": 0.0,
   "updates": 14,
   "var": 77.324,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.901 pts+reb+ast/min (87% this season's 0.911 over 20 games, 13% prior 0.873); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +2%; shot-zone matchup \u22121% (where he scores vs where PHI gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Kyrie Irving|pr|401910131": {
@@ -24711,6 +25047,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -24800,7 +25137,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24808,6 +25145,7 @@
   "units_raw": 0.0,
   "updates": 13,
   "var": 63.659,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.743 pts+reb/min (87% this season's 0.750 over 20 games, 13% prior 0.743); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +2%; shot-zone matchup \u22121% (where he scores vs where PHI gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Kyrie Irving|pts|401910131": {
@@ -24834,6 +25172,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -24921,7 +25260,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -24929,6 +25268,7 @@
   "units_raw": 0.0,
   "updates": 13,
   "var": 52.184,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.623 points/min (80% this season's 0.631 over 20 games, 20% prior 0.609); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +2%; shot-zone matchup \u22121% (where he scores vs where PHI gives up points); calibration -0.0; listed Day-To-Day."
  },
  "Kyrie Irving|ra|401910131": {
@@ -24953,6 +25293,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -25040,7 +25381,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25048,6 +25389,7 @@
   "units_raw": 0.0,
   "updates": 11,
   "var": 8.972,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.274 reb+ast/min (71% this season's 0.280 over 20 games, 29% prior 0.264); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense +1%, shared production on DAL +1%; listed Day-To-Day."
  },
  "Kyrie Irving|reb|401910131": {
@@ -25072,6 +25414,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": false,
   "kladder": null,
@@ -25159,7 +25502,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "void",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25167,10 +25510,11 @@
   "units_raw": 0.0,
   "updates": 11,
   "var": 3.511,
+  "void_reason": "did not play",
   "why": "24.7 min (recent 28.1, \u22120.8 team-minutes adjustment with P.J. Washington out, \u22121.1 back-to-back); \u00d7 0.122 rebounds/min (62% this season's 0.119 over 20 games, 38% prior 0.134); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense +2%, shared production on DAL +3%; calibration -0.0; listed Day-To-Day."
  },
  "LeBron James|ast|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25191,6 +25535,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": true,
   "kladder": [
@@ -25222,6 +25567,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -25243,6 +25592,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -25315,7 +25665,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "push",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25326,7 +25676,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.201 assists/min (89% this season's 0.197 over 21 games, 11% prior 0.206); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0; injury news: +0.6 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|fg3m|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -25348,7 +25698,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -25379,6 +25730,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -25400,6 +25755,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 1.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -25474,7 +25830,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25485,7 +25841,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.049 3-pointers made/min (93% this season's 0.050 over 21 games, 7% prior 0.048); context: home +1%, rest +1%, opponent defense +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points)."
  },
  "LeBron James|pa|401910131": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25506,11 +25862,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -25526,6 +25886,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 3.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -25599,7 +25960,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25610,7 +25971,7 @@
   "why": "30.3 min (recent 31.5, \u22121.1 team-minutes adjustment with Jabari Walker out); \u00d7 0.756 pts+ast/min (93% this season's 0.735 over 21 games, 7% prior 0.839); context: home +1%, rest +1%, shared production on PHI \u22124%; calibration -0.0; injury news: +1.4 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|pra|401910131": {
-  "actual": null,
+  "actual": 34.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25631,7 +25992,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -25652,6 +26014,10 @@
   ],
   "label": "lean",
   "line": 28.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -25673,6 +26039,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 3.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -25745,7 +26112,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25756,7 +26123,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.951 pts+reb+ast/min (93% this season's 0.933 over 21 games, 7% prior 1.037); context: home +1%, rest +1%, shared production on PHI \u22122%; calibration -0.0; injury news: +2.0 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|pr|401910131": {
-  "actual": null,
+  "actual": 28.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -25777,11 +26144,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -25797,6 +26168,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 3.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -25869,7 +26241,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -25880,7 +26252,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.751 pts+reb/min (93% this season's 0.735 over 21 games, 7% prior 0.831); context: home +1%, rest +1%, shared production on PHI \u22121%; calibration -0.0; injury news: +1.3 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|pts|401910131": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.576271186440678,
@@ -25901,7 +26273,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -25927,6 +26300,11 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 6.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 15.5,
@@ -25954,6 +26332,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 3.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -26026,7 +26405,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -26037,7 +26416,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.559 points/min (89% this season's 0.538 over 21 games, 11% prior 0.633); context: home +1%, rest +1%, shared production on PHI \u22123%; calibration -0.0; injury news: +0.7 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|ra|401910131": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26058,11 +26437,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -26078,6 +26461,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -26150,7 +26534,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -26161,7 +26545,7 @@
   "why": "30.1 min (recent 31.5, \u22121.4 team-minutes adjustment with Jabari Walker out); \u00d7 0.396 reb+ast/min (84% this season's 0.395 over 21 games, 16% prior 0.404); context: home +1%, rest +1%, shared production on PHI \u22121%; injury news: +1.2 with Jabari Walker, Tacko Fall ruled out today (half of how he's actually played without them)."
  },
  "LeBron James|reb|401910131": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26182,7 +26566,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -26213,6 +26598,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -26234,6 +26623,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -26307,7 +26697,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27256,7 +27646,7 @@
   "why": "24.6 min (recent 25.4, \u22120.8 team-minutes adjustment with Jalen Johnson out); \u00d7 0.126 rebounds/min (79% this season's 0.123 over 23 games, 21% prior 0.136); context: road \u22121%, rest +1%, opponent defense \u22121%, shared production on ATL +3%; calibration -0.0."
  },
  "Max Christie|fg3m|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -27278,7 +27668,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27309,6 +27700,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -27324,6 +27718,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -27402,7 +27797,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27413,7 +27808,7 @@
   "why": "16.0 min (recent 12.2, +0.7 team-minutes adjustment with Kyrie Irving, P.J. Washington out; the model had him at 12.9, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.079 3-pointers made/min (88% this season's 0.080 over 22 games, 12% prior 0.071); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +12%; shot-zone "
  },
  "Max Christie|pra|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27434,11 +27829,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -27454,6 +27853,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 5.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -27527,7 +27927,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27538,7 +27938,7 @@
   "why": "16.0 min (recent 12.2, +0.7 team-minutes adjustment with Kyrie Irving, P.J. Washington out; the model had him at 12.9, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.557 pts+reb+ast/min (88% this season's 0.564 over 22 games, 12% prior 0.601); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0; injury news: +0.2 w"
  },
  "Max Christie|pts|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -27561,7 +27961,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27582,6 +27983,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 4.5,
@@ -27603,6 +28008,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -27676,7 +28082,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27687,7 +28093,7 @@
   "why": "16.0 min (recent 12.2, +0.7 team-minutes adjustment with Kyrie Irving, P.J. Washington out; the model had him at 12.9, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.371 points/min (81% this season's 0.367 over 22 games, 19% prior 0.409); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; calibration -0.0; injury news: +0.2 with K"
  },
  "Morez Johnson Jr.|ast|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6069,
@@ -27708,7 +28114,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -27729,6 +28136,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -27744,6 +28154,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -27815,7 +28226,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27826,7 +28237,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.082 assists/min (83% this season's 0.079 over 24 games, 17% prior 0.090); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0; injury news: +0.3 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Morez Johnson Jr.|fg3m|401910131": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4067,
@@ -27847,7 +28258,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27873,6 +28285,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -27888,6 +28303,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -27936,7 +28352,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -27947,7 +28363,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.016 3-pointers made/min (89% this season's 0.011 over 24 games, 11% prior 0.053); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Morez Johnson Jr.|pa|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27968,11 +28384,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -27988,6 +28408,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 7.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -28061,7 +28482,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28072,7 +28493,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.446 pts+ast/min (89% this season's 0.437 over 24 games, 11% prior 0.569); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; shot-zone matchup +4% (where he scores vs where PHI gives up points); calibration -0.0."
  },
  "Morez Johnson Jr.|pra|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -28094,7 +28515,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28115,6 +28537,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 13.5,
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -28136,6 +28562,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 11.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -28208,7 +28635,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28219,7 +28646,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.706 pts+reb+ast/min (89% this season's 0.700 over 24 games, 11% prior 0.765); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +4% (where he scores vs where PHI gives up points); calibration -0.0; injury news: -0.3 with Kyrie Irving ruled out today (half of "
  },
  "Morez Johnson Jr.|pr|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28240,11 +28667,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -28260,6 +28691,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 10.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -28331,7 +28763,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28342,7 +28774,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.624 pts+reb/min (89% this season's 0.622 over 24 games, 11% prior 0.675); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +4% (where he scores vs where PHI gives up points); calibration -0.0; injury news: -0.5 with Kyrie Irving ruled out today (half of how "
  },
  "Morez Johnson Jr.|pts|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -28363,7 +28795,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28389,6 +28822,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 7.5,
+   "kalshi": 6.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -28416,6 +28854,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 6.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -28487,7 +28926,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28498,7 +28937,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.371 points/min (83% this season's 0.358 over 24 games, 17% prior 0.478); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; shot-zone matchup +4% (where he scores vs where PHI gives up points); calibration -0.0; injury news: -0.3 with Kyrie Irving ruled out today (half of how h"
  },
  "Morez Johnson Jr.|ra|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28519,11 +28958,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -28539,6 +28982,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 5.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -28610,7 +29054,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28621,7 +29065,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.335 reb+ast/min (75% this season's 0.342 over 24 games, 25% prior 0.287); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%."
  },
  "Morez Johnson Jr.|reb|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28643,7 +29087,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28669,6 +29114,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -28690,6 +29139,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -28761,7 +29211,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28772,7 +29222,7 @@
   "why": "24.1 min (recent 22.8, +1.3 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.246 rebounds/min (67% this season's 0.264 over 24 games, 33% prior 0.197); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%; calibration -0.0; injury news: -0.2 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Naji Marshall|ast|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -28794,7 +29244,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28820,6 +29271,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -28835,6 +29289,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 2.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -28906,7 +29361,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -28917,7 +29372,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.127 assists/min (81% this season's 0.133 over 22 games, 19% prior 0.107); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0; injury news: +0.3 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Naji Marshall|fg3m|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6561,
@@ -28938,7 +29393,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -28969,6 +29425,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -28984,6 +29443,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 0.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -29056,7 +29516,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29067,7 +29527,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.039 3-pointers made/min (88% this season's 0.042 over 22 games, 12% prior 0.032); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Naji Marshall|pa|401910131": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29088,11 +29548,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -29108,6 +29572,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -29179,7 +29644,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29190,7 +29655,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.582 pts+ast/min (88% this season's 0.581 over 22 games, 12% prior 0.609); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0."
  },
  "Naji Marshall|pra|401910131": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29212,7 +29677,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -29233,6 +29699,10 @@
   ],
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -29254,6 +29724,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 2.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -29325,7 +29796,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29336,7 +29807,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.698 pts+reb+ast/min (88% this season's 0.685 over 22 games, 12% prior 0.776); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0."
  },
  "Naji Marshall|pr|401910131": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29358,11 +29829,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -29378,6 +29853,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 4.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -29449,7 +29925,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29460,7 +29936,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.570 pts+reb/min (88% this season's 0.552 over 22 games, 12% prior 0.668); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +6%; calibration -0.0; injury news: -0.3 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Naji Marshall|pts|401910131": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -29483,7 +29959,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:19 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -29504,6 +29981,11 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "fanduel": 3.5,
+   "kalshi": 0.5,
+   "prizepicks": 3.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 11.5,
@@ -29531,6 +30013,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 3.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -29605,7 +30088,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29616,7 +30099,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.457 points/min (81% this season's 0.448 over 22 games, 19% prior 0.501); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; calibration -0.0; injury news: -0.4 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Naji Marshall|ra|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -29637,11 +30120,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -29657,6 +30144,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -29728,7 +30216,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -29739,7 +30227,7 @@
   "why": "25.2 min (recent 23.8, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.248 reb+ast/min (73% this season's 0.236 over 22 games, 27% prior 0.275); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +3%; injury news: +0.4 with Kyrie Irving ruled out today (half of how he's actually played without him)."
  },
  "Naji Marshall|reb|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4067,
@@ -29765,7 +30253,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -29791,6 +30280,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -29806,6 +30298,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -29886,7 +30379,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -36295,7 +36788,7 @@
   "why": "16.1 min (recent 16.1); \u00d7 0.390 rebounds/min (62% this season's 0.389 over 20 games, 38% prior 0.383); context: road \u22121%, opponent defense +1%, shared production on POR \u22124%; calibration -0.0."
  },
  "Santi Aldama|pra|401910131": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -36316,11 +36809,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 24.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -36336,6 +36833,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 23.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -36407,7 +36905,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -36418,7 +36916,7 @@
   "why": "18.0 min (recent 17.0, +1.0 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.735 pts+reb+ast/min (91% this season's 0.704 over 16 games, 9% prior 0.836); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; calibration -0.0."
  },
  "Santi Aldama|pr|401910131": {
-  "actual": null,
+  "actual": 32.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -36439,11 +36937,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 21.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -36459,6 +36961,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 19.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -36518,7 +37021,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -36529,7 +37032,7 @@
   "why": "18.0 min (recent 17.0, +1.0 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.668 pts+reb/min (91% this season's 0.644 over 16 games, 9% prior 0.730); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; calibration -0.0."
  },
  "Santi Aldama|pts|401910131": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -36553,7 +37056,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -36574,6 +37078,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 13.5,
+   "prizepicks": 16.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -36595,6 +37103,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 14.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -36667,7 +37176,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -36678,7 +37187,7 @@
   "why": "18.0 min (recent 17.0, +1.0 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.461 points/min (86% this season's 0.442 over 16 games, 14% prior 0.494); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; calibration -0.0."
  },
  "Santi Aldama|reb|401910131": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5075,
@@ -36699,7 +37208,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -36725,6 +37235,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 5.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -36740,6 +37253,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 5.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -36812,7 +37326,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -41620,7 +42134,7 @@
   "why": "18.1 min (recent 18.4); \u00d7 0.229 rebounds/min (67% this season's 0.250 over 24 games, 33% prior 0.197); context: pace vs ATL +1%, home +1%, opponent defense +1%, shared production on DEN +3%; calibration -0.0."
  },
  "Tyrese Maxey|ast|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [
    "no stake yet: picks like this are 11856/23004 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -41644,7 +42158,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -41670,6 +42185,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -41691,6 +42210,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 0.3,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -41763,7 +42283,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -41774,7 +42294,7 @@
   "why": "31.9 min (recent 33.4, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.155 assists/min (84% this season's 0.151 over 26 games, 16% prior 0.165); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0; injury news: -0.6 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Tyrese Maxey|fg3m|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4168,
@@ -41795,7 +42315,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -41826,6 +42347,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -41841,6 +42365,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 2.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -41913,7 +42438,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -41924,7 +42449,7 @@
   "why": "31.9 min (recent 33.4, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.061 3-pointers made/min (90% this season's 0.057 over 26 games, 10% prior 0.080); context: home +1%, rest +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: +0.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually play"
  },
  "Tyrese Maxey|pa|401910131": {
-  "actual": null,
+  "actual": 35.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -41945,11 +42470,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 27.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 27.5
@@ -41965,6 +42494,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 4.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42038,7 +42568,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42049,7 +42579,7 @@
   "why": "32.1 min (recent 33.4, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.850 pts+ast/min (90% this season's 0.841 over 26 games, 10% prior 0.863); context: home +1%, rest +1%, shared production on PHI \u22124%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +3.7 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's act"
  },
  "Tyrese Maxey|pra|401910131": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -42071,7 +42601,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -42097,6 +42628,10 @@
   ],
   "label": "lean",
   "line": 31.5,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -42118,6 +42653,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 4.1,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42191,7 +42727,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42202,7 +42738,7 @@
   "why": "32.1 min (recent 33.4, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.947 pts+reb+ast/min (90% this season's 0.937 over 26 games, 10% prior 0.970); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +2.8 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's"
  },
  "Tyrese Maxey|pr|401910131": {
-  "actual": null,
+  "actual": 33.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -42223,11 +42759,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 26.5
@@ -42243,6 +42783,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 4.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42315,7 +42856,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42326,7 +42867,7 @@
   "why": "31.9 min (recent 33.4, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.792 pts+reb/min (90% this season's 0.786 over 26 games, 10% prior 0.805); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +3.3 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's act"
  },
  "Tyrese Maxey|pts|401910131": {
-  "actual": null,
+  "actual": 31.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5652173913043478,
@@ -42347,7 +42888,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -42373,6 +42915,11 @@
   ],
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "fanduel": 8.5,
+   "kalshi": 6.5,
+   "prizepicks": 8.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 22.5,
@@ -42400,6 +42947,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 4.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42472,7 +43020,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42483,7 +43031,7 @@
   "why": "31.9 min (recent 33.4, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.696 points/min (84% this season's 0.690 over 26 games, 16% prior 0.698); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: +4.2 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "Tyrese Maxey|ra|401910131": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -42509,11 +43057,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.0
@@ -42529,6 +43081,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42601,7 +43154,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42612,7 +43165,7 @@
   "why": "31.9 min (recent 33.4, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.254 reb+ast/min (76% this season's 0.246 over 26 games, 24% prior 0.273); context: home +1%, rest +1%, shared production on PHI \u22122%; injury news: -1.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Tyrese Maxey|reb|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [
    "no stake yet: picks like this are 1537/2504 (61%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
@@ -42640,7 +43193,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -42666,6 +43220,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -42681,6 +43238,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 0.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42758,7 +43316,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42769,7 +43327,7 @@
   "why": "32.1 min (recent 33.4, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.100 rebounds/min (68% this season's 0.095 over 26 games, 32% prior 0.108); context: home +1%, rest +1%, opponent defense +1%, shared production on PHI +2%; calibration -0.0; injury news: -0.9 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "VJ Edgecombe|ast|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [
    "no stake yet: picks like this are 425/833 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -42792,6 +43350,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": true,
   "kladder": [
@@ -42818,6 +43377,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -42839,6 +43402,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 1.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -42911,7 +43475,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "push",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -42922,7 +43486,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.131 assists/min (84% this season's 0.134 over 26 games, 16% prior 0.122); context: home +1%, rest +1%, shared production on PHI \u22125%; calibration +0.0; injury news: -1.6 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "VJ Edgecombe|fg3m|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -42944,7 +43508,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -42975,6 +43540,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -42996,6 +43565,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 2.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43070,7 +43640,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43081,7 +43651,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.048 3-pointers made/min (90% this season's 0.046 over 26 games, 10% prior 0.058); context: home +1%, rest +1%, shared production on PHI +3%; shot-zone matchup +2% (where he scores vs where DAL gives up points); injury news: -1.0 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually play"
  },
  "VJ Edgecombe|pa|401910131": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43102,11 +43672,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -43122,6 +43696,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 8.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43194,7 +43769,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43205,7 +43780,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.532 pts+ast/min (90% this season's 0.525 over 26 games, 10% prior 0.583); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -6.0 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's act"
  },
  "VJ Edgecombe|pra|401910131": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43227,7 +43802,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -43253,6 +43829,10 @@
   ],
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -43274,6 +43854,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "DAL",
+  "our_err": 6.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43346,7 +43927,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43357,7 +43938,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.698 pts+reb+ast/min (90% this season's 0.693 over 26 games, 10% prior 0.740); context: home +1%, rest +1%, shared production on PHI \u22122%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -4.4 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's"
  },
  "VJ Edgecombe|pr|401910131": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43378,11 +43959,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -43398,6 +43983,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 5.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43470,7 +44056,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43481,7 +44067,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.566 pts+reb/min (90% this season's 0.559 over 26 games, 10% prior 0.618); context: home +1%, rest +1%, shared production on PHI \u22121%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -2.9 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's act"
  },
  "VJ Edgecombe|pts|401910131": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -43502,7 +44088,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -43523,6 +44110,11 @@
   ],
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "fanduel": 3.5,
+   "kalshi": 1.5,
+   "prizepicks": 3.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 12.5,
@@ -43550,6 +44142,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 7.4,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43622,7 +44215,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43633,7 +44226,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.403 points/min (84% this season's 0.391 over 26 games, 16% prior 0.461); context: home +1%, rest +1%, shared production on PHI \u22123%; shot-zone matchup +1% (where he scores vs where DAL gives up points); calibration -0.0; injury news: -4.5 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actu"
  },
  "VJ Edgecombe|ra|401910131": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43654,11 +44247,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:44 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -43674,6 +44271,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "DAL",
+  "our_err": 0.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43746,7 +44344,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43757,7 +44355,7 @@
   "why": "32.6 min (recent 34.2, \u22121.5 team-minutes adjustment with Jabari Walker out); \u00d7 0.296 reb+ast/min (76% this season's 0.302 over 26 games, 24% prior 0.279); context: home +1%, rest +1%, shared production on PHI \u22121%."
  },
  "VJ Edgecombe|reb|401910131": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [
    "no stake yet: picks like this are 425/833 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -43781,6 +44379,7 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:35 UTC",
   "game_id": 401910131,
+  "graded_at": "2026-12-18 02:30 UTC",
   "hit": null,
   "home": true,
   "kladder": [
@@ -43807,6 +44406,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -43828,6 +44431,7 @@
   "move": null,
   "move_dir": null,
   "opp": "DAL",
+  "our_err": 2.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -43901,7 +44505,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "push",
   "team": "PHI",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -43912,7 +44516,7 @@
   "why": "32.9 min (recent 34.2, \u22121.2 team-minutes adjustment with Jabari Walker out); \u00d7 0.164 rebounds/min (68% this season's 0.168 over 26 games, 32% prior 0.157); context: home +1%, rest +1%, opponent defense +1%, shared production on PHI +2%; calibration -0.0; injury news: +1.6 with Jabari Walker, Tacko Fall, Caleb Love ruled out today (half of how he's actually played without them)."
  },
  "Walter Clayton Jr.|pra|401910131": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43933,11 +44537,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -43953,6 +44561,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "PHI",
+  "our_err": 1.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44020,7 +44629,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44031,7 +44640,7 @@
   "why": "20.8 min (recent 13.7, \u22120.4 team-minutes adjustment with P.J. Washington out; the model had him at 13.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.726 pts+reb+ast/min (94% this season's 0.736 over 24 games, 6% prior 0.691); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +1%; calibration -0.0."
  },
  "Walter Clayton Jr.|pts|401910131": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [
    "OVER chance -2.6 pts (pattern)"
   ],
@@ -44054,11 +44663,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 17:41 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -44074,6 +44687,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 2.5,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44141,7 +44755,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44152,7 +44766,7 @@
   "why": "20.8 min (recent 13.7, \u22120.4 team-minutes adjustment with P.J. Washington out; the model had him at 13.4, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.418 points/min (91% this season's 0.432 over 24 games, 9% prior 0.399); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +2%; calibration -0.0."
  },
  "Zaccharie Risacher|ast|401910131": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
@@ -44174,7 +44788,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:56 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -44190,6 +44805,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -44205,6 +44823,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.2,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -44286,7 +44905,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44297,7 +44916,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.049 assists/min (91% this season's 0.047 over 25 games, 9% prior 0.055); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on DAL +4%; calibration +0.0."
  },
  "Zaccharie Risacher|fg3m|401910131": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4269,
@@ -44318,7 +44937,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 23:48 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -44349,6 +44969,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -44364,6 +44987,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Caleb Love",
@@ -44436,7 +45060,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44447,7 +45071,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.044 3-pointers made/min (94% this season's 0.040 over 25 games, 6% prior 0.063); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +12%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
  "Zaccharie Risacher|pa|401910131": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -44468,11 +45092,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -44488,6 +45116,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 0.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44559,7 +45188,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44570,7 +45199,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.434 pts+ast/min (94% this season's 0.419 over 25 games, 6% prior 0.517); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; shot-zone matchup +2% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.6 with Kyrie Irving ruled out today (half of how h"
  },
  "Zaccharie Risacher|pra|401910131": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -44592,7 +45221,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -44618,6 +45248,10 @@
   ],
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -44639,6 +45273,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "PHI",
+  "our_err": 0.8,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44710,7 +45345,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44721,7 +45356,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.617 pts+reb+ast/min (94% this season's 0.604 over 25 games, 6% prior 0.682); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +2% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.6 with Kyrie Irving ruled out today (half of h"
  },
  "Zaccharie Risacher|pr|401910131": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -44743,11 +45378,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -44763,6 +45402,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.7,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44834,7 +45474,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44845,7 +45485,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.568 pts+reb/min (94% this season's 0.558 over 25 games, 6% prior 0.627); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +5%; shot-zone matchup +2% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.7 with Kyrie Irving ruled out today (half of how h"
  },
  "Zaccharie Risacher|pts|401910131": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -44866,7 +45506,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -44887,6 +45528,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "kalshi": 2.5,
+   "prizepicks": 1.0
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -44914,6 +45560,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 0.9,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -44985,7 +45632,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -44996,7 +45643,7 @@
   "why": "25.5 min (recent 24.1, +1.4 team-minutes adjustment with Kyrie Irving, P.J. Washington out); \u00d7 0.389 points/min (91% this season's 0.372 over 25 games, 9% prior 0.461); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +7%; shot-zone matchup +2% (where he scores vs where PHI gives up points); calibration -0.0; injury news: +0.7 with Kyrie Irving ruled out today (half of how he"
  },
  "Zaccharie Risacher|ra|401910131": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45014,11 +45661,15 @@
   "flip": null,
   "frozen_at": "2026-12-17 09:01 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -45034,6 +45685,7 @@
   "move": null,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.0,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -45103,7 +45755,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
@@ -45113,7 +45765,7 @@
   "why": "22.1 min (recent 24.1); \u00d7 0.230 reb+ast/min (86% this season's 0.232 over 25 games, 14% prior 0.221); context: pace vs PHI \u22121%, road \u22121%, rest \u22122%, shared production on DAL +1%."
  },
  "Zaccharie Risacher|reb|401910131": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -45135,7 +45787,8 @@
   "flip": null,
   "frozen_at": "2026-12-17 22:38 UTC",
   "game_id": 401910131,
-  "hit": null,
+  "graded_at": "2026-12-18 02:30 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -45161,6 +45814,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -45182,6 +45839,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "PHI",
+  "our_err": 1.6,
   "out_ctx": [
    "Ariel Hukporti",
    "Dean Wade",
@@ -45253,7 +45911,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "DAL",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-18T00:00:00+00:00",
