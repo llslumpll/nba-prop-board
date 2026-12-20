@@ -74,6 +74,7 @@
      },
      {
       "above": false,
+      "actual": 1.0,
       "chance": 0.8,
       "cost": 0.8303,
       "ctx": {
@@ -95,7 +96,7 @@
       "proj": 1.9,
       "proj_min": 25.5,
       "proven": null,
-      "result": null,
+      "result": "hit",
       "rung": 1,
       "stat": "fg3m",
       "team": "DEN",
@@ -110,7 +111,11 @@
      "safe": 0.67,
      "yours": 0.33
     },
-    "result": null,
+    "profit": {
+     "safe": 0.28,
+     "yours": 0.14
+    },
+    "result": "cashed",
     "returns": {
      "safe": 2.29,
      "yours": 1.13
@@ -123,5 +128,74 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-19T23:00:00+00:00"
+ "first_tip": "2026-12-19T23:00:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401910145,
+    "margin": 11,
+    "notes": [
+     "Stepped up: Naz Reid scored 28 (projected 14.9).",
+     "Out: Chris Youngblood, Damian Lillard, Hannes Steinbach, John Tonje, Jrue Holiday, Kon Knueppel and more."
+    ],
+    "score": "POR 119 \u00b7 CHA 108"
+   },
+   {
+    "game_id": 401910146,
+    "margin": 8,
+    "notes": [
+     "Out: Aaron Wiggins, Asa Newell, CJ McCollum, Franz Wagner, Henri Veesaar, Izaiyah Nelson and more."
+    ],
+    "score": "ATL 99 \u00b7 ORL 91"
+   },
+   {
+    "game_id": 401910147,
+    "margin": 21,
+    "notes": [
+     "Blowout: DAL by 21. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Cooper Flagg scored 48 (projected 33.5).",
+     "Out: Caleb Wilson, Dereck Lively II, Drew Peterson, Jalen Smith, Jaylin Sellers, Jett Howard and more."
+    ],
+    "score": "DAL 128 \u00b7 CHI 107"
+   },
+   {
+    "game_id": 401910148,
+    "margin": 8,
+    "notes": [
+     "Stepped up: Quentin Grimes scored 25 (projected 13.0).",
+     "Out: Adou Thiero, Arthur Kaluma, Bronny James, Bryce Hopkins, Cam Whitmore, Chris Manon and more."
+    ],
+    "score": "LAL 114 \u00b7 DEN 106"
+   }
+  ],
+  "legs": [
+   {
+    "chance": 0.945,
+    "leg": "Nic Claxton 2+ rebounds",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [
+     "blowout"
+    ],
+    "why": "finished 4 (needed 2); 21-point blowout"
+   },
+   {
+    "chance": 0.9,
+    "leg": "Coby White 10+ points",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [],
+    "why": "finished 30 (needed 10)"
+   },
+   {
+    "chance": 0.8,
+    "leg": "Rui Hachimura 1+ threes",
+    "result": "hit",
+    "slip": "builder",
+    "tags": [],
+    "why": "finished 1 (needed 1)"
+   }
+  ]
+ }
 }
