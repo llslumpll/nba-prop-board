@@ -7,7 +7,7 @@
 {% block body %}
   <div class="card acc">
     <div class="px" style="font-size:11px">MAIN BETS TONIGHT</div>
-    <div class="sub" style="color:#C9D2DC">Tipster props our model agrees with: the picks beating the price over time.{% for k in T.kinds %} {{ k.name }} {{ k.w }}-{{ k.n - k.w }} ({{ k.status }}).{% endfor %} Strong spot 1U, model agrees 0.5U, only while the kind stays PROVEN.</div>
+    <div class="sub" style="color:#C9D2DC">Tipster props our model agrees with: the picks beating the price over time.{% for k in T.kinds %} {{ k.name }} {{ k.w }}-{{ k.n - k.w }} ({{ k.status }}).{% endfor %} Strong spot 1U while PROVEN; model agrees 0.25U; model disagrees 0.25U (test).</div>
     {% if T.main %}
     <div class="legs">
     {% for r in T.main %}{% set l = r.legs[0] %}

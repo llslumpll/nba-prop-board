@@ -1245,8 +1245,9 @@ def render_all(ctx: dict) -> None:
         board = myboard.build(ctx.get("tipsters"), ctx.get("safelines"), ctx.get("favorites"), ctx.get("injuries"))
         board["pv"] = ctx.get("proven")
         board["main"] = myboard.main_bets(ctx.get("tipsters"), ctx.get("proven"), ctx.get("injuries"))
-        board["tx"] = (ctx.get("tipsters") or {}).get("triple")
-        board["bk"] = (ctx.get("tipsters") or {}).get("bestk")
+        # Dec 21 rules review: Best 5 on Kalshi and the 3x slip leave Your board (still graded on the Tipsters page);
+        # the Lab's Combined model 4+ takes their place
+        board["meta"] = myboard.meta_tonight(ctx.get("lab"), ctx.get("preds"), sl.get("date") if sl else None)
     except Exception as e:  # noqa: BLE001
         board = None
         print(f"Your board failed: {e}")

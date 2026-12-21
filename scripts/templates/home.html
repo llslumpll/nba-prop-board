@@ -5,15 +5,14 @@
   <div>
     <div class="kicker">{{ (slate.date_label or 'Next slate')|upper }} &middot; {{ slate.games|length }} GAME{{ 'S' if slate.games|length != 1 }}</div>
     <h1 class="hero-h">Tonight's Slate</h1>
-    <p class="lede">Start at the top: <a href="#triple">the 3x slip</a>, <a href="#bestk">Best 5 on Kalshi</a> and <a href="#proven">Proven picks</a> come only from kinds of picks that have really beaten Kalshi&rsquo;s price. Every pick is frozen before tip-off and graded after the game, misses included.</p>
+    <p class="lede">Start at the top: <a href="#meta">Combined model 4+</a> and <a href="#proven">Proven picks</a> come only from kinds of picks that have really beaten the price. Every pick is frozen before tip-off and graded after the game, misses included.</p>
   </div>
   <div class="boards">
     {% set tx = board.tx if board else none %}{% set bk = board.bk if board else none %}{% set pv = board.pv if board else none %}
     <div class="board">
       <div class="board-h"><span>WHAT'S BEATING KALSHI</span><a href="tipsters.html#proven">every kind &rarr;</a></div>
       <div class="trk-grid trk-home">
-        <a class="trk-tile" href="#triple"><em>3X SLIP</em>{% if tx and tx.rec.n %}<b>{{ tx.rec.w }}/{{ tx.rec.n }}</b><span>cashed &middot; <span class="{{ 'rec-up' if tx.rec.u > 0 else 'rec-down' if tx.rec.u < 0 }}">{{ '%+.1f'|format(tx.rec.u) }}U</span></span>{% else %}<b>NEW</b><span>replay 11/21 cashed</span>{% endif %}<small>one combo a night, 3x+ on Kalshi</small></a>
-        <a class="trk-tile" href="#bestk"><em>BEST 5 ON KALSHI</em>{% if bk and bk.rec.n %}<b>{{ bk.rec.w }}&ndash;{{ bk.rec.n - bk.rec.w }}</b><span><span class="{{ 'rec-up' if bk.rec.u > 0 else 'rec-down' if bk.rec.u < 0 }}">{{ '%+.1f'|format(bk.rec.u) }}U</span> at 1U each</span>{% else %}<b>NEW</b><span>replay 97&ndash;13 &middot; +17.1U</span>{% endif %}<small>five straight bets a night</small></a>
+        {% set mt = board.meta if board else none %}<a class="trk-tile" href="#meta"><em>COMBINED MODEL 4+</em>{% if mt and mt.rec and mt.rec.n %}<b>{{ mt.rec.w }}&ndash;{{ mt.rec.l }}</b><span>{{ mt.rec.hit }}% vs {{ mt.rec.price }}% &middot; <span class="{{ 'rec-up' if mt.rec.u > 0 else 'rec-down' }}">{{ '%+.1f'|format(mt.rec.u) }}U</span></span>{% else %}<b>NEW</b><span>tracked since Dec 7</span>{% endif %}<small>0.25U straight bets</small></a>
         {% if pv %}{% for k in pv.kinds if k.status in ('PROVEN', 'PROMISING') %}{% if loop.index <= 2 %}<a class="trk-tile" href="tipsters.html#proven"><em>{{ k.name|upper }}</em><b>{{ k.w }}&ndash;{{ k.l }}</b><span>{{ k.hit }}% vs {{ k.price }}% priced &middot; <span class="{{ 'rec-up' if k.u > 0 else 'rec-down' }}">{{ '%+.1f'|format(k.u) }}U</span></span><small>{{ k.status }}</small></a>{% endif %}{% endfor %}{% endif %}
       </div>
     </div>
