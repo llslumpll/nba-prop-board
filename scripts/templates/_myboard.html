@@ -21,19 +21,19 @@
   <h2 class="h2x">Your board tonight</h2>
   <p class="small dim">Everything that fits how you bet, in one place: <b>75%+ favorites</b>, picks from the tipsters with a <b>proven record</b>, and <b>safe lines</b> you can get cheaper than they really hit. Tracking only &middot; prices update with every build until tip.</p>
 
-  <p class="small"><b>Main bets tonight</b> (strong spot 1U, model agrees 0.5U) are on the <a href="tipsters.html#main">Tipsters page &rarr;</a></p>
+  <p class="small"><b>Main bets tonight</b> (strong spot 1U, model agrees 0.25U, model disagrees 0.25U test) are on the <a href="tipsters.html#main">Tipsters page &rarr;</a></p>
 
-  {% set tx = board.tx %}
-  {% if tx %}<h3 class="hv-h3" id="triple">3x slip tonight</h3>
-  <p class="small dim"><b>Bankroll builder.</b> The one Kalshi combo most likely to cash while paying at least 3x. Any rung can be used, soft or regular: each leg's chance is Kalshi's price corrected by how legs like it really finished (higher when the model is 5+ points above the price, when he cleared that rung in all of his last 10, or in the spots that have beaten the price: 2+ threes, 10+ points 2&ndash;4 over his projection, rebounds and assists with a cushion). One leg per player, two per game at most, no one listed out or questionable or projected for fewer minutes than usual.{% if tx.rec.n %} Record: <b>{{ tx.rec.w }} of {{ tx.rec.n }}</b> cashed &middot; {{ mu(tx.rec.u) }} &middot; legs {{ tx.rec.legs_w }}-{{ tx.rec.legs_n - tx.rec.legs_w }}.{% else %} New: in the replay (each night judged only on the other nights) it cashed 11 of 21 nights, +12.1U; tracked from tonight.{% endif %}</p>
-  {% if tx.tonight %}<div class="pz-grid">{{ cz.triple_card(tx.tonight, board.lab, board.p_to_am) }}{% if tx.last %}{{ cz.triple_card(tx.last, board.lab, board.p_to_am) }}{% endif %}</div>
-  {% else %}<p class="small dim">No 3x slip yet tonight: it needs legs that fit the rules before their games tip.{% if tx.last %} Last night's:{% endif %}</p>{% if tx.last %}<div class="pz-grid">{{ cz.triple_card(tx.last, board.lab, board.p_to_am) }}</div>{% endif %}{% endif %}{% endif %}
-
-  {% set bk = board.bk %}
-  {% if bk %}<h3 class="hv-h3" id="bestk">Best 5 on Kalshi</h3>
-  <p class="small dim">Tonight's five Kalshi legs with the biggest <b>real</b> edge: legs like these have finished above what Kalshi charges (judged on how similar legs really did, not on our projection alone). Bet them as <b>straight bets</b>, 1U or less each. Priced 60&ndash;90%, one per player, nobody listed out or questionable.{% if bk.rec.n %} Record: <b>{{ bk.rec.w }}-{{ bk.rec.n - bk.rec.w }}</b> &middot; {{ mu(bk.rec.u) }}{% if bk.last7.n %} &middot; last 7 nights {{ bk.last7.w }}-{{ bk.last7.n - bk.last7.w }} {{ mu(bk.last7.u) }}{% endif %}.{% else %} New: in the replay (each night judged only on the other nights) these went <b>97-13, +17.1U</b>; tracked from tonight. It replaces the model's Best 5, which went 473-345 and lost 52U.{% endif %}</p>
-  {% if bk.tonight %}<div class="pz-grid">{{ cz.bestk_card(bk.tonight, board.lab, board.p_to_am, 'BEST 5 ON KALSHI') }}</div>
-  {% else %}<p class="small dim">No legs clear the bar yet tonight.</p>{% endif %}{% endif %}
+  {% set mt = board.meta %}
+  {% if mt %}<h3 class="hv-h3" id="meta">Combined model 4+ tonight</h3>
+  <p class="small dim"><b>Replaced Best 5 on Kalshi on Dec 21.</b> One model of every signal (price, projection, line moves, other books, Kalshi ladder) picks the sides it rates 4+ points above the price. Tracked on new games only since Dec 7:{% if mt.rec and mt.rec.n %} <b>{{ mt.rec.w }}-{{ mt.rec.l }}</b>, {{ mt.rec.hit }}% vs {{ mt.rec.price }}% priced, {{ mu(mt.rec.u) }}.{% endif %} <b>{{ mt.stake|fmtu }}U each, straight bets.</b> Most lines come from PrizePicks; <b>post up to</b> is the most to pay anywhere (our chance minus 4 points). Where Kalshi has the same number, its rung is shown. Best 5 on Kalshi and the 3x slip (both behind live) are still graded on the <a href="tipsters.html#site-picks">Tipsters page</a>.</p>
+  {% if mt.rows %}<div class="pz-grid"><article class="pz-card pz-pending">
+    <div class="pz-head"><div><div class="pz-title">COMBINED MODEL 4+ &middot; {{ mt.rows|length }} TONIGHT</div><div class="pz-sub">{{ mt.u|fmtu }}U TOTAL &middot; BIGGEST EDGE FIRST</div></div></div>
+    <div class="pz-tags"><span class="u-tag u-25">{{ mt.stake|fmtu }}U EACH</span></div>
+    <ul class="pz-legs">{% for r in mt.rows %}
+      <li class="pz-leg {{ 'pz-hit' if r.res == 'hit' else ('pz-miss' if r.res == 'miss' else '') }}"><span class="pz-res">{{ mres(r.res) }}</span>{% if r.team %}{{ m.badge(badge(r.team)) }}{% endif %}<span class="pz-what">{{ r.player }} <span class="pp-pick {{ 'pp-over' if r.call == 'OVER' else 'pp-under' }}">{{ r.call }} {{ r.line|fmtline }} {{ (stat_short.get(r.stat, r.stat))|upper }}</span>{% if r.actual is not none %} <span class="dim small">had {{ r.actual }}</span>{% endif %}</span>
+        <span class="pz-meta"><b class="lim" title="Most to pay: our chance minus 4 points">post up to {{ r.cap_am }}</b> <span class="dim small">{{ (r.cap * 100)|round|int }}% &middot; ours {{ (r.ph * 100)|round|int }}% &middot; {{ r.src }} line{% if r.kal %} &middot; Kalshi {{ r.kal.side }} {{ r.kal.rung }}+ now {{ (r.kal.now * 100)|round|int }}%{% if not r.kal.ok %} (too high){% endif %}{% endif %}</span></span></li>{% endfor %}</ul>
+  </article></div>
+  {% else %}<p class="small dim">No picks yet tonight. The model records them as lines come in, until each game tips.</p>{% endif %}{% endif %}
 
   {% set pv = board.pv %}
   {% if pv %}<h3 class="hv-h3" id="proven">Proven picks tonight</h3>

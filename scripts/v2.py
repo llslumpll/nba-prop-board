@@ -50,6 +50,7 @@ PROVEN_GAP = -0.02      # legs backed by v1's PROVEN / PROMISING picks only need
 BUILDER_MIN = 0.80      # builder legs: Kalshi says 80%+
 BUILDER_TARGET = 0.70   # stop adding builder legs once the slip costs <= 70% (pays ~1.43x+)
 BUILDER_MAX = 4
+BUILDER_GAP = 0.05
 PARLAY_MIN = 0.70      # legs priced under 70% lost even at the mid in the backtest
 PLAN = {"yours": {"builder": 0.60, "parlay": [0.25, 0.15]}, "safe": {"builder": 0.25, "parlay": [0.05, 0.05]}}
 LEVELS = [20, 50, 100, 250, 500, 1000, 2500, 5000, 10000]
@@ -229,6 +230,10 @@ def build_slips(props: list[dict], games: list[dict]) -> list[dict]:
     best = {}
     for l in props + [g for g in games if g.get("proven")]:
         if l["chance"] < BUILDER_MIN or l.get("above"):
+            continue
+        # Dec 21 rules review: singles went 7-1 but lost money (one ~90% miss erased the wins), so the builder now
+        # takes only legs a PROVEN v1 pick backs AND with a 5+ point edge over the middle price; no leg = no bet.
+        if not l.get("proven") or l["gap"] < BUILDER_GAP:
             continue
         b = best.get(l["key"])
         if b is None or (bool(l.get("proven")), l["chance"], l["gap"]) > (bool(b.get("proven")), b["chance"], b["gap"]):

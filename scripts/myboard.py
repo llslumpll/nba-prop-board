@@ -29,7 +29,11 @@ def _norm(s: str) -> str:
     return " ".join(s.split())
 
 
-MAIN_STAKE = {"strong": 1.0, "agree": 0.5}
+# Dec 21 rules review (user: "whatever is best"): strong spot stays 1U while PROVEN; model agrees cut 0.5U -> 0.25U
+# (forward Nov 20-Dec 20: 45-41, -3.0U); model disagrees added as a 0.25U test (forward 44-28, +11.1U).
+# agree/disagree are staked unless their kind turns AVOID.
+MAIN_STAKE = {"strong": 1.0, "agree": 0.25, "disagree": 0.25}
+NEED_PROVEN = {"strong"}
 
 
 def main_bets(tp: dict | None, pv: dict | None, inj: dict | None) -> dict:
@@ -49,9 +53,11 @@ def main_bets(tp: dict | None, pv: dict | None, inj: dict | None) -> dict:
         if r.get("tipster") not in T.AGREE_SRC or r.get("status") == "graded":
             continue
         k = kinds.get(tag) or {}
-        stake = MAIN_STAKE[tag] if k.get("status") == "PROVEN" else 0.0
+        st = k.get("status")
+        ok = st == "PROVEN" if tag in NEED_PROVEN else (bool(st) and st != "AVOID")
+        stake = MAIN_STAKE[tag] if ok else 0.0
         rows.append({**r, "out": is_out(r), "who": names.get(r["tipster"], {}), "tag": tag, "stake": 0.0 if is_out(r) else stake})
-    rows.sort(key=lambda r: (r["out"], r["tag"] != "strong", r.get("tip") or "", r.get("id", "")))
+    rows.sort(key=lambda r: (r["out"], list(MAIN_STAKE).index(r["tag"]), r.get("tip") or "", r.get("id", "")))
     return {"rows": rows, "kinds": [kinds[k] for k in MAIN_STAKE if k in kinds],
             "u": round(sum(r["stake"] for r in rows), 2)}
 
@@ -91,3 +97,50 @@ def build(tp: dict | None, sf: dict | None, fv: dict | None, inj: dict | None) -
             "listed_safe": bool((sf or {}).get("listed_today")),
             "lab": (tp or {}).get("lab") or {}, "p_to_am": (tp or {}).get("p_to_am"),
             "n": len(favs) + len(proven) + len(newer) + len(safe) + (1 if combo else 0)}
+
+
+META_STAKE = 0.25
+META_MARGIN = 0.04   # post no higher than our chance minus 4 points, so the edge the Lab tracked is still there
+
+
+def _am(p: float) -> str:
+    if not p or p <= 0 or p >= 1:
+        return "-"
+    return f"{-round(100 * p / (1 - p))}" if p >= 0.5 else f"+{round(100 * (1 - p) / p)}"
+
+
+def meta_tonight(lab_rows: list | None, preds: list | None, today: str | None) -> dict | None:
+    """Dec 21 rules review: the Lab's "Combined model, edge 4+" replaces Best 5 on Kalshi on Your board, 0.25U each.
+    Forward record Dec 7-20: 62-31 at 54% priced, +22.3U (graded at the price recorded with each pick).
+    Shows tonight's recorded picks with the most you should pay (our chance - 4 pts) and the matching Kalshi rung."""
+    import json
+    from pathlib import Path
+    rec = next((r for r in lab_rows or [] if r.get("key") == "meta"), None)
+    try:
+        day = json.loads((Path(__file__).resolve().parent.parent / "data" / "lab.json").read_text())["entries"].get(today or "", {})
+    except Exception:  # noqa: BLE001
+        day = {}
+    idx = {f"{p.get('stat')}|{p.get('game_id')}|{p.get('player', '')}": p for p in preds or [] if p.get("date") == today}
+    rows = []
+    for k, e in (day.get("meta") or {}).items():
+        p = idx.get(k) or {}
+        stat = k.split("|")[0]
+        ph, be, line, call = float(e.get("ph") or 0), float(e.get("break_even") or 0.5), float(e.get("line") or 0), e.get("call")
+        cap = round(ph - META_MARGIN, 3)
+        kal = None
+        if abs(line - int(line) - 0.5) < 1e-6:   # x.5 lines map onto a Kalshi "r+" rung (r = x + 1)
+            r_ = int(line) + 1
+            q = next((q for q in p.get("kladder") or [] if int(q[0]) == r_), None)
+            if q and q[1] is not None and q[2] is not None:
+                now_p = q[2] if call == "OVER" else 1 - q[1]   # YES at the ask / NO at 1 - YES bid
+                kal = {"rung": r_, "side": "YES" if call == "OVER" else "NO", "now": round(now_p, 3), "ok": now_p <= cap}
+        res = None
+        if p.get("status") in ("graded", "push") and p.get("actual") is not None:
+            a = float(p["actual"])
+            res = "push" if a == line else ("hit" if (a > line) == (call == "OVER") else "miss")
+        rows.append({"player": k.split("|", 2)[2], "team": p.get("team"), "opp": p.get("opp"), "stat": stat, "call": call,
+                     "line": line, "src": e.get("line_source"), "ph": ph, "be": be, "edge": float(e.get("edge") or 0),
+                     "cap": cap, "cap_am": _am(cap), "kal": kal, "tip": p.get("tip_utc"), "res": res,
+                     "actual": p.get("actual")})
+    rows.sort(key=lambda r: -r["edge"])
+    return {"rows": rows, "rec": rec, "stake": META_STAKE, "u": round(META_STAKE * len(rows), 2)}
