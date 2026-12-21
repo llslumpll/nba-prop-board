@@ -304,6 +304,38 @@ def save_shots(pbp: pl.DataFrame, season: int) -> int:
     return sh.height
 
 
+def _pgroup(pos) -> str:
+    p = str(pos or "").upper()
+    return "C" if p.startswith("C") else ("G" if "G" in p else "F")
+
+
+def defense_tiers(raw_box: pl.DataFrame) -> dict:
+    """Dec 21 (user): how a player did against defenses like tonight's. For each position group (G/F/C) and stat, rank
+    every defense by what it allows per game to that group this season (1 = allows the most = softest).
+    Returns {group: {"n": teams, stat: {team_raw: rank}}}; team codes match the game log's "opp"."""
+    played = raw_box.filter(~pl.col("did_not_play").fill_null(False) & (pl.col("minutes").fill_null(0) > 0))
+    if not played.height:
+        return {}
+    played = played.with_columns(
+        pl.col("athlete_position_abbreviation").map_elements(_pgroup, return_dtype=pl.Utf8).alias("pg"),
+        pl.col("points").fill_null(0).alias("pts"), pl.col("rebounds").fill_null(0).alias("reb"),
+        pl.col("assists").fill_null(0).alias("ast"), pl.col("three_point_field_goals_made").fill_null(0).alias("fg3m"))
+    played = played.with_columns((pl.col("pts") + pl.col("reb") + pl.col("ast")).alias("pra"), (pl.col("pts") + pl.col("ast")).alias("pa"),
+                                 (pl.col("pts") + pl.col("reb")).alias("pr"), (pl.col("reb") + pl.col("ast")).alias("ra"))
+    stats = ("pts", "reb", "ast", "fg3m", "pra", "pa", "pr", "ra")
+    games = played.select("game_id", "opponent_team_abbreviation").unique().group_by("opponent_team_abbreviation").agg(pl.len().alias("g"))
+    out = {}
+    for grp in ("G", "F", "C"):
+        tot = (played.filter(pl.col("pg") == grp).group_by("opponent_team_abbreviation").agg([pl.col(x).sum() for x in stats])
+               .join(games, on="opponent_team_abbreviation", how="right").fill_null(0))
+        d = {"n": tot.height}
+        for x in stats:
+            per = sorted(((r["opponent_team_abbreviation"], r[x] / r["g"]) for r in tot.iter_rows(named=True) if r["g"]), key=lambda t: -t[1])
+            d[x] = {t: i for i, (t, _) in enumerate(per, 1)}
+        out[grp] = d
+    return out
+
+
 class Ctx:
     """Everything shared by all player pages in one build (loaded once)."""
 
@@ -322,6 +354,11 @@ class Ctx:
             print(f"  player lab stat ranks: {e}")
             self.sranks = {}
         self.lines = _lines_index(sorted({d.isoformat() for d in self.raw["game_date"].unique().to_list()}))
+        try:
+            self.dtiers = defense_tiers(self.raw)
+        except Exception as e:  # noqa: BLE001
+            print(f"  player lab defense tiers: {e}")
+            self.dtiers = {}
         try:
             self.track = track_record(self.raw, self.shots, self.team_code, self.to_raw, self.lines)
         except Exception as e:  # noqa: BLE001
@@ -345,6 +382,8 @@ class Ctx:
             except Exception as e:  # noqa: BLE001
                 print(f"  player lab mates {player_id}: {e}")
                 d["mates"] = []
+            d["dt"] = self.dtiers.get(_pgroup(d.get("pos")))
+            d["dtg"] = {"G": "guards", "F": "forwards", "C": "centers"}[_pgroup(d.get("pos"))]
             d["first"] = next((s for s in ("pts", "fg3m", "reb", "ast") if s in tonight), "pts")
             d["track"] = self.track
             return d if d["log"] else None
