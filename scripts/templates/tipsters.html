@@ -54,7 +54,9 @@
   </article>
   {% endfor %}
   </div>{% endif %}
-  {% if t.key == 'nlb' and rs %}
+  {% endfor %}
+  {# the site's own Role-change assists and ladder race: kept after Next Level Bets was dropped (Dec 21) #}
+  {% if rs %}
   <h3 class="hv-h3" id="role">Role-change assists &middot; Next Level Bets similar picks <span class="u-tag u-0">TESTING</span></h3>
   <p class="small dim">His way of finding players, run by the site every night: assists for players whose job just grew. Over his last 5 games he's averaging 25%+ more assists than his season average and playing more minutes, while Kalshi still prices the rung at 50&ndash;75%. One leg per player (his safest qualifying rung), up to 5 a night, nobody listed out or questionable. <b>FITS THE ROLE RULE</b> on one of his own picks means the site's rule found the same player.{% if rs.rec.n %} Record: <b>{{ rs.rec.w }}-{{ rs.rec.n - rs.rec.w }}</b> &middot; {{ u(rs.rec.u) }}{% if rs.last7.n %} &middot; last 7 nights {{ rs.last7.w }}-{{ rs.last7.n - rs.last7.w }} {{ u(rs.last7.u) }}{% endif %}.{% else %} Replay this season: 53-29, +10.5U, but it lost its first two weeks (12-16) before winning the next two (41-13); tracked from Nov 27 and not counted as proven yet.{% endif %} Straight bets, 0.5U or less while it's testing.</p>
   {% if rs.tonight %}<div class="pz-grid">{{ cz.role_card(rs.tonight, tp.lab, tp.p_to_am) }}</div>{% else %}<p class="small dim">No player fits the rule tonight yet (it fills in once Kalshi posts the night's assists rungs).</p>{% endif %}
@@ -75,7 +77,6 @@
   {% else %}<p class="small dim">No site ladder yet tonight: it's built from the top Role-change assists player once Kalshi posts the assists rungs.</p>{% if nx.last %}<div class="pz-grid">{% for lad in nx.last.ladders %}{{ cz.nlb_ladder_card(lad, tp.lab, tp.p_to_am) }}{% endfor %}</div>{% endif %}{% endif %}
   {% endif %}
   {% endif %}
-  {% endfor %}
   <h2 class="hv-h3">Cushion combos</h2>
   <p class="small dim">Your alt-line idea: every prop from the tracked cappers (plus the legs inside Goblin's combo and Sam's safest slip, and Safe Lines) softened by a cushion &mdash; points {{ tp.cush_soft.pts }}, rebounds {{ tp.cush_soft.reb }}, assists {{ tp.cush_soft.ast }}, threes {{ tp.cush_soft.fg3m }}, PRA {{ tp.cush_soft.pra }} &mdash; then the nearest Kalshi rung that costs 75&ndash;92% with the fee (e.g. 6.5 REB &rarr; 4+), plus tonight's favorites priced 75%+ to win. Two separate slips, no player in both: <b>slip 1</b> takes the safest legs (one per player) until it pays about +400; <b>slip 2</b> takes the next safest from <i>other</i> players until it pays about +400. Before Nov 20 the +400 / +550 / +700 slips were stacked on the same legs, so one miss lost all three. "Confident" shows the one-rung-safer number (6+) for players you trust more. Locks when its first game tips.</p>
   {% set cb = (tp.combos or [])|selectattr('date', 'equalto', tp.today)|list %}

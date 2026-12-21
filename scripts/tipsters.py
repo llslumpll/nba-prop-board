@@ -47,8 +47,6 @@ TIPSTERS = {
             "note": "A betting model's daily NBA prop card (mostly unders on P+A / P+R combos) with Bovada odds, projections and a full recap every night. Since Nov 18 his posted results match the box scores (12-9); his own YTD count is 43-32. Our Nov 19 check of his earlier picks found 12-16, so the record here starts Nov 18. Added Nov 30."},
     "dimes": {"name": "JustDimes", "handle": "@JustDimes", "what": "straights", "honest": True,
               "note": "Australian bettor: posts every NBA bet before tip with book and odds (Sportsbet/PointsBet/Bet365, decimal odds converted) and short minutes/role write-ups, and recaps every miss. Claims NBA 24/25 +35.9u, 25/26 +33.3u, this season +25.1u (+14.7% ROI) on Dec 4. Our check of Nov 30 - Dec 4: 11-5, +7.3U, matching his recaps. Australian prices are often better than Kalshi. Small side bets (0.25u double-doubles) not tracked. Added Dec 5, backfilled from Nov 30."},
-    "nlb": {"name": "Next Level Bets", "handle": "@NextLevelBets_", "what": "straights + ladder base rungs", "honest": False,
-            "note": "Free 'NBA Play' props and ladders (base rung graded here). Over two seasons only his assists picks win (2025-26 written plays: assists 43-28, +5.6U; everything else lost), so every assists pick is tagged STANDOUT. Posts results only on winning days. Re-added Nov 26 (this season's ladders backfilled)."},
     "gobpm": {"name": "Goblin Polymarket", "handle": "@PotdPrizepicks", "what": "Polymarket daily combo", "honest": False,
               "note": "His 'Daily $1,000' Polymarket combos: 6-7 legs priced about 70% each (overs and 'No' unders), paying about 6-7x. Graded 1U per combo; the legs record shows which props he gets right. Added Nov 19."},
     "wizv": {"name": "WizBetz video leans", "handle": "@WizBetz on YouTube", "what": "video leans", "honest": True,
@@ -68,7 +66,8 @@ SAM_KEYS = ("sam", "samd")  # Dec 4: his Discord ladders get the same analysis a
 SHORT_MAX = 210  # Sam's safest slip: the ones priced +210 or shorter are the ones that cashed
 DROPPED = ("FieldsFocus (61-60, -6.8U), vanishpicks (9-13, -5.4U), QuentinLocks (12-13, -3.6U), billhpicks (19-17, -0.5U), AngeloProps (7-6, -0.5U), swan_wbg (36-57, -25.4U), ZiggyBetsFR (ladders, 14-14 flat), "
            "Bearprops (13-14 legs, never posts a loss), "
-           "tipsterdiogo (23-22, -1.4U at posted odds; tail test 2-3, -1.5U; dropped Nov 30 weekly review, picks kept in picks.json)")
+           "tipsterdiogo (23-22, -1.4U at posted odds; tail test 2-3, -1.5U; dropped Nov 30 weekly review, picks kept in picks.json), "
+           "Next Level Bets (17-28, -11.2U at posted odds; tail test 4-5, -1.8U; dropped Dec 21 weekly review, picks kept in picks.json and his ladders still race the site's)")
 LAB = {"pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "dd": "DOUBLE-DOUBLE"}
 PARTS = {"pts": ("pts",), "reb": ("reb",), "ast": ("ast",), "fg3m": ("fg3m",), "pra": ("pts", "reb", "ast"),
          "pr": ("pts", "reb"), "pa": ("pts", "ast"), "ra": ("reb", "ast")}
