@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% block title %}Matchup Sheet — Prop Edge NBA{% endblock %}
+{% block content %}
+<h1>Matchup Sheet</h1>
+<p class="lede">Every game's softest and toughest defense-vs-position spots, and the players who fit them. A cheat sheet stops at "this team allows the most rebounds to forwards." This one also shows <b>the price, our model's chance, how often the player actually clears that number, and his minutes</b>, then says whether the spot is worth betting.</p>
+<div class="notice compact"><b>Why the extra columns matter:</b> we tested the plain cheat-sheet method on 21,708 priced props this season (Dec 21). Players facing the 5 softest defenses went over <b>48.8%</b> of the time, the same as everyone else, while the price needed 53.2%. The books already move the line for soft matchups. So a soft spot only becomes a bet here when our model <b>and</b> the player's own hit rate both beat the price.</div>
+
+{% if sh and sh.games %}
+<div class="hv-rec">
+  <div class="hv-tile"><b class="stat-good">{{ sh.counts['BACKED'] }}</b><span>BACKED: model + hit rate beat the price</span></div>
+  <div class="hv-tile"><b>{{ sh.counts['PRICED IN'] }}</b><span>PRICED IN: real spot, fair price</span></div>
+  <div class="hv-tile"><b class="stat-bad">{{ sh.counts['AVOID'] }}</b><span>AVOID: price above both</span></div>
+  <div class="hv-tile"><b>{{ sh.games|length }}</b><span>games not started</span></div>
+</div>
+<div class="seg sh-filter" id="shf">
+  <button data-tab="backed" class="active">BACKED ONLY</button><button data-tab="all">EVERY SPOT</button>
+</div>
+
+{% macro pct(x) %}{{ (x * 100)|round|int }}%{% endmacro %}
+{% for g in sh.games %}
+<section class="card sh-game {{ 'sh-has' if g.backed else 'sh-none' }}">
+  <div class="sh-head">{{ m.badge(badge(g.away)) }} <b>{{ g.away }}</b> @ {{ m.badge(badge(g.home)) }} <b>{{ g.home }}</b>
+    <span class="dim small">{{ g.tip or '' }}{% if g.backed %} &middot; <span class="stat-good">{{ g.backed }} backed</span>{% endif %}</span></div>
+  {% if g.outs %}<p class="small dim sh-outs">Out / limited: {{ g.outs|join(', ') }}</p>{% endif %}
+  {% for s in g.spots %}
+  <div class="sh-spot {{ 'sh-has' if s.backed else 'sh-none' }}">
+    <div class="sh-line"><span class="sh-tag {{ s.kind }}">{{ 'SOFT' if s.kind == 'soft' else 'TOUGH' }}</span>
+      <b>{{ s.def }}</b> allows the {% if s.kind == 'soft' %}{{ '' if s.rank == 1 else (s.rank ~ ({1:'st',2:'nd',3:'rd'}.get(s.rank, 'th')) ~ '-') }}most{% else %}{{ '' if s.rank == sh.n_teams else ((sh.n_teams - s.rank + 1) ~ ({1:'st',2:'nd',3:'rd'}.get(sh.n_teams - s.rank + 1, 'th')) ~ '-') }}fewest{% endif %}
+      <b>{{ s.stat_name }}</b> to {{ s.grp }} <span class="dim">({{ s.val }} a game)</span> &rarr; {{ s.off }} {{ 'overs' if s.side == 'OVER' else 'unders' }}</div>
+    <div class="sh-scroll"><table class="stat-table sh-tab"><thead><tr><th>Player</th><th>Number</th><th>Price</th><th>Our model</th><th>Season</th><th>Last 10</th><th>Min (L5)</th><th></th></tr></thead><tbody>
+    {% for p in s.players %}<tr class="sh-row sh-{{ p.verdict|lower|replace(' ', '') }}">
+      <td><a href="p-{{ p.pid }}.html">{{ p.player }}</a></td>
+      <td><b>{{ p.pick }}</b> <span class="dim small">{{ p.src }}</span></td>
+      <td>{{ pct(p.price) }}</td>
+      <td class="{{ 'stat-good' if p.ours >= p.price + 0.04 else ('stat-bad' if p.ours < p.price - 0.04 else '') }}">{{ pct(p.ours) }}</td>
+      <td class="{{ 'stat-good' if p.sea >= p.price + 0.03 else ('stat-bad' if p.sea < p.price - 0.04 else '') }}">{{ pct(p.sea) }} <span class="dim small">{{ p.n }}g</span></td>
+      <td>{{ pct(p.l10) }}</td>
+      <td>{{ p.min }}{% if not p.steady %} <span class="stat-bad small" title="minutes swing a lot">&#9888;</span>{% endif %}</td>
+      <td><span class="sh-v sh-v-{{ p.verdict|lower|replace(' ', '') }}">{{ p.verdict }}</span></td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+<p class="small dim">Ranks: this season, per game allowed to guards / forwards / centers (1 = allows the most). Soft = top {{ sh.top }}, tough = bottom {{ sh.top }}. Number: the Kalshi rung priced closest to 70% (55&ndash;85%), else the book line. BACKED = our model beats the price by 4+ points, his season hit rate by 3+, and his minutes are steady. Screening only: it has not been graded over time yet, so keep stakes small. Tap a player for his full page (Pick your line, defense tiers, without filters).</p>
+<script>
+(function () { var root = document.getElementById('shf'); if (!root) return;
+  function set(v) { document.body.classList.toggle('sh-all', v === 'all'); }
+  root.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; root.querySelectorAll('button').forEach(function (x) { x.classList.toggle('active', x === b); }); set(b.dataset.tab); });
+})();
+</script>
+{% else %}
+<p class="lede">No games left to check right now. The sheet fills in once tonight's lines are posted.</p>
+{% endif %}
+{% endblock %}

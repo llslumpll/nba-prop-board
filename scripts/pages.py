@@ -41,11 +41,12 @@ NAV = [
     ("picks", "Picks", "picks.html"),
     ("games", "Games", "games.html"),
     ("rankings", "Teams", "rankings.html"),
+    ("sheet", "Sheet", "sheet.html"),   # Dec 22: Matchup Sheet (sheet.py)
     ("parlays", "Parlays", "parlays.html"),
     ("tipsters", "Tipsters", "tipsters.html"),
     ("history", "History", "history.html"),
 ]
-NAV_ICON = {"home": "\u2302", "picks": "\u2605", "games": "\u25ce", "players": "\u25a6", "rankings": "\u2630", "parlays": "\u2726", "tipsters": "\u2691", "history": "\u21ba"}
+NAV_ICON = {"home": "\u2302", "picks": "\u2605", "games": "\u25ce", "players": "\u25a6", "rankings": "\u2630", "parlays": "\u2726", "tipsters": "\u2691", "history": "\u21ba", "sheet": "\u25a4"}
 # Old URLs from the 9-page layout forward to their new home, so bookmarks keep working.
 REDIRECTS = {"points.html": "picks.html#pts", "rebounds.html": "picks.html#reb", "assists.html": "picks.html#ast",
              "threes.html": "picks.html#fg3m", "pra.html": "picks.html#combos",
@@ -792,6 +793,14 @@ def render_all(ctx: dict) -> None:
     except Exception as e:  # noqa: BLE001
         labctx = None
         print(f"Player lab unavailable: {e}")
+    try:  # Dec 22: Matchup Sheet - his cheat-sheet layout plus price, model, hit rates and a verdict
+        import sheet
+        sh = sheet.build(ctx["preds"], sl.get("date"), labctx,
+                         [{"away": g["away"], "home": g["home"], "tip": datetime.fromisoformat(str(g.get("tip_utc")).replace("Z", "+00:00")).astimezone(ET).strftime("%-I:%M %p ET") if g.get("tip_utc") else None} for g in sl["games"] if not g.get("started")]) if labctx else None
+    except Exception as e:  # noqa: BLE001
+        print(f"Matchup sheet failed: {e}")
+        sh = None
+    write("sheet.html", "sheet.html", "sheet", sh=sh, slate_date=sl.get("date"), badge=teams.badge)
     for gm in pgames:
         for tm in gm["teams"]:
             for r in tm["rows"]:

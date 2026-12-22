@@ -1664,3 +1664,21 @@ b.lim { color: #8dffbf; }
 .v2-ladder button { font-size: 12px; padding: 2px 8px; }
 .v2-ladder .stat-bad { color: var(--red); }
 .v2-lnpick { color: #ffcf3a; font-style: normal; font-size: 11px; font-weight: 800; text-transform: uppercase; margin-left: 4px; }
+
+/* Dec 22: Matchup Sheet */
+.sh-game { margin: 14px 0; padding: 12px 14px; }
+.sh-head { font-size: 16px; margin-bottom: 4px; }
+.sh-outs { margin: 2px 0 8px; }
+.sh-spot { margin: 10px 0 4px; }
+.sh-line { font-size: 14px; margin-bottom: 4px; }
+.sh-tag { font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 10px; margin-right: 6px; }
+.sh-tag.soft { background: #2ecc71; color: #0b1a10; } .sh-tag.tough { background: #e8344e; color: #fff; }
+.sh-tab td, .sh-tab th { padding: 4px 8px; font-size: 13px; }
+.sh-v { font-size: 11px; font-weight: 800; padding: 2px 6px; border-radius: 4px; white-space: nowrap; }
+.sh-v-backed { background: #2ecc71; color: #0b1a10; } .sh-v-pricedin { background: #3a3f4b; color: #d5d8de; } .sh-v-avoid { background: #e8344e; color: #fff; }
+body:not(.sh-all) .sh-row:not(.sh-backed), body:not(.sh-all) .sh-spot.sh-none, body:not(.sh-all) .sh-game.sh-none { display: none; }
+.sh-tab .stat-bad { color: var(--red); }
+
+@media (max-width: 760px) { .bottom-nav { grid-template-columns: repeat(8, 1fr); } .bottom-nav a { font-size: 0.62rem; } .bottom-nav .bn-ic { font-size: 1.15rem; } }
+.sh-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+@media (max-width: 760px) { .sh-tab td, .sh-tab th { font-size: 12px; padding: 4px 6px; white-space: nowrap; } }
