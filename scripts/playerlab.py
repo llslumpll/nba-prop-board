@@ -368,7 +368,10 @@ class Ctx:
     def for_player(self, player_id: int, opp: str, preds: list) -> dict | None:
         try:
             tonight = {p["stat"]: {"line": p.get("line"), "be_over": p.get("be_over"), "call": p.get("call"),
-                                   "proj": p.get("projected")} for p in preds if p.get("line") is not None}
+                                   "proj": p.get("projected"),
+                                   # Dec 22 (user): Kalshi ladder rungs [r, bid, ask] for the "Line" picker in More filters
+                                   "kl": [[q[0], q[1], q[2]] for q in (p.get("kladder") or []) if q and q[1] is not None and q[2] is not None]}
+                       for p in preds if p.get("line") is not None}
             raw_opp = self.to_raw.get(opp, opp)
             d = payload(self.raw, self.shots, self.ranks, self.team_code, int(player_id), raw_opp, raw_opp, tonight, self.lines)
             d["opp"], d["opp_raw"] = opp, raw_opp

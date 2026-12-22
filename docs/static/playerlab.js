@@ -2,7 +2,11 @@
 (function () {
   var D = JSON.parse(document.getElementById('lab-data').textContent), root = document.getElementById('lab2');
   var LAB = {pts: 'PTS', reb: 'REB', ast: 'AST', fg3m: '3PM', pra: 'PRA', pa: 'P+A', pr: 'P+R', ra: 'R+A'};
-  var S = {stat: D.first || 'pts', n: 15, venue: 'all', vs: false, b2b: false, margin: 'all', min: 0, court: 'player', part: '', wo: [], more: false, dt: 'all'};
+  var S = {stat: D.first || 'pts', n: 15, venue: 'all', vs: false, b2b: false, margin: 'all', min: 0, court: 'player', part: '', wo: [], more: false, dt: 'all', ln: null};
+  /* Dec 22: S.ln = a chosen 'X+' threshold (Kalshi style) instead of the book line; null = book line */
+  function LN() { return S.ln != null ? S.ln - 0.5 : T().line; }
+  function lnLab() { return S.ln != null ? S.ln + '+' : (T().line != null ? 'o' + T().line : null); }
+  function rowsAll() { var n = S.n; S.n = 0; var r = rows(); S.n = n; return r; }
   /* Dec 21: defense tiers (rank 1 = allows the most to his position this season): soft = 1-10, middle = 11-20, tough = 21+ */
   function dRank(team, st) { var t = D.dt && D.dt[st || S.stat]; return t ? t[team] : null; }
   function tierOf(team, st) { var r = dRank(team, st), n = (D.dt && D.dt.n) || 30; if (!r) return null; return r <= Math.round(n / 3) ? 'soft' : (r > n - Math.round(n / 3) ? 'tough' : 'mid'); }
@@ -82,7 +86,7 @@
   }
 
   function chart(r) {
-    var ln = T().line, W = 820, H = 330, B = H - 58, pad = 34, step = (W - pad * 2) / Math.max(1, r.length), bw = Math.max(10, Math.min(40, step - 8));
+    var ln = LN(), W = 820, H = 330, B = H - 58, pad = 34, step = (W - pad * 2) / Math.max(1, r.length), bw = Math.max(10, Math.min(40, step - 8));
     var mx = Math.max.apply(null, [ln || 0].concat(r.map(function (g) { return g.v[S.stat]; }))) * 1.15 || 1;
     var y = function (v) { return B - (B - 34) * v / mx; }, s = '<svg viewBox="0 0 ' + W + ' ' + H + '" class="v2-svg">';
     r.forEach(function (g, i) { var v = g.v[S.stat], x = pad + i * step + (step - bw) / 2, ov = ln != null && v > ln, h = Math.max(3, B - y(v)), bk = BACK[g.d];
@@ -91,13 +95,13 @@
       if (bk) s += '<text x="' + (x + bw / 2) + '" y="' + (B - 24 - h) + '" class="v2-back">\u21A9' + bk.miss + '</text>';
       s += '<title>' + esc(g.opp) + ' ' + g.d.slice(5).replace('-', '/') + ': ' + v + ' in ' + Math.round(g.min) + ' min' + (bk ? ' \u00b7 first game back after missing ' + bk.miss + ' games (' + bk.days + ' days)' : '') + '</title>';
       if (g.ln[S.stat] != null) s += '<line x1="' + (x - 2) + '" x2="' + (x + bw + 2) + '" y1="' + y(g.ln[S.stat]) + '" y2="' + y(g.ln[S.stat]) + '" class="v2-tick"/>'; });
-    if (ln != null) s += '<line x1="' + pad + '" x2="' + (W - pad) + '" y1="' + y(ln) + '" y2="' + y(ln) + '" class="v2-line"/><text x="2" y="' + (y(ln) + 5) + '" class="v2-lnl">' + ln + '</text>';
+    if (ln != null) s += '<line x1="' + pad + '" x2="' + (W - pad) + '" y1="' + y(ln) + '" y2="' + y(ln) + '" class="v2-line"/><text x="2" y="' + (y(ln) + 5) + '" class="v2-lnl">' + (S.ln != null ? S.ln + '+' : ln) + '</text>';
     return s + '</svg>';
   }
 
   /* how he did against each defense tier, all season, same stat; tonight's tier marked */
   function tierStats() {
-    var st = S.stat, ln = T().line, out = {};
+    var st = S.stat, ln = LN(), out = {};
     ['soft', 'mid', 'tough'].forEach(function (k) {
       var g = D.log.filter(function (x) { return tierOf(x.opp) === k && x.min >= 10; }), v = g.map(function (x) { return x.v[st]; });
       out[k] = {n: g.length, avg: avg(v), min: avg(g.map(function (x) { return x.min; })), over: ln != null ? v.filter(function (x) { return x > ln; }).length : null};
@@ -109,7 +113,7 @@
   function defCall() {
     var k = tierOf(D.opp_raw); if (!k) return null;
     var ts = tierStats(), me = ts[k]; if (!me || me.n < 3 || ts.all == null) return null;
-    var lift = me.avg / (ts.all || 1) - 1, ln = T().line, rate = ln != null && me.n ? me.over / me.n : null;
+    var lift = me.avg / (ts.all || 1) - 1, ln = LN(), rate = ln != null && me.n ? me.over / me.n : null;
     if (k === 'soft' && (lift >= 0.08 || (rate != null && rate >= 0.6))) return {tone: 'g', k: k, lift: lift, rate: rate, me: me};
     if (k === 'tough' && (lift <= -0.08 || (rate != null && rate <= 0.4))) return {tone: 'r', k: k, lift: lift, rate: rate, me: me};
     return {tone: 'n', k: k, lift: lift, rate: rate, me: me};
@@ -118,7 +122,7 @@
     return ' <span class="v2-defpill ' + c.tone + '">' + (c.tone === 'g' ? '\u2605 Feasts on soft D' : '\u25BC Struggles vs tough D') + '</span>'; }
   function defBox(b) {
     if (!D.dt) return '';
-    var st = S.stat, r = dRank(D.opp_raw), n = D.dt.n || 30, k = tierOf(D.opp_raw), ts = tierStats(), ln = T().line, c = defCall();
+    var st = S.stat, r = dRank(D.opp_raw), n = D.dt.n || 30, k = tierOf(D.opp_raw), ts = tierStats(), ln = LN(), c = defCall();
     var head = '<div class="v2-defh"><b>Vs defenses like ' + esc(D.opp) + '</b> &middot; ' + LAB[st] + (r ? ' &middot; ' + esc(D.opp) + ' allows the ' + (r === 1 ? '' : ord(r) + '-') + 'most ' + LAB[st] + ' to ' + esc(D.dtg || 'his position') + ' (' + (k === 'soft' ? 'soft' : (k === 'tough' ? 'tough' : 'middle')) + ')' : '') + '</div>';
     var tb = '<table class="stat-table v2-deft"><thead><tr><th>Defenses</th><th>G</th><th>Avg</th><th>Min</th>' + (ln != null ? '<th>Over ' + ln + '</th>' : '') + '<th>vs his avg</th></tr></thead><tbody>' +
       ['soft', 'mid', 'tough'].map(function (x) { var m = ts[x], d = m.avg != null && ts.all ? m.avg / ts.all - 1 : null;
@@ -127,6 +131,31 @@
     if (c && c.tone === 'g') note = '<p class="v2-defnote g">\u2605 <b>Point this out:</b> ' + esc(D.opp) + ' is a bottom-10 defense for ' + LAB[st] + ' against ' + esc(D.dtg) + ', and he averages <b>' + f1(c.me.avg) + '</b> vs those teams (' + (c.lift >= 0 ? '+' : '') + Math.round(c.lift * 100) + '% on his season' + (c.rate != null ? ', over ' + ln + ' in ' + c.me.over + ' of ' + c.me.n : '') + ').</p>';
     else if (c && c.tone === 'r') note = '<p class="v2-defnote r">\u25BC ' + esc(D.opp) + ' is a top-10 defense for ' + LAB[st] + ' against ' + esc(D.dtg) + ', and he averages <b>' + f1(c.me.avg) + '</b> vs those teams (' + Math.round(c.lift * 100) + '% on his season' + (c.rate != null ? ', over ' + ln + ' in ' + c.me.over + ' of ' + c.me.n : '') + ').</p>';
     return '<div class="v2-defbox">' + head + note + tb + '<div class="v2-tabs">' + b('dt', 'all', 'All defenses') + b('dt', 'soft', 'Only soft') + b('dt', 'mid', 'Only middle') + b('dt', 'tough', 'Only tough') + '</div><p class="v2-cap">This season, ranked by what each team allows per game to ' + esc(D.dtg || 'his position') + '. Games with 10+ minutes.</p></div>';
+  }
+
+  /* Dec 22: Kalshi-style ladder - how often he cleared each "X+" (same filters as the chart, by window) */
+  var STEP = {pts: 5, reb: 2, ast: 2, fg3m: 1, pra: 5, pr: 5, pa: 5, ra: 2};
+  function rungs() {
+    var kl = (T().kl || []).map(function (q) { return q[0]; });
+    if (kl.length) return kl;
+    var a = avg(rowsAll().map(function (g) { return g.v[S.stat]; })) || 0, st = STEP[S.stat] || 1, base = Math.max(st, Math.round(a / st) * st), out = [];
+    for (var x = base - 2 * st; x <= base + 3 * st; x += st) if (x >= 1) out.push(x);
+    return out;
+  }
+  function lineBox() {
+    var all = rowsAll(), st = S.stat, rg = rungs().slice(), kl = {};
+    (T().kl || []).forEach(function (q) { kl[q[0]] = (q[1] + q[2]) / 2; });
+    if (S.ln != null && rg.indexOf(S.ln) < 0) { rg.push(S.ln); rg.sort(function (a, b) { return a - b; }); }
+    var cell = function (r, x) { if (!r.length) return '<td>-</td>'; var h = r.filter(function (g) { return g.v[st] >= x; }).length, p = h / r.length;
+      return '<td class="' + (p >= 0.7 ? 'stat-good' : (p < 0.4 ? 'stat-bad' : '')) + '">' + h + '/' + r.length + ' <span class="dim">' + Math.round(p * 100) + '%</span></td>'; };
+    var w = function (n) { return all.slice(-n); };
+    var tb = '<table class="stat-table v2-ladder"><thead><tr><th>Line</th><th>L5</th><th>L10</th><th>L15</th><th>Season</th>' + (Object.keys(kl).length ? '<th>Kalshi</th>' : '') + '</tr></thead><tbody>' +
+      rg.map(function (x) { var on = S.ln === x, ks = kl[x], sp = all.length ? all.filter(function (g) { return g.v[st] >= x; }).length / all.length : null;
+        return '<tr class="' + (on ? 'v2-tonight' : '') + '"><td><button data-g="ln" data-v="' + x + '" class="' + (on ? 'on' : '') + '">' + x + '+</button></td>' + cell(w(5), x) + cell(w(10), x) + cell(w(15), x) + cell(all, x) +
+          (Object.keys(kl).length ? '<td>' + (ks != null ? Math.round(ks * 100) + '%' + (sp != null ? ' <span class="' + (sp - ks >= 0.05 ? 'stat-good' : (sp - ks <= -0.05 ? 'stat-bad' : 'dim')) + '">(' + (sp >= ks ? '+' : '') + Math.round((sp - ks) * 100) + ')</span>' : '') : '-') + '</td>' : '') + '</tr>'; }).join('') + '</tbody></table>';
+    return '<div class="v2-defbox"><div class="v2-defh"><b>Pick your line</b> &middot; ' + LAB[st] + ' &middot; ' + (S.ln != null ? 'showing <b>' + S.ln + '+</b>' : 'showing the book line' + (T().line != null ? ' (' + T().line + ')' : '')) + '</div>' +
+      '<div class="v2-tabs"><button data-g="ln" data-v="" class="' + (S.ln == null ? 'on' : '') + '">Book line' + (T().line != null ? ' ' + T().line : '') + '</button><button data-lnstep="-1">&minus;1</button><button data-lnstep="1">+1</button></div>' + tb +
+      '<p class="v2-cap">Times he reached each number with the filters above (home/away, without, defenses...). Tap a line to redraw the chart. Kalshi = tonight\'s middle price; (+N) = his season hit rate minus that price, in points' + (Object.keys(kl).length ? '' : ' (no Kalshi ladder for this stat tonight, so the lines are spaced around his average)') + '.</p></div>';
   }
 
   function woLine(r) {
@@ -235,16 +264,16 @@
       '<div class="v2-tabs">' + b('n', 5, 'L5') + b('n', 10, 'L10') + b('n', 15, 'L15') + b('n', 0, 'Season') + '</div>' +
       ((D.mates || []).length ? '<div class="v2-tabs v2-wo"><span class="v2-wol">Without:</span>' + '<button data-w="" class="' + (S.wo.length ? '' : 'on') + '">Anyone</button>' + D.mates.map(function (x) { return bw(x.pid, esc(x.name.split(' ').slice(-1)[0]) + ' <span class="dim">' + x.missed.length + 'g</span>' + (x.out ? ' <em class="v2-outt">OUT TONIGHT</em>' : '')); }).join('') + '</div>' : '') +
       '<button data-t="more" class="v2-more ' + (S.more ? 'on' : '') + '">More filters' + ((S.venue !== 'all' || S.vs || S.b2b || S.margin !== 'all' || S.min || S.dt !== 'all') ? ' &bull;' : '') + '</button>' + defPill() +
-      (S.more ? '<div class="v2-morebox"><div class="v2-tabs">' + b('venue', 'all', 'Home+Away') + b('venue', 'home', 'Home') + b('venue', 'away', 'Away') + '</div><div class="v2-tabs">' + t('vs', 'Only vs ' + esc(D.opp)) + t('b2b', 'Back-to-backs') + '</div><div class="v2-tabs">' + b('margin', 'all', 'Any margin') + b('margin', 'won', 'Won by 10+') + b('margin', 'lost', 'Lost by 10+') + '</div><div class="v2-tabs">' + b('min', 0, 'Any min') + b('min', 25, '25+ min') + b('min', 30, '30+ min') + '</div>' + defBox(b) + '</div>' : '');
-    var ln = T().line, ov = r.filter(function (g) { return ln != null && g.v[S.stat] > ln; }).length;
+      (S.more ? '<div class="v2-morebox"><div class="v2-tabs">' + b('venue', 'all', 'Home+Away') + b('venue', 'home', 'Home') + b('venue', 'away', 'Away') + '</div><div class="v2-tabs">' + t('vs', 'Only vs ' + esc(D.opp)) + t('b2b', 'Back-to-backs') + '</div><div class="v2-tabs">' + b('margin', 'all', 'Any margin') + b('margin', 'won', 'Won by 10+') + b('margin', 'lost', 'Lost by 10+') + '</div><div class="v2-tabs">' + b('min', 0, 'Any min') + b('min', 25, '25+ min') + b('min', 30, '30+ min') + '</div>' + lineBox() + defBox(b) + '</div>' : '');
+    var ln = LN(), ov = r.filter(function (g) { return ln != null && g.v[S.stat] > ln; }).length;
     var woN = S.wo.map(function (p) { var m = mateOf(p); return m ? m.name.split(' ').slice(-1)[0] : ''; }).join(' + ');
-    $('#v2-chart').innerHTML = '<div class="v2-ch"><b>' + LAB[S.stat] + ', ' + (S.wo.length ? 'without ' + esc(woN) + ', ' : '') + 'last ' + r.length + ' games' + (ln != null ? ' vs ' + ln : '') + '</b><span class="v2-chs">' + (ln != null ? '<b>' + ov + '/' + r.length + ' over</b> &middot; avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; }))) : 'avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; })))) + '</span></div>' + woLine(r) + backLine(r) + (r.length ? chart(r) : '<p class="v2-cap">No games match these filters.</p>') + '<p class="v2-cap">Under each bar: opponent, date, minutes (red = under 20). <b class="v2-backk">\u21A9N</b> = first game back after missing N team games (tap a bar for days out; injury or rest, check the news).</p>' +
+    $('#v2-chart').innerHTML = '<div class="v2-ch"><b>' + LAB[S.stat] + ', ' + (S.wo.length ? 'without ' + esc(woN) + ', ' : '') + 'last ' + r.length + ' games' + (ln != null ? ' vs ' + lnLab() + (S.ln != null ? ' <em class="v2-lnpick">your line</em>' : '') : '') + '</b><span class="v2-chs">' + (ln != null ? '<b>' + ov + '/' + r.length + ' over</b> &middot; avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; }))) : 'avg ' + f1(avg(r.map(function (g) { return g.v[S.stat]; })))) + '</span></div>' + woLine(r) + backLine(r) + (r.length ? chart(r) : '<p class="v2-cap">No games match these filters.</p>') + '<p class="v2-cap">Under each bar: opponent, date, minutes (red = under 20). <b class="v2-backk">\u21A9N</b> = first game back after missing N team games (tap a bar for days out; injury or rest, check the news).</p>' +
       '<div class="v2-mini">' + [['MIN', 'min'], ['FGA', 'fga'], ['3PA', 'fg3a'], ['FTA', 'fta'], ['USG', 'usg']].map(function (c) { return '<div><b>' + f1(avg(r.map(function (g) { return g[c[1]]; }))) + '</b><span>' + c[0] + '</span></div>'; }).join('') + '</div>';
     var wt = woTable(); if (wt) $('#v2-chart').innerHTML += wt;
     $('#v2-match').innerHTML = matchup();
     $('#v2-sim').innerHTML = similar();
   }
   root.addEventListener('click', function (e) { var x = e.target.closest('button'); if (!x) return;
-    if (x.dataset.w != null) { var w = x.dataset.w, i = S.wo.indexOf(w); if (!w) S.wo = []; else if (i >= 0) S.wo.splice(i, 1); else S.wo.push(w); render(); } else if (x.dataset.g) { var v = x.dataset.v; S[x.dataset.g] = /^\d+$/.test(v) ? +v : v; render(); } else if (x.dataset.t) { S[x.dataset.t] = !S[x.dataset.t]; render(); } });
+    if (x.dataset.w != null) { var w = x.dataset.w, i = S.wo.indexOf(w); if (!w) S.wo = []; else if (i >= 0) S.wo.splice(i, 1); else S.wo.push(w); render(); } else if (x.dataset.lnstep) { var cur = S.ln != null ? S.ln : Math.ceil(T().line != null ? T().line : avg(rowsAll().map(function (g) { return g.v[S.stat]; })) || 1); S.ln = Math.max(1, cur + (+x.dataset.lnstep)); render(); } else if (x.dataset.g) { var v = x.dataset.v; if (x.dataset.g === 'stat') S.ln = null; S[x.dataset.g] = (x.dataset.g === 'ln' && v === '') ? null : (/^\d+$/.test(v) ? +v : v); render(); } else if (x.dataset.t) { S[x.dataset.t] = !S[x.dataset.t]; render(); } });
   render();
 })();
