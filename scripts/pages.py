@@ -801,6 +801,10 @@ def render_all(ctx: dict) -> None:
         print(f"Matchup sheet failed: {e}")
         sh = None
     write("sheet.html", "sheet.html", "sheet", sh=sh, slate_date=sl.get("date"), badge=teams.badge)
+    try:
+        sheet.record_backed(sh, sl.get("date"), now)
+    except Exception as e:  # noqa: BLE001
+        print(f"Matchup sheet record failed: {e}")
     for gm in pgames:
         for tm in gm["teams"]:
             for r in tm["rows"]:

@@ -139,7 +139,9 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
                             verdict = "AVOID"
                         else:
                             verdict = "PRICED IN"
-                        players.append({"player": p["player"], "pid": p.get("player_id"), "team": off, "pick": lab, "src": src,
+                        players.append({"key": f"{st}|{p.get('game_id')}|{p['player']}", "side": side,
+                                        "lnum": (thr - 0.5) if src == "Kalshi" else p.get("line"),
+                                        "player": p["player"], "pid": p.get("player_id"), "team": off, "pick": lab, "src": src,
                                         "price": price, "ours": ours, "sea": round(sea, 3), "l10": round(l10, 3),
                                         "n": len(vals), "n10": len(vals[-10:]), "min": round(stt.mean(mins), 1) if mins else None,
                                         "steady": steady, "proj": p.get("projected"), "verdict": verdict,
@@ -157,3 +159,33 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
     allp = [x for g in out_games for s in g["spots"] for x in s["players"]]
     return {"games": out_games, "n_teams": n_teams, "top": TOP,
             "counts": {v: sum(1 for x in allp if x["verdict"] == v) for v in ("BACKED", "PRICED IN", "AVOID")}}
+
+
+def record_backed(sh: dict | None, today: str | None, now) -> int:
+    """Freeze tonight's BACKED rows (first sighting only, games not started) into data/sheet_backed.json so the Lab
+    grades them forward (strategy "sheet"). Never overwrites an entry."""
+    import json
+    from pathlib import Path
+    if not sh or not today:
+        return 0
+    f = Path(__file__).resolve().parent.parent / "data" / "sheet_backed.json"
+    try:
+        st = json.loads(f.read_text())
+    except Exception:  # noqa: BLE001
+        st = {}
+    day = st.setdefault(today, {})
+    n = 0
+    for g in sh.get("games", []):
+        for s in g["spots"]:
+            for x in s["players"]:
+                if x["verdict"] != "BACKED":
+                    continue
+                k = f"{x['key']}|{x['pick']}"
+                if k in day:
+                    continue
+                day[k] = {"call": x["side"], "line": x["lnum"], "break_even": x["price"], "ours": x["ours"], "sea": x["sea"],
+                          "src": x["src"], "spot": f"{s['def']} {s['kind']} {s['stat']} to {s['grp']} (#{s['rank']})",
+                          "at": now.strftime("%Y-%m-%d %H:%M UTC")}
+                n += 1
+    f.write_text(json.dumps(st, indent=1, sort_keys=True))
+    return n

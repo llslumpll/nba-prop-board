@@ -37,6 +37,7 @@ STRATS = {
     "pv_open_kal": ("Best Value Kalshi props at the open", "Best Value player props priced on Kalshi when the site first made them"),
     "p5_open_over": ("Best 5 prop overs at the open", "Best 5 player-prop OVERS when the site first made them"),
     "reb10_bench": ("Bench rebounds rungs cleared 10/10", "Kalshi rebounds rungs a player under 24 projected minutes cleared in each of his last 10 games (graded at the middle price)"),
+    "sheet": ("Matchup Sheet BACKED", "Sheet tab rows where our model and the player's season hit rate both beat the price by 4+/3+ points in a top/bottom-5 defense-vs-position spot (graded at the price shown)"),
     "meta": ("Combined model, edge 4+", "One model of every signal (price, projection, line moves, other books, Kalshi ladder); sides it rates 4+ points above the price"),
 }
 SHRINK = 100
@@ -119,6 +120,12 @@ def record(date_preds: dict[str, tuple[list, list]], meta_scores: dict | None, n
         live_p = [p for p in preds if not _started(p, now) and p.get("status") != "graded"]
         live_t = [p for p in tpreds if not _started(p, now) and p.get("status") != "graded"]
         cand = candidates(live_p, live_t, (meta_scores or {}).get(date))
+        try:  # Dec 22: rows the Matchup Sheet marked BACKED (written by pages.py, sheet.record_backed)
+            sb = json.loads((FILE.parent / "sheet_backed.json").read_text()).get(date, {}) if (FILE.parent / "sheet_backed.json").exists() else {}
+            live_keys = {_key(p) for p in live_p}
+            cand["sheet"] = {k: e for k, e in sb.items() if "|".join(k.split("|")[:3]) in live_keys}
+        except Exception as e:  # noqa: BLE001
+            print(f"Lab sheet failed: {e}")
         try:
             cand["reb10_bench"] = _reb_bench(live_p, date, now)
         except Exception as e:  # noqa: BLE001
@@ -146,7 +153,7 @@ def summary(preds: list[dict], tpreds: list[dict]) -> list[dict]:
         pend = 0
         for date, day in st.get("entries", {}).items():
             for k, e in (day.get(s) or {}).items():
-                p = idx.get((date, "|".join(k.split("|")[:3]) if s == "reb10_bench" else k))
+                p = idx.get((date, "|".join(k.split("|")[:3]) if s in ("reb10_bench", "sheet") else k))
                 if not p or p.get("status") not in ("graded", "push"):
                     pend += 1
                     continue
