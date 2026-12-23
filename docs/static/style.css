@@ -1723,3 +1723,9 @@ body:not(.sh-all) .sh-row:not(.sh-backed), body:not(.sh-all) .sh-spot.sh-none, b
 .sa-foot { display: flex; justify-content: space-between; gap: 6px; margin-top: 8px; padding-top: 6px; border-top: 1px dashed var(--line); font-size: 16px; color: var(--text-dim); }
 .sa-foot b { color: #fff; }
 @media (max-width: 760px) { .sx-tile b { font-size: 1.8rem; } .sx-posbar button { font-size: 1.15rem; } .sa-grid { grid-template-columns: 1fr; } }
+
+/* Dec 23: TOSS-UP = projection and lean on opposite sides of the line (never staked) */
+.pp-pick.pp-toss, .pill.pill-toss { background: #3a3236; color: #e6e6e6; border-color: #5a5056; }
+.pp-pick.pp-toss small { font-size: .8em; opacity: .8; margin-left: 3px; }
+.v2-pick.tu { background: #3a3236; color: #fff; } .v2-pick.tu small { display: block; font-size: .5em; opacity: .85; margin-top: 2px; }
+.v2-toss, .tc-toss { margin: 8px 0; padding: 8px 10px; border-left: 4px solid #8a8a8a; background: rgba(255,255,255,0.04); font-size: 16px; line-height: 1.25; color: var(--text-dim); }

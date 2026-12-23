@@ -172,7 +172,8 @@
     <div class="tc-price">{% set be = p.break_even %}{% if be %}<b>{% if p.line_source == 'prizepicks' %}FLEX{% elif be >= 0.5 %}-{{ (100 * be / (1 - be))|round|int }}{% else %}+{{ (100 * (1 - be) / be)|round|int }}{% endif %}</b><span>NEEDS {{ '%.1f'|format(be * 100) }}%</span>{% if p.line_source != 'prizepicks' %}{{ hits(ph('prop', p.stat, be)) }}{% endif %}{% for o in p.books or [] %}<small class="tc-book{{ ' tc-better' if o.better }}" title="{{ o.book|title }} {{ 'at the same number' if o.same else 'uses ' ~ (o.line|fmtline) ~ ' for this side' }}{{ ': cheaper than the price above' if o.better }}">{{ o.book }} {% if not o.same %}{{ p.call[0] }}{{ o.line|fmtline }} {% endif %}<b>{{ o.odds }}</b></small>{% endfor %}{% else %}<b>&ndash;</b><span>NO PRICE</span>{% endif %}</div>
   </div>
   <div class="tc-pick">
-    <span class="pill pill-{{ side }}">{{ p.call }} {{ p.line|fmtline }}</span>{{ utag(stake(p), p.skip, none if p.locked else p.chance, p.break_even) }}{{ rectag(p) }}{{ fliptag(p.flip) }}
+    {% set toss = p.line is not none and p.projected is not none and ((p.call == 'OVER' and p.projected < p.line) or (p.call == 'UNDER' and p.projected > p.line)) %}
+    {% if toss %}<span class="pill pill-toss">TOSS-UP &middot; leans {{ p.call }} {{ p.line|fmtline }}</span>{% else %}<span class="pill pill-{{ side }}">{{ p.call }} {{ p.line|fmtline }}</span>{% endif %}{{ utag(stake(p), p.skip, none if p.locked else p.chance, p.break_even) }}{{ rectag(p) }}{{ fliptag(p.flip) }}
     <div class="tc-nums">
       <span><em>PROJ</em>{{ p.projected }}</span>
       <span><em>LINE</em>{{ p.line|fmtline }}</span>
@@ -181,6 +182,7 @@
     </div>
     {{ live_tag(p.game_id, p.player_id, p.stat, p.line, p.call, p.projected, p.proj_min) }}
   </div>
+  {% if toss %}<div class="tc-toss">{{ toss_why(p.projected, p.call, p.line, p.chance, p.blend_mean, p.adj, p.break_even) }}</div>{% endif %}
   {% if p.blend_mean is defined and p.blend_mean is not none %}<div class="tc-blend">Chance uses <b>{{ p.blend_mean }}</b>: {{ (p.blend_w * 100)|round(0)|int }}% our projection + {{ 100 - (p.blend_w * 100)|round(0)|int }}% the line</div>{% endif %}
   {% if p.recent %}
   <div class="tc-recent">
@@ -234,10 +236,18 @@
 {%- endif -%}
 {%- endmacro %}
 
+{# Dec 23 (user: "projection is above the line but it shows the opposite"): when our raw projection and the
+   call sit on opposite sides of the line, the call came from the blend with the line and learned patterns and
+   is a near coin flip (never staked). Show it as a toss-up, not as a pick. #}
+{% macro toss_why(proj, side, line, chance, bm, adj, be) -%}
+Our projection {{ proj }} is {{ 'below' if side == 'OVER' else 'above' }} the line ({{ line|fmtline }}), but the chance{% if bm is not none %} uses {{ bm }} (projection blended with the line){% endif %}{% if adj %}, and past results say {% for a in adj %}{% set a = a|replace(' (pattern)', '') %}{% if a.startswith('OVER chance -') %}overs on these lines hit {{ a[13:]|replace(' pts', '') }} pts less often{% elif a.startswith('OVER chance +') %}overs on these lines hit {{ a[13:]|replace(' pts', '') }} pts more often{% else %}{{ a }}{% endif %}{{ '; ' if not loop.last }}{% endfor %}{% endif %}, which tips it to {{ side|lower }} at only {{ (chance * 100)|round(0)|int }}%{% if be %} (needs {{ (be * 100)|round(0)|int }}%){% endif %}. Too close to call: no bet.
+{%- endmacro %}
+
 {% macro proj_pick(st, r=none, s=none, g=none) -%}
 <span class="pp">
   <span class="pp-proj"><em>PROJ</em><b>{{ st.proj }}</b></span>
-  {% if st.pick %}<span class="pp-pick pp-{{ st.pick.side|lower }}">{{ 'OVER' if st.pick.side == 'OVER' else 'UNDER' }} {{ st.pick.line|fmtline }}</span><span class="pp-ch">{{ (st.pick.chance * 100)|round(0)|int }}%</span>{{ utag(st.pick.units, st.pick.skip, st.pick.chance, st.pick.break_even) }}{% if s and st.pick.break_even and st.pick.source != 'prizepicks' %}{{ hits(ph('prop', s, st.pick.break_even), 'HITS', true) }}{% endif %}{{ rectag(st.pick) }}{{ fliptag(st.pick.flip) }}{{ movetag(st.pick.move) }}
+  {% if st.pick and st.proj is not none and ((st.pick.side == 'OVER' and st.proj < st.pick.line) or (st.pick.side == 'UNDER' and st.proj > st.pick.line)) %}<span class="pp-pick pp-toss" title="{{ toss_why(st.proj, st.pick.side, st.pick.line, st.pick.chance, st.pick.blend_mean, st.pick.adj, st.pick.break_even) }}">TOSS-UP <small>leans {{ st.pick.side[0] }}{{ st.pick.line|fmtline }}</small></span>
+  {% elif st.pick %}<span class="pp-pick pp-{{ st.pick.side|lower }}">{{ 'OVER' if st.pick.side == 'OVER' else 'UNDER' }} {{ st.pick.line|fmtline }}</span><span class="pp-ch">{{ (st.pick.chance * 100)|round(0)|int }}%</span>{{ utag(st.pick.units, st.pick.skip, st.pick.chance, st.pick.break_even) }}{% if s and st.pick.break_even and st.pick.source != 'prizepicks' %}{{ hits(ph('prop', s, st.pick.break_even), 'HITS', true) }}{% endif %}{{ rectag(st.pick) }}{{ fliptag(st.pick.flip) }}{{ movetag(st.pick.move) }}
   {% elif st.frozen %}<span class="pp-pick pp-{{ st.frozen.call|lower }}" title="frozen before tip">&#128274; {{ st.frozen.call }} {{ st.frozen.line|fmtline }}</span><span class="pp-ch">{{ (st.frozen.chance * 100)|round(0)|int }}%</span>{{ utag(stake(st.frozen), st.frozen.skip, none, st.frozen.break_even) }}{% if s and st.frozen.break_even and st.frozen.line_source != 'prizepicks' %}{{ hits(ph('prop', s, st.frozen.break_even), 'HITS', true) }}{% endif %}{{ fliptag(st.frozen.flip) }}
   {% else %}<span class="pp-none">no line</span>{% endif %}
   {% if st.pick and st.pick.role_gap %}<span class="pp-gap" title="Our projection is far from the line, most likely a role change the market knows about. Chance pulled toward 50%; kept out of Best 5.">&#9888; big gap vs line</span>{% endif %}

@@ -77,11 +77,17 @@
   function verdict(r) {
     var t = T(), sg = signals(r), g = sg.list.filter(function (x) { return x[1] === 'g'; }).length, rd = sg.list.filter(function (x) { return x[1] === 'r'; }).length;
     var tone = g >= 3 && rd === 0 ? 'good' : (rd >= 2 ? 'bad' : 'mixed');
-    var head = t.line != null ? '<span class="v2-pick ' + (sg.side === 'OVER' ? 'ov' : 'un') + '">' + sg.side + ' ' + t.line + ' ' + LAB[S.stat] + '</span>' : '<span class="v2-pick nl">No ' + LAB[S.stat] + ' line tonight</span>';
+    var toss = t.line != null && t.proj != null && ((sg.side === 'OVER' && t.proj < t.line) || (sg.side === 'UNDER' && t.proj > t.line));
+    var head = t.line == null ? '<span class="v2-pick nl">No ' + LAB[S.stat] + ' line tonight</span>' :
+      (toss ? '<span class="v2-pick tu">TOSS-UP <small>leans ' + sg.side + ' ' + t.line + ' ' + LAB[S.stat] + '</small></span>' :
+        '<span class="v2-pick ' + (sg.side === 'OVER' ? 'ov' : 'un') + '">' + sg.side + ' ' + t.line + ' ' + LAB[S.stat] + '</span>');
+    var tossTxt = toss ? '<div class="v2-toss">Our projection ' + f1(t.proj) + ' is ' + (sg.side === 'OVER' ? 'below' : 'above') + ' the line, but the chance' +
+      (t.bm != null ? ' uses ' + f1(t.bm) + ' (projection blended with the line)' : '') + (t.adj && t.adj.length ? ', and past results say ' + esc(t.adj.join('; ')) : '') +
+      ', which tips it to ' + sg.side.toLowerCase() + (t.ch != null ? ' at only ' + Math.round(t.ch * 100) + '%' : '') + (t.be != null ? ' (needs ' + Math.round(t.be * 100) + '%)' : '') + '. Too close to call: no bet.</div>' : '';
     return '<div class="v2-verdict v2-' + tone + '"><div class="v2-vl">' + head +
       '<div class="v2-nums"><div><b>' + (t.proj != null ? f1(t.proj) : '-') + '</b><span>our projection</span></div><div><b>' + (t.be_over != null ? odds(sg.side === 'OVER' ? t.be_over : 1 - t.be_over) : '-') + '</b><span>price</span></div>' +
       '<div><b>' + (sg.rate == null ? '-' : Math.round(sg.rate * 100) + '%') + '</b><span>hit over, shown games</span></div></div></div>' +
-      '<div class="v2-sig">' + sg.list.map(function (x) { return '<div class="v2-s v2-' + x[1] + '"><i></i><b>' + x[0] + '</b><span>' + x[2] + '</span>' + lightRec(x[0], x[1]) + '</div>'; }).join('') + '</div>' +
+      tossTxt + '<div class="v2-sig">' + sg.list.map(function (x) { return '<div class="v2-s v2-' + x[1] + '"><i></i><b>' + x[0] + '</b><span>' + x[2] + '</span>' + lightRec(x[0], x[1]) + '</div>'; }).join('') + '</div>' +
       '<div class="v2-tone">' + (tone === 'good' ? 'Signals line up' : (tone === 'bad' ? 'Signals point the other way' : 'Mixed signals')) + ' &middot; ' + g + ' green, ' + rd + ' red</div>' + toneRec(tone) + '</div>';
   }
 
