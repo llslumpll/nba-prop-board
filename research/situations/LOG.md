@@ -1,5 +1,38 @@
 # Edge research log (newest first). 1U = $100.
 
+## Dec 23, 2026 (out of sample Dec 6–22: 16 game dates, 6,634 priced props; last 7 days = Dec 16–22)
+
+**Leads, out of sample** (edge = hit − price; block 1 = Dec 6–19 complete, block 2 = Dec 20–22 only, 3 of 14 days)
+| Lead | n (games) | Hit | Price | Edge | Units | Last 7 days | Blocks | Kalshi rungs, fee in | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 opp rim protector out, OVER | 290 (10) | 52.4 | 52.2 | +0.2 | +3.1U (+$314) | +0.0, n 161 | −2.5 / +5.4 | +1.2 edge, n 1,051, −62.7U | open; block 1 is negative, so it cannot meet the CONFIRMED rule; 7 of 11 flags are Myles Turner (MIL) |
+| 2 tired star 34+, UNDER p/r/pra/pr | 44 (12) | 45.5 | 55.4 | −10.0 | −7.3U (−$728) | −4.2, n 39 | −16.2 / −4.8 | −5.3, n 180 | too few, losing |
+| 2b same, 32+ | 120 (24) | 50.8 | 53.9 | −3.1 | −6.7U (−$671) | −0.4, n 105 | −4.3 / −1.1 | −0.5, n 467 | DEAD |
+| 2c same, 32+, rebounds only | 36 (22) | 55.6 | 51.1 | +4.5 | +2.1U (+$208) | +6.5, n 33 | +2.6 / +7.1 | +0.1, n 152, −22.0U | open, too few (needs 60) |
+| 3 star teammate returns, UNDER | 149 (6) | 48.3 | 51.9 | −3.6 | −10.3U (−$1,025) | −2.8, n 30 | −3.6 / – | −3.0, n 537 | DEAD |
+| 4 own games 1–3 back, UNDER | 154 (48) | 51.3 | 53.1 | −1.8 | −6.0U (−$601) | −11.1, n 77 | +1.9 / −14.0 | −3.9, n 498 | DEAD (was +7.4 last week) |
+| 5 star after huge game, OVER | 127 (68) | 51.2 | 53.8 | −2.6 | −6.0U (−$604) | −3.9, n 56 | −1.0 / −9.2 | −0.8, n 523 | DEAD |
+| 6 star, total 235+, OVER | 38 (4) | 31.6 | 50.9 | −19.3 | −14.9U (−$1,489) | −6.6, n 13 | −28.7 / +6.7 | −13.8, n 161 | too few, losing |
+
+Baseline, same dates: every over −2.1, every under −3.2 (n 6,634). Variants 4y (games 2–4 back) −3.9 and 4z (first game back) −8.2 also lose.
+- Of the six Dec 6 leads, 3, 4 and 5 are now dead by the rule, 2 (all stats) is dead at 32+ and losing at 34+, and 6 is losing on a small sample.
+  Only 2c (tired heavy-minute star, rebounds UNDER) and 1 (rim protector out) are still positive, and neither can be confirmed yet.
+- rim_out_w in data/tuning.json: still 0. The latest tuner run tried 0.02 and rejected it (score slightly worse in all three windows).
+
+**New ideas** (week_2026_12_23.py; definitions fixed first; halves split at Nov 27 on Oct 31–Dec 22 priced props; 3-season box check on starters with 28+ min)
+- DEAD, big spread (starters on a 10+ favorite or 10+ underdog, UNDER): blowouts should cut starters' minutes. The box check agrees for
+  favorites' minutes (−1.1% to −1.8% every season), but their points go UP (+0.3% to +2.4%), and the unders lose 2.3 pts (n 1,106);
+  underdog starters' unders lose 5.4 (n 780). Only rebounds/pra unders on favorites were positive, in one half only.
+- DEAD, rematch (same opponent in the last game or within 7 days, UNDER): familiarity should help defenses. No box effect (scoring is
+  slightly UP in rematches all 3 seasons) and the unders lose 3.7 (n 746, 28 games).
+- DEAD, early tip (before 4 pm ET, UNDER): body clock / broken routine. Unders −3.7 (n 700, 12 games), overs −1.9; no old tip times for a
+  3-season check anyway.
+- NOT TESTABLE, minutes-limit posts: data/beatnews.json has 588 posts since Dec 6 but only 4 mention a minutes limit. Retry when 30+.
+
+Not tested yet: referee crews, national TV, last-hour Kalshi moves (kladder is one snapshot per prop; needs timed snapshots).
+
+Scripts: oos_leads.py 2026-12-06 2026-12-22 (weekly grader), week_2026_12_23.py.
+
 ## Dec 16, 2026 (games Dec 6–15; first weekly entry, the Dec 9 run failed on a usage limit)
 
 **Correction to Dec 5–6.** `out_ctx` holds BOTH teams' absences (build.py unions them). ideas3.py and ideas4.py read it as one
