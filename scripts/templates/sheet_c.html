@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% import "_sheet_parts.html" as x %}
+{% set SS = {'pts':'PTS','reb':'REB','ast':'AST','fg3m':'3PM','pra':'PRA'} %}
+{% block title %}Matchup Sheet — Prop Edge NBA{% endblock %}
+{% block content %}
+{% include "_sheet_head.html" %}
+{{ x.posbar(sh, 'sxc') }}
+{% for k in ['PG','SG','SF','PF','C'] %}
+<section class="sc-pos" data-sxg>
+  <div class="sc-phead p-{{ k }}"><b>{{ k }}</b><span>{{ sh.pos_names[k]|upper }}</span><i>{{ sh.pos_counts[k].backed }} backed</i></div>
+  {% set rows = [] %}{% for s in sh.by_pos[k] %}{% for p in s.players %}{% set _ = rows.append((p, s)) %}{% endfor %}{% endfor %}
+  {% for p, s in rows|sort(attribute='0.edge', reverse=True) %}
+  <div class="sc-row v-{{ x.vclass(p.verdict) }}" data-sxp="{{ k }}" data-sxb="{{ 1 if p.verdict == 'BACKED' else 0 }}">
+    <div class="sc-who"><a href="p-{{ p.pid }}.html">{{ p.player }}</a><span class="dim small">{{ p.team }} vs {{ p.opp }} &middot; {{ s.def }} {{ x.ord(s.rank if s.kind == 'soft' else sh.n_teams - s.rank + 1) }}-{{ 'most' if s.kind == 'soft' else 'fewest' }} {{ SS[s.stat] }}</span></div>
+    <div class="sc-pick"><b>{{ p.pick }}</b><span>{{ SS[s.stat] }}</span></div>
+    <div class="sc-nums"><span><i>PRICE</i>{{ x.pct(p.price) }}</span><span class="{{ 'up' if p.ours >= p.price + 0.04 else ('dn' if p.ours < p.price - 0.04 else '') }}"><i>MODEL</i>{{ x.pct(p.ours) }}</span><span class="{{ 'up' if p.sea >= p.price + 0.03 else ('dn' if p.sea < p.price - 0.04 else '') }}"><i>SEASON</i>{{ x.pct(p.sea) }}</span><span><i>L10</i>{{ (p.l10 * p.n10)|round|int }}/{{ p.n10 }}</span></div>
+    <span class="sx-v v-{{ x.vclass(p.verdict) }}">{{ p.verdict }}</span>
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+<p class="lede" id="sxc-none" hidden>Nothing backed at this position tonight. Tap <b>Every spot</b> to see the rest.</p>
+{{ x.posjs('sxc') }}
+{% endblock %}

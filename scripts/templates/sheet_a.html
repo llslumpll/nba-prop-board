@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% import "_sheet_parts.html" as x %}
+{% set SS = {'pts':'PTS','reb':'REB','ast':'AST','fg3m':'3PM','pra':'PRA'} %}
+{% block title %}Matchup Sheet — Prop Edge NBA{% endblock %}
+{% block content %}
+{% include "_sheet_head.html" %}
+{{ x.posbar(sh, 'sxa') }}
+{% for g in sh.games %}
+<section class="sa-game" data-sxg>
+  <div class="sa-ghead">{{ m.badge(badge(g.away)) }} <b>{{ g.away }}</b> <span class="dim">@</span> {{ m.badge(badge(g.home)) }} <b>{{ g.home }}</b> <span class="dim small">{{ g.tip or '' }}</span></div>
+  <div class="sa-grid">
+  {% set cards = [] %}{% for s in g.spots %}{% for p in s.players %}{% set _ = cards.append((p, s)) %}{% endfor %}{% endfor %}
+  {% for p, s in cards|sort(attribute='0.edge', reverse=True) %}
+  <article class="sa-card v-{{ x.vclass(p.verdict) }}" data-sxp="{{ p.pos }}" data-sxb="{{ 1 if p.verdict == 'BACKED' else 0 }}">
+    <div class="sa-top"><span class="sx-pos p-{{ p.pos }}">{{ p.pos }}</span>
+      <a class="sa-name" href="p-{{ p.pid }}.html">{{ p.player }}</a>
+      <span class="sx-v v-{{ x.vclass(p.verdict) }}">{{ p.verdict }}</span></div>
+    <div class="sa-num"><b>{{ p.pick }}</b> {{ SS[s.stat] }} <span class="dim small">{{ p.src }}</span></div>
+    <div class="sa-why"><span class="sh-tag {{ s.kind }}">{{ 'SOFT' if s.kind == 'soft' else 'TOUGH' }}</span>{{ s.def }} allows the {{ x.rankph(s, sh.n_teams) }} {{ s.stat_name }} to {{ s.grp }} ({{ s.val }}/g)</div>
+    <div class="sa-meters">
+      {% for lab, v, cls in [('Price', p.price, 'mp'), ('Our model', p.ours, 'mo' ~ (' up' if p.ours >= p.price + 0.04 else (' dn' if p.ours < p.price - 0.04 else ''))), ('Season', p.sea, 'ms' ~ (' up' if p.sea >= p.price + 0.03 else (' dn' if p.sea < p.price - 0.04 else '')))] %}
+      <div class="sa-m {{ cls }}"><span>{{ lab }}</span><i><em style="width:{{ (v * 100)|round|int }}%"></em></i><b>{{ x.pct(v) }}</b></div>
+      {% endfor %}
+    </div>
+    <div class="sa-foot"><span>L10 <b>{{ (p.l10 * p.n10)|round|int }}/{{ p.n10 }}</b></span><span>{{ p.n }} games</span><span>{{ p.min }} min{% if not p.steady %} <span class="stat-bad">&#9888;</span>{% endif %}</span><span class="{{ 'stat-good' if p.edge > 0 else 'stat-bad' }}">{{ '%+d'|format((p.edge * 100)|round|int) }} pts</span></div>
+  </article>
+  {% endfor %}
+  </div>
+</section>
+{% endfor %}
+<p class="lede" id="sxa-none" hidden>Nothing backed at this position tonight. Tap <b>Every spot</b> to see the rest.</p>
+{{ x.posjs('sxa') }}
+{% endblock %}

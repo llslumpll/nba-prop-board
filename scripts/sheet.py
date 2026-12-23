@@ -20,7 +20,8 @@ import statistics as stt
 import polars as pl
 
 STATS = {"pts": "points", "reb": "rebounds", "ast": "assists", "fg3m": "threes", "pra": "pts+reb+ast"}
-GROUP = {"G": "guards", "F": "forwards", "C": "centers"}
+GROUP = {"PG": "point guards", "SG": "shooting guards", "SF": "small forwards", "PF": "power forwards", "C": "centers"}
+POS_ORDER = list(GROUP)
 TOP = 5            # soft = ranks 1..5, tough = last 5
 BACK = 0.04        # model and hit rate must beat the price by this much
 MIN_MIN = 18.0     # projected minutes to be listed
@@ -31,11 +32,32 @@ def _pg(pos) -> str:
     return "C" if p.startswith("C") else ("G" if "G" in p else "F")
 
 
-def _allowed(raw: pl.DataFrame) -> dict:
-    """{group: {stat: [(team_raw, per_game, rank)]}} sorted by most allowed first."""
+def _five() -> dict:
+    """Dec 23 (user: "sheets by position, pg, sg, sf, forward, center"): player_id -> PG/SG/SF/PF/C
+    from positions.py (NBA.com listed starts first, else how he plays)."""
+    try:
+        import dataio
+        b = dataio.load_box()
+        return dict(b.select("player_id", "dpos").unique("player_id", keep="last").iter_rows())
+    except Exception as e:  # noqa: BLE001
+        print(f"sheet: five positions unavailable ({e})")
+        return {}
+
+
+def _pos5(pid, espn_pos, five: dict) -> str:
+    p = five.get(pid)
+    if p in GROUP:
+        return p
+    g = _pg(espn_pos)
+    return {"G": "SG", "F": "SF", "C": "C"}[g]
+
+
+def _allowed(raw: pl.DataFrame, five: dict) -> dict:
+    """{position: {stat: [(team_raw, per_game, rank)]}} sorted by most allowed first."""
     played = raw.filter(~pl.col("did_not_play").fill_null(False) & (pl.col("minutes").fill_null(0) > 0))
     played = played.with_columns(
-        pl.col("athlete_position_abbreviation").map_elements(_pg, return_dtype=pl.Utf8).alias("pg"),
+        pl.struct(["athlete_id", "athlete_position_abbreviation"]).map_elements(
+            lambda r: _pos5(r["athlete_id"], r["athlete_position_abbreviation"], five), return_dtype=pl.Utf8).alias("pg"),
         pl.col("points").fill_null(0).alias("pts"), pl.col("rebounds").fill_null(0).alias("reb"),
         pl.col("assists").fill_null(0).alias("ast"), pl.col("three_point_field_goals_made").fill_null(0).alias("fg3m"))
     played = played.with_columns((pl.col("pts") + pl.col("reb") + pl.col("ast")).alias("pra"))
@@ -81,8 +103,9 @@ def _price_pick(p: dict, side: str, hist: list[float]):
 
 def build(preds: list, today: str, labctx, games: list) -> dict | None:
     raw = labctx.raw.filter(pl.col("season_type") == 2) if "season_type" in labctx.raw.columns else labctx.raw
-    al = _allowed(raw)
-    n_teams = len(al["G"]["pts"])
+    five = _five()
+    al = _allowed(raw, five)
+    n_teams = len(al["C"]["pts"])
     to_raw = labctx.to_raw
     # per-player history (this season) for hit rates and minutes
     hist = {}
@@ -92,7 +115,7 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
             continue
         pts, reb, ast, t3 = (g[c].fill_null(0).to_list() for c in ("points", "rebounds", "assists", "three_point_field_goals_made"))
         hist[pid] = {"pts": pts, "reb": reb, "ast": ast, "fg3m": t3, "pra": [a + b + c for a, b, c in zip(pts, reb, ast)],
-                     "min": g["minutes"].fill_null(0).to_list(), "pos": g["athlete_position_abbreviation"].to_list()[-1]}
+                     "min": g["minutes"].fill_null(0).to_list(), "pos": _pos5(pid, g["athlete_position_abbreviation"].to_list()[-1], five)}
     today_p = [p for p in preds if p.get("date") == today and p.get("stat") in STATS and p.get("status") in (None, "pending")]
     by_team_stat = {}
     for p in today_p:
@@ -122,7 +145,7 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
                     players = []
                     for p in by_team_stat.get((off, st), []):
                         h = hist.get(p.get("player_id"))
-                        if not h or _pg(h["pos"]) != grp or (p.get("proj_min") or 0) < MIN_MIN or len(h[st]) < 5:
+                        if not h or h["pos"] != grp or (p.get("proj_min") or 0) < MIN_MIN or len(h[st]) < 5:
                             continue
                         pick = _price_pick(p, side, h[st])
                         if not pick:
@@ -141,14 +164,14 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
                             verdict = "PRICED IN"
                         players.append({"key": f"{st}|{p.get('game_id')}|{p['player']}", "side": side,
                                         "lnum": (thr - 0.5) if src == "Kalshi" else p.get("line"),
-                                        "player": p["player"], "pid": p.get("player_id"), "team": off, "pick": lab, "src": src,
+                                        "player": p["player"], "pid": p.get("player_id"), "team": off, "pos": grp, "opp": dfn, "pick": lab, "src": src,
                                         "price": price, "ours": ours, "sea": round(sea, 3), "l10": round(l10, 3),
                                         "n": len(vals), "n10": len(vals[-10:]), "min": round(stt.mean(mins), 1) if mins else None,
                                         "steady": steady, "proj": p.get("projected"), "verdict": verdict,
                                         "edge": round(min(ours, sea) - price, 3)})
                     if players:
                         players.sort(key=lambda x: -x["edge"])
-                        g_out["spots"].append({"off": off, "def": dfn, "grp": GROUP[grp], "stat": st, "stat_name": STATS[st],
+                        g_out["spots"].append({"pos": grp, "off": off, "def": dfn, "grp": GROUP[grp], "stat": st, "stat_name": STATS[st],
                                                "rank": rank, "val": row[1], "kind": kind, "side": side, "players": players,
                                                "backed": sum(1 for x in players if x["verdict"] == "BACKED")})
         g_out["spots"].sort(key=lambda s: (-s["backed"], s["kind"] != "soft", s["rank"] if s["kind"] == "soft" else -s["rank"]))
@@ -157,7 +180,14 @@ def build(preds: list, today: str, labctx, games: list) -> dict | None:
             out_games.append(g_out)
     out_games.sort(key=lambda g: g.get("tip") or "")
     allp = [x for g in out_games for s in g["spots"] for x in s["players"]]
-    return {"games": out_games, "n_teams": n_teams, "top": TOP,
+    by_pos = {k: [] for k in POS_ORDER}
+    for g in out_games:
+        for sp in g["spots"]:
+            by_pos[sp["pos"]].append({**sp, "away": g["away"], "home": g["home"], "tip": g.get("tip")})
+    for k in by_pos:
+        by_pos[k].sort(key=lambda s: (-s["backed"], s["kind"] != "soft"))
+    pos_counts = {k: {"backed": sum(s["backed"] for s in v), "spots": len(v)} for k, v in by_pos.items()}
+    return {"games": out_games, "n_teams": n_teams, "top": TOP, "by_pos": by_pos, "pos_counts": pos_counts, "pos_names": GROUP,
             "counts": {v: sum(1 for x in allp if x["verdict"] == v) for v in ("BACKED", "PRICED IN", "AVOID")}}
 
 

@@ -1,0 +1,37 @@
+{% macro pct(x) %}{{ (x * 100)|round|int }}%{% endmacro %}
+{% macro ord(n) %}{{ n }}{{ {1:'st',2:'nd',3:'rd'}.get(n if n < 20 else n % 10, 'th') }}{% endmacro %}
+{% macro rankph(s, n_teams) -%}
+{% if s.kind == 'soft' %}{{ '' if s.rank == 1 else ord(s.rank) ~ '-' }}most{% else %}{% set r = n_teams - s.rank + 1 %}{{ '' if r == 1 else ord(r) ~ '-' }}fewest{% endif %}
+{%- endmacro %}
+{% macro vclass(v) %}{{ v|lower|replace(' ', '') }}{% endmacro %}
+{% macro posbar(sh, id) %}
+<div class="sx-posbar" id="{{ id }}">
+  <button data-pos="ALL" class="active">ALL <i>{{ sh.counts['BACKED'] }}</i></button>
+  {% for k in ['PG','SG','SF','PF','C'] %}<button data-pos="{{ k }}">{{ k }} <i>{{ sh.pos_counts[k].backed }}</i></button>{% endfor %}
+</div>
+<div class="sx-toggle" id="{{ id }}-v"><button data-v="backed" class="active">Backed only</button><button data-v="all">Every spot</button></div>
+{% endmacro %}
+{% macro posjs(id) %}
+<script>
+(function () {
+  var bar = document.getElementById('{{ id }}'), tg = document.getElementById('{{ id }}-v');
+  var st = { pos: 'ALL', v: 'backed' };
+  try { var s = JSON.parse(localStorage.getItem('sx_pos') || '{}'); if (s.pos) st.pos = s.pos; if (s.v) st.v = s.v; } catch (e) {}
+  function apply() {
+    document.body.setAttribute('data-sxpos', st.pos); document.body.classList.toggle('sh-all', st.v === 'all');
+    bar.querySelectorAll('button').forEach(function (b) { b.classList.toggle('active', b.dataset.pos === st.pos); });
+    tg.querySelectorAll('button').forEach(function (b) { b.classList.toggle('active', b.dataset.v === st.v); });
+    document.querySelectorAll('[data-sxg]').forEach(function (g) {
+      var vis = g.querySelectorAll('[data-sxp]'), any = false;
+      vis.forEach(function (x) { var ok = (st.pos === 'ALL' || x.dataset.sxp === st.pos) && (st.v === 'all' || x.dataset.sxb === '1'); x.hidden = !ok; if (ok) any = true; });
+      g.hidden = !any;
+    });
+    var none = document.getElementById('{{ id }}-none'); if (none) none.hidden = !!document.querySelector('[data-sxg]:not([hidden])');
+    try { localStorage.setItem('sx_pos', JSON.stringify(st)); } catch (e) {}
+  }
+  bar.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { st.pos = b.dataset.pos; apply(); } });
+  tg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { st.v = b.dataset.v; apply(); } });
+  apply();
+})();
+</script>
+{% endmacro %}
