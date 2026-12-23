@@ -51,7 +51,7 @@ SERIES = {
     "KXNBA3PT": ("player", "fg3m"),
     "KXNBAPRA": ("player", "pra"),
 }
-CAP_PER_SERIES = 400
+CAP_PER_SERIES = 2500  # Dec 23: 400 dropped the lowest-volume rungs (late games: Strus, Rollins, Nembhard threes had no line)
 MAX_SPREAD = 0.10   # widest bid/ask gap still treated as a real price
 _SLEEP = 0.25
 
