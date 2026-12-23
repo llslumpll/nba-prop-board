@@ -80,6 +80,11 @@ class Params:
     cap_mode: str = "waterfall"   # "waterfall" (cut deepest first) or "proportional"
     min_prior_k: float = 4.0      # games before last season's minutes stop mattering
     last_game_w: float = 0.0      # extra weight on this season's most recent game's minutes (role changes)
+    # Dec 23 (user: "does the site do well projecting minutes"): a learned correction added to projected
+    # minutes, fit on past residuals. Keys: const, l3 (x last-3 avg minus projection), b2b, starter (started
+    # 4+ of last 5), back6 (6+ days since his last game), hi34 (x minutes above 34), lo15 (x minutes below 15).
+    # None = off.
+    min_corr: dict | None = None
     team_share_alpha: float = 0.5  # how far toward the team norm (0 = off, 1 = all the way)
     team_share_cap: float = 0.12
     min_mode: str = "normalize"   # "normalize" (team total ~241) or "freed" (add freed minutes)
@@ -141,11 +146,14 @@ def _player_state(played: pl.DataFrame, p: Params) -> pl.DataFrame:
     for s in STATS:
         cum.append(pl.col(s).cum_sum().over(["player_id", "season"]).alias(f"c_{s}"))
     ewm = [pl.col("min").ewm_mean(half_life=p.min_half_life).over("player_id").alias("e_min"),
-           pl.col("min").alias("l_min"), pl.col("starter").cast(pl.Int8).alias("l_start")]
+           pl.col("min").alias("l_min"), pl.col("starter").cast(pl.Int8).alias("l_start"),
+           # Dec 23: inputs for the minutes correction (min_corr)
+           pl.col("min").rolling_mean(3, min_samples=1).over("player_id").alias("l3_min"),
+           pl.col("starter").cast(pl.Float64).rolling_mean(5, min_samples=1).over("player_id").alias("st5")]
     for s in ("pts", "reb", "ast", "fg3m", "pra", "pr", "pa", "ra"):
         ewm.append(pl.col(s).ewm_mean(half_life=p.min_half_life).over("player_id").alias(f"e_{s}"))
     st = played.with_columns(cum + ewm)
-    return st.select(["player_id", "date", "season", "team", "pos", "e_min", "l_min", "l_start", "c_min", "c_n"]
+    return st.select(["player_id", "date", "season", "team", "pos", "e_min", "l_min", "l_start", "l3_min", "st5", "c_min", "c_n"]
                      + [f"c_{s}" for s in STATS] + [f"e_{s}" for s in STATS]
                      ).rename({"date": "last_date", "season": "state_season", "team": "last_team"})
 
@@ -450,6 +458,20 @@ def project(box: pl.DataFrame, targets: pl.DataFrame, p: Params | None = None,
     t = t.with_columns(min_base=base_min, min_extra=extra + fringe_cut, min_b2b=b2b_cut, min_blowout=-blow)
     t = t.with_columns(proj_min=(pl.col("min_base") + pl.col("min_extra") + pl.col("min_b2b")
                                  + pl.col("min_blowout")).clip(0, p.min_cap))
+    if p.min_corr:
+        c = p.min_corr
+        pm = pl.col("proj_min")
+        corr = (c.get("const", 0.0)
+                + c.get("l3", 0.0) * (pl.col("l3_min") - pm).fill_null(0.0)
+                + c.get("b2b", 0.0) * b2b.cast(pl.Float64)
+                + c.get("starter", 0.0) * (pl.col("st5") >= 0.8).fill_null(False).cast(pl.Float64)
+                + c.get("back6", 0.0) * (pl.col("days_since") >= 6).fill_null(False).cast(pl.Float64)
+                + c.get("hi34", 0.0) * (pm - 34).clip(0, None)
+                + c.get("lo15", 0.0) * (15 - pm).clip(0, None))
+        corr = corr.clip(-c.get("max", 6.0), c.get("max", 6.0))
+        t = t.with_columns(min_corr=pl.when(pm > 0).then(corr).otherwise(0.0))
+        t = t.with_columns(proj_min=(pl.col("proj_min") + pl.col("min_corr")).clip(0, p.min_cap),
+                           min_extra=pl.col("min_extra") + pl.col("min_corr"))
     # Hard team cap: expected minutes can't add up to more than a game has.
     # Only ever scales DOWN, and only non-fringe players.
     team_sum = pl.col("proj_min").sum().over(["game_id", "team"])

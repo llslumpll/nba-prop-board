@@ -140,6 +140,14 @@ def load_fit() -> dict:
         # weeks; points better in both. Other "this season counts more" settings (player k, team pace / strength,
         # defense, team-output norm, minutes) were within +/-0.1% on this season's games, so unchanged.
         prm.update(moved_k=0.5)
+    if "min_corr" not in prm:
+        # Dec 23 (user: "does the site do well projecting minutes"): learned minutes correction, fit on 2025-26
+        # residuals of THESE live settings and applied at half size. Walk-forward on 2026-27 (never seen by the fit):
+        # minutes miss 4.256 -> 4.211 (-1.0%), PRA -0.24%, points -0.13%, threes -0.12%, rebounds / assists -0.02%;
+        # side of the real line right 52.66% -> 52.76% on 45,143 graded lines. Main pieces: first game back after
+        # 6+ days off plays ~2 min less (half: -1.0), heavy-minute players (35+) are over-projected, regular starters
+        # under-projected. Low projections (under 15) got 0 from the fit, so no boost there.
+        prm.update(min_corr={"const": -0.128, "l3": 0.02, "b2b": 0.12, "starter": 0.175, "back6": -1.035, "hi34": -0.247, "lo15": 0.0})
     fields = model.Params.__dataclass_fields__
     p = model.Params(**{k: v for k, v in prm.items() if k in fields})
     p_base = p
