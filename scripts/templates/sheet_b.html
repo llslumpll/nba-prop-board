@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% import "_sheet_parts.html" as x %}
+{% set SS = {'pts':'PTS','reb':'REB','ast':'AST','fg3m':'3PM','pra':'PRA'} %}
+{% block title %}Matchup Sheet — Prop Edge NBA{% endblock %}
+{% block content %}
+{% include "_sheet_head.html" %}
+{{ x.posbar(sh, 'sxb') }}
+{% for g in sh.games %}
+<section class="sb-game" data-sxg>
+  <div class="sb-ghead">{{ g.away }} @ {{ g.home }} <span class="dim small">{{ g.tip or '' }}</span></div>
+  {% for s in g.spots|sort(attribute='pos') %}{% for p in s.players %}
+  <details class="sb-line v-{{ x.vclass(p.verdict) }}" data-sxp="{{ p.pos }}" data-sxb="{{ 1 if p.verdict == 'BACKED' else 0 }}">
+    <summary><span class="sx-pos p-{{ p.pos }}">{{ p.pos }}</span>
+      <span class="sb-txt"><b>{{ s.def }}</b> allows the {{ x.rankph(s, sh.n_teams) }} <b>{{ SS[s.stat] }}</b> to {{ s.pos }} <span class="dim">({{ s.val }})</span> &rarr; <b class="sb-pl">{{ p.player }}</b> <span class="sb-pick">{{ p.pick }} {{ SS[s.stat] }}</span></span>
+      <span class="sb-edge {{ 'up' if p.edge > 0 else 'dn' }}">{{ '%+d'|format((p.edge * 100)|round|int) }}</span></summary>
+    <div class="sb-det">
+      <span>Price <b>{{ x.pct(p.price) }}</b> <i class="dim">{{ p.src }}</i></span><span>Our model <b class="{{ 'stat-good' if p.ours >= p.price + 0.04 else ('stat-bad' if p.ours < p.price - 0.04 else '') }}">{{ x.pct(p.ours) }}</b></span>
+      <span>Season <b class="{{ 'stat-good' if p.sea >= p.price + 0.03 else ('stat-bad' if p.sea < p.price - 0.04 else '') }}">{{ x.pct(p.sea) }}</b> <i class="dim">{{ p.n }}g</i></span><span>L10 <b>{{ (p.l10 * p.n10)|round|int }}/{{ p.n10 }}</b></span>
+      <span>Min <b>{{ p.min }}</b>{% if not p.steady %} <span class="stat-bad">&#9888;</span>{% endif %}</span><span class="sx-v v-{{ x.vclass(p.verdict) }}">{{ p.verdict }}</span>
+      <a href="p-{{ p.pid }}.html">Player page &rarr;</a>
+    </div>
+  </details>
+  {% endfor %}{% endfor %}
+</section>
+{% endfor %}
+<p class="lede" id="sxb-none" hidden>Nothing backed at this position tonight. Tap <b>Every spot</b> to see the rest.</p>
+{{ x.posjs('sxb') }}
+{% endblock %}
