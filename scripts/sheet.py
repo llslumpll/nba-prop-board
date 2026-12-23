@@ -11,7 +11,7 @@ his minutes, and a verdict:
   AVOID      the price is higher than both our model and his hit rate
 
 Soft spots (rank 1-5 = allows the most to that position) are checked for OVERS; tough spots (bottom 5) for UNDERS.
-Ranks: this season, per game allowed to guards / forwards / centers (same as the player pages' defense tiers).
+Ranks: this season, per game allowed to PG / SG / SF / PF / C (Dec 23: five positions via positions.py; was G/F/C).
 """
 from __future__ import annotations
 
