@@ -368,7 +368,8 @@ class Ctx:
     def for_player(self, player_id: int, opp: str, preds: list) -> dict | None:
         try:
             tonight = {p["stat"]: {"line": p.get("line"), "be_over": p.get("be_over"), "call": p.get("call"),
-                                   "proj": p.get("projected"),
+                                   "proj": p.get("projected"), "ch": p.get("chance"), "bm": p.get("blend_mean"),
+                                   "be": p.get("break_even"), "adj": [a.replace(" (pattern)", "").replace("OVER chance ", "overs on these lines hit ").replace(" pts", " pts less often" if "-" in a.split("pts")[0] else " pts more often").replace("-", "").replace("+", "") if a.startswith("OVER chance") else a.replace(" (pattern)", "") for a in (p.get("adj") or [])],
                                    # Dec 22 (user): Kalshi ladder rungs [r, bid, ask] for the "Line" picker in More filters
                                    "kl": [[q[0], q[1], q[2]] for q in (p.get("kladder") or []) if q and q[1] is not None and q[2] is not None]}
                        for p in preds if p.get("line") is not None}
