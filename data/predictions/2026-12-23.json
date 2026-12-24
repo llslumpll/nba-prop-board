@@ -2426,20 +2426,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.36,
+  "blend_mean": 19.61,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5479,
-  "close_at": "2026-12-23 14:42 UTC",
-  "close_line": 21.5,
+  "chance": 0.5382,
+  "close_at": "2026-12-24 03:05 UTC",
+  "close_line": 20.5,
   "close_mkt": null,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
@@ -2447,16 +2447,16 @@
    [
     15,
     0.8,
-    0.82
+    0.83
    ],
    [
     20,
-    0.56,
+    0.51,
     0.58
    ],
    [
     25,
-    0.31,
+    0.28,
     0.33
    ],
    [
@@ -2466,26 +2466,26 @@
    ]
   ],
   "label": "lean",
-  "line": 21.5,
+  "line": 20.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
-   "prizepicks": 21.5
+   "prizepicks": 20.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     19.5,
     0.5971,
-    0.4572
+    0.5075
    ],
    "prizepicks": [
-    21.5,
+    20.5,
     0.542,
     0.542
    ]
   },
-  "move": 2.0,
+  "move": 1.0,
   "move_dir": "against",
   "opp": "GSW",
   "out_ctx": [
@@ -2563,7 +2563,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 15,
+  "updates": 16,
   "var": 66.099,
   "why": "24.6 min (recent 25.6, +0.4 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.648 pts+reb+ast/min (94% this season's 0.624 over 24 games, 6% prior 0.833); context: home +1%, opponent defense +2%, shared production on LAC +2%; shot-zone matchup +1% (where he scores vs where GSW gives up points); calibration +0.0."
  },
@@ -4196,7 +4196,7 @@
   "why": "30.6 min (recent 31.3, \u22120.7 team-minutes adjustment with Kobe Brown, Tyrese Haliburton, Braden Smith out); \u00d7 0.131 rebounds/min (68% this season's 0.122 over 26 games, 32% prior 0.144); context: pace vs PHX \u22121%, road \u22121%, shared production on IND \u22121%; calibration -0.0; injury news: +0.6 with Braden Smith, Kobe Brown ruled out today (half of how he's actually played without them)."
  },
  "Ace Bailey|ast|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6069,
@@ -4217,7 +4217,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -4238,6 +4239,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -4253,6 +4257,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -4323,7 +4328,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -4334,7 +4339,7 @@
   "why": "30.6 min (recent 31.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.065 assists/min (86% this season's 0.063 over 30 games, 14% prior 0.078); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%; calibration +0.0."
  },
  "Ace Bailey|fg3m|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5673,
@@ -4355,7 +4360,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -4381,6 +4387,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -4396,6 +4405,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -4466,7 +4476,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -4477,7 +4487,7 @@
   "why": "30.6 min (recent 31.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.061 3-pointers made/min (91% this season's 0.059 over 30 games, 9% prior 0.068); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Ace Bailey|pa|401910178": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4498,11 +4508,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -4518,6 +4532,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 7.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -4584,7 +4599,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -4595,7 +4610,7 @@
   "why": "30.6 min (recent 31.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.548 pts+ast/min (91% this season's 0.537 over 30 games, 9% prior 0.575); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Ace Bailey|pra|401910178": {
-  "actual": null,
+  "actual": 26.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4616,7 +4631,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -4637,6 +4653,10 @@
   ],
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "kalshi": 6.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -4658,6 +4678,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 5.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -4724,7 +4745,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -4735,7 +4756,7 @@
   "why": "30.6 min (recent 31.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.719 pts+reb+ast/min (91% this season's 0.712 over 30 games, 9% prior 0.724); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Ace Bailey|pr|401910178": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -4756,11 +4777,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -4776,6 +4801,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 6.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -4842,7 +4868,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -4853,7 +4879,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.654 pts+reb/min (91% this season's 0.649 over 30 games, 9% prior 0.647); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Ace Bailey|pts|401910178": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -4876,7 +4902,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -4897,6 +4924,11 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "fanduel": 8.5,
+   "kalshi": 7.5,
+   "prizepicks": 8.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 13.5,
@@ -4924,6 +4956,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 8.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -4990,7 +5023,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -5001,7 +5034,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.484 points/min (86% this season's 0.474 over 30 games, 14% prior 0.497); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration -0.0."
  },
  "Ace Bailey|ra|401910178": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -5022,11 +5055,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -5042,6 +5079,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 2.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -5108,7 +5146,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -5119,7 +5157,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.235 reb+ast/min (79% this season's 0.238 over 30 games, 21% prior 0.227); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%."
  },
  "Ace Bailey|reb|401910178": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -5140,7 +5178,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -5166,6 +5205,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -5187,6 +5230,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 1.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -5253,7 +5297,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -19484,41 +19528,41 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5673,
-  "be_under": 0.4774,
+  "be_over": 0.5872,
+  "be_under": 0.4673,
   "best5": [],
-  "blend_mean": 1.94,
+  "blend_mean": 1.98,
   "blend_w": 0.25,
-  "break_even": 0.5673,
+  "break_even": 0.5872,
   "call": "OVER",
-  "chance": 0.5315,
-  "close_at": "2026-12-24 02:46 UTC",
+  "chance": 0.543,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.545,
+  "close_mkt": 0.56,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 22:25 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.54,
-    0.55
+    0.55,
+    0.57
    ],
    [
     4,
-    0.14,
+    0.12,
     0.17
    ],
    [
     6,
-    0.01,
-    0.05
+    0.02,
+    0.04
    ]
   ],
   "label": "lean",
@@ -19527,12 +19571,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.545,
+  "market_side": 0.56,
   "mkt": {
    "kalshi": [
     1.5,
-    0.5673,
-    0.4774
+    0.5872,
+    0.4673
    ]
   },
   "move": 0.0,
@@ -19589,7 +19633,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 13,
+  "updates": 14,
   "var": 2.504,
   "why": "17.0 min (recent 17.7); \u00d7 0.097 assists/min (81% this season's 0.099 over 22 games, 19% prior 0.090); context: home +1%, opponent defense +4%, shared production on LAC \u22125%; calibration +0.0."
  },
@@ -19701,7 +19745,7 @@
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5033,
+  "chance": 0.5032,
   "close_at": "2026-12-24 01:48 UTC",
   "close_line": 9.5,
   "close_mkt": null,
@@ -19710,7 +19754,7 @@
   "first_frozen_at": "2026-12-24 01:04 UTC",
   "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
@@ -19746,7 +19790,7 @@
   "player": "Baba Miller",
   "player_id": 5075626,
   "proj_min": 17.0,
-  "projected": 9.8,
+  "projected": 9.7,
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
@@ -19783,8 +19827,8 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 5,
-  "var": 35.119,
+  "updates": 6,
+  "var": 35.083,
   "why": "17.0 min (recent 17.7); \u00d7 0.540 pts+ast/min (88% this season's 0.532 over 22 games, 12% prior 0.569); context: home +1%, opponent defense +2%, shared production on LAC +1%; shot-zone matchup +1% (where he scores vs where GSW gives up points); calibration +0.0."
  },
  "Baba Miller|pra|401910186": {
@@ -19794,38 +19838,38 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.02,
+  "blend_mean": 15.06,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5236,
-  "close_at": "2026-12-24 02:53 UTC",
+  "call": "OVER",
+  "chance": 0.5266,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 14.5,
-  "close_mkt": 0.52,
+  "close_mkt": 0.55,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 21:56 UTC",
   "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     10,
-    0.74,
-    0.77
+    0.75,
+    0.8
    ],
    [
     15,
-    0.47,
-    0.49
+    0.53,
+    0.57
    ],
    [
     20,
-    0.2,
-    0.24
+    0.17,
+    0.27
    ]
   ],
   "label": "lean",
@@ -19835,12 +19879,12 @@
    "kalshi": 14.5,
    "prizepicks": 14.5
   },
-  "market_side": 0.52,
+  "market_side": 0.55,
   "mkt": {
    "kalshi": [
     14.5,
-    0.5075,
-    0.5474
+    0.5872,
+    0.4874
    ],
    "prizepicks": [
     14.5,
@@ -19914,7 +19958,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 29,
+  "updates": 30,
   "var": 56.345,
   "why": "17.0 min (recent 17.7); \u00d7 0.761 pts+reb+ast/min (88% this season's 0.754 over 22 games, 12% prior 0.765); context: home +1%, opponent defense +2%, shared production on LAC +2%; shot-zone matchup +1% (where he scores vs where GSW gives up points); calibration +0.0."
  },
@@ -30557,7 +30601,7 @@
   "why": "28.0 min (recent 29.4, \u22121.0 team-minutes adjustment with Nate Ament, Tyler Herro, Caris LeVert out, \u22120.4 blowout risk (market margin 10)); \u00d7 0.202 rebounds/min (72% this season's 0.226 over 31 games, 28% prior 0.135); context: home +1%; calibration -0.0; injury news: -0.3 with Nate Ament ruled out today (half of how he's actually played without him)."
  },
  "Brice Sensabaugh|fg3m|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6365,
@@ -30579,7 +30623,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -30610,6 +30655,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -30625,6 +30673,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -30701,7 +30750,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -30712,7 +30761,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.097 3-pointers made/min (91% this season's 0.099 over 30 games, 9% prior 0.092); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Brice Sensabaugh|pa|401910178": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30733,11 +30782,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -30753,6 +30806,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 5.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -30823,7 +30877,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -30834,7 +30888,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.666 pts+ast/min (91% this season's 0.669 over 30 games, 9% prior 0.671); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Brice Sensabaugh|pra|401910178": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30855,11 +30909,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -30875,6 +30933,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 7.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -30945,7 +31004,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -30956,7 +31015,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.843 pts+reb+ast/min (91% this season's 0.854 over 30 games, 9% prior 0.814); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Brice Sensabaugh|pr|401910178": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30977,11 +31036,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -30997,6 +31060,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 5.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -31067,7 +31131,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -31078,7 +31142,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.761 pts+reb/min (91% this season's 0.772 over 30 games, 9% prior 0.733); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Brice Sensabaugh|pts|401910178": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5555555555555556,
@@ -31099,7 +31163,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -31120,6 +31185,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 1.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -31147,6 +31217,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 4.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -31213,7 +31284,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -31224,7 +31295,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.585 points/min (86% this season's 0.588 over 30 games, 14% prior 0.590); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration -0.0."
  },
  "Brice Sensabaugh|ra|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -31245,11 +31316,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -31265,6 +31340,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 3.4,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -31331,7 +31407,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -31342,7 +31418,7 @@
   "why": "21.7 min (recent 22.6, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.254 reb+ast/min (79% this season's 0.266 over 30 games, 21% prior 0.224); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%."
  },
  "Brice Sensabaugh|reb|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -31363,7 +31439,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -31389,6 +31466,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -31410,6 +31491,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -31480,7 +31562,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -31495,35 +31577,35 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
-  "be_under": 0.5971,
+  "be_under": 0.6267,
   "best5": [],
-  "blend_mean": 1.54,
+  "blend_mean": 1.5,
   "blend_w": 0.25,
-  "break_even": 0.5971,
+  "break_even": 0.6267,
   "call": "UNDER",
-  "chance": 0.5761,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.5874,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.57,
+  "close_mkt": 0.585,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.42,
+    0.39,
     0.44
    ],
    [
     4,
     0.08,
-    0.09
+    0.1
    ]
   ],
   "label": "lean",
@@ -31532,12 +31614,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.57,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     1.5,
     0.4572,
-    0.5971
+    0.6267
    ]
   },
   "move": 0.0,
@@ -31606,44 +31688,44 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 19,
+  "updates": 20,
   "var": 2.094,
   "why": "21.7 min (recent 22.7, +0.3 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.066 assists/min (85% this season's 0.068 over 28 games, 15% prior 0.061); context: home +1%, opponent defense \u22121%, shared production on LAC \u22125%; calibration +0.0."
  },
  "Brook Lopez|fg3m|401910186": {
   "actual": null,
   "adj": [],
-  "anchor": "kalshi",
-  "be_over": 0.542,
-  "be_under": 0.542,
+  "anchor": null,
+  "be_over": 0.4975,
+  "be_under": 0.5474,
   "best5": [],
-  "blend_mean": 1.7,
+  "blend_mean": 1.69,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.5474,
   "call": "UNDER",
-  "chance": 0.5362,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.54,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.52,
+  "close_mkt": 0.525,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.77,
+    0.76,
     0.78
    ],
    [
     2,
     0.47,
-    0.49
+    0.48
    ],
    [
     3,
@@ -31652,36 +31734,30 @@
    ],
    [
     4,
-    0.09,
-    0.1
+    0.02,
+    0.11
    ],
    [
     5,
     0.04,
-    0.05
+    0.06
    ]
   ],
   "label": "lean",
   "line": 1.5,
-  "line_source": "prizepicks",
+  "line_source": "kalshi",
   "lines": {
-   "kalshi": 1.5,
-   "prizepicks": 1.5
+   "kalshi": 1.5
   },
-  "market_side": 0.52,
+  "market_side": 0.525,
   "mkt": {
    "kalshi": [
     1.5,
-    0.5075,
+    0.4975,
     0.5474
-   ],
-   "prizepicks": [
-    1.5,
-    0.542,
-    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "GSW",
   "out_ctx": [
@@ -31700,7 +31776,7 @@
   "proj_min": 21.7,
   "projected": 1.5,
   "role_gap": false,
-  "skip": "fg3m|prizepicks+kalshi|UNDER",
+  "skip": "fg3m|kalshi|UNDER",
   "snaps": {
    "10am": {
     "at": "2026-12-23 16:02 UTC",
@@ -31751,7 +31827,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks+kalshi",
+  "src_key": "kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "LAC",
@@ -31759,7 +31835,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 26,
+  "updates": 27,
   "var": 2.254,
   "why": "21.7 min (recent 22.7, +0.3 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.071 3-pointers made/min (90% this season's 0.073 over 28 games, 10% prior 0.059); context: home +1%, opponent defense \u22123%, shared production on LAC \u22121%; shot-zone matchup +2% (where he scores vs where GSW gives up points); calibration +0.0."
  },
@@ -32430,46 +32506,46 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6365,
-  "be_under": 0.4067,
+  "be_over": 0.6267,
+  "be_under": 0.4472,
   "best5": [],
-  "blend_mean": 4.51,
+  "blend_mean": 4.38,
   "blend_w": 0.25,
-  "break_even": 0.6365,
+  "break_even": 0.6267,
   "call": "OVER",
-  "chance": 0.6056,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.5867,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.615,
+  "close_mkt": 0.59,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 13:02 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.9,
-    0.92
+    0.87,
+    0.96
    ],
    [
     4,
-    0.61,
-    0.62
+    0.57,
+    0.61
    ],
    [
     6,
-    0.3,
+    0.28,
     0.31
    ],
    [
     8,
-    0.1,
-    0.11
+    0.07,
+    0.12
    ]
   ],
   "label": "lean",
@@ -32478,12 +32554,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.615,
+  "market_side": 0.59,
   "mkt": {
    "kalshi": [
     3.5,
-    0.6365,
-    0.4067
+    0.6267,
+    0.4472
    ]
   },
   "move": null,
@@ -32564,7 +32640,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 13,
+  "updates": 14,
   "var": 6.563,
   "why": "21.7 min (recent 22.7, +0.3 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.195 rebounds/min (70% this season's 0.204 over 28 games, 30% prior 0.180); context: home +1%, opponent defense \u22121%, shared production on LAC +5%; calibration -0.0."
  },
@@ -52922,51 +52998,51 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4269,
-  "be_under": 0.6168,
+  "be_over": 0.4572,
+  "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 6.99,
+  "blend_mean": 7.1,
   "blend_w": 0.25,
-  "break_even": 0.6168,
+  "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5997,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.5847,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 7.5,
-  "close_mkt": 0.595,
+  "close_mkt": 0.575,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     4,
-    0.89,
+    0.86,
     0.91
    ],
    [
     6,
-    0.69,
-    0.7
+    0.68,
+    0.71
    ],
    [
     8,
-    0.4,
-    0.41
+    0.41,
+    0.44
    ],
    [
     10,
-    0.19,
+    0.18,
     0.2
    ],
    [
     12,
-    0.05,
-    0.08
+    0.04,
+    0.09
    ]
   ],
   "label": "lean",
@@ -52975,12 +53051,12 @@
   "lines": {
    "kalshi": 7.5
   },
-  "market_side": 0.595,
+  "market_side": 0.575,
   "mkt": {
    "kalshi": [
     7.5,
-    0.4269,
-    0.6168
+    0.4572,
+    0.6069
    ]
   },
   "move": 0.0,
@@ -53049,7 +53125,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 24,
+  "updates": 25,
   "var": 7.812,
   "why": "31.4 min (recent 32.8, +0.4 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.216 assists/min (92% this season's 0.216 over 27 games, 8% prior 0.209); context: home +1%, shared production on LAC \u22125%; calibration +0.0."
  },
@@ -53459,39 +53535,39 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.83,
+  "blend_mean": 21.58,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5136,
-  "close_at": "2026-12-24 03:00 UTC",
-  "close_line": 20.5,
+  "chance": 0.5032,
+  "close_at": "2026-12-24 03:05 UTC",
+  "close_line": 21.5,
   "close_mkt": null,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 22.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 20.5,
+  "line": 21.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 20.5
+   "prizepicks": 21.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    20.5,
+    21.5,
     0.542,
     0.542
    ]
   },
-  "move": -2.0,
+  "move": -1.0,
   "move_dir": "against",
   "opp": "GSW",
   "out_ctx": [
@@ -53569,7 +53645,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 15,
+  "updates": 16,
   "var": 66.433,
   "why": "31.4 min (recent 32.8, +0.4 team-minutes adjustment with Isaiah Jackson, Keaton Wagler out); \u00d7 0.675 pts+reb/min (95% this season's 0.672 over 27 games, 5% prior 0.717); context: home +1%, opponent defense \u22121%, shared production on LAC +3%; shot-zone matchup +1% (where he scores vs where GSW gives up points)."
  },
@@ -81437,24 +81513,28 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4269,
-  "be_under": 0.6561,
-  "best5": [],
-  "best5_at": {},
-  "blend_mean": 12.77,
+  "be_over": 0.6757,
+  "be_under": 0.3965,
+  "best5": [
+   "combos:value"
+  ],
+  "best5_at": {
+   "combos:value": "2026-12-24 03:05:27 UTC"
+  },
+  "blend_mean": 12.58,
   "blend_w": 0.25,
-  "break_even": 0.6561,
-  "call": "UNDER",
-  "chance": 0.5863,
-  "close_at": "2026-12-24 03:00 UTC",
-  "close_line": 14.5,
-  "close_mkt": 0.615,
+  "break_even": 0.6757,
+  "call": "OVER",
+  "chance": 0.6512,
+  "close_at": "2026-12-24 03:05 UTC",
+  "close_line": 9.5,
+  "close_mkt": 0.64,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 22:31 UTC",
   "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
@@ -81462,35 +81542,30 @@
    [
     10,
     0.62,
-    0.67
+    0.66
    ],
    [
     15,
-    0.36,
-    0.41
-   ],
-   [
-    20,
-    0.13,
-    0.2
+    0.31,
+    0.38
    ]
   ],
   "label": "lean",
-  "line": 14.5,
+  "line": 9.5,
   "line_source": "kalshi",
   "lines": {
-   "kalshi": 14.5
+   "kalshi": 9.5
   },
-  "market_side": 0.615,
+  "market_side": 0.64,
   "mkt": {
    "kalshi": [
-    14.5,
-    0.4269,
-    0.6561
+    9.5,
+    0.6757,
+    0.3965
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -5.0,
+  "move_dir": "against",
   "opp": "GSW",
   "out_ctx": [
    "Bradley Beal",
@@ -81547,7 +81622,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 27,
+  "updates": 28,
   "var": 61.063,
   "why": "20.6 min (recent 15.7; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.657 pts+reb+ast/min (93% this season's 0.670 over 21 games, 7% prior 0.652); context: home +1%, opponent defense \u22121%, shared production on LAC +2%; shot-zone matchup +1% (where he scores vs where GSW gives up points); calibration +0.0."
  },
@@ -81688,35 +81763,40 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.3965,
-  "be_under": 0.7147,
+  "be_under": 0.705,
   "best5": [],
-  "blend_mean": 3.19,
+  "blend_mean": 3.22,
   "blend_w": 0.25,
-  "break_even": 0.7147,
+  "break_even": 0.705,
   "call": "UNDER",
-  "chance": 0.6231,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.6194,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.66,
+  "close_mkt": 0.655,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 21:35 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
+    2,
+    0.65,
+    0.75
+   ],
+   [
     4,
-    0.3,
+    0.31,
     0.38
    ],
    [
     6,
-    0.06,
-    0.13
+    0.04,
+    0.12
    ],
    [
     8,
@@ -81730,12 +81810,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.66,
+  "market_side": 0.655,
   "mkt": {
    "kalshi": [
     3.5,
     0.3965,
-    0.7147
+    0.705
    ]
   },
   "move": 0.0,
@@ -81804,7 +81884,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 23,
+  "updates": 24,
   "var": 7.459,
   "why": "20.6 min (recent 15.7; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.182 rebounds/min (78% this season's 0.204 over 21 games, 22% prior 0.131); context: home +1%, opponent defense \u22121%, shared production on LAC +5%; calibration -0.0."
  },
@@ -83499,23 +83579,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6757,
+  "be_over": 0.6855,
   "be_under": 0.3659,
   "best5": [],
-  "blend_mean": 2.59,
+  "blend_mean": 2.61,
   "blend_w": 0.25,
-  "break_even": 0.6757,
+  "break_even": 0.6855,
   "call": "OVER",
-  "chance": 0.6557,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.6595,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.655,
+  "close_mkt": 0.66,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
@@ -83523,7 +83603,7 @@
    [
     2,
     0.65,
-    0.66
+    0.67
    ],
    [
     4,
@@ -83532,7 +83612,7 @@
    ],
    [
     6,
-    0.03,
+    0.02,
     0.05
    ]
   ],
@@ -83542,11 +83622,11 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.655,
+  "market_side": 0.66,
   "mkt": {
    "kalshi": [
     1.5,
-    0.6757,
+    0.6855,
     0.3659
    ]
   },
@@ -83616,49 +83696,49 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 21,
-  "var": 4.157,
+  "updates": 22,
+  "var": 4.153,
   "why": "23.8 min (recent 24.1, \u22120.3 team-minutes adjustment with Draymond Green, De'Anthony Melton out); \u00d7 0.105 assists/min (84% this season's 0.102 over 26 games, 16% prior 0.109); context: road \u22121%, rest \u22122%, opponent defense +2%, shared production on GSW +2%; calibration +0.0."
  },
  "Gui Santos|fg3m|401910186": {
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6757,
-  "be_under": 0.3659,
+  "be_over": 0.6659,
+  "be_under": 0.3761,
   "best5": [
    "fg3m:best5"
   ],
   "best5_at": {
    "fg3m:best5": "2026-12-24 00:51:09 UTC"
   },
-  "blend_mean": 1.16,
+  "blend_mean": 1.13,
   "blend_w": 0.25,
-  "break_even": 0.6757,
+  "break_even": 0.6659,
   "call": "OVER",
-  "chance": 0.6468,
-  "close_at": "2026-12-24 02:27 UTC",
+  "chance": 0.6392,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 0.5,
-  "close_mkt": 0.655,
+  "close_mkt": 0.645,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 0.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:27 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.65,
-    0.66
+    0.64,
+    0.65
    ],
    [
     2,
     0.3,
-    0.32
+    0.31
    ],
    [
     3,
@@ -83667,13 +83747,13 @@
    ],
    [
     4,
-    0.03,
-    0.04
+    0.02,
+    0.05
    ],
    [
     5,
     0.01,
-    0.02
+    0.04
    ]
   ],
   "label": "lean",
@@ -83682,12 +83762,12 @@
   "lines": {
    "kalshi": 0.5
   },
-  "market_side": 0.655,
+  "market_side": 0.645,
   "mkt": {
    "kalshi": [
     0.5,
-    0.6757,
-    0.3659
+    0.6659,
+    0.3761
    ]
   },
   "move": 0.0,
@@ -83762,8 +83842,8 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
-  "var": 1.328,
+  "updates": 4,
+  "var": 1.329,
   "why": "23.8 min (recent 24.1, \u22120.3 team-minutes adjustment with Draymond Green, De'Anthony Melton out); \u00d7 0.048 3-pointers made/min (90% this season's 0.046 over 26 games, 10% prior 0.053); context: road \u22121%, rest \u22122%, opponent defense +1%, shared production on GSW \u22123%; calibration +0.0."
  },
  "Gui Santos|pa|401910186": {
@@ -83894,62 +83974,62 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 15.76,
+  "blend_mean": 16.52,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5142,
-  "close_at": "2026-12-24 02:14 UTC",
-  "close_line": 15.5,
+  "chance": 0.5008,
+  "close_at": "2026-12-24 03:05 UTC",
+  "close_line": 16.5,
   "close_mkt": null,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 16.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:14 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
   "kladder": [
    [
     10,
-    0.84,
+    0.83,
     0.87
    ],
    [
     15,
-    0.58,
+    0.57,
     0.59
    ],
    [
     20,
-    0.32,
+    0.29,
     0.33
    ]
   ],
   "label": "lean",
-  "line": 15.5,
+  "line": 16.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
-   "prizepicks": 15.5
+   "prizepicks": 16.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     14.5,
     0.6069,
-    0.4371
+    0.4472
    ],
    "prizepicks": [
-    15.5,
+    16.5,
     0.542,
     0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "LAC",
   "out_ctx": [
    "Bradley Beal",
@@ -84026,9 +84106,9 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 13,
-  "var": 50.752,
-  "why": "23.8 min (recent 24.1, \u22120.3 team-minutes adjustment with Draymond Green, De'Anthony Melton out); \u00d7 0.704 pts+reb+ast/min (90% this season's 0.696 over 26 games, 10% prior 0.730); context: road \u22121%, rest \u22122%, opponent defense +2%, shared production on GSW \u22122%; shot-zone matchup +3% (where he scores vs where LAC gives up points)."
+  "updates": 14,
+  "var": 50.783,
+  "why": "23.8 min (recent 24.1, \u22120.3 team-minutes adjustment with Draymond Green, De'Anthony Melton out); \u00d7 0.704 pts+reb+ast/min (90% this season's 0.696 over 26 games, 10% prior 0.730); context: road \u22121%, rest \u22122%, opponent defense +2%, shared production on GSW \u22122%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0."
  },
  "Gui Santos|pr|401910186": {
   "actual": null,
@@ -94745,7 +94825,7 @@
   "why": "23.0 min (recent 23.7, \u22120.8 team-minutes adjustment with Scottie Barnes out); \u00d7 0.287 rebounds/min (68% this season's 0.280 over 25 games, 32% prior 0.300); context: road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on TOR +6%; calibration -0.0; listed Day-To-Day."
  },
  "Jalen Brunson|ast|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5971,
@@ -94766,7 +94846,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -94792,6 +94873,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -94807,6 +94891,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -94877,7 +94962,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -94888,7 +94973,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.176 assists/min (85% this season's 0.171 over 28 games, 15% prior 0.190); context: home +1%, shared production on NYK \u22123%; calibration +0.0; injury news: -0.9 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Jalen Brunson|fg3m|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4774,
@@ -94909,7 +94994,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:11 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -94940,6 +95026,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -94955,6 +95044,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95025,7 +95115,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95036,7 +95126,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.070 3-pointers made/min (90% this season's 0.069 over 28 games, 10% prior 0.071); context: home +1%, opponent defense +1%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0; injury news: +0.2 with Tyler Nickel ruled out today (half of how he's actually"
  },
  "Jalen Brunson|pa|401910178": {
-  "actual": null,
+  "actual": 36.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -95057,11 +95147,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 33.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 33.5
@@ -95077,6 +95171,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 5.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95147,7 +95242,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95158,7 +95253,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.897 pts+ast/min (90% this season's 0.891 over 28 games, 10% prior 0.897); context: home +1%, opponent defense +1%, shared production on NYK +1%; calibration +0.0; injury news: -1.7 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Jalen Brunson|pra|401910178": {
-  "actual": null,
+  "actual": 38.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -95179,7 +95274,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -95200,6 +95296,10 @@
   ],
   "label": "lean",
   "line": 36.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -95221,6 +95321,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 4.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95291,7 +95392,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95302,7 +95403,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.981 pts+reb+ast/min (90% this season's 0.973 over 28 games, 10% prior 0.993); context: home +1%; injury news: -1.5 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Jalen Brunson|pr|401910178": {
-  "actual": null,
+  "actual": 31.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -95323,11 +95424,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 30.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 30.5
@@ -95343,6 +95448,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 2.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95413,7 +95519,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95424,7 +95530,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.806 pts+reb/min (90% this season's 0.801 over 28 games, 10% prior 0.804); context: home +1%, shared production on NYK +1%; injury news: -0.6 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Jalen Brunson|pts|401910178": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5652173913043478,
@@ -95445,7 +95551,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -95471,6 +95578,11 @@
   ],
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 4.5,
+   "prizepicks": 1.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 26.5,
@@ -95498,6 +95610,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 3.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95568,7 +95681,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95579,7 +95692,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.721 points/min (85% this season's 0.720 over 28 games, 15% prior 0.707); context: home +1%, opponent defense +1%, shared production on NYK +1%; calibration -0.0; injury news: -0.8 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Jalen Brunson|ra|401910178": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -95600,11 +95713,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:45 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -95620,6 +95737,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.0,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -95686,7 +95804,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -95697,7 +95815,7 @@
   "why": "35.5 min (recent 36.5, \u22121.1 team-minutes adjustment with Landry Shamet out); \u00d7 0.263 reb+ast/min (78% this season's 0.253 over 28 games, 22% prior 0.286); context: home +1%, opponent defense \u22121%, shared production on NYK \u22124%."
  },
  "Jalen Brunson|reb|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3659,
@@ -95718,7 +95836,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:11 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -95739,6 +95858,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -95754,6 +95876,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -95824,7 +95947,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -103848,7 +103971,7 @@
   "why": "29.2 min (recent 29.9, +0.5 team-minutes adjustment with Alex Caruso, Ajay Mitchell, Jaylin Williams out, \u22121.2 back-to-back); \u00d7 0.103 rebounds/min (83% this season's 0.101 over 29 games, 17% prior 0.117); context: pace vs NOP +1%, road \u22121%, rest \u22122%, opponent defense \u22123%; calibration -0.0."
  },
  "Jaren Jackson Jr.|ast|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -103869,7 +103992,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -103885,6 +104009,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -103906,6 +104034,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -103976,7 +104105,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -103987,7 +104116,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.075 assists/min (76% this season's 0.074 over 8 games, 24% prior 0.069); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%; calibration +0.0."
  },
  "Jaren Jackson Jr.|fg3m|401910178": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6855,
@@ -104013,7 +104142,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -104044,6 +104174,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -104059,6 +104192,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -104135,7 +104269,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104146,7 +104280,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.044 3-pointers made/min (84% this season's 0.046 over 8 games, 16% prior 0.060); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Jaren Jackson Jr.|pa|401910178": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104167,11 +104301,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -104187,6 +104325,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 6.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -104257,7 +104396,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104268,7 +104407,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.739 pts+ast/min (84% this season's 0.743 over 8 games, 16% prior 0.723); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22124% (where he scores vs where NYK gives up points); calibration +0.1."
  },
  "Jaren Jackson Jr.|pra|401910178": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -104289,7 +104428,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -104300,6 +104440,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -104321,6 +104465,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 5.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -104391,7 +104536,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104402,7 +104547,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.930 pts+reb+ast/min (84% this season's 0.937 over 8 games, 16% prior 0.912); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22124% (where he scores vs where NYK gives up points)."
  },
  "Jaren Jackson Jr.|pr|401910178": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104423,11 +104568,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -104443,6 +104592,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 5.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -104509,7 +104659,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104520,7 +104670,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.855 pts+reb/min (84% this season's 0.863 over 8 games, 16% prior 0.843); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22124% (where he scores vs where NYK gives up points)."
  },
  "Jaren Jackson Jr.|pts|401910178": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5238095238095238,
@@ -104541,7 +104691,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -104562,6 +104713,11 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "fanduel": 5.5,
+   "kalshi": 6.5,
+   "prizepicks": 5.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 13.5,
@@ -104589,6 +104745,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 5.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -104655,7 +104812,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104666,7 +104823,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.662 points/min (76% this season's 0.669 over 8 games, 24% prior 0.654); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22124% (where he scores vs where NYK gives up points)."
  },
  "Jaren Jackson Jr.|ra|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104687,11 +104844,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -104707,6 +104868,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -104773,7 +104935,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -104784,7 +104946,7 @@
   "why": "22.4 min (recent 23.4, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.265 reb+ast/min (67% this season's 0.269 over 8 games, 33% prior 0.259); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%."
  },
  "Jaren Jackson Jr.|reb|401910178": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104805,7 +104967,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -104831,6 +104994,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -104852,6 +105019,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.8,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -104918,7 +105086,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -105920,7 +106088,7 @@
   "why": "28.9 min (recent 29.6, \u22120.7 team-minutes adjustment with Jaylon Tyson out); \u00d7 0.304 rebounds/min (69% this season's 0.295 over 27 games, 31% prior 0.325); context: road \u22121%, opponent defense +3%, shared production on CLE \u22122%; calibration -0.0; injury news: +0.6 with Jaylon Tyson, Norchad Omier, Zack Austin ruled out today (half of how he's actually played without them)."
  },
  "Jaxson Hayes|pa|401910178": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -105941,11 +106109,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -105961,6 +106133,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.8,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -106027,7 +106200,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -106038,7 +106211,7 @@
   "why": "22.6 min (recent 23.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.496 pts+ast/min (95% this season's 0.497 over 26 games, 5% prior 0.457); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Jaxson Hayes|pra|401910178": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -106059,11 +106232,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -106079,6 +106256,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 1.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -106149,7 +106327,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -106160,7 +106338,7 @@
   "why": "22.6 min (recent 23.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.763 pts+reb+ast/min (95% this season's 0.769 over 26 games, 5% prior 0.698); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points)."
  },
  "Jaxson Hayes|pr|401910178": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -106181,11 +106359,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -106201,6 +106383,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 2.5,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -106271,7 +106454,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -106282,7 +106465,7 @@
   "why": "22.6 min (recent 23.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.690 pts+reb/min (95% this season's 0.693 over 26 games, 5% prior 0.644); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points)."
  },
  "Jaxson Hayes|pts|401910178": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5327102803738317,
@@ -106303,7 +106486,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -106324,6 +106508,11 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "fanduel": 3.5,
+   "kalshi": 1.5,
+   "prizepicks": 3.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 7.5,
@@ -106351,6 +106540,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 2.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -106417,7 +106607,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -106428,7 +106618,7 @@
   "why": "22.6 min (recent 23.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.423 points/min (91% this season's 0.420 over 26 games, 9% prior 0.402); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points); calibration -0.0."
  },
  "Jaxson Hayes|ra|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -106449,11 +106639,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -106469,6 +106663,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -106535,7 +106730,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -106546,7 +106741,7 @@
   "why": "22.6 min (recent 23.6, \u22121.0 team-minutes adjustment with Darryn Peterson out); \u00d7 0.337 reb+ast/min (87% this season's 0.349 over 26 games, 13% prior 0.296); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%."
  },
  "Jaxson Hayes|reb|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -106567,7 +106762,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -106593,6 +106789,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -106614,6 +106814,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 0.3,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -106684,7 +106885,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118241,7 +118442,7 @@
   "why": "30.2 min (recent 30.9, \u22120.6 team-minutes adjustment with Noa Essengue, Jalen Smith, Patrick Williams out); \u00d7 0.237 rebounds/min (69% this season's 0.230 over 27 games, 31% prior 0.244); context: pace vs MIA +1%, road \u22121%, opponent defense +1%, shared production on CHI +6%; calibration -0.0; injury news: +0.5 with Patrick Williams, Noa Essengue ruled out today (half of how he's actually played with"
  },
  "Josh Hart|ast|401910178": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118262,7 +118463,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -118288,6 +118490,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -118309,6 +118515,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 5.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -118379,7 +118586,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118390,7 +118597,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.148 assists/min (83% this season's 0.147 over 24 games, 17% prior 0.154); context: home +1%, shared production on NYK \u22123%; calibration +0.0; injury news: -0.8 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|fg3m|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -118411,7 +118618,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -118442,6 +118650,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -118463,6 +118675,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -118533,7 +118746,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118544,7 +118757,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.048 3-pointers made/min (89% this season's 0.048 over 24 games, 11% prior 0.044); context: home +1%, opponent defense +1%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0; injury news: -0.5 with Tyler Nickel ruled out today (half of how he's actually"
  },
  "Josh Hart|pa|401910178": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118565,11 +118778,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -118585,6 +118802,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 9.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -118655,7 +118873,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118666,7 +118884,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.433 pts+ast/min (89% this season's 0.404 over 24 games, 11% prior 0.549); context: home +1%, opponent defense +1%; calibration +0.0; injury news: -3.2 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|pra|401910178": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118688,7 +118906,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -118714,6 +118933,10 @@
   ],
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -118735,6 +118958,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 9.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -118805,7 +119029,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118816,7 +119040,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.644 pts+reb+ast/min (89% this season's 0.611 over 24 games, 11% prior 0.784); context: home +1%, shared production on NYK \u22122%; injury news: -3.5 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|pr|401910178": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118837,11 +119061,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -118857,6 +119085,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 4.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -118927,7 +119156,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -118938,7 +119167,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.496 pts+reb/min (89% this season's 0.464 over 24 games, 11% prior 0.629); context: home +1%, shared production on NYK \u22121%; injury news: -2.7 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|pts|401910178": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -118960,7 +119189,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -118986,6 +119216,11 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 10.5,
@@ -119013,6 +119248,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 3.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -119083,7 +119319,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -119094,7 +119330,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.292 points/min (83% this season's 0.257 over 24 games, 17% prior 0.395); context: home +1%, opponent defense +1%, shared production on NYK +1%; calibration -0.0; injury news: -2.5 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|ra|401910178": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -119115,11 +119351,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -119135,6 +119375,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 5.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -119205,7 +119446,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -119216,7 +119457,7 @@
   "why": "32.2 min (recent 32.8, \u22120.5 team-minutes adjustment with Landry Shamet out); \u00d7 0.363 reb+ast/min (75% this season's 0.354 over 24 games, 25% prior 0.389); context: home +1%, opponent defense \u22121%, shared production on NYK \u22124%; injury news: -1.0 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Josh Hart|reb|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -119237,6 +119478,7 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
+  "graded_at": "2026-12-24 03:05 UTC",
   "hit": null,
   "home": true,
   "kladder": [
@@ -119268,6 +119510,10 @@
   ],
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -119289,6 +119535,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 0.5,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -119359,7 +119606,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "push",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -122631,7 +122878,7 @@
   "why": "29.7 min (recent 30.7, \u22120.5 team-minutes adjustment, \u22120.5 blowout risk (market margin 12)); \u00d7 0.193 rebounds/min (83% this season's 0.188 over 29 games, 17% prior 0.207); context: pace vs SAS \u22121%, home +1%, shared production on BKN +1%; calibration -0.0; injury news: +0.1 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Jusuf Nurkic|ast|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3863,
@@ -122652,7 +122899,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -122678,6 +122926,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -122693,6 +122944,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -122763,7 +123015,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -122774,7 +123026,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.254 assists/min (69% this season's 0.322 over 11 games, 31% prior 0.144); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%; calibration +0.0."
  },
  "Jusuf Nurkic|fg3m|401910178": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3863,
@@ -122795,7 +123047,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -122821,6 +123074,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -122836,6 +123092,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.5,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -122906,7 +123163,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -122917,7 +123174,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.025 3-pointers made/min (79% this season's 0.025 over 11 games, 21% prior 0.026); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Jusuf Nurkic|pa|401910178": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -122938,11 +123195,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:56 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -122958,6 +123219,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 0.5,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123028,7 +123290,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123039,7 +123301,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.624 pts+ast/min (79% this season's 0.657 over 11 games, 21% prior 0.570); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points); calibration +0.1."
  },
  "Jusuf Nurkic|pra|401910178": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [
    "no stake yet: picks like this are 1314/2544 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -123062,7 +123324,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -123083,6 +123346,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -123104,6 +123371,7 @@
   "move": -1.5,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 6.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123174,7 +123442,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123185,7 +123453,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 1.018 pts+reb+ast/min (79% this season's 1.055 over 11 games, 21% prior 0.942); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points)."
  },
  "Jusuf Nurkic|pr|401910178": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -123206,11 +123474,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -123226,6 +123498,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 7.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123296,7 +123569,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123307,7 +123580,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.751 pts+reb/min (79% this season's 0.733 over 11 games, 21% prior 0.798); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points)."
  },
  "Jusuf Nurkic|pts|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5454545454545454,
@@ -123328,7 +123601,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -123349,6 +123623,11 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 6.5,
@@ -123376,6 +123655,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -123442,7 +123722,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123453,7 +123733,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.364 points/min (69% this season's 0.335 over 11 games, 31% prior 0.426); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on UTA \u22121%; shot-zone matchup \u22125% (where he scores vs where NYK gives up points)."
  },
  "Jusuf Nurkic|ra|401910178": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -123474,11 +123754,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -123494,6 +123778,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 5.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123564,7 +123849,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123575,7 +123860,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.629 reb+ast/min (58% this season's 0.720 over 11 games, 42% prior 0.515); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%."
  },
  "Jusuf Nurkic|reb|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -123596,7 +123881,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -123627,6 +123913,10 @@
   ],
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -123648,6 +123938,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 6.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123718,7 +124009,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123729,7 +124020,7 @@
   "why": "21.9 min (recent 22.6, \u22120.7 team-minutes adjustment with Darryn Peterson out); \u00d7 0.388 rebounds/min (48% this season's 0.398 over 11 games, 52% prior 0.372); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%; calibration -0.0."
  },
  "Karl-Anthony Towns|ast|401910178": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5474,
@@ -123750,7 +124041,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -123776,6 +124068,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -123791,6 +124086,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -123861,7 +124157,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -123872,7 +124168,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.118 assists/min (84% this season's 0.125 over 27 games, 16% prior 0.093); context: home +1%, opponent defense +1%, shared production on NYK \u22123%; calibration +0.0."
  },
  "Karl-Anthony Towns|fg3m|401910178": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5673,
@@ -123898,7 +124194,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -123929,6 +124226,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -123944,6 +124244,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124014,7 +124315,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124025,7 +124326,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.054 3-pointers made/min (90% this season's 0.055 over 27 games, 10% prior 0.049); context: home +1%, opponent defense \u22123%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0; injury news: +0.4 with Tyler Nickel ruled out today (half of how he's actually"
  },
  "Karl-Anthony Towns|pa|401910178": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -124046,11 +124347,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 25.5
@@ -124066,6 +124371,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 2.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124136,7 +124442,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124147,7 +124453,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.766 pts+ast/min (90% this season's 0.775 over 27 games, 10% prior 0.734); context: home +1%, opponent defense \u22121%, shared production on NYK +1%; calibration +0.0; injury news: +2.1 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Karl-Anthony Towns|pra|401910178": {
-  "actual": null,
+  "actual": 40.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -124168,7 +124474,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -124189,6 +124496,10 @@
   ],
   "label": "lean",
   "line": 38.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 39.5,
@@ -124210,6 +124521,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 1.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124280,7 +124592,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124291,7 +124603,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 1.167 pts+reb+ast/min (90% this season's 1.183 over 27 games, 10% prior 1.102); context: home +1%, opponent defense \u22121%, shared production on NYK \u22121%; injury news: +3.2 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Karl-Anthony Towns|pr|401910178": {
-  "actual": null,
+  "actual": 37.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -124312,11 +124624,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 34.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 34.5
@@ -124332,6 +124648,7 @@
   "move": -2.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 1.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124402,7 +124719,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124413,7 +124730,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 1.047 pts+reb/min (90% this season's 1.057 over 27 games, 10% prior 1.010); context: home +1%, opponent defense \u22121%, shared production on NYK \u22121%; injury news: +3.3 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Karl-Anthony Towns|pts|401910178": {
-  "actual": null,
+  "actual": 22.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -124434,7 +124751,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -124465,6 +124783,11 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "kalshi": 2.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 23.5,
@@ -124492,6 +124815,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124562,7 +124886,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124573,7 +124897,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.646 points/min (84% this season's 0.649 over 27 games, 16% prior 0.641); context: home +1%, opponent defense \u22122%, shared production on NYK +1%; calibration -0.0; injury news: +2.1 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Karl-Anthony Towns|ra|401910178": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -124594,11 +124918,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 16.5
@@ -124614,6 +124942,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 0.5,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124684,7 +125013,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -124695,7 +125024,7 @@
   "why": "33.4 min (recent 34.0, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.512 reb+ast/min (77% this season's 0.533 over 27 games, 23% prior 0.461); context: home +1%, shared production on NYK \u22124%; injury news: +1.1 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Karl-Anthony Towns|reb|401910178": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -124716,7 +125045,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -124752,6 +125082,10 @@
   ],
   "label": "lean",
   "line": 13.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 13.5,
@@ -124773,6 +125107,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -124843,7 +125178,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -132353,7 +132688,7 @@
   "why": "23.0 min (recent 22.7); \u00d7 0.177 rebounds/min (60% this season's 0.190 over 9 games, 40% prior 0.163); context: pace vs CHA \u22122%, home +1%, shared production on ORL +3%; calibration -0.0."
  },
  "Keyonte George|ast|401910178": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -132374,7 +132709,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -132405,6 +132741,10 @@
   ],
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "kalshi": 9.5,
+   "prizepicks": 10.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -132426,6 +132766,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 11.0,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -132496,7 +132837,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -132507,7 +132848,7 @@
   "why": "33.2 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.195 assists/min (85% this season's 0.197 over 29 games, 15% prior 0.176); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%; calibration +0.0."
  },
  "Keyonte George|fg3m|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -132529,7 +132870,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -132560,6 +132902,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -132575,6 +132920,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 1.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -132647,7 +132993,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -132658,7 +133004,7 @@
   "why": "33.2 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.069 3-pointers made/min (91% this season's 0.068 over 29 games, 9% prior 0.076); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Keyonte George|pa|401910178": {
-  "actual": null,
+  "actual": 34.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -132679,11 +133025,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:31 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 25.5
@@ -132699,6 +133049,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 8.8,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -132765,7 +133116,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -132776,7 +133127,7 @@
   "why": "33.2 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.810 pts+ast/min (91% this season's 0.799 over 29 games, 9% prior 0.799); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Keyonte George|pra|401910178": {
-  "actual": null,
+  "actual": 40.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -132797,7 +133148,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -132818,6 +133170,10 @@
   ],
   "label": "lean",
   "line": 29.5,
+  "line_errs": {
+   "kalshi": 10.5,
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -132839,6 +133195,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "NYK",
+  "our_err": 11.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -132909,7 +133266,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -132920,7 +133277,7 @@
   "why": "33.2 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.922 pts+reb+ast/min (91% this season's 0.909 over 29 games, 9% prior 0.917); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Keyonte George|pr|401910178": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -132941,11 +133298,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 21.5
@@ -132961,6 +133322,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -133027,7 +133389,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -133038,7 +133400,7 @@
   "why": "33.3 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.726 pts+reb/min (91% this season's 0.712 over 29 games, 9% prior 0.741); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Keyonte George|pts|401910178": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5327102803738317,
@@ -133059,7 +133421,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -133085,6 +133448,11 @@
   ],
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "kalshi": 2.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 17.5,
@@ -133112,6 +133480,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 2.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -133178,7 +133547,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -133189,7 +133558,7 @@
   "why": "33.3 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.615 points/min (85% this season's 0.602 over 29 games, 15% prior 0.623); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration -0.0."
  },
  "Keyonte George|ra|401910178": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -133210,11 +133579,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 12.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -133230,6 +133603,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 13.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -133300,7 +133674,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -133311,7 +133685,7 @@
   "why": "33.2 min (recent 34.4, \u22121.2 team-minutes adjustment with Darryn Peterson out); \u00d7 0.306 reb+ast/min (78% this season's 0.307 over 29 games, 22% prior 0.294); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%."
  },
  "Keyonte George|reb|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -133332,7 +133706,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -133358,6 +133733,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -133379,6 +133758,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 2.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -133449,7 +133829,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -142786,7 +143166,7 @@
   "why": "31.4 min (recent 32.3, \u22120.5 team-minutes adjustment with Joan Beringer, Terrence Shannon Jr. out, \u22120.4 blowout risk (market margin 10)); \u00d7 0.152 rebounds/min (79% this season's 0.146 over 23 games, 21% prior 0.163); context: road \u22121%, opponent defense +1%, shared production on MIN \u22122%; calibration -0.0; injury news: +0.1 with Terrence Shannon Jr., Johni Broome ruled out today (half of how he's act"
  },
  "Lauri Markkanen|ast|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5772,
@@ -142808,7 +143188,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -142829,6 +143210,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -142844,6 +143228,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.8,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -142914,7 +143299,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -142925,7 +143310,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.061 assists/min (74% this season's 0.059 over 14 games, 26% prior 0.063); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%; calibration +0.0."
  },
  "Lauri Markkanen|fg3m|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6069,
@@ -142947,7 +143332,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:20 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -142978,6 +143364,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 4.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -142993,6 +143382,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 4.0,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143061,7 +143451,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143072,7 +143462,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.101 3-pointers made/min (82% this season's 0.107 over 14 games, 18% prior 0.078); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +2%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Lauri Markkanen|pa|401910178": {
-  "actual": null,
+  "actual": 31.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -143093,11 +143483,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 20.5
@@ -143113,6 +143507,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 11.4,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143179,7 +143574,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143190,7 +143585,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.671 pts+ast/min (82% this season's 0.628 over 14 games, 18% prior 0.737); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points); calibration +0.1."
  },
  "Lauri Markkanen|pra|401910178": {
-  "actual": null,
+  "actual": 36.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -143211,7 +143606,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:52 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -143237,6 +143633,10 @@
   ],
   "label": "lean",
   "line": 26.5,
+  "line_errs": {
+   "kalshi": 11.5,
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -143258,6 +143658,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 10.4,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143324,7 +143725,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143335,7 +143736,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.872 pts+reb+ast/min (82% this season's 0.834 over 14 games, 18% prior 0.934); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Lauri Markkanen|pr|401910178": {
-  "actual": null,
+  "actual": 35.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -143356,11 +143757,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:52 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 24.5
@@ -143376,6 +143781,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "NYK",
+  "our_err": 11.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143442,7 +143848,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143453,7 +143859,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.810 pts+reb/min (82% this season's 0.775 over 14 games, 18% prior 0.871); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Lauri Markkanen|pts|401910178": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -143476,7 +143882,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -143507,6 +143914,11 @@
   ],
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "fanduel": 11.5,
+   "kalshi": 10.5,
+   "prizepicks": 11.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 18.5,
@@ -143534,6 +143946,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 12.0,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143600,7 +144013,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143611,7 +144024,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.617 points/min (74% this season's 0.569 over 14 games, 26% prior 0.674); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22121%; shot-zone matchup \u22123% (where he scores vs where NYK gives up points)."
  },
  "Lauri Markkanen|ra|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -143632,11 +144045,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.0
@@ -143652,6 +144069,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.8,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143718,7 +144136,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -143729,7 +144147,7 @@
   "why": "30.5 min (recent 31.6, \u22121.1 team-minutes adjustment with Darryn Peterson out); \u00d7 0.261 reb+ast/min (64% this season's 0.265 over 14 games, 36% prior 0.259); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%."
  },
  "Lauri Markkanen|reb|401910178": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -143750,7 +144168,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -143781,6 +144200,10 @@
   ],
   "label": "lean",
   "line": 6.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -143802,6 +144225,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -143868,7 +144292,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -149199,45 +149623,45 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4067,
-  "be_under": 0.6365,
+  "be_over": 0.6365,
+  "be_under": 0.4168,
   "best5": [],
-  "blend_mean": 2.24,
+  "blend_mean": 2.34,
   "blend_w": 0.25,
   "break_even": 0.6365,
-  "call": "UNDER",
-  "chance": 0.6367,
-  "close_at": "2026-12-24 02:27 UTC",
-  "close_line": 2.5,
-  "close_mkt": 0.615,
+  "call": "OVER",
+  "chance": 0.5817,
+  "close_at": "2026-12-24 03:05 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.61,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     1,
-    0.85,
-    0.87
+    0.84,
+    0.88
    ],
    [
     2,
-    0.61,
-    0.63
+    0.6,
+    0.62
    ],
    [
     3,
-    0.38,
+    0.37,
     0.39
    ],
    [
     4,
-    0.19,
+    0.18,
     0.21
    ],
    [
@@ -149247,21 +149671,21 @@
    ]
   ],
   "label": "lean",
-  "line": 2.5,
+  "line": 1.5,
   "line_source": "kalshi",
   "lines": {
-   "kalshi": 2.5
+   "kalshi": 1.5
   },
-  "market_side": 0.615,
+  "market_side": 0.61,
   "mkt": {
    "kalshi": [
-    2.5,
-    0.4067,
-    0.6365
+    1.5,
+    0.6365,
+    0.4168
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "GSW",
   "out_ctx": [
    "Bradley Beal",
@@ -149279,7 +149703,7 @@
   "proj_min": 22.7,
   "projected": 1.9,
   "role_gap": false,
-  "skip": "fg3m|kalshi|UNDER",
+  "skip": null,
   "snaps": {
    "1pm": {
     "at": "2026-12-23 21:09 UTC",
@@ -149326,7 +149750,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 23,
+  "updates": 24,
   "var": 3.592,
   "why": "22.7 min (recent 23.8); \u00d7 0.083 3-pointers made/min (94% this season's 0.081 over 22 games, 6% prior 0.088); context: home +1%, opponent defense \u22121%, shared production on LAC \u22121%; shot-zone matchup +2% (where he scores vs where GSW gives up points); calibration +0.0."
  },
@@ -150000,44 +150424,44 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
-  "be_under": 0.4371,
+  "be_under": 0.4472,
   "best5": [],
-  "blend_mean": 4.12,
+  "blend_mean": 4.1,
   "blend_w": 0.25,
   "break_even": 0.6168,
   "call": "OVER",
-  "chance": 0.5812,
-  "close_at": "2026-12-24 02:53 UTC",
+  "chance": 0.5774,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.59,
+  "close_mkt": 0.585,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.89,
-    0.91
+    0.88,
+    0.92
    ],
    [
     4,
-    0.58,
+    0.57,
     0.6
    ],
    [
     6,
-    0.26,
+    0.25,
     0.29
    ],
    [
     8,
-    0.07,
+    0.06,
     0.1
    ]
   ],
@@ -150047,12 +150471,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.59,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     3.5,
     0.6168,
-    0.4371
+    0.4472
    ]
   },
   "move": null,
@@ -150133,7 +150557,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 24,
+  "updates": 25,
   "var": 4.286,
   "why": "22.7 min (recent 23.8); \u00d7 0.170 rebounds/min (79% this season's 0.166 over 22 games, 21% prior 0.172); context: home +1%, opponent defense \u22121%, shared production on LAC +5%; calibration -0.0."
  },
@@ -152824,7 +153248,7 @@
   "why": "32.0 min (recent 32.5); \u00d7 0.212 rebounds/min (82% this season's 0.210 over 28 games, 18% prior 0.211); context: pace vs OKC \u22121%, home +1%, opponent defense +3%, shared production on NOP \u22124%; calibration -0.0."
  },
  "Mikal Bridges|ast|401910178": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4472,
@@ -152845,7 +153269,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -152871,6 +153296,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -152886,6 +153314,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.1,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -152956,7 +153385,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -152967,7 +153396,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.101 assists/min (85% this season's 0.097 over 29 games, 15% prior 0.111); context: home +1%, shared production on NYK \u22123%; calibration +0.0; injury news: -0.4 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|fg3m|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -152988,7 +153417,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -153019,6 +153449,10 @@
   ],
   "label": "lean",
   "line": 2.0,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -153040,6 +153474,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 4.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153110,7 +153545,7 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153121,7 +153556,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.055 3-pointers made/min (91% this season's 0.054 over 29 games, 9% prior 0.057); context: home +1%, opponent defense +1%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0; injury news: +0.2 with Tyler Nickel ruled out today (half of how he's actually "
  },
  "Mikal Bridges|pa|401910178": {
-  "actual": null,
+  "actual": 31.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -153142,11 +153577,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 17.5
@@ -153162,6 +153601,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 15.2,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153232,7 +153672,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153243,7 +153683,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.489 pts+ast/min (91% this season's 0.473 over 29 games, 9% prior 0.565); context: home +1%, opponent defense +1%; calibration +0.0; injury news: -1.1 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|pra|401910178": {
-  "actual": null,
+  "actual": 32.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -153264,7 +153704,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -153290,6 +153731,10 @@
   ],
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "kalshi": 12.5,
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -153311,6 +153756,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 12.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153381,7 +153827,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153392,7 +153838,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.613 pts+reb+ast/min (91% this season's 0.599 over 29 games, 9% prior 0.674); context: home +1%, shared production on NYK \u22121%; injury news: -1.3 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|pr|401910178": {
-  "actual": null,
+  "actual": 28.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -153413,11 +153859,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 18.0,
+  "line_errs": {
+   "prizepicks": 10.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.0
@@ -153433,6 +153883,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 11.3,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153503,7 +153954,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153514,7 +153965,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.513 pts+reb/min (91% this season's 0.502 over 29 games, 9% prior 0.562); context: home +1%; injury news: -0.9 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|pts|401910178": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5,
@@ -153535,7 +153986,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -153561,6 +154013,11 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "fanduel": 11.5,
+   "kalshi": 12.5,
+   "prizepicks": 12.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 15.5,
@@ -153588,6 +154045,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 13.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153658,7 +154116,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153669,7 +154127,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.393 points/min (85% this season's 0.376 over 29 games, 15% prior 0.454); context: home +1%, opponent defense +1%, shared production on NYK +1%; calibration -0.0; injury news: -0.7 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|ra|401910178": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -153690,11 +154148,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.0
@@ -153710,6 +154172,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 1.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153780,7 +154243,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -153791,7 +154254,7 @@
   "why": "33.7 min (recent 34.3, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.223 reb+ast/min (78% this season's 0.223 over 29 games, 22% prior 0.220); context: home +1%, opponent defense \u22121%, shared production on NYK \u22124%; injury news: -0.6 with Tyler Nickel ruled out today (half of how he's actually played without him)."
  },
  "Mikal Bridges|reb|401910178": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -153812,7 +154275,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:42 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -153838,6 +154302,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -153859,6 +154327,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 2.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -153929,7 +154398,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167303,7 +167772,7 @@
   "why": "30.6 min (recent 31.3, \u22120.6 team-minutes adjustment with Noa Essengue, Jalen Smith, Patrick Williams out); \u00d7 0.098 rebounds/min (76% this season's 0.089 over 19 games, 24% prior 0.114); context: pace vs MIA +1%, road \u22121%, opponent defense +1%, shared production on CHI +6%; calibration -0.0; injury news: +0.2 with Patrick Williams, Keshad Johnson ruled out today (half of how he's actually played wi"
  },
  "OG Anunoby|ast|401910178": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6168,
@@ -167324,7 +167793,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -167345,6 +167815,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -167360,6 +167833,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.9,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -167430,7 +167904,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167441,7 +167915,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.065 assists/min (82% this season's 0.065 over 23 games, 18% prior 0.067); context: home +1%, opponent defense +1%, shared production on NYK \u22123%; calibration +0.0."
  },
  "OG Anunoby|fg3m|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -167462,7 +167936,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:04 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -167493,6 +167968,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -167508,6 +167986,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.3,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -167578,7 +168057,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167589,7 +168068,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.066 3-pointers made/min (88% this season's 0.066 over 23 games, 12% prior 0.066); context: home +1%, opponent defense +2%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "OG Anunoby|pa|401910178": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -167610,11 +168089,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:45 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -167630,6 +168113,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 3.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -167696,7 +168180,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167707,7 +168191,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.553 pts+ast/min (88% this season's 0.549 over 23 games, 12% prior 0.565); context: home +1%, opponent defense +1%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration +0.0."
  },
  "OG Anunoby|pra|401910178": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -167728,7 +168212,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:20 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -167749,6 +168234,10 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -167770,6 +168259,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 5.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -167836,7 +168326,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167847,7 +168337,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.716 pts+reb+ast/min (88% this season's 0.716 over 23 games, 12% prior 0.720); context: home +1%, opponent defense +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points)."
  },
  "OG Anunoby|pr|401910178": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -167868,11 +168358,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:45 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 22.5
@@ -167888,6 +168382,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 6.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -167954,7 +168449,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -167965,7 +168460,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.651 pts+reb/min (88% this season's 0.652 over 23 games, 12% prior 0.653); context: home +1%, opponent defense +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points)."
  },
  "OG Anunoby|pts|401910178": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5495495495495496,
@@ -167986,7 +168481,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 15:12 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -168012,6 +168508,11 @@
   ],
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "kalshi": 7.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 18.5,
@@ -168039,6 +168540,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 4.8,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -168105,7 +168607,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -168116,7 +168618,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.488 points/min (82% this season's 0.484 over 23 games, 18% prior 0.498); context: home +1%, opponent defense +1%, shared production on NYK +1%; shot-zone matchup +1% (where he scores vs where UTA gives up points); calibration -0.0."
  },
  "OG Anunoby|ra|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -168137,11 +168639,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -168157,6 +168663,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 0.3,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -168223,7 +168730,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -168234,7 +168741,7 @@
   "why": "32.9 min (recent 33.5, \u22120.6 team-minutes adjustment with Landry Shamet out); \u00d7 0.227 reb+ast/min (74% this season's 0.232 over 23 games, 26% prior 0.222); context: home +1%, opponent defense +1%, shared production on NYK \u22124%."
  },
  "OG Anunoby|reb|401910178": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -168255,7 +168762,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 22:59 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -168281,6 +168789,10 @@
   ],
   "label": "lean",
   "line": 5.0,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 5.5,
@@ -168302,6 +168814,7 @@
   "move": -0.5,
   "move_dir": "agree",
   "opp": "UTA",
+  "our_err": 1.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -168368,7 +168881,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -197795,23 +198308,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4572,
+  "be_over": 0.4673,
   "be_under": 0.5872,
   "best5": [],
-  "blend_mean": 4.36,
+  "blend_mean": 4.39,
   "blend_w": 0.25,
   "break_even": 0.5872,
   "call": "UNDER",
-  "chance": 0.5721,
-  "close_at": "2026-12-24 02:46 UTC",
+  "chance": 0.5684,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 4.5,
-  "close_mkt": 0.565,
+  "close_mkt": 0.56,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 21:09 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
@@ -197828,23 +198341,23 @@
    ],
    [
     4,
-    0.6,
+    0.59,
     0.62
    ],
    [
     5,
     0.43,
-    0.44
+    0.45
    ],
    [
     6,
     0.28,
-    0.29
+    0.31
    ],
    [
     7,
-    0.14,
-    0.16
+    0.13,
+    0.18
    ]
   ],
   "label": "lean",
@@ -197853,11 +198366,11 @@
   "lines": {
    "kalshi": 4.5
   },
-  "market_side": 0.565,
+  "market_side": 0.56,
   "mkt": {
    "kalshi": [
     4.5,
-    0.4572,
+    0.4673,
     0.5872
    ]
   },
@@ -197927,7 +198440,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 13,
+  "updates": 14,
   "var": 6.153,
   "why": "28.0 min (recent 29.5, \u22120.4 team-minutes adjustment with Draymond Green, De'Anthony Melton out, \u22121.2 back-to-back); \u00d7 0.162 3-pointers made/min (84% this season's 0.171 over 16 games, 16% prior 0.128); context: road \u22121%, rest \u22122%, shared production on GSW \u22123%; calibration +0.0; listed Day-To-Day."
  },
@@ -198059,38 +198572,38 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 33.51,
+  "blend_mean": 33.29,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5307,
-  "close_at": "2026-12-24 02:53 UTC",
+  "chance": 0.5378,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 34.5,
-  "close_mkt": 0.525,
+  "close_mkt": 0.535,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 15:12 UTC",
   "first_line": 33.5,
   "flip": null,
-  "frozen_at": "2026-12-24 02:53 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
   "kladder": [
    [
     30,
-    0.67,
-    0.7
+    0.65,
+    0.69
    ],
    [
     35,
-    0.46,
-    0.49
+    0.45,
+    0.48
    ],
    [
     40,
     0.28,
-    0.31
+    0.3
    ]
   ],
   "label": "lean",
@@ -198100,12 +198613,12 @@
    "kalshi": 34.5,
    "prizepicks": 34.5
   },
-  "market_side": 0.525,
+  "market_side": 0.535,
   "mkt": {
    "kalshi": [
     34.5,
-    0.5075,
-    0.5574
+    0.4975,
+    0.5673
    ],
    "prizepicks": [
     34.5,
@@ -198191,8 +198704,8 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 141.582,
+  "updates": 13,
+  "var": 141.712,
   "why": "28.0 min (recent 29.5, \u22120.4 team-minutes adjustment with Draymond Green, De'Anthony Melton out, \u22121.2 back-to-back); \u00d7 1.235 pts+reb+ast/min (84% this season's 1.297 over 16 games, 16% prior 1.051); context: road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on GSW \u22123%; shot-zone matchup +2% (where he scores vs where LAC gives up points); calibration +0.0; listed Day-To-Day."
  },
  "Stephen Curry|pr|401910186": {
@@ -199843,7 +200356,7 @@
   "why": "31.5 min (recent 32.5, \u22120.6 team-minutes adjustment, \u22120.5 blowout risk (market margin 12)); \u00d7 0.167 rebounds/min (72% this season's 0.166 over 31 games, 28% prior 0.161); context: pace vs BKN \u22121%, road \u22121%, shared production on SAS \u22124%; calibration -0.0; injury news: +0.3 with David Jones Garcia ruled out today (half of how he's actually played without him)."
  },
  "Svi Mykhailiuk|fg3m|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -199864,7 +200377,8 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:17 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -199895,6 +200409,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -199916,6 +200434,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 0.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -199986,7 +200505,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -199997,7 +200516,7 @@
   "why": "21.3 min (recent 22.2, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.079 3-pointers made/min (89% this season's 0.079 over 25 games, 11% prior 0.083); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense +1%, shared production on UTA \u22126%; shot-zone matchup +2% (where he scores vs where NYK gives up points); calibration +0.0."
  },
  "Svi Mykhailiuk|pra|401910178": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -200018,11 +200537,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -200038,6 +200561,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.0,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -200104,7 +200628,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -200115,7 +200639,7 @@
   "why": "21.3 min (recent 22.2, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.540 pts+reb+ast/min (89% this season's 0.528 over 25 games, 11% prior 0.636); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22121% (where he scores vs where NYK gives up points)."
  },
  "Svi Mykhailiuk|pr|401910178": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -200133,11 +200657,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:24 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -200153,6 +200681,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 2.4,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -200199,7 +200728,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -200209,7 +200738,7 @@
   "why": "21.3 min (recent 22.2, \u22120.9 team-minutes adjustment with Darryn Peterson out); \u00d7 0.458 pts+reb/min (89% this season's 0.446 over 25 games, 11% prior 0.542); context: pace vs NYK \u22122%, road \u22121%, rest +1%, opponent defense \u22121%, shared production on UTA \u22121%; shot-zone matchup \u22121% (where he scores vs where NYK gives up points)."
  },
  "Svi Mykhailiuk|pts|401910178": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -200232,7 +200761,8 @@
   "flip": null,
   "frozen_at": "2026-12-23 21:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -200253,6 +200783,11 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 6.5,
@@ -200280,6 +200815,7 @@
   "move": null,
   "move_dir": null,
   "opp": "NYK",
+  "our_err": 1.2,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -200346,7 +200882,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "UTA",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -209453,7 +209989,7 @@
   "why": "31.3 min (recent 30.6, +0.7 team-minutes adjustment with Goga Bitadze out); \u00d7 0.134 rebounds/min (68% this season's 0.121 over 26 games, 32% prior 0.155); context: pace vs CHA \u22122%, home +1%, shared production on ORL +3%; calibration -0.0; injury news: +0.4 with Jase Richardson ruled out today (half of how he's actually played without him)."
  },
  "Tyler Kolek|ast|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -209471,11 +210007,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:35 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 3.5
@@ -209491,6 +210031,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.7,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -209536,7 +210077,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -209546,7 +210087,7 @@
   "why": "14.5 min (recent 14.9, \u22120.4 team-minutes adjustment with Landry Shamet out); \u00d7 0.264 assists/min (83% this season's 0.279 over 24 games, 17% prior 0.218); context: home +1%, shared production on NYK \u22123%; calibration +0.0."
  },
  "Tyler Kolek|pa|401910178": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -209564,11 +210105,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:06 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -209584,6 +210129,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 6.9,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -209626,7 +210172,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -209636,7 +210182,7 @@
   "why": "14.5 min (recent 14.9, \u22120.4 team-minutes adjustment with Landry Shamet out); \u00d7 0.606 pts+ast/min (89% this season's 0.610 over 24 games, 11% prior 0.603); context: home +1%, opponent defense +1%, shared production on NYK \u22121%; calibration +0.0."
  },
  "Tyler Kolek|pra|401910178": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -209657,11 +210203,15 @@
   "flip": null,
   "frozen_at": "2026-12-24 00:04 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -209677,6 +210227,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "UTA",
+  "our_err": 6.6,
   "out_ctx": [
    "Darryn Peterson",
    "Harrison Ingram",
@@ -209723,7 +210274,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -209734,7 +210285,7 @@
   "why": "14.5 min (recent 14.9, \u22120.4 team-minutes adjustment with Landry Shamet out); \u00d7 0.735 pts+reb+ast/min (89% this season's 0.740 over 24 games, 11% prior 0.734); context: home +1%, shared production on NYK \u22121%."
  },
  "Tyler Kolek|pts|401910178": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [
    "OVER chance -2.9 pts (pattern)"
   ],
@@ -209754,11 +210305,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:06 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -209774,6 +210329,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 5.1,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -209816,7 +210372,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -209826,7 +210382,7 @@
   "why": "14.5 min (recent 14.9, \u22120.4 team-minutes adjustment with Landry Shamet out); \u00d7 0.341 points/min (83% this season's 0.331 over 24 games, 17% prior 0.384); context: home +1%, opponent defense +1%, shared production on NYK +1%; calibration -0.0."
  },
  "Tyler Kolek|ra|401910178": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -209844,11 +210400,15 @@
   "flip": null,
   "frozen_at": "2026-12-23 23:28 UTC",
   "game_id": 401910178,
-  "hit": null,
+  "graded_at": "2026-12-24 03:05 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -209864,6 +210424,7 @@
   "move": null,
   "move_dir": null,
   "opp": "UTA",
+  "our_err": 1.4,
   "out_ctx": [
    "Darryn Peterson",
    "Jordan Clarkson",
@@ -209906,7 +210467,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "NYK",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-24T00:30:00+00:00",
@@ -215629,41 +216190,41 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.325,
-  "be_under": 0.7341,
+  "be_over": 0.3761,
+  "be_under": 0.705,
   "best5": [
    "pts:best5"
   ],
   "best5_at": {
    "pts:best5": "2026-12-24 02:53:24 UTC"
   },
-  "blend_mean": 7.4,
+  "blend_mean": 7.75,
   "blend_w": 0.25,
-  "break_even": 0.7341,
+  "break_even": 0.705,
   "call": "UNDER",
-  "chance": 0.6636,
-  "close_at": "2026-12-24 02:53 UTC",
+  "chance": 0.6351,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 9.5,
-  "close_mkt": 0.705,
+  "close_mkt": 0.665,
   "date": "2026-12-23",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-23 22:31 UTC",
   "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": true,
   "kladder": [
    [
     10,
-    0.28,
-    0.31
+    0.31,
+    0.36
    ],
    [
     15,
     0.05,
-    0.09
+    0.1
    ]
   ],
   "label": "lean",
@@ -215672,12 +216233,12 @@
   "lines": {
    "kalshi": 9.5
   },
-  "market_side": 0.705,
+  "market_side": 0.665,
   "mkt": {
    "kalshi": [
     9.5,
-    0.325,
-    0.7341
+    0.3761,
+    0.705
    ]
   },
   "move": 0.0,
@@ -215736,7 +216297,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 29,
+  "updates": 30,
   "var": 24.841,
   "why": "22.4 min (recent 15.9; the model had him at 16.0, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.379 points/min (58% this season's 0.340 over 7 games, 42% prior 0.429); context: home +1%, opponent defense \u22122%, shared production on LAC +2%; shot-zone matchup +1% (where he scores vs where GSW gives up points)."
  },
@@ -216163,20 +216724,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 28.64,
+  "blend_mean": 28.53,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5292,
-  "close_at": "2026-12-24 03:00 UTC",
+  "chance": 0.5327,
+  "close_at": "2026-12-24 03:05 UTC",
   "close_line": 29.5,
-  "close_mkt": 0.52,
+  "close_mkt": 0.525,
   "date": "2026-12-23",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-23 06:22 UTC",
   "first_line": 29.5,
   "flip": null,
-  "frozen_at": "2026-12-24 03:00 UTC",
+  "frozen_at": "2026-12-24 03:05 UTC",
   "game_id": 401910186,
   "hit": null,
   "home": false,
@@ -216189,11 +216750,11 @@
    [
     30,
     0.47,
-    0.49
+    0.48
    ],
    [
     35,
-    0.27,
+    0.26,
     0.29
    ]
   ],
@@ -216204,11 +216765,11 @@
    "kalshi": 29.5,
    "prizepicks": 29.5
   },
-  "market_side": 0.52,
+  "market_side": 0.525,
   "mkt": {
    "kalshi": [
     29.5,
-    0.5075,
+    0.4975,
     0.5474
    ],
    "prizepicks": [
@@ -216295,7 +216856,7 @@
   "tip_utc": "2026-12-24T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 17,
+  "updates": 18,
   "var": 118.373,
   "why": "30.5 min (recent 32.3, \u22120.5 team-minutes adjustment with Draymond Green, De'Anthony Melton out, \u22121.3 back-to-back); \u00d7 0.921 pts+reb+ast/min (91% this season's 0.935 over 29 games, 9% prior 0.765); context: road \u22121%, rest \u22122%, opponent defense +2%, shared production on GSW \u22123%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0."
  },
