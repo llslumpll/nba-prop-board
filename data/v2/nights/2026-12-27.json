@@ -12,6 +12,7 @@
     "legs": [
      {
       "above": false,
+      "actual": 1.0,
       "chance": 0.815,
       "cost": 0.8399,
       "ctx": {
@@ -31,7 +32,7 @@
       "proj": 3.8,
       "proj_min": 28.3,
       "proven": null,
-      "result": null,
+      "result": "miss",
       "rung": 2,
       "stat": "reb",
       "team": "WAS",
@@ -126,10 +127,10 @@
     "name": "parlay",
     "pays": 2.21,
     "profit": {
-     "safe": null,
-     "yours": null
+     "safe": -1.0,
+     "yours": -1.0
     },
-    "result": null,
+    "result": "lost",
     "returns": {
      "safe": 2.21,
      "yours": 2.21
@@ -142,5 +143,75 @@
   ]
  },
  "final_locked": true,
- "first_tip": "2026-12-27T20:30:00+00:00"
+ "first_tip": "2026-12-27T20:30:00+00:00",
+ "graded": true,
+ "journal": {
+  "games": [
+   {
+    "game_id": 401910195,
+    "margin": 17,
+    "notes": [
+     "Stepped up: Alperen Sengun scored 36 (projected 19.9).",
+     "Out: Ajay Mitchell, Alex Caruso, Bruce Thornton, Cason Wallace, Chet Holmgren, Isaiah Hartenstein and more."
+    ],
+    "score": "OKC 119 \u00b7 HOU 102"
+   },
+   {
+    "game_id": 401910196,
+    "margin": 19,
+    "notes": [
+     "Stepped up: Donovan Mitchell scored 34 (projected 23.6).",
+     "Out: Ernest Udeh Jr., Felix Okpara, Jamir Watkins, Jaylon Tyson, Justin Champagnie, Kyshawn George and more."
+    ],
+    "score": "CLE 123 \u00b7 WAS 104"
+   },
+   {
+    "game_id": 401910199,
+    "margin": 21,
+    "notes": [
+     "Blowout: ORL by 21. Starters likely sat late; bench minutes went up.",
+     "Stepped up: Kevin Porter Jr. scored 27 (projected 9.4).",
+     "Out: Caris LeVert, Franz Wagner, Goga Bitadze, Izaiyah Nelson, Jaime Jaquez Jr., Jase Richardson and more."
+    ],
+    "score": "ORL 113 \u00b7 MIL 92"
+   }
+  ],
+  "legs": [
+   {
+    "chance": 0.815,
+    "leg": "Bilal Coulibaly 2+ rebounds",
+    "result": "miss",
+    "slip": "parlay",
+    "tags": [
+     "short_minutes",
+     "one_short"
+    ],
+    "why": "played 20 min (projected 28); finished 1, one short of 2"
+   },
+   {
+    "chance": 0.81,
+    "leg": "Cameron Boozer 4+ rebounds",
+    "result": null,
+    "slip": "parlay",
+    "tags": [],
+    "why": ""
+   },
+   {
+    "chance": 0.79,
+    "leg": "Jaxson Hayes 4+ rebounds",
+    "result": null,
+    "slip": "parlay",
+    "tags": [],
+    "why": ""
+   },
+   {
+    "chance": 0.765,
+    "leg": "Ryan Kalkbrenner 6+ rebounds",
+    "result": null,
+    "slip": "parlay",
+    "tags": [],
+    "why": ""
+   }
+  ]
+ }
 }
