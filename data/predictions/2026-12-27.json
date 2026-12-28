@@ -2605,11 +2605,11 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 5.75,
+  "blend_mean": 5.7,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5067,
+  "call": "UNDER",
+  "chance": 0.5008,
   "close_at": "2026-12-28 00:27 UTC",
   "close_line": 5.5,
   "close_mkt": 0.505,
@@ -2618,7 +2618,7 @@
   "first_frozen_at": "2026-12-27 09:01 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 00:27 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
@@ -2626,22 +2626,22 @@
    [
     2,
     0.94,
-    0.97
+    0.98
    ],
    [
     4,
     0.76,
-    0.8
+    0.81
    ],
    [
     6,
-    0.5,
-    0.51
+    0.49,
+    0.5
    ],
    [
     8,
-    0.2,
-    0.24
+    0.22,
+    0.25
    ]
   ],
   "label": "lean",
@@ -2655,8 +2655,8 @@
   "mkt": {
    "kalshi": [
     5.5,
-    0.5275,
-    0.5175
+    0.5175,
+    0.5275
    ],
    "prizepicks": [
     5.5,
@@ -2665,18 +2665,19 @@
    ]
   },
   "move": 1.0,
-  "move_dir": "agree",
+  "move_dir": "against",
   "opp": "PHI",
   "out_ctx": [
    "Ariel Hukporti",
    "Baba Miller",
    "Bradley Beal",
    "Brandon Ingram",
+   "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
-   "LeBron James"
+   "LeBron James",
+   "Rayan Rupert"
   ],
   "player": "Aaron Gordon",
   "player_id": 3064290,
@@ -2746,7 +2747,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 28,
+  "updates": 29,
   "var": 6.462,
   "why": "29.3 min (recent 25.4, +3.9 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.183 rebounds/min (81% this season's 0.179 over 26 games, 19% prior 0.193); context: pace vs PHI \u22121%, home +1%, rest \u22122%, shared production on LAC +7%; calibration -0.0."
  },
@@ -11214,36 +11215,65 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
+  "be_over": 0.5673,
+  "be_under": 0.5075,
   "best5": [],
-  "blend_mean": 1.83,
+  "blend_mean": 1.88,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.5673,
   "call": "OVER",
-  "chance": 0.5071,
-  "close_at": "2026-12-27 08:42 UTC",
+  "chance": 0.5205,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": null,
+  "close_mkt": 0.53,
   "date": "2026-12-27",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-27 08:42 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-27 08:42 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    1,
+    0.76,
+    0.84
+   ],
+   [
+    2,
+    0.51,
+    0.55
+   ],
+   [
+    3,
+    0.25,
+    0.31
+   ],
+   [
+    4,
+    0.1,
+    0.16
+   ],
+   [
+    5,
+    0.03,
+    0.08
+   ]
+  ],
   "label": "lean",
   "line": 1.5,
-  "line_source": "prizepicks",
+  "line_source": "kalshi",
   "lines": {
-   "prizepicks": 1.5
+   "kalshi": 1.5
   },
-  "market_side": null,
+  "market_side": 0.53,
   "mkt": {
-   "prizepicks": [
+   "kalshi": [
     1.5,
-    0.542,
-    0.542
+    0.5673,
+    0.5075
    ]
   },
   "move": null,
@@ -11251,15 +11281,20 @@
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
+   "Baba Miller",
    "Bradley Beal",
+   "Brandon Ingram",
+   "Caleb Love",
+   "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
-   "Jordan Miller"
+   "Jordan Miller",
+   "LeBron James",
+   "Rayan Rupert"
   ],
   "player": "Anfernee Simons",
   "player_id": 4351851,
-  "proj_min": 18.7,
-  "projected": 1.9,
+  "proj_min": 19.2,
+  "projected": 1.8,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -11312,7 +11347,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "PHI",
@@ -11320,8 +11355,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 2.63,
-  "why": "18.7 min (recent 19.9, \u22120.8 team-minutes adjustment with Joel Embiid out); \u00d7 0.098 3-pointers made/min (95% this season's 0.097 over 31 games, 5% prior 0.096); context: road \u22121%, opponent defense +1%, shared production on PHI +6%."
+  "updates": 1,
+  "var": 2.438,
+  "why": "19.2 min (recent 19.9, \u22120.7 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.098 3-pointers made/min (95% this season's 0.097 over 31 games, 5% prior 0.096); context: road \u22121%, opponent defense +1%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: -0.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half"
  },
  "Anfernee Simons|pa|401910205": {
   "actual": null,
@@ -11330,11 +11366,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 10.36,
+  "blend_mean": 10.09,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5064,
+  "chance": 0.5197,
   "close_at": "2026-12-28 01:35 UTC",
   "close_line": 10.5,
   "close_mkt": null,
@@ -11343,7 +11379,7 @@
   "first_frozen_at": "2026-12-27 21:22 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -11373,15 +11409,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Anfernee Simons",
   "player_id": 4351851,
-  "proj_min": 20.3,
-  "projected": 10.0,
+  "proj_min": 19.2,
+  "projected": 8.8,
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
@@ -11430,9 +11465,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 4,
-  "var": 38.198,
-  "why": "20.3 min (recent 19.9, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.509 pts+ast/min (95% this season's 0.491 over 31 games, 5% prior 0.688); context: road \u22121%, shared production on PHI +6%; shot-zone matchup +1% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -0.9 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half"
+  "updates": 5,
+  "var": 33.922,
+  "why": "19.2 min (recent 19.9, \u22120.7 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.507 pts+ast/min (95% this season's 0.491 over 31 games, 5% prior 0.688); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +1% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -0.9 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's "
  },
  "Anfernee Simons|pra|401910205": {
   "actual": null,
@@ -11662,40 +11697,57 @@
  },
  "Anfernee Simons|pts|401910205": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.9 pts (pattern)"
-  ],
+  "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 7.76,
+  "be_over": 0.4269,
+  "be_under": 0.6757,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-28 01:51:41 UTC"
+  },
+  "blend_mean": 7.67,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.6757,
   "call": "UNDER",
-  "chance": 0.5113,
-  "close_at": "2026-12-27 08:42 UTC",
-  "close_line": 7.5,
-  "close_mkt": null,
+  "chance": 0.6287,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 9.5,
+  "close_mkt": 0.625,
   "date": "2026-12-27",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-27 08:42 UTC",
+  "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-27 08:42 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.34,
+    0.41
+   ],
+   [
+    15,
+    0.11,
+    0.18
+   ]
+  ],
   "label": "lean",
-  "line": 7.5,
-  "line_source": "prizepicks",
+  "line": 9.5,
+  "line_source": "kalshi",
   "lines": {
-   "prizepicks": 7.5
+   "kalshi": 9.5
   },
-  "market_side": null,
+  "market_side": 0.625,
   "mkt": {
-   "prizepicks": [
-    7.5,
-    0.542,
-    0.542
+   "kalshi": [
+    9.5,
+    0.4269,
+    0.6757
    ]
   },
   "move": null,
@@ -11703,15 +11755,20 @@
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
+   "Baba Miller",
    "Bradley Beal",
+   "Brandon Ingram",
+   "Caleb Love",
+   "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
-   "Jordan Miller"
+   "Jordan Miller",
+   "LeBron James",
+   "Rayan Rupert"
   ],
   "player": "Anfernee Simons",
   "player_id": 4351851,
-  "proj_min": 18.7,
-  "projected": 8.5,
+  "proj_min": 19.2,
+  "projected": 7.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -11764,7 +11821,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "PHI",
@@ -11772,8 +11829,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 32.846,
-  "why": "18.7 min (recent 19.9, \u22120.8 team-minutes adjustment with Joel Embiid out); \u00d7 0.450 points/min (93% this season's 0.436 over 31 games, 7% prior 0.566); context: road \u22121%, shared production on PHI +2%; shot-zone matchup +1% (where he scores vs where LAC gives up points)."
+  "updates": 1,
+  "var": 28.584,
+  "why": "19.2 min (recent 19.9, \u22120.7 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.450 points/min (93% this season's 0.436 over 31 games, 7% prior 0.566); context: road \u22121%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without them)."
  },
  "Anthony Black|ast|401910199": {
   "actual": 5.0,
@@ -14868,23 +14926,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6365,
+  "be_over": 0.6267,
   "be_under": 0.4269,
   "best5": [],
-  "blend_mean": 6.33,
+  "blend_mean": 6.3,
   "blend_w": 0.25,
-  "break_even": 0.6365,
+  "break_even": 0.6267,
   "call": "OVER",
-  "chance": 0.5913,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.5875,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.605,
+  "close_mkt": 0.6,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 07:21 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
@@ -14896,18 +14954,18 @@
    ],
    [
     4,
-    0.86,
-    0.89
+    0.85,
+    0.88
    ],
    [
     6,
     0.59,
-    0.62
+    0.61
    ],
    [
     8,
     0.31,
-    0.33
+    0.32
    ],
    [
     10,
@@ -14921,11 +14979,11 @@
   "lines": {
    "kalshi": 5.5
   },
-  "market_side": 0.605,
+  "market_side": 0.6,
   "mkt": {
    "kalshi": [
     5.5,
-    0.6365,
+    0.6267,
     0.4269
    ]
   },
@@ -15007,7 +15065,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 19,
+  "updates": 20,
   "var": 6.95,
   "why": "33.8 min (recent 34.9, \u22121.1 team-minutes adjustment with Luka Doncic out); \u00d7 0.148 assists/min (83% this season's 0.145 over 25 games, 17% prior 0.157); context: pace vs MEM \u22121%, home +1%, opponent defense \u22121%, shared production on LAL +12%; calibration +0.0; injury news: +0.8 with Cameron Carr, Luka Doncic ruled out today (half of how he's actually played without them)."
  },
@@ -15016,22 +15074,22 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4774,
-  "be_under": 0.5872,
+  "be_under": 0.5772,
   "best5": [],
-  "blend_mean": 2.47,
+  "blend_mean": 2.48,
   "blend_w": 0.25,
-  "break_even": 0.5872,
+  "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5595,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5558,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.555,
+  "close_mkt": 0.55,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 06:41 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
@@ -15048,7 +15106,7 @@
    ],
    [
     3,
-    0.43,
+    0.44,
     0.46
    ],
    [
@@ -15068,12 +15126,12 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.555,
+  "market_side": 0.55,
   "mkt": {
    "kalshi": [
     2.5,
     0.4774,
-    0.5872
+    0.5772
    ]
   },
   "move": null,
@@ -15154,7 +15212,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 26,
+  "updates": 27,
   "var": 2.717,
   "why": "33.8 min (recent 34.9, \u22121.1 team-minutes adjustment with Luka Doncic out); \u00d7 0.067 3-pointers made/min (89% this season's 0.067 over 25 games, 11% prior 0.071); context: pace vs MEM \u22121%, home +1%, shared production on LAL +10%; shot-zone matchup \u22124% (where he scores vs where MEM gives up points)."
  },
@@ -28340,32 +28398,32 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 1.92,
+  "blend_mean": 1.93,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5262,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5298,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.495,
+  "close_mkt": 0.5,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 10:22 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.48,
+    0.49,
     0.51
    ],
    [
     4,
-    0.12,
+    0.11,
     0.13
    ],
    [
@@ -28381,12 +28439,12 @@
    "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": 0.495,
+  "market_side": 0.5,
   "mkt": {
    "kalshi": [
     1.5,
     0.5275,
-    0.5375
+    0.5275
    ],
    "prizepicks": [
     1.5,
@@ -28405,7 +28463,6 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
@@ -28474,7 +28531,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 34,
+  "updates": 35,
   "var": 3.234,
   "why": "26.2 min (recent 22.9, +3.3 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.068 assists/min (86% this season's 0.068 over 30 games, 14% prior 0.061); context: pace vs PHI \u22121%, home +1%, rest \u22122%, opponent defense +3%, shared production on LAC +12%; calibration +0.0; injury news: +0.2 with Brandon Ingram, Baba Miller ruled out today (half of how he's actually p"
  },
@@ -30483,20 +30540,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 26.15,
+  "blend_mean": 26.53,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.54,
-  "close_at": "2026-12-28 01:29 UTC",
-  "close_line": 27.0,
+  "chance": 0.5433,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 27.5,
   "close_mkt": null,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 07:21 UTC",
   "first_line": 26.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:29 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": false,
@@ -30504,45 +30561,45 @@
    [
     20,
     0.8,
-    0.84
+    0.82
    ],
    [
     25,
     0.56,
-    0.62
+    0.61
    ],
    [
     30,
     0.33,
-    0.39
+    0.4
    ],
    [
     35,
-    0.18,
-    0.19
+    0.13,
+    0.2
    ]
   ],
   "label": "lean",
-  "line": 27.0,
+  "line": 27.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
-   "prizepicks": 27.0
+   "prizepicks": 27.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     24.5,
-    0.6365,
+    0.6267,
     0.4572
    ],
    "prizepicks": [
-    27.0,
+    27.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.5,
+  "move": 1.0,
   "move_dir": "against",
   "opp": "LAL",
   "out_ctx": [
@@ -30620,9 +30677,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 8,
-  "var": 64.214,
-  "why": "29.0 min (recent 30.7, \u22120.5 team-minutes adjustment with Kris Murray out, \u22121.2 back-to-back); \u00d7 0.890 pts+reb+ast/min (92% this season's 0.903 over 33 games, 8% prior 0.789); context: road \u22121%, rest \u22122%, shared production on MEM +1%; injury news: -1.8 with Kris Murray ruled out today (half of how he's actually played without him)."
+  "updates": 9,
+  "var": 64.241,
+  "why": "29.0 min (recent 30.7, \u22120.5 team-minutes adjustment with Kris Murray out, \u22121.2 back-to-back); \u00d7 0.890 pts+reb+ast/min (92% this season's 0.903 over 33 games, 8% prior 0.789); context: road \u22121%, rest \u22122%, shared production on MEM +1%; calibration +0.0; injury news: -1.8 with Kris Murray ruled out today (half of how he's actually played without him)."
  },
  "Cam Spencer|pr|401910206": {
   "actual": null,
@@ -31026,47 +31083,47 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4774,
+  "be_over": 0.4975,
   "be_under": 0.5673,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 3.46,
+  "blend_mean": 3.5,
   "blend_w": 0.25,
   "break_even": 0.5673,
   "call": "UNDER",
-  "chance": 0.5558,
-  "close_at": "2026-12-27 23:11 UTC",
+  "chance": 0.5484,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.545,
+  "close_mkt": 0.535,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 09:01 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-27 23:11 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.83,
-    0.84
+    0.8,
+    0.85
    ],
    [
     4,
     0.45,
-    0.46
+    0.48
    ],
    [
     6,
-    0.15,
+    0.13,
     0.16
    ],
    [
     8,
-    0.03,
-    0.04
+    0.02,
+    0.05
    ]
   ],
   "label": "lean",
@@ -31075,11 +31132,11 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.545,
+  "market_side": 0.535,
   "mkt": {
    "kalshi": [
     3.5,
-    0.4774,
+    0.4975,
     0.5673
    ]
   },
@@ -31087,15 +31144,19 @@
   "move_dir": null,
   "opp": "LAL",
   "out_ctx": [
+   "Arthur Kaluma",
+   "Cameron Carr",
    "GG Jackson",
    "Karim Lopez",
+   "Kris Murray",
+   "Luka Doncic",
    "Quinten Post",
    "Richie Saunders",
    "Ty Jerome"
   ],
   "player": "Cam Spencer",
   "player_id": 4433083,
-  "proj_min": 28.6,
+  "proj_min": 29.0,
   "projected": 3.3,
   "role_gap": false,
   "skip": null,
@@ -31157,9 +31218,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 15,
-  "var": 4.109,
-  "why": "28.6 min (recent 30.7, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back); \u00d7 0.122 rebounds/min (73% this season's 0.127 over 33 games, 27% prior 0.112); context: road \u22121%, rest \u22122%, opponent defense \u22121%; calibration -0.0."
+  "updates": 16,
+  "var": 4.107,
+  "why": "29.0 min (recent 30.7, \u22120.5 team-minutes adjustment with Kris Murray out, \u22121.2 back-to-back); \u00d7 0.122 rebounds/min (73% this season's 0.127 over 33 games, 27% prior 0.112); context: road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on MEM \u22121%; calibration -0.0."
  },
  "Cameron Boozer|ast|401910206": {
   "actual": null,
@@ -46041,40 +46102,40 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
-  "be_under": 0.4269,
+  "be_under": 0.4168,
   "best5": [
    "fg3m:best5"
   ],
   "best5_at": {
    "fg3m:best5": "2026-12-28 01:46:13 UTC"
   },
-  "blend_mean": 1.03,
+  "blend_mean": 1.02,
   "blend_w": 0.25,
   "break_even": 0.6267,
   "call": "OVER",
-  "chance": 0.6252,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.6242,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 0.5,
-  "close_mkt": 0.6,
+  "close_mkt": 0.605,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 22:47 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.59,
+    0.6,
     0.61
    ],
    [
     2,
     0.29,
-    0.32
+    0.3
    ],
    [
     3,
@@ -46098,12 +46159,12 @@
   "lines": {
    "kalshi": 0.5
   },
-  "market_side": 0.6,
+  "market_side": 0.605,
   "mkt": {
    "kalshi": [
     0.5,
     0.6267,
-    0.4269
+    0.4168
    ]
   },
   "move": -1.0,
@@ -46117,14 +46178,13 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Dean Wade",
   "player_id": 3912848,
-  "proj_min": 24.4,
+  "proj_min": 23.1,
   "projected": 1.2,
   "role_gap": false,
   "skip": null,
@@ -46162,9 +46222,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 14,
-  "var": 1.352,
-  "why": "24.4 min (recent 24.0, +0.4 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.043 3-pointers made/min (93% this season's 0.041 over 19 games, 7% prior 0.056); context: road \u22121%, shared production on PHI +9%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: +0.1 with LeBron James ruled out today (half of how he's actually played without"
+  "updates": 15,
+  "var": 1.295,
+  "why": "23.1 min (recent 24.0, \u22120.9 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.043 3-pointers made/min (93% this season's 0.041 over 19 games, 7% prior 0.056); context: road \u22121%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: +0.1 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Dean Wade|pra|401910205": {
   "actual": null,
@@ -46402,11 +46462,11 @@
   "be_under": 0.5772,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 4.47,
+  "blend_mean": 4.33,
   "blend_w": 0.25,
   "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5036,
+  "chance": 0.5192,
   "close_at": "2026-12-28 01:46 UTC",
   "close_line": 4.5,
   "close_mkt": 0.555,
@@ -46415,7 +46475,7 @@
   "first_frozen_at": "2026-12-27 10:42 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -46461,15 +46521,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Dean Wade",
   "player_id": 3912848,
-  "proj_min": 24.4,
-  "projected": 5.8,
+  "proj_min": 23.1,
+  "projected": 5.2,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -46532,9 +46591,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 16.649,
-  "why": "24.4 min (recent 24.0, +0.4 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.205 points/min (88% this season's 0.184 over 19 games, 12% prior 0.290); context: road \u22121%, opponent defense +2%, shared production on PHI +5%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: +0.5 with LeBron James ruled out today (half of how he's actually "
+  "updates": 13,
+  "var": 15.026,
+  "why": "23.1 min (recent 24.0, \u22120.9 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.204 points/min (88% this season's 0.184 over 19 games, 12% prior 0.290); context: road \u22121%, opponent defense +2%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: +0.5 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Dean Wade|ra|401910205": {
   "actual": null,
@@ -46651,46 +46710,44 @@
  },
  "Dean Wade|reb|401910205": {
   "actual": null,
-  "adj": [
-   "no stake yet: picks like this are 2390/4070 (59%); a stake needs 30+ graded at 62%+ (2 points over the 60% their prices need)"
-  ],
+  "adj": [],
   "anchor": null,
   "be_over": 0.5772,
-  "be_under": 0.4874,
+  "be_under": 0.4774,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 4.31,
+  "blend_mean": 4.21,
   "blend_w": 0.25,
   "break_even": 0.5772,
   "call": "OVER",
-  "chance": 0.5888,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5737,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.545,
+  "close_mkt": 0.55,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.83,
-    0.91
+    0.84,
+    0.9
    ],
    [
     4,
-    0.53,
+    0.54,
     0.56
    ],
    [
     6,
     0.18,
-    0.25
+    0.24
    ],
    [
     8,
@@ -46704,12 +46761,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.545,
+  "market_side": 0.55,
   "mkt": {
    "kalshi": [
     3.5,
     0.5772,
-    0.4874
+    0.4774
    ]
   },
   "move": null,
@@ -46723,15 +46780,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Dean Wade",
   "player_id": 3912848,
-  "proj_min": 24.4,
-  "projected": 5.1,
+  "proj_min": 23.1,
+  "projected": 4.6,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -46792,9 +46848,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 19,
-  "var": 7.011,
-  "why": "24.4 min (recent 24.0, +0.4 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.173 rebounds/min (76% this season's 0.165 over 19 games, 24% prior 0.192); context: road \u22121%, opponent defense +3%, shared production on PHI +7%; calibration -0.0; injury news: +0.4 with LeBron James ruled out today (half of how he's actually played without him)."
+  "updates": 20,
+  "var": 6.331,
+  "why": "23.1 min (recent 24.0, \u22120.9 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.173 rebounds/min (76% this season's 0.165 over 19 games, 24% prior 0.192); context: road \u22121%, opponent defense +3%, shared production on PHI +2%; calibration -0.0; injury news: +0.4 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Deni Avdija|ast|401910201": {
   "actual": null,
@@ -53491,56 +53547,81 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 4.89,
+  "be_over": 0.4371,
+  "be_under": 0.6659,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2026-12-28 01:51:41 UTC"
+  },
+  "blend_mean": 4.9,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.6659,
   "call": "UNDER",
-  "chance": 0.5161,
-  "close_at": "2026-12-27 21:08 UTC",
-  "close_line": 4.5,
-  "close_mkt": null,
+  "chance": 0.636,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 5.5,
+  "close_mkt": 0.615,
   "date": "2026-12-27",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-27 13:22 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-27 21:08 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    2,
+    0.89,
+    0.97
+   ],
+   [
+    4,
+    0.65,
+    0.73
+   ],
+   [
+    6,
+    0.35,
+    0.42
+   ]
+  ],
   "label": "lean",
-  "line": 4.5,
-  "line_source": "prizepicks",
+  "line": 5.5,
+  "line_source": "kalshi",
   "lines": {
-   "prizepicks": 4.5
+   "kalshi": 5.5
   },
-  "market_side": null,
+  "market_side": 0.615,
   "mkt": {
-   "prizepicks": [
-    4.5,
-    0.542,
-    0.542
+   "kalshi": [
+    5.5,
+    0.4371,
+    0.6659
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": null,
+  "move_dir": null,
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
+   "Baba Miller",
    "Bradley Beal",
+   "Brandon Ingram",
+   "Caleb Love",
+   "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
-   "LeBron James"
+   "LeBron James",
+   "Rayan Rupert"
   ],
   "player": "Dominick Barlow",
   "player_id": 4870562,
-  "proj_min": 19.0,
-  "projected": 4.5,
+  "proj_min": 19.2,
+  "projected": 4.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -53593,7 +53674,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "reb",
   "status": "pending",
   "team": "PHI",
@@ -53601,9 +53682,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 9.212,
-  "why": "19.0 min (recent 20.0, \u22120.6 team-minutes adjustment with Joel Embiid, LeBron James out); \u00d7 0.217 rebounds/min (52% this season's 0.238 over 13 games, 48% prior 0.203); context: road \u22121%, opponent defense +3%, shared production on PHI +6%; calibration -0.0."
+  "updates": 2,
+  "var": 8.925,
+  "why": "19.2 min (recent 20.0, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.217 rebounds/min (52% this season's 0.238 over 13 games, 48% prior 0.203); context: road \u22121%, opponent defense +3%, shared production on PHI +2%; calibration -0.0."
  },
  "Donovan Clingan|ast|401910201": {
   "actual": null,
@@ -68655,26 +68736,22 @@
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "pts:best5"
-  ],
-  "best5_at": {
-   "pts:best5": "2026-12-28 01:35:40 UTC"
-  },
-  "blend_mean": 8.71,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 8.66,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5574,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.5613,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 9.5,
-  "close_mkt": 0.55,
+  "close_mkt": 0.555,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 21:08 UTC",
   "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": false,
@@ -68687,16 +68764,16 @@
    [
     10,
     0.44,
-    0.46
+    0.45
    ],
    [
     15,
-    0.12,
+    0.13,
     0.17
    ],
    [
     20,
-    0.01,
+    0.02,
     0.07
    ]
   ],
@@ -68707,11 +68784,11 @@
    "kalshi": 9.5,
    "prizepicks": 9.5
   },
-  "market_side": 0.55,
+  "market_side": 0.555,
   "mkt": {
    "kalshi": [
     9.5,
-    0.4774,
+    0.4673,
     0.5772
    ],
    "prizepicks": [
@@ -68786,7 +68863,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 10,
+  "updates": 11,
   "var": 27.406,
   "why": "16.3 min (recent 16.7, \u22120.4 team-minutes adjustment with Kris Murray out); \u00d7 0.535 points/min (92% this season's 0.549 over 27 games, 8% prior 0.404); context: road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on MEM +2%."
  },
@@ -68887,23 +68964,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6069,
-  "be_under": 0.4371,
+  "be_over": 0.5872,
+  "be_under": 0.4975,
   "best5": [],
-  "blend_mean": 4.05,
+  "blend_mean": 3.87,
   "blend_w": 0.25,
-  "break_even": 0.6069,
+  "break_even": 0.5872,
   "call": "OVER",
-  "chance": 0.5531,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.522,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.585,
+  "close_mkt": 0.545,
   "date": "2026-12-27",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-27 22:08 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": false,
@@ -68915,18 +68992,18 @@
    ],
    [
     4,
-    0.58,
-    0.59
+    0.52,
+    0.57
    ],
    [
     6,
-    0.29,
-    0.3
+    0.28,
+    0.29
    ],
    [
     8,
-    0.11,
-    0.12
+    0.1,
+    0.11
    ]
   ],
   "label": "lean",
@@ -68935,12 +69012,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.585,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     3.5,
-    0.6069,
-    0.4371
+    0.5872,
+    0.4975
    ]
   },
   "move": 0.0,
@@ -68997,7 +69074,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 9,
+  "updates": 10,
   "var": 4.325,
   "why": "16.3 min (recent 16.7, \u22120.4 team-minutes adjustment with Kris Murray out); \u00d7 0.231 rebounds/min (82% this season's 0.229 over 27 games, 18% prior 0.250); context: road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on MEM \u22121%; calibration -0.0."
  },
@@ -73660,7 +73737,7 @@
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5255,
+  "chance": 0.5253,
   "close_at": "2026-12-28 01:35 UTC",
   "close_line": 14.5,
   "close_mkt": 0.525,
@@ -73669,7 +73746,7 @@
   "first_frozen_at": "2026-12-27 06:01 UTC",
   "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:35 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
@@ -73687,7 +73764,7 @@
    [
     20,
     0.2,
-    0.25
+    0.21
    ]
   ],
   "label": "lean",
@@ -73727,7 +73804,7 @@
   "player": "Jake LaRavia",
   "player_id": 4592691,
   "proj_min": 26.9,
-  "projected": 13.9,
+  "projected": 14.0,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -73788,9 +73865,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 26,
-  "var": 46.689,
-  "why": "26.9 min (recent 27.7, \u22120.9 team-minutes adjustment with Luka Doncic out); \u00d7 0.506 pts+reb+ast/min (91% this season's 0.494 over 30 games, 9% prior 0.599); context: pace vs MEM \u22121%, home +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where MEM gives up points); injury news: -0.2 with Cameron Carr, Luka Doncic ruled out today (half of how he's actually played without t"
+  "updates": 27,
+  "var": 46.723,
+  "why": "26.9 min (recent 27.7, \u22120.9 team-minutes adjustment with Luka Doncic out); \u00d7 0.506 pts+reb+ast/min (91% this season's 0.494 over 30 games, 9% prior 0.599); context: pace vs MEM \u22121%, home +1%, shared production on LAL +6%; shot-zone matchup \u22122% (where he scores vs where MEM gives up points); calibration +0.0; injury news: -0.2 with Cameron Carr, Luka Doncic ruled out today (half of how he's actuall"
  },
  "Jake LaRavia|pr|401910206": {
   "actual": null,
@@ -82640,41 +82717,41 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5872,
-  "be_under": 0.4673,
+  "be_over": 0.5772,
+  "be_under": 0.4774,
   "best5": [],
-  "blend_mean": 4.03,
+  "blend_mean": 3.89,
   "blend_w": 0.25,
-  "break_even": 0.5872,
+  "break_even": 0.5772,
   "call": "OVER",
-  "chance": 0.5553,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5296,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.56,
+  "close_mkt": 0.55,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 10:22 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.88,
+    0.86,
     0.89
    ],
    [
     4,
-    0.55,
-    0.57
+    0.54,
+    0.56
    ],
    [
     6,
-    0.21,
-    0.24
+    0.2,
+    0.23
    ],
    [
     8,
@@ -82688,12 +82765,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.56,
+  "market_side": 0.55,
   "mkt": {
    "kalshi": [
     3.5,
-    0.5872,
-    0.4673
+    0.5772,
+    0.4774
    ]
   },
   "move": 0.0,
@@ -82707,15 +82784,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 4.0,
+  "proj_min": 28.2,
+  "projected": 3.6,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -82776,34 +82852,32 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 18,
-  "var": 4.736,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.112 assists/min (89% this season's 0.105 over 20 games, 11% prior 0.143); context: road \u22121%, opponent defense \u22121%, shared production on PHI +10%; calibration +0.0; injury news: +0.2 with LeBron James ruled out today (half of how he's actually played witho"
+  "updates": 19,
+  "var": 4.265,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.111 assists/min (89% this season's 0.105 over 20 games, 11% prior 0.143); context: road \u22121%, opponent defense \u22121%, shared production on PHI +5%; calibration +0.0; injury news: +0.2 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Jaylen Brown|fg3m|401910205": {
   "actual": null,
-  "adj": [
-   "no stake yet: picks like this are 1445/2793 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
-  ],
-  "anchor": "kalshi",
-  "be_over": 0.542,
-  "be_under": 0.542,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4874,
+  "be_under": 0.5772,
   "best5": [],
   "best5_at": {},
   "blend_mean": 1.54,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.546,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.5436,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.555,
+  "close_mkt": 0.545,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -82811,22 +82885,22 @@
    [
     1,
     0.77,
-    0.8
+    0.81
    ],
    [
     2,
     0.44,
-    0.45
+    0.47
    ],
    [
     3,
     0.2,
-    0.24
+    0.22
    ],
    [
     4,
-    0.06,
-    0.08
+    0.07,
+    0.09
    ],
    [
     5,
@@ -82836,25 +82910,19 @@
   ],
   "label": "lean",
   "line": 1.5,
-  "line_source": "prizepicks",
+  "line_source": "kalshi",
   "lines": {
-   "kalshi": 1.5,
-   "prizepicks": 1.5
+   "kalshi": 1.5
   },
-  "market_side": 0.555,
+  "market_side": 0.545,
   "mkt": {
    "kalshi": [
     1.5,
-    0.4673,
+    0.4874,
     0.5772
-   ],
-   "prizepicks": [
-    1.5,
-    0.542,
-    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "LAC",
   "out_ctx": [
@@ -82865,17 +82933,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
+  "proj_min": 28.2,
   "projected": 1.6,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|kalshi|UNDER",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -82926,7 +82993,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks+kalshi",
+  "src_key": "kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "PHI",
@@ -82934,9 +83001,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 17,
-  "var": 1.591,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.050 3-pointers made/min (93% this season's 0.048 over 20 games, 7% prior 0.057); context: road \u22121%, opponent defense +1%, shared production on PHI +9%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points)."
+  "updates": 18,
+  "var": 1.532,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.051 3-pointers made/min (93% this season's 0.048 over 20 games, 7% prior 0.057); context: road \u22121%, opponent defense +1%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points)."
  },
  "Jaylen Brown|pa|401910205": {
   "actual": null,
@@ -82945,40 +83012,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 25.54,
+  "blend_mean": 24.18,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5015,
-  "close_at": "2026-12-28 01:46 UTC",
-  "close_line": 25.5,
+  "call": "UNDER",
+  "chance": 0.5124,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 24.5,
   "close_mkt": null,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 23.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 25.5,
+  "line": 24.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 25.5
+   "prizepicks": 24.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    25.5,
+    24.5,
     0.542,
     0.542
    ]
   },
-  "move": 2.0,
-  "move_dir": "agree",
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -82988,17 +83055,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 25.7,
+  "proj_min": 28.2,
+  "projected": 23.2,
   "role_gap": false,
-  "skip": "pa|prizepicks|OVER",
+  "skip": "pa|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -83057,9 +83123,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 15,
-  "var": 63.63,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.775 pts+ast/min (93% this season's 0.732 over 20 games, 7% prior 0.882); context: road \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +0.9 with LeBron James ruled out"
+  "updates": 16,
+  "var": 57.539,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.775 pts+ast/min (93% this season's 0.732 over 20 games, 7% prior 0.882); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +0.9 with LeBron James ruled out today (half "
  },
  "Jaylen Brown|pra|401910205": {
   "actual": null,
@@ -83068,11 +83134,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 30.35,
+  "blend_mean": 29.58,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5156,
+  "call": "UNDER",
+  "chance": 0.5187,
   "close_at": "2026-12-28 01:41 UTC",
   "close_line": 30.0,
   "close_mkt": null,
@@ -83081,20 +83147,20 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 29.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     25,
-    0.71,
+    0.73,
     0.78
    ],
    [
     30,
-    0.53,
-    0.54
+    0.54,
+    0.55
    ],
    [
     35,
@@ -83103,8 +83169,8 @@
    ],
    [
     40,
-    0.14,
-    0.16
+    0.15,
+    0.17
    ]
   ],
   "label": "lean",
@@ -83118,8 +83184,8 @@
   "mkt": {
    "kalshi": [
     29.5,
-    0.5574,
-    0.4874
+    0.5673,
+    0.4774
    ],
    "prizepicks": [
     30.0,
@@ -83128,7 +83194,7 @@
    ]
   },
   "move": 0.5,
-  "move_dir": "agree",
+  "move_dir": "against",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -83138,17 +83204,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 31.4,
+  "proj_min": 28.2,
+  "projected": 28.3,
   "role_gap": false,
-  "skip": "pra|prizepicks|OVER",
+  "skip": "pra|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -83207,9 +83272,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 15,
-  "var": 81.841,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.951 pts+reb+ast/min (93% this season's 0.902 over 20 games, 7% prior 1.066); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +1.1 with LeBron James r"
+  "updates": 16,
+  "var": 73.873,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.948 pts+reb+ast/min (93% this season's 0.902 over 20 games, 7% prior 1.066); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +1.1 with LeBron Ja"
  },
  "Jaylen Brown|pr|401910205": {
   "actual": null,
@@ -83218,11 +83283,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 26.75,
+  "blend_mean": 26.08,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5097,
+  "call": "UNDER",
+  "chance": 0.5166,
   "close_at": "2026-12-28 01:41 UTC",
   "close_line": 26.5,
   "close_mkt": null,
@@ -83231,7 +83296,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 25.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -83251,7 +83316,7 @@
    ]
   },
   "move": 1.0,
-  "move_dir": "agree",
+  "move_dir": "against",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -83261,17 +83326,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 27.5,
+  "proj_min": 28.2,
+  "projected": 24.8,
   "role_gap": false,
-  "skip": "pr|prizepicks|OVER",
+  "skip": "pr|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -83330,9 +83394,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 14,
-  "var": 72.613,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.840 pts+reb/min (93% this season's 0.797 over 20 games, 7% prior 0.924); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +0.9 with LeBron James ruled"
+  "updates": 15,
+  "var": 65.541,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.838 pts+reb/min (93% this season's 0.797 over 20 games, 7% prior 0.924); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +0.9 with LeBron James ruled out today (h"
  },
  "Jaylen Brown|pts|401910205": {
   "actual": null,
@@ -83341,11 +83405,11 @@
   "be_over": 0.5,
   "be_under": 0.5689655172413793,
   "best5": [],
-  "blend_mean": 20.4,
+  "blend_mean": 19.88,
   "blend_w": 0.25,
   "break_even": 0.5689655172413793,
   "call": "UNDER",
-  "chance": 0.5053,
+  "chance": 0.5331,
   "close_at": "2026-12-27 15:12 UTC",
   "close_line": 20.5,
   "close_mkt": 0.5323,
@@ -83354,14 +83418,14 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 20.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     10,
-    0.94,
+    0.93,
     0.95
    ],
    [
@@ -83371,17 +83435,17 @@
    ],
    [
     20,
-    0.56,
+    0.55,
     0.57
    ],
    [
     25,
-    0.33,
-    0.36
+    0.31,
+    0.34
    ],
    [
     30,
-    0.13,
+    0.12,
     0.14
    ]
   ],
@@ -83403,7 +83467,7 @@
    "kalshi": [
     19.5,
     0.5872,
-    0.4572
+    0.4673
    ],
    "prizepicks": [
     21.5,
@@ -83422,15 +83486,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 21.9,
+  "proj_min": 28.2,
+  "projected": 19.8,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -83491,9 +83554,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 9,
-  "var": 58.712,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.668 points/min (89% this season's 0.627 over 20 games, 11% prior 0.739); context: road \u22121%, shared production on PHI +5%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +0.7 with LeBron James ruled out today (half of ho"
+  "updates": 10,
+  "var": 53.132,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.669 points/min (89% this season's 0.627 over 20 games, 11% prior 0.739); context: road \u22121%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +0.7 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Jaylen Brown|ra|401910205": {
   "actual": null,
@@ -83625,11 +83688,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 5.42,
+  "blend_mean": 5.27,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5209,
+  "call": "UNDER",
+  "chance": 0.5051,
   "close_at": "2026-12-28 00:48 UTC",
   "close_line": 5.0,
   "close_mkt": null,
@@ -83638,15 +83701,15 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.95,
-    0.96
+    0.94,
+    0.97
    ],
    [
     4,
@@ -83660,7 +83723,7 @@
    ],
    [
     8,
-    0.15,
+    0.16,
     0.19
    ]
   ],
@@ -83685,7 +83748,7 @@
    ]
   },
   "move": -0.5,
-  "move_dir": "against",
+  "move_dir": "agree",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -83695,15 +83758,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Jaylen Brown",
   "player_id": 3917376,
-  "proj_min": 29.8,
-  "projected": 5.8,
+  "proj_min": 28.2,
+  "projected": 5.2,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -83764,9 +83826,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 20,
-  "var": 8.248,
-  "why": "29.8 min (recent 29.2, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.177 rebounds/min (77% this season's 0.170 over 20 games, 23% prior 0.185); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; calibration -0.0; injury news: +0.2 with LeBron James ruled out today (half of how he's actually played witho"
+  "updates": 21,
+  "var": 7.298,
+  "why": "28.2 min (recent 29.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.175 rebounds/min (77% this season's 0.170 over 20 games, 23% prior 0.185); context: road \u22121%, opponent defense \u22121%, shared production on PHI +2%; calibration -0.0; injury news: +0.2 with LeBron James ruled out today (half of how he's actually played without him)."
  },
  "Jaylen Wells|fg3m|401910206": {
   "actual": null,
@@ -85863,17 +85925,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.89,
+  "blend_mean": 3.91,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5073,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.5111,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.535,
+  "close_mkt": 0.54,
   "date": "2026-12-27",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-28 01:41 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -85881,17 +85946,17 @@
    [
     2,
     0.84,
-    0.91
+    0.92
    ],
    [
     4,
     0.53,
-    0.54
+    0.55
    ],
    [
     6,
-    0.2,
-    0.22
+    0.21,
+    0.24
    ],
    [
     8,
@@ -85906,11 +85971,11 @@
    "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": 0.535,
+  "market_side": 0.54,
   "mkt": {
    "kalshi": [
     3.5,
-    0.5574,
+    0.5673,
     0.4874
    ],
    "prizepicks": [
@@ -85919,7 +85984,7 @@
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "LAC",
   "out_ctx": [
@@ -85974,6 +86039,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 5.19,
   "why": "29.3 min (recent 31.5, \u22121.9 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.130 assists/min (81% this season's 0.136 over 21 games, 19% prior 0.119); context: road \u22121%, opponent defense +1%, shared production on PHI +5%; calibration +0.0; injury news: -0.8 with Caleb Love ruled out today (half of how he's actually played without him)."
  },
@@ -86078,37 +86144,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 21.39,
+  "blend_mean": 22.14,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5041,
-  "close_at": "2026-12-28 01:41 UTC",
-  "close_line": 21.5,
+  "chance": 0.5133,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 22.5,
   "close_mkt": null,
   "date": "2026-12-27",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 01:41 UTC",
+  "first_line": 21.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 21.5,
+  "line": 22.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 21.5
+   "prizepicks": 22.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    21.5,
+    22.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -86162,6 +86231,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 60.386,
   "why": "29.3 min (recent 31.5, \u22121.9 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.797 pts+ast/min (88% this season's 0.768 over 21 games, 12% prior 0.870); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -3.0 with Caleb Love ruled out today (half o"
  },
@@ -86172,17 +86242,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 28.47,
+  "blend_mean": 28.85,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5206,
-  "close_at": "2026-12-28 01:41 UTC",
-  "close_line": 28.0,
+  "chance": 0.5145,
+  "close_at": "2026-12-28 01:51 UTC",
+  "close_line": 28.5,
   "close_mkt": null,
   "date": "2026-12-27",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-28 01:41 UTC",
+  "first_line": 28.0,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -86194,37 +86267,37 @@
    ],
    [
     30,
-    0.43,
+    0.47,
     0.49
    ],
    [
     35,
-    0.25,
-    0.33
+    0.27,
+    0.29
    ]
   ],
   "label": "lean",
-  "line": 28.0,
+  "line": 28.5,
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
-   "prizepicks": 28.0
+   "prizepicks": 28.5
   },
   "market_side": null,
   "mkt": {
    "kalshi": [
     29.5,
     0.5075,
-    0.5872
+    0.5474
    ],
    "prizepicks": [
-    28.0,
+    28.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 0.5,
+  "move_dir": "agree",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -86278,8 +86351,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 87.06,
-  "why": "29.3 min (recent 31.5, \u22121.9 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 1.071 pts+reb+ast/min (88% this season's 1.045 over 21 games, 12% prior 1.133); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -2.4 with Caleb Love ruled out today (half of how he's act"
+  "updates": 1,
+  "var": 87.089,
+  "why": "29.3 min (recent 31.5, \u22121.9 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 1.071 pts+reb+ast/min (88% this season's 1.045 over 21 games, 12% prior 1.133); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -2.4 with Caleb Love ruled out today (ha"
  },
  "Joel Embiid|pr|401910205": {
   "actual": null,
@@ -94894,20 +94968,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.58,
+  "blend_mean": 3.56,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5235,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5272,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.515,
+  "close_mkt": 0.52,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 10:02 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
@@ -94915,11 +94989,11 @@
    [
     2,
     0.85,
-    0.87
+    0.86
    ],
    [
     4,
-    0.48,
+    0.47,
     0.49
    ],
    [
@@ -94940,12 +95014,12 @@
    "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": 0.515,
+  "market_side": 0.52,
   "mkt": {
    "kalshi": [
     3.5,
     0.5075,
-    0.5375
+    0.5474
    ],
    "prizepicks": [
     3.5,
@@ -94964,7 +95038,6 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
@@ -95033,7 +95106,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 38,
+  "updates": 39,
   "var": 3.628,
   "why": "23.8 min (recent 20.7, +3.1 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.115 assists/min (85% this season's 0.111 over 29 games, 15% prior 0.133); context: pace vs PHI \u22121%, home +1%, rest \u22122%, shared production on LAC +12%; calibration +0.0; injury news: +0.4 with Brandon Ingram, Baba Miller ruled out today (half of how he's actually played without them)."
  },
@@ -95044,20 +95117,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 1.74,
+  "blend_mean": 1.75,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5028,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.5066,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.51,
   "date": "2026-12-27",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-27 10:42 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:41 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
@@ -95065,27 +95138,27 @@
    [
     1,
     0.77,
-    0.8
+    0.81
    ],
    [
     2,
-    0.49,
+    0.5,
     0.52
    ],
    [
     3,
-    0.24,
-    0.25
+    0.26,
+    0.28
    ],
    [
     4,
-    0.1,
+    0.06,
     0.11
    ],
    [
     5,
-    0.03,
-    0.04
+    0.02,
+    0.05
    ]
   ],
   "label": "lean",
@@ -95095,12 +95168,12 @@
    "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": 0.505,
+  "market_side": 0.51,
   "mkt": {
    "kalshi": [
     1.5,
     0.5375,
-    0.5275
+    0.5175
    ],
    "prizepicks": [
     1.5,
@@ -95187,7 +95260,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 25,
+  "updates": 26,
   "var": 1.977,
   "why": "23.8 min (recent 20.7, +3.1 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.058 3-pointers made/min (91% this season's 0.058 over 29 games, 9% prior 0.065); context: pace vs PHI \u22121%, home +1%, rest \u22122%, opponent defense \u22121%, shared production on LAC +9%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points); injury news: +0.3 with Brandon Ingram"
  },
@@ -95856,23 +95929,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6561,
-  "be_under": 0.3863,
+  "be_over": 0.6365,
+  "be_under": 0.4371,
   "best5": [],
-  "blend_mean": 4.34,
+  "blend_mean": 4.17,
   "blend_w": 0.25,
-  "break_even": 0.6561,
+  "break_even": 0.6365,
   "call": "OVER",
-  "chance": 0.6057,
-  "close_at": "2026-12-28 00:59 UTC",
+  "chance": 0.5783,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.635,
+  "close_mkt": 0.6,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 10:02 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 00:59 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
@@ -95884,18 +95957,18 @@
    ],
    [
     4,
-    0.63,
-    0.64
+    0.58,
+    0.62
    ],
    [
     6,
-    0.32,
-    0.33
+    0.3,
+    0.32
    ],
    [
     8,
-    0.11,
-    0.12
+    0.1,
+    0.13
    ]
   ],
   "label": "lean",
@@ -95904,12 +95977,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.635,
+  "market_side": 0.6,
   "mkt": {
    "kalshi": [
     3.5,
-    0.6561,
-    0.3863
+    0.6365,
+    0.4371
    ]
   },
   "move": null,
@@ -95920,11 +95993,12 @@
    "Baba Miller",
    "Bradley Beal",
    "Brandon Ingram",
+   "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
-   "LeBron James"
+   "LeBron James",
+   "Rayan Rupert"
   ],
   "player": "Keaton Wagler",
   "player_id": 5254165,
@@ -95990,7 +96064,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 23,
+  "updates": 24,
   "var": 4.594,
   "why": "23.8 min (recent 20.7, +3.1 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.152 rebounds/min (71% this season's 0.159 over 29 games, 29% prior 0.135); context: pace vs PHI \u22121%, home +1%, rest \u22122%, opponent defense +1%, shared production on LAC +7%; calibration -0.0; injury news: -0.2 with Brandon Ingram, Baba Miller ruled out today (half of how he's actually p"
  },
@@ -99194,23 +99268,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.3761,
+  "be_over": 0.3659,
   "be_under": 0.6855,
   "best5": [],
-  "blend_mean": 1.22,
+  "blend_mean": 1.19,
   "blend_w": 0.25,
   "break_even": 0.6855,
   "call": "UNDER",
-  "chance": 0.6619,
-  "close_at": "2026-12-28 01:35 UTC",
+  "chance": 0.6711,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.655,
+  "close_mkt": 0.66,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 22:47 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -99223,12 +99297,12 @@
    [
     2,
     0.33,
-    0.36
+    0.35
    ],
    [
     3,
     0.11,
-    0.16
+    0.15
    ],
    [
     4,
@@ -99247,11 +99321,11 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.655,
+  "market_side": 0.66,
   "mkt": {
    "kalshi": [
     1.5,
-    0.3761,
+    0.3659,
     0.6855
    ]
   },
@@ -99266,15 +99340,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Kentavious Caldwell-Pope",
   "player_id": 2581018,
-  "proj_min": 21.6,
-  "projected": 1.2,
+  "proj_min": 20.4,
+  "projected": 1.1,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
@@ -99311,9 +99384,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 13,
-  "var": 1.306,
-  "why": "21.6 min (recent 21.2, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.057 3-pointers made/min (95% this season's 0.058 over 31 games, 5% prior 0.052); context: road \u22121%, opponent defense +1%, shared production on PHI +9%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: -0.2 with LeBron James, Caleb Love, Rayan Rupert ruled out"
+  "updates": 14,
+  "var": 1.236,
+  "why": "20.4 min (recent 21.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.057 3-pointers made/min (95% this season's 0.058 over 31 games, 5% prior 0.052); context: road \u22121%, opponent defense +1%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: -0.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half"
  },
  "Kentavious Caldwell-Pope|pra|401910205": {
   "actual": null,
@@ -99322,11 +99395,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 9.32,
+  "blend_mean": 9.06,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5138,
+  "chance": 0.5332,
   "close_at": "2026-12-28 01:41 UTC",
   "close_line": 9.5,
   "close_mkt": null,
@@ -99335,7 +99408,7 @@
   "first_frozen_at": "2026-12-27 21:22 UTC",
   "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -99365,15 +99438,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Kentavious Caldwell-Pope",
   "player_id": 2581018,
-  "proj_min": 21.6,
-  "projected": 8.8,
+  "proj_min": 20.4,
+  "projected": 7.8,
   "role_gap": false,
   "skip": "pra|prizepicks",
   "snaps": {
@@ -99422,9 +99494,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
-  "var": 23.688,
-  "why": "21.6 min (recent 21.2, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.447 pts+reb+ast/min (95% this season's 0.421 over 31 games, 5% prior 0.563); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.5 with LeBron James, Caleb Love, Rayan Rupert ruled out tod"
+  "updates": 4,
+  "var": 20.959,
+  "why": "20.4 min (recent 21.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.446 pts+reb+ast/min (95% this season's 0.421 over 31 games, 5% prior 0.563); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +1% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -1.5 with LeBron James, Caleb Love, Rayan Rupert ruled ou"
  },
  "Kentavious Caldwell-Pope|pr|401910205": {
   "actual": null,
@@ -99433,11 +99505,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 7.4,
+  "blend_mean": 7.19,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5069,
+  "chance": 0.5224,
   "close_at": "2026-12-28 01:29 UTC",
   "close_line": 7.5,
   "close_mkt": null,
@@ -99446,7 +99518,7 @@
   "first_frozen_at": "2026-12-27 21:47 UTC",
   "first_line": 8.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -99476,15 +99548,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Kentavious Caldwell-Pope",
   "player_id": 2581018,
-  "proj_min": 21.6,
-  "projected": 7.1,
+  "proj_min": 20.4,
+  "projected": 6.3,
   "role_gap": false,
   "skip": "pr|prizepicks",
   "snaps": {
@@ -99533,9 +99604,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 6,
-  "var": 20.406,
-  "why": "21.6 min (recent 21.2, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.378 pts+reb/min (95% this season's 0.359 over 31 games, 5% prior 0.464); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.5 with LeBron James, Caleb Love, Rayan Rupert ruled out today ("
+  "updates": 7,
+  "var": 17.934,
+  "why": "20.4 min (recent 21.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.377 pts+reb/min (95% this season's 0.359 over 31 games, 5% prior 0.464); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.5 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how h"
  },
  "Kentavious Caldwell-Pope|pts|401910205": {
   "actual": null,
@@ -99547,11 +99618,11 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 5.37,
+  "blend_mean": 5.21,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5427,
+  "chance": 0.5586,
   "close_at": "2026-12-28 00:43 UTC",
   "close_line": 5.5,
   "close_mkt": null,
@@ -99560,7 +99631,7 @@
   "first_frozen_at": "2026-12-27 21:22 UTC",
   "first_line": 6.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -99612,15 +99683,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Kentavious Caldwell-Pope",
   "player_id": 2581018,
-  "proj_min": 21.6,
-  "projected": 5.0,
+  "proj_min": 20.4,
+  "projected": 4.3,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -99669,9 +99739,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 7,
-  "var": 14.483,
-  "why": "21.6 min (recent 21.2, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.271 points/min (93% this season's 0.251 over 31 games, 7% prior 0.364); context: road \u22121%, shared production on PHI +5%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actual"
+  "updates": 8,
+  "var": 12.677,
+  "why": "20.4 min (recent 21.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.271 points/min (93% this season's 0.251 over 31 games, 7% prior 0.364); context: road \u22121%; shot-zone matchup +1% (where he scores vs where LAC gives up points); injury news: -1.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without them)."
  },
  "Kentavious Caldwell-Pope|reb|401910205": {
   "actual": null,
@@ -99685,11 +99755,11 @@
   "best5_at": {
    "reb:best5": "2026-12-28 01:16:50 UTC"
   },
-  "blend_mean": 2.25,
+  "blend_mean": 2.19,
   "blend_w": 0.25,
   "break_even": 0.6757,
   "call": "OVER",
-  "chance": 0.6446,
+  "chance": 0.6301,
   "close_at": "2026-12-28 01:46 UTC",
   "close_line": 1.5,
   "close_mkt": 0.65,
@@ -99698,7 +99768,7 @@
   "first_frozen_at": "2026-12-27 21:22 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -99716,7 +99786,7 @@
    [
     6,
     0.02,
-    0.07
+    0.06
    ]
   ],
   "label": "lean",
@@ -99744,15 +99814,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Kentavious Caldwell-Pope",
   "player_id": 2581018,
-  "proj_min": 21.6,
-  "projected": 2.2,
+  "proj_min": 20.4,
+  "projected": 1.9,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -99803,9 +99872,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 20,
-  "var": 2.358,
-  "why": "21.6 min (recent 21.2, +0.3 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out); \u00d7 0.108 rebounds/min (84% this season's 0.108 over 31 games, 16% prior 0.100); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; calibration -0.0; injury news: -0.3 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without them)."
+  "updates": 21,
+  "var": 2.082,
+  "why": "20.4 min (recent 21.2, \u22120.8 team-minutes adjustment with LeBron James, Rayan Rupert out); \u00d7 0.108 rebounds/min (84% this season's 0.108 over 31 games, 16% prior 0.100); context: road \u22121%, opponent defense \u22121%, shared production on PHI +2%; calibration -0.0; injury news: -0.3 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without them)."
  },
  "Kevin Durant|ast|401910195": {
   "actual": 3.0,
@@ -106709,12 +106778,8 @@
   "anchor": null,
   "be_over": 0.4168,
   "be_under": 0.6267,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2026-12-28 01:41:06 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 3.2,
   "blend_w": 0.25,
   "break_even": 0.6267,
@@ -117724,23 +117789,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4168,
+  "be_over": 0.4269,
   "be_under": 0.6365,
   "best5": [],
-  "blend_mean": 2.39,
+  "blend_mean": 2.41,
   "blend_w": 0.25,
   "break_even": 0.6365,
   "call": "UNDER",
-  "chance": 0.6087,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.605,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.61,
+  "close_mkt": 0.605,
   "date": "2026-12-27",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-27 10:42 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": true,
@@ -117758,7 +117823,7 @@
    [
     3,
     0.38,
-    0.4
+    0.41
    ],
    [
     4,
@@ -117777,11 +117842,11 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.61,
+  "market_side": 0.605,
   "mkt": {
    "kalshi": [
     2.5,
-    0.4168,
+    0.4269,
     0.6365
    ]
   },
@@ -117796,7 +117861,6 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
@@ -117865,7 +117929,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 41,
+  "updates": 42,
   "var": 4.545,
   "why": "27.8 min (recent 24.3, +3.6 team-minutes adjustment with Darius Garland, Brandon Ingram, Isaiah Jackson out); \u00d7 0.083 3-pointers made/min (94% this season's 0.080 over 24 games, 6% prior 0.088); context: pace vs PHI \u22121%, home +1%, rest \u22122%, opponent defense \u22121%, shared production on LAC +9%; shot-zone matchup \u22122% (where he scores vs where PHI gives up points)."
  },
@@ -139537,25 +139601,27 @@
  },
  "Quentin Grimes|reb|401910206": {
   "actual": null,
-  "adj": [],
+  "adj": [
+   "no stake yet: picks like this are 1450/2798 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
+  ],
   "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.54,
+  "blend_mean": 3.52,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5384,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5423,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.495,
+  "close_mkt": 0.5,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 06:01 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
@@ -139563,17 +139629,17 @@
    [
     2,
     0.85,
-    0.87
+    0.88
    ],
    [
     4,
     0.49,
-    0.52
+    0.51
    ],
    [
     6,
     0.17,
-    0.2
+    0.18
    ],
    [
     8,
@@ -139588,11 +139654,11 @@
    "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": 0.495,
+  "market_side": 0.5,
   "mkt": {
    "kalshi": [
     3.5,
-    0.5375,
+    0.5275,
     0.5275
    ],
    "prizepicks": [
@@ -139679,7 +139745,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 32,
+  "updates": 33,
   "var": 3.411,
   "why": "28.9 min (recent 30.1, \u22121.2 team-minutes adjustment with Luka Doncic out); \u00d7 0.109 rebounds/min (83% this season's 0.104 over 29 games, 17% prior 0.135); context: pace vs MEM \u22121%, home +1%, opponent defense \u22121%, shared production on LAL \u22122%; calibration -0.0; injury news: -0.1 with Cameron Carr, Luka Doncic ruled out today (half of how he's actually played without them)."
  },
@@ -158849,11 +158915,11 @@
   "be_over": 0.4874,
   "be_under": 0.5772,
   "best5": [],
-  "blend_mean": 5.41,
+  "blend_mean": 5.29,
   "blend_w": 0.25,
   "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5518,
+  "chance": 0.571,
   "close_at": "2026-12-28 01:41 UTC",
   "close_line": 5.5,
   "close_mkt": 0.545,
@@ -158862,15 +158928,15 @@
   "first_frozen_at": "2026-12-27 10:02 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.96,
-    0.98
+    0.95,
+    0.99
    ],
    [
     4,
@@ -158884,8 +158950,8 @@
    ],
    [
     8,
-    0.19,
-    0.2
+    0.18,
+    0.19
    ]
   ],
   "label": "lean",
@@ -158913,15 +158979,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 5.3,
+  "proj_min": 33.8,
+  "projected": 4.8,
   "role_gap": false,
   "skip": "ast|kalshi|UNDER",
   "snaps": {
@@ -158982,31 +159047,31 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 21,
-  "var": 6.462,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.148 assists/min (86% this season's 0.144 over 30 games, 14% prior 0.165); context: road \u22121%, opponent defense \u22121%, shared production on PHI +10%; calibration +0.0; injury news: -0.6 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how "
+  "updates": 22,
+  "var": 5.862,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.148 assists/min (86% this season's 0.144 over 30 games, 14% prior 0.165); context: road \u22121%, opponent defense \u22121%, shared production on PHI +5%; calibration +0.0; injury news: -0.6 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually "
  },
  "Tyrese Maxey|fg3m|401910205": {
   "actual": null,
   "adj": [],
   "anchor": null,
   "be_over": 0.4673,
-  "be_under": 0.5872,
+  "be_under": 0.5772,
   "best5": [],
   "blend_mean": 2.52,
   "blend_w": 0.25,
-  "break_even": 0.5872,
+  "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5382,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5394,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.56,
+  "close_mkt": 0.555,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159014,16 +159079,16 @@
    [
     1,
     0.88,
-    0.9
+    0.92
    ],
    [
     2,
-    0.67,
+    0.69,
     0.71
    ],
    [
     3,
-    0.43,
+    0.44,
     0.45
    ],
    [
@@ -159033,8 +159098,8 @@
    ],
    [
     5,
-    0.09,
-    0.1
+    0.1,
+    0.12
    ]
   ],
   "label": "lean",
@@ -159043,12 +159108,12 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.56,
+  "market_side": 0.555,
   "mkt": {
    "kalshi": [
     2.5,
     0.4673,
-    0.5872
+    0.5772
    ]
   },
   "move": null,
@@ -159062,15 +159127,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 2.8,
+  "proj_min": 33.8,
+  "projected": 2.7,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
@@ -159131,9 +159195,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 19,
-  "var": 2.711,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.061 3-pointers made/min (91% this season's 0.057 over 30 games, 9% prior 0.080); context: road \u22121%, opponent defense +1%, shared production on PHI +9%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: +0.5 with LeBron Jam"
+  "updates": 20,
+  "var": 2.635,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.061 3-pointers made/min (91% this season's 0.057 over 30 games, 9% prior 0.080); context: road \u22121%, opponent defense +1%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: +0.5 with LeBron James, Caleb Lo"
  },
  "Tyrese Maxey|pa|401910205": {
   "actual": null,
@@ -159142,11 +159206,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 31.26,
+  "blend_mean": 30.58,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5248,
+  "chance": 0.5026,
   "close_at": "2026-12-28 01:16 UTC",
   "close_line": 30.5,
   "close_mkt": null,
@@ -159155,7 +159219,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 29.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159185,15 +159249,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 33.5,
+  "proj_min": 33.8,
+  "projected": 30.8,
   "role_gap": false,
   "skip": "pa|prizepicks|OVER",
   "snaps": {
@@ -159254,9 +159317,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 88.474,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.840 pts+ast/min (91% this season's 0.834 over 30 games, 9% prior 0.863); context: road \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +1.8 with LeBron James, Caleb Lo"
+  "updates": 13,
+  "var": 81.292,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.843 pts+ast/min (91% this season's 0.834 over 30 games, 9% prior 0.863); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +1.8 with LeBron James, Caleb Love, Rayan Rup"
  },
  "Tyrese Maxey|pra|401910205": {
   "actual": null,
@@ -159265,38 +159328,38 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 35.03,
+  "blend_mean": 34.17,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5204,
-  "close_at": "2026-12-28 01:46 UTC",
+  "call": "UNDER",
+  "chance": 0.5128,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 34.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.5,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 33.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     30,
-    0.67,
+    0.69,
     0.71
    ],
    [
     35,
-    0.5,
+    0.49,
     0.51
    ],
    [
     40,
     0.24,
-    0.28
+    0.29
    ]
   ],
   "label": "lean",
@@ -159306,12 +159369,12 @@
    "kalshi": 34.5,
    "prizepicks": 34.5
   },
-  "market_side": 0.505,
+  "market_side": 0.5,
   "mkt": {
    "kalshi": [
     34.5,
     0.5275,
-    0.5175
+    0.5275
    ],
    "prizepicks": [
     34.5,
@@ -159320,7 +159383,7 @@
    ]
   },
   "move": 1.0,
-  "move_dir": "agree",
+  "move_dir": "against",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -159330,15 +159393,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 36.2,
+  "proj_min": 33.8,
+  "projected": 33.2,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -159399,9 +159461,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 14,
-  "var": 99.928,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.938 pts+reb+ast/min (91% this season's 0.930 over 30 games, 9% prior 0.970); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +0.9 with LeBron James, "
+  "updates": 15,
+  "var": 91.499,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.939 pts+reb+ast/min (91% this season's 0.930 over 30 games, 9% prior 0.970); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: +0.9 with LeBron Ja"
  },
  "Tyrese Maxey|pr|401910205": {
   "actual": null,
@@ -159410,11 +159472,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 29.13,
+  "blend_mean": 28.48,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5233,
+  "call": "UNDER",
+  "chance": 0.5007,
   "close_at": "2026-12-28 01:16 UTC",
   "close_line": 28.5,
   "close_mkt": null,
@@ -159423,7 +159485,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 28.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159453,17 +159515,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 31.0,
+  "proj_min": 33.8,
+  "projected": 28.4,
   "role_gap": false,
-  "skip": "pr|prizepicks|OVER",
+  "skip": "pr|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -159522,9 +159583,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 82.736,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.791 pts+reb/min (91% this season's 0.786 over 30 games, 9% prior 0.805); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +1.4 with LeBron James, Cale"
+  "updates": 13,
+  "var": 75.853,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.792 pts+reb/min (91% this season's 0.786 over 30 games, 9% prior 0.805); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +1.4 with LeBron James, Caleb Love, Rayan"
  },
  "Tyrese Maxey|pts|401910205": {
   "actual": null,
@@ -159533,11 +159594,11 @@
   "be_over": 0.5495495495495496,
   "be_under": 0.5192307692307693,
   "best5": [],
-  "blend_mean": 25.67,
+  "blend_mean": 25.11,
   "blend_w": 0.25,
   "break_even": 0.5495495495495496,
   "call": "OVER",
-  "chance": 0.5551,
+  "chance": 0.5291,
   "close_at": "2026-12-27 21:08 UTC",
   "close_line": 24.5,
   "close_mkt": 0.5142,
@@ -159546,7 +159607,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 25.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159554,7 +159615,7 @@
    [
     15,
     0.9,
-    0.92
+    0.93
    ],
    [
     20,
@@ -159563,8 +159624,8 @@
    ],
    [
     25,
-    0.52,
-    0.53
+    0.5,
+    0.51
    ],
    [
     30,
@@ -159573,7 +159634,7 @@
    ],
    [
     35,
-    0.11,
+    0.1,
     0.13
    ]
   ],
@@ -159594,8 +159655,8 @@
    ],
    "kalshi": [
     24.5,
-    0.5474,
-    0.4975
+    0.5275,
+    0.5175
    ],
    "prizepicks": [
     25.5,
@@ -159614,15 +159675,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 28.3,
+  "proj_min": 33.8,
+  "projected": 26.1,
   "role_gap": false,
   "skip": "pts|fanduel|OVER",
   "snaps": {
@@ -159683,9 +159743,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 16,
-  "var": 74.47,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.694 points/min (86% this season's 0.691 over 30 games, 14% prior 0.698); context: road \u22121%, shared production on PHI +5%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +2.3 with LeBron James, Caleb Love, Rayan Rupert r"
+  "updates": 17,
+  "var": 68.587,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.696 points/min (86% this season's 0.691 over 30 games, 14% prior 0.698); context: road \u22121%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: +2.3 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually p"
  },
  "Tyrese Maxey|ra|401910205": {
   "actual": null,
@@ -159694,11 +159754,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 8.4,
+  "blend_mean": 8.19,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5082,
+  "chance": 0.5258,
   "close_at": "2026-12-28 01:10 UTC",
   "close_line": 8.5,
   "close_mkt": null,
@@ -159707,7 +159767,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159737,15 +159797,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 8.1,
+  "proj_min": 33.8,
+  "projected": 7.3,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -159806,34 +159865,34 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 8,
-  "var": 11.909,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.248 reb+ast/min (79% this season's 0.239 over 30 games, 21% prior 0.273); context: road \u22121%, opponent defense \u22121%, shared production on PHI +9%; injury news: -1.4 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually playe"
+  "updates": 9,
+  "var": 10.667,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.247 reb+ast/min (79% this season's 0.239 over 30 games, 21% prior 0.273); context: road \u22121%, opponent defense \u22121%, shared production on PHI +4%; injury news: -1.4 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually played without the"
  },
  "Tyrese Maxey|reb|401910205": {
   "actual": null,
   "adj": [
-   "no stake yet: picks like this are 2390/4070 (59%); a stake needs 30+ graded at 62%+ (2 points over the 60% their prices need)"
+   "no stake yet: picks like this are 1828/2975 (61%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
   "anchor": null,
-  "be_over": 0.4774,
+  "be_over": 0.4673,
   "be_under": 0.5772,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 3.33,
+  "blend_mean": 3.22,
   "blend_w": 0.25,
   "break_even": 0.5772,
   "call": "UNDER",
-  "chance": 0.5833,
-  "close_at": "2026-12-28 01:41 UTC",
+  "chance": 0.6044,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.55,
+  "close_mkt": 0.555,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -159841,17 +159900,17 @@
    [
     2,
     0.84,
-    0.89
+    0.87
    ],
    [
     4,
     0.44,
-    0.46
+    0.45
    ],
    [
     6,
-    0.13,
-    0.16
+    0.14,
+    0.15
    ],
    [
     8,
@@ -159865,11 +159924,11 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.55,
+  "market_side": 0.555,
   "mkt": {
    "kalshi": [
     3.5,
-    0.4774,
+    0.4673,
     0.5772
    ]
   },
@@ -159884,15 +159943,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "Tyrese Maxey",
   "player_id": 4431678,
-  "proj_min": 35.2,
-  "projected": 2.8,
+  "proj_min": 33.8,
+  "projected": 2.5,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -159953,9 +160011,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 36,
-  "var": 3.601,
-  "why": "35.2 min (recent 35.0, +0.5 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.099 rebounds/min (71% this season's 0.095 over 30 games, 29% prior 0.108); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; calibration -0.0; injury news: -0.9 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how "
+  "updates": 37,
+  "var": 3.129,
+  "why": "33.8 min (recent 35.0, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.098 rebounds/min (71% this season's 0.095 over 30 games, 29% prior 0.108); context: road \u22121%, opponent defense \u22121%, shared production on PHI +2%; calibration -0.0; injury news: -0.9 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually"
  },
  "VJ Edgecombe|ast|401910205": {
   "actual": null,
@@ -159963,17 +160021,13 @@
   "anchor": null,
   "be_over": 0.6855,
   "be_under": 0.3557,
-  "best5": [
-   "ast:value"
-  ],
-  "best5_at": {
-   "ast:value": "2026-12-28 01:46:13 UTC"
-  },
-  "blend_mean": 4.67,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 4.55,
   "blend_w": 0.25,
   "break_even": 0.6855,
   "call": "OVER",
-  "chance": 0.6533,
+  "chance": 0.6351,
   "close_at": "2026-12-28 01:46 UTC",
   "close_line": 3.5,
   "close_mkt": 0.665,
@@ -159982,15 +160036,15 @@
   "first_frozen_at": "2026-12-27 10:22 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.93,
-    0.94
+    0.92,
+    0.93
    ],
    [
     4,
@@ -159999,8 +160053,8 @@
    ],
    [
     6,
-    0.31,
-    0.32
+    0.32,
+    0.34
    ],
    [
     8,
@@ -160033,15 +160087,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 4.4,
+  "proj_min": 32.1,
+  "projected": 4.0,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -160102,9 +160155,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 20,
-  "var": 5.633,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.130 assists/min (86% this season's 0.132 over 30 games, 14% prior 0.122); context: road \u22121%, opponent defense \u22121%, shared production on PHI +10%; calibration +0.0; injury news: -0.5 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how "
+  "updates": 21,
+  "var": 5.03,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.130 assists/min (86% this season's 0.132 over 30 games, 14% prior 0.122); context: road \u22121%, opponent defense \u22121%, shared production on PHI +5%; calibration +0.0; injury news: -0.5 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually "
  },
  "VJ Edgecombe|fg3m|401910205": {
   "actual": null,
@@ -160113,11 +160166,11 @@
   "be_over": 0.4774,
   "be_under": 0.5673,
   "best5": [],
-  "blend_mean": 1.48,
+  "blend_mean": 1.46,
   "blend_w": 0.25,
   "break_even": 0.5673,
   "call": "UNDER",
-  "chance": 0.5783,
+  "chance": 0.5842,
   "close_at": "2026-12-28 00:48 UTC",
   "close_line": 1.5,
   "close_mkt": 0.545,
@@ -160126,7 +160179,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160134,7 +160187,7 @@
    [
     1,
     0.77,
-    0.79
+    0.8
    ],
    [
     2,
@@ -160182,15 +160235,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 1.2,
+  "proj_min": 32.1,
+  "projected": 1.1,
   "role_gap": false,
   "skip": "fg3m|kalshi|UNDER",
   "snaps": {
@@ -160251,9 +160303,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 19,
-  "var": 1.355,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.046 3-pointers made/min (91% this season's 0.045 over 30 games, 9% prior 0.058); context: road \u22121%, opponent defense +1%, shared production on PHI +9%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: -0.5 with LeBron Jam"
+  "updates": 20,
+  "var": 1.269,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.046 3-pointers made/min (91% this season's 0.045 over 30 games, 9% prior 0.058); context: road \u22121%, opponent defense +1%, shared production on PHI +10%; shot-zone matchup \u22121% (where he scores vs where LAC gives up points); injury news: -0.5 with LeBron James, Caleb Lo"
  },
  "VJ Edgecombe|pa|401910205": {
   "actual": null,
@@ -160262,11 +160314,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.02,
+  "blend_mean": 17.55,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5201,
+  "chance": 0.5401,
   "close_at": "2026-12-28 00:43 UTC",
   "close_line": 18.5,
   "close_mkt": null,
@@ -160275,7 +160327,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160305,15 +160357,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 16.6,
+  "proj_min": 32.1,
+  "projected": 14.7,
   "role_gap": false,
   "skip": "pa|prizepicks",
   "snaps": {
@@ -160374,9 +160425,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 46.371,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.528 pts+ast/min (91% this season's 0.522 over 30 games, 9% prior 0.583); context: road \u22121%, shared production on PHI +7%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -2.7 with LeBron James, Caleb Lo"
+  "updates": 13,
+  "var": 41.104,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.529 pts+ast/min (91% this season's 0.522 over 30 games, 9% prior 0.583); context: road \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -2.7 with LeBron James, Caleb Love, Rayan Rup"
  },
  "VJ Edgecombe|pra|401910205": {
   "actual": null,
@@ -160385,11 +160436,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 23.52,
+  "blend_mean": 22.91,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5011,
+  "call": "UNDER",
+  "chance": 0.5282,
   "close_at": "2026-12-28 00:59 UTC",
   "close_line": 23.5,
   "close_mkt": null,
@@ -160398,7 +160449,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 23.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160415,8 +160466,8 @@
    ],
    [
     30,
-    0.21,
-    0.25
+    0.22,
+    0.24
    ]
   ],
   "label": "lean",
@@ -160450,17 +160501,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 23.6,
+  "proj_min": 32.1,
+  "projected": 21.1,
   "role_gap": false,
-  "skip": "pra|prizepicks|OVER",
+  "skip": "pra|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -160519,9 +160569,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 12,
-  "var": 64.387,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.691 pts+reb+ast/min (91% this season's 0.686 over 30 games, 9% prior 0.740); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -1.5 with LeBron James, "
+  "updates": 13,
+  "var": 57.709,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.692 pts+reb+ast/min (91% this season's 0.686 over 30 games, 9% prior 0.740); context: road \u22121%, opponent defense \u22121%, shared production on PHI +2%; shot-zone matchup +3% (where he scores vs where LAC gives up points); calibration +0.0; injury news: -1.5 with LeBron Ja"
  },
  "VJ Edgecombe|pr|401910205": {
   "actual": null,
@@ -160530,11 +160580,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.66,
+  "blend_mean": 18.17,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5074,
+  "call": "UNDER",
+  "chance": 0.5153,
   "close_at": "2026-12-28 01:29 UTC",
   "close_line": 18.5,
   "close_mkt": null,
@@ -160543,7 +160593,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160563,7 +160613,7 @@
    ]
   },
   "move": -1.0,
-  "move_dir": "against",
+  "move_dir": "agree",
   "opp": "LAC",
   "out_ctx": [
    "Ariel Hukporti",
@@ -160573,17 +160623,16 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 19.2,
+  "proj_min": 32.1,
+  "projected": 17.2,
   "role_gap": false,
-  "skip": "pr|prizepicks|OVER",
+  "skip": "pr|prizepicks",
   "snaps": {
    "10am": {
     "at": "2026-12-27 16:02 UTC",
@@ -160642,22 +160691,24 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 10,
-  "var": 52.94,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.561 pts+reb/min (91% this season's 0.554 over 30 games, 9% prior 0.618); context: road \u22121%, opponent defense \u22121%, shared production on PHI +6%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -1.0 with LeBron James, Cale"
+  "updates": 11,
+  "var": 47.465,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.561 pts+reb/min (91% this season's 0.554 over 30 games, 9% prior 0.618); context: road \u22121%, opponent defense \u22121%, shared production on PHI +1%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -1.0 with LeBron James, Caleb Love, Rayan"
  },
  "VJ Edgecombe|pts|401910205": {
   "actual": null,
-  "adj": [],
+  "adj": [
+   "no stake yet: picks like this are 2429/4750 (51%); a stake needs 30+ graded at 57%+ (2 points over the 55% their prices need)"
+  ],
   "anchor": null,
   "be_over": 0.5454545454545454,
   "be_under": 0.5238095238095238,
   "best5": [],
-  "blend_mean": 13.3,
+  "blend_mean": 12.95,
   "blend_w": 0.25,
   "break_even": 0.5238095238095238,
   "call": "UNDER",
-  "chance": 0.5123,
+  "chance": 0.5352,
   "close_at": "2026-12-28 01:10 UTC",
   "close_line": 13.5,
   "close_mkt": 0.4899,
@@ -160666,7 +160717,7 @@
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160678,7 +160729,7 @@
    ],
    [
     15,
-    0.39,
+    0.4,
     0.42
    ],
    [
@@ -160689,7 +160740,7 @@
    [
     25,
     0.04,
-    0.05
+    0.06
    ]
   ],
   "label": "lean",
@@ -160710,7 +160761,7 @@
    "kalshi": [
     14.5,
     0.4371,
-    0.6267
+    0.6168
    ],
    "prizepicks": [
     13.5,
@@ -160729,15 +160780,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 12.2,
+  "proj_min": 32.1,
+  "projected": 10.8,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -160798,9 +160848,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 8,
-  "var": 35.043,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.401 points/min (86% this season's 0.390 over 30 games, 14% prior 0.461); context: road \u22121%, shared production on PHI +5%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -2.2 with LeBron James, Caleb Love, Rayan Rupert r"
+  "updates": 9,
+  "var": 30.986,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.402 points/min (86% this season's 0.390 over 30 games, 14% prior 0.461); context: road \u22121%; shot-zone matchup +3% (where he scores vs where LAC gives up points); injury news: -2.2 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually p"
  },
  "VJ Edgecombe|ra|401910205": {
   "actual": null,
@@ -160930,20 +160980,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 5.99,
+  "blend_mean": 5.87,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5389,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.5212,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.49,
+  "close_mkt": 0.495,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 08:42 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910205,
   "hit": null,
   "home": false,
@@ -160960,13 +161010,13 @@
    ],
    [
     6,
-    0.48,
+    0.49,
     0.5
    ],
    [
     8,
     0.21,
-    0.24
+    0.22
    ]
   ],
   "label": "lean",
@@ -160976,12 +161026,12 @@
    "kalshi": 5.5,
    "prizepicks": 5.5
   },
-  "market_side": 0.49,
+  "market_side": 0.495,
   "mkt": {
    "kalshi": [
     5.5,
     0.5175,
-    0.5375
+    0.5275
    ],
    "prizepicks": [
     5.5,
@@ -161000,15 +161050,14 @@
    "Caleb Love",
    "Darius Garland",
    "Isaiah Jackson",
-   "Joel Embiid",
    "Jordan Miller",
    "LeBron James",
    "Rayan Rupert"
   ],
   "player": "VJ Edgecombe",
   "player_id": 5124612,
-  "proj_min": 33.9,
-  "projected": 7.0,
+  "proj_min": 32.1,
+  "projected": 6.4,
   "role_gap": false,
   "skip": null,
   "snaps": {
@@ -161069,39 +161118,39 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 33,
-  "var": 8.381,
-  "why": "33.9 min (recent 33.3, +0.8 team-minutes adjustment with Joel Embiid, LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.162 rebounds/min (71% this season's 0.164 over 30 games, 29% prior 0.157); context: road \u22121%, opponent defense \u22121%, shared production on PHI +7%; calibration -0.0; injury news: +1.1 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how "
+  "updates": 34,
+  "var": 7.626,
+  "why": "32.1 min (recent 33.3, \u22121.0 team-minutes adjustment with LeBron James, Rayan Rupert out, \u22120.2 blowout risk (market margin 10)); \u00d7 0.162 rebounds/min (71% this season's 0.164 over 30 games, 29% prior 0.157); context: road \u22121%, opponent defense \u22121%, shared production on PHI +2%; calibration -0.0; injury news: +1.1 with LeBron James, Caleb Love, Rayan Rupert ruled out today (half of how he's actually"
  },
  "Walker Kessler|ast|401910206": {
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6267,
-  "be_under": 0.4168,
+  "be_over": 0.6168,
+  "be_under": 0.4269,
   "best5": [],
-  "blend_mean": 2.27,
+  "blend_mean": 2.23,
   "blend_w": 0.25,
-  "break_even": 0.6267,
+  "break_even": 0.6168,
   "call": "OVER",
-  "chance": 0.617,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.6097,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.605,
+  "close_mkt": 0.595,
   "date": "2026-12-27",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-27 09:42 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.6,
-    0.61
+    0.59,
+    0.6
    ],
    [
     4,
@@ -161120,12 +161169,12 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.605,
+  "market_side": 0.595,
   "mkt": {
    "kalshi": [
     1.5,
-    0.6267,
-    0.4168
+    0.6168,
+    0.4269
    ]
   },
   "move": 0.0,
@@ -161206,7 +161255,7 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 18,
+  "updates": 19,
   "var": 3.256,
   "why": "29.6 min (recent 30.6, \u22121.0 team-minutes adjustment with Luka Doncic out); \u00d7 0.063 assists/min (92% this season's 0.062 over 30 games, 8% prior 0.069); context: pace vs MEM \u22121%, home +1%, opponent defense +1%, shared production on LAL +12%; calibration +0.0; injury news: +0.4 with Cameron Carr, Luka Doncic ruled out today (half of how he's actually played without them)."
  },
@@ -167438,7 +167487,7 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6757,
+  "be_over": 0.6659,
   "be_under": 0.4067,
   "best5": [
    "combos:best5"
@@ -167446,20 +167495,20 @@
   "best5_at": {
    "combos:best5": "2026-12-28 00:22:15 UTC"
   },
-  "blend_mean": 11.6,
+  "blend_mean": 11.54,
   "blend_w": 0.25,
-  "break_even": 0.6757,
+  "break_even": 0.6659,
   "call": "OVER",
-  "chance": 0.6283,
-  "close_at": "2026-12-28 01:46 UTC",
+  "chance": 0.6244,
+  "close_at": "2026-12-28 01:51 UTC",
   "close_line": 9.5,
-  "close_mkt": 0.635,
+  "close_mkt": 0.63,
   "date": "2026-12-27",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-27 10:02 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-28 01:46 UTC",
+  "frozen_at": "2026-12-28 01:51 UTC",
   "game_id": 401910206,
   "hit": null,
   "home": true,
@@ -167467,12 +167516,12 @@
    [
     10,
     0.61,
-    0.66
+    0.65
    ],
    [
     15,
-    0.29,
-    0.36
+    0.3,
+    0.37
    ]
   ],
   "label": "lean",
@@ -167481,11 +167530,11 @@
   "lines": {
    "kalshi": 9.5
   },
-  "market_side": 0.635,
+  "market_side": 0.63,
   "mkt": {
    "kalshi": [
     9.5,
-    0.6757,
+    0.6659,
     0.4067
    ]
   },
@@ -167567,9 +167616,9 @@
   "tip_utc": "2026-12-28T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 18,
-  "var": 37.213,
-  "why": "19.8 min (recent 20.6, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.576 pts+reb+ast/min (95% this season's 0.571 over 28 games, 5% prior 0.640); context: pace vs MEM \u22121%, home +1%, shared production on LAL +7%; shot-zone matchup \u22123% (where he scores vs where MEM gives up points); injury news: -0.3 with Cameron Carr, Luka Doncic ruled out today (half of how he's actually played without t"
+  "updates": 19,
+  "var": 37.245,
+  "why": "19.8 min (recent 20.6, \u22120.8 team-minutes adjustment with Luka Doncic out); \u00d7 0.576 pts+reb+ast/min (95% this season's 0.571 over 28 games, 5% prior 0.640); context: pace vs MEM \u22121%, home +1%, shared production on LAL +7%; shot-zone matchup \u22123% (where he scores vs where MEM gives up points); calibration +0.0; injury news: -0.3 with Cameron Carr, Luka Doncic ruled out today (half of how he's actuall"
  },
  "Ziaire Williams|pr|401910206": {
   "actual": null,
