@@ -59,15 +59,15 @@ TIPSTERS = {
              "note": "From the user's screenshots of Sam's paid ParlayScience Discord (added Dec 4, from Dec 3). His straights and his lotto ladders, analyzed exactly like his free ones: the base (safest) slip is the graded pick at 1U, with the same MODEL CUSHION check on every leg, the +210 short-price split, the site-ladder race and the Sam + model best legs; the steps above it (his +900 to +50,000 slips) are shown and graded on each card but not added to the units, so one long shot doesn't swamp the record. His own stakes: 0.3U base, 0.15-0.25U step 2, 0.05-0.1U step 3, 0.5-1U straights. Logged only when screenshots are sent."},
     "tommy": {"name": "TommyLocks", "handle": "@TommyLocks21", "what": "lotto slips + DD calls", "honest": None,
               "note": "Sells defense-vs-position 'cheat sheets' (DubClub). Free X posts are long-shot slips and double-double singles, often off injury news. Graded at his posted odds, 1U per slip. Our softer-rung check (each leg 1-2 rungs lower) is in the weekly review. Added Dec 7, backfilled his pre-tip X slips from Nov 6."},
-    "sam": {"name": "Sam", "handle": "@TheModelManSam", "what": "safest lotto slip", "honest": None,
-            "note": "The lowest tier of his daily 3-tier lotto ladder (3 role players at low lines). Priced +210 or shorter it went 7 of 11 through Nov 17."},
 }
 SAM_KEYS = ("sam", "samd")  # Dec 4: his Discord ladders get the same analysis as his free ones
 SHORT_MAX = 210  # Sam's safest slip: the ones priced +210 or shorter are the ones that cashed
 DROPPED = ("FieldsFocus (61-60, -6.8U), vanishpicks (9-13, -5.4U), QuentinLocks (12-13, -3.6U), billhpicks (19-17, -0.5U), AngeloProps (7-6, -0.5U), swan_wbg (36-57, -25.4U), ZiggyBetsFR (ladders, 14-14 flat), "
            "Bearprops (13-14 legs, never posts a loss), "
            "tipsterdiogo (23-22, -1.4U at posted odds; tail test 2-3, -1.5U; dropped Nov 30 weekly review, picks kept in picks.json), "
-           "Next Level Bets (17-28, -11.2U at posted odds; tail test 4-5, -1.8U; dropped Dec 21 weekly review, picks kept in picks.json and his ladders still race the site's)")
+           "Next Level Bets (17-28, -11.2U at posted odds; tail test 4-5, -1.8U; dropped Dec 21 weekly review, picks kept in picks.json and his ladders still race the site's), "
+           "Sam safest lotto slip (13-28, -4.6U at posted odds; no tail price; priced +210 or shorter 10-9, +5.6U; dropped Dec 28 weekly review, "
+           "picks kept in picks.json, his legs still graded in the Sam ladder race and Sam legs kinds; Sam (Discord) and Sam boring straights stay)")
 LAB = {"pts": "PTS", "reb": "REB", "ast": "AST", "fg3m": "3PM", "pra": "PRA", "pr": "P+R", "pa": "P+A", "ra": "R+A", "dd": "DOUBLE-DOUBLE"}
 PARTS = {"pts": ("pts",), "reb": ("reb",), "ast": ("ast",), "fg3m": ("fg3m",), "pra": ("pts", "reb", "ast"),
          "pr": ("pts", "reb"), "pa": ("pts", "ast"), "ra": ("reb", "ast")}
