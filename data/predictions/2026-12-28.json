@@ -276,40 +276,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.38,
+  "blend_mean": 13.63,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.505,
-  "close_at": "2026-12-28 06:41 UTC",
-  "close_line": 14.5,
+  "call": "OVER",
+  "chance": 0.5055,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 13.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 15.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 14.5,
+  "line": 13.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 14.5
+   "prizepicks": 13.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    14.5,
+    13.5,
     0.542,
     0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "agree",
+  "move": -2.0,
+  "move_dir": "against",
   "opp": "NOP",
   "out_ctx": [
    "Kawhi Leonard",
@@ -321,7 +321,7 @@
   "proj_min": 25.0,
   "projected": 14.0,
   "role_gap": false,
-  "skip": null,
+  "skip": "pr|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 04:41 UTC",
@@ -344,70 +344,72 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 5,
+  "updates": 6,
   "var": 64.189,
   "why": "25.0 min (recent 26.2, \u22120.7 team-minutes adjustment); \u00d7 0.519 pts+reb/min (91% this season's 0.506 over 31 games, 9% prior 0.675); context: home +1%, opponent defense +2%, shared production on TOR +2%; shot-zone matchup +3% (where he scores vs where NOP gives up points); calibration +0.0."
  },
  "Allen Graves|pts|401910207": {
   "actual": null,
-  "adj": [
-   "OVER chance -2.9 pts (pattern)"
-  ],
+  "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 8.54,
+  "be_over": 0.4269,
+  "be_under": 0.6168,
+  "best5": [
+   "pts:best5"
+  ],
+  "best5_at": {
+   "pts:best5": "2026-12-28 07:01:33 UTC"
+  },
+  "blend_mean": 8.26,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.6168,
   "call": "UNDER",
-  "chance": 0.5263,
-  "close_at": "2026-12-28 05:05 UTC",
-  "close_line": 8.5,
-  "close_mkt": null,
+  "chance": 0.5837,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 9.5,
+  "close_mkt": 0.595,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": [
    [
+    5,
+    0.78,
+    0.79
+   ],
+   [
     10,
     0.4,
-    0.46
+    0.41
    ],
    [
     15,
     0.13,
-    0.18
+    0.15
    ]
   ],
   "label": "lean",
-  "line": 8.5,
-  "line_source": "prizepicks",
+  "line": 9.5,
+  "line_source": "kalshi",
   "lines": {
-   "kalshi": 9.5,
-   "prizepicks": 8.5
+   "kalshi": 9.5
   },
-  "market_side": null,
+  "market_side": 0.595,
   "mkt": {
    "kalshi": [
     9.5,
-    0.4774,
+    0.4269,
     0.6168
-   ],
-   "prizepicks": [
-    8.5,
-    0.542,
-    0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "agree",
+  "move": null,
+  "move_dir": null,
   "opp": "NOP",
   "out_ctx": [
    "Kawhi Leonard",
@@ -419,7 +421,7 @@
   "proj_min": 25.0,
   "projected": 8.6,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2026-12-28 04:41 UTC",
@@ -434,7 +436,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "TOR",
@@ -442,7 +444,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 34.717,
   "why": "25.0 min (recent 26.2, \u22120.7 team-minutes adjustment); \u00d7 0.319 points/min (86% this season's 0.298 over 31 games, 14% prior 0.478); context: home +1%, opponent defense +1%, shared production on TOR +3%; shot-zone matchup +3% (where he scores vs where NOP gives up points)."
  },
@@ -1501,18 +1503,96 @@
   "var": 9.002,
   "why": "19.8 min (recent 20.3, \u22120.5 team-minutes adjustment); \u00d7 0.211 rebounds/min (72% this season's 0.226 over 31 games, 28% prior 0.178); context: home +1%, rest +1%, shared production on BOS \u22125%; calibration -0.0."
  },
+ "Brandin Podziemski|ast|401910209": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.92,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5183,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 4.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910209,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "PHX",
+  "out_ctx": [
+   "Al Horford",
+   "De'Anthony Melton",
+   "Dillon Brooks",
+   "Draymond Green",
+   "Jimmy Butler III",
+   "Koa Peat",
+   "Kristaps Porzingis",
+   "Mark Williams",
+   "Moses Moody",
+   "Stephen Curry"
+  ],
+  "player": "Brandin Podziemski",
+  "player_id": 4709138,
+  "proj_min": 35.8,
+  "projected": 5.3,
+  "role_gap": false,
+  "skip": "ast|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5183,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.3,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "GSW",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T02:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 7.344,
+  "why": "35.8 min (recent 34.6, +2.6 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out, \u22121.4 back-to-back); \u00d7 0.121 assists/min (86% this season's 0.119 over 30 games, 14% prior 0.130); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on GSW +12%; calibration +0.0; injury news: +0.7 with Al Horford, Draymond Green ruled out today (half of how he"
+ },
  "Brandin Podziemski|fg3m|401910209": {
   "actual": null,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2026-12-28 05:41:21 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 2.85,
   "blend_w": 0.25,
   "break_even": 0.542,
@@ -1853,7 +1933,7 @@
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5178,
+  "chance": 0.5179,
   "close_at": "2026-12-28 05:41 UTC",
   "close_line": 16.5,
   "close_mkt": null,
@@ -1862,7 +1942,7 @@
   "first_frozen_at": "2026-12-28 05:41 UTC",
   "first_line": 16.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:45 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
@@ -1899,7 +1979,7 @@
   "player": "Brandin Podziemski",
   "player_id": 4709138,
   "proj_min": 35.8,
-  "projected": 19.8,
+  "projected": 19.9,
   "role_gap": false,
   "skip": "pts|prizepicks|OVER",
   "snaps": {
@@ -1924,8 +2004,8 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 55.96,
+  "updates": 2,
+  "var": 55.975,
   "why": "35.8 min (recent 34.6, +2.6 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out, \u22121.4 back-to-back); \u00d7 0.508 points/min (86% this season's 0.511 over 30 games, 14% prior 0.473); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; injury news: +1.1 with Al Horford, Draymond Green ruled out today (half of how he's actually played without them)."
  },
  "Brandon Williams|pa|401910209": {
@@ -1935,37 +2015,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 15.47,
+  "blend_mean": 14.72,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5013,
-  "close_at": "2026-12-28 05:41 UTC",
-  "close_line": 15.5,
+  "call": "OVER",
+  "chance": 0.5097,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 14.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 05:41 UTC",
+  "first_line": 15.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 15.5,
+  "line": 14.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 15.5
+   "prizepicks": 14.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    15.5,
+    14.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "against",
   "opp": "PHX",
   "out_ctx": [
    "Al Horford",
@@ -1984,7 +2067,7 @@
   "proj_min": 18.2,
   "projected": 15.4,
   "role_gap": false,
-  "skip": "pa|prizepicks",
+  "skip": "pa|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 05:41 UTC",
@@ -2007,6 +2090,7 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 48.618,
   "why": "18.2 min (recent 16.7, +1.4 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out); \u00d7 0.796 pts+ast/min (94% this season's 0.799 over 25 games, 6% prior 0.734); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +1% (where he scores vs where PHX gives up points); calibration +0.0; injury news: +0.3 with Draymond Green ruled out today "
  },
@@ -2183,37 +2267,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 12.51,
+  "blend_mean": 11.76,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.528,
-  "close_at": "2026-12-28 05:41 UTC",
-  "close_line": 12.5,
+  "chance": 0.512,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 11.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 05:41 UTC",
+  "first_line": 12.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 12.5,
+  "line": 11.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 12.5
+   "prizepicks": 11.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    12.5,
+    11.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "PHX",
   "out_ctx": [
    "Al Horford",
@@ -2255,7 +2342,8 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 39.49,
+  "updates": 1,
+  "var": 39.535,
   "why": "18.2 min (recent 16.7, +1.4 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out); \u00d7 0.653 points/min (91% this season's 0.665 over 25 games, 9% prior 0.568); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +1% (where he scores vs where PHX gives up points); injury news: +0.2 with Draymond Green ruled out today (half of how he's a"
  },
  "Brandon Williams|ra|401910209": {
@@ -2763,11 +2851,11 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.96,
+  "blend_mean": 20.65,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5165,
+  "chance": 0.5053,
   "close_at": "2026-12-28 06:41 UTC",
   "close_line": 20.5,
   "close_mkt": null,
@@ -2776,7 +2864,7 @@
   "first_frozen_at": "2026-12-28 05:41 UTC",
   "first_line": 21.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
@@ -2812,8 +2900,8 @@
   ],
   "player": "Charles Bassey",
   "player_id": 4397886,
-  "proj_min": 20.0,
-  "projected": 22.3,
+  "proj_min": 18.7,
+  "projected": 21.1,
   "role_gap": false,
   "skip": "pr|prizepicks|OVER",
   "snaps": {
@@ -2838,9 +2926,9 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 4,
-  "var": 91.784,
-  "why": "20.0 min (recent 14.6, +1.1 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.885 pts+reb/min (95% this season's 0.889 over 30 games, 5% prior 0.819); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +7%; shot-zone matchup +2% (where h"
+  "updates": 5,
+  "var": 85.639,
+  "why": "18.7 min (recent 14.6, +1.1 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.882 pts+reb/min (91% this season's 0.889 over 30 games, 9% prior 0.819); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +7%; shot-zone matchup +2% (where h"
  },
  "Charles Bassey|pts|401910209": {
   "actual": null,
@@ -2851,37 +2939,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.82,
+  "blend_mean": 10.89,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5079,
-  "close_at": "2026-12-28 05:41 UTC",
-  "close_line": 11.5,
+  "chance": 0.5027,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 05:41 UTC",
+  "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "PHX",
   "out_ctx": [
    "Al Horford",
@@ -2897,8 +2988,8 @@
   ],
   "player": "Charles Bassey",
   "player_id": 4397886,
-  "proj_min": 20.1,
-  "projected": 12.8,
+  "proj_min": 18.7,
+  "projected": 12.0,
   "role_gap": false,
   "skip": "pts|prizepicks",
   "snaps": {
@@ -2923,8 +3014,9 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 39.91,
-  "why": "20.1 min (recent 14.6, +1.1 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.509 points/min (86% this season's 0.518 over 30 games, 14% prior 0.458); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +2% (where h"
+  "updates": 1,
+  "var": 37.229,
+  "why": "18.7 min (recent 14.6, +1.1 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out; the model had him at 15.8, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.509 points/min (86% this season's 0.518 over 30 games, 14% prior 0.458); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +2% (where h"
  },
  "Christian Braun|pa|401910210": {
   "actual": null,
@@ -4026,20 +4118,20 @@
   "best5_at": {
    "combos:best5": "2026-12-28 05:50:58 UTC"
   },
-  "blend_mean": 23.61,
+  "blend_mean": 23.51,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5352,
-  "close_at": "2026-12-28 06:21 UTC",
+  "chance": 0.5389,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 24.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.51,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 22.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
@@ -4047,12 +4139,12 @@
    [
     20,
     0.7,
-    0.72
+    0.73
    ],
    [
     25,
     0.48,
-    0.51
+    0.5
    ],
    [
     30,
@@ -4067,11 +4159,11 @@
    "kalshi": 24.5,
    "prizepicks": 24.5
   },
-  "market_side": 0.505,
+  "market_side": 0.51,
   "mkt": {
    "kalshi": [
     24.5,
-    0.5275,
+    0.5175,
     0.5375
    ],
    "prizepicks": [
@@ -4116,7 +4208,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 6,
+  "updates": 7,
   "var": 84.935,
   "why": "25.1 min (recent 26.3, \u22120.6 team-minutes adjustment); \u00d7 0.773 pts+reb+ast/min (89% this season's 0.779 over 25 games, 11% prior 0.716); context: home +1%, opponent defense +2%, shared production on TOR +2%; shot-zone matchup +5% (where he scores vs where NOP gives up points); calibration +0.0."
  },
@@ -5148,7 +5240,7 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6463,
+  "be_over": 0.6561,
   "be_under": 0.3965,
   "best5": [
    "ast:best5"
@@ -5156,17 +5248,20 @@
   "best5_at": {
    "ast:best5": "2026-12-28 06:41:24 UTC"
   },
-  "blend_mean": 2.51,
+  "blend_mean": 2.53,
   "blend_w": 0.25,
-  "break_even": 0.6463,
+  "break_even": 0.6561,
   "call": "OVER",
-  "chance": 0.5985,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.6025,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.625,
+  "close_mkt": 0.63,
   "date": "2026-12-28",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-28 06:41 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
@@ -5174,7 +5269,7 @@
    [
     2,
     0.62,
-    0.63
+    0.64
    ],
    [
     4,
@@ -5193,15 +5288,15 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.625,
+  "market_side": 0.63,
   "mkt": {
    "kalshi": [
     1.5,
-    0.6463,
+    0.6561,
     0.3965
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "TOR",
   "out_ctx": [
@@ -5239,6 +5334,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 4.301,
   "why": "18.4 min (recent 19.3, \u22120.9 team-minutes adjustment); \u00d7 0.104 assists/min (87% this season's 0.097 over 33 games, 13% prior 0.137); context: pace vs TOR \u22121%, road \u22121%, shared production on NOP +12%; calibration +0.0."
  },
@@ -6106,37 +6202,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.33,
+  "blend_mean": 15.08,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5397,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 14.5,
+  "chance": 0.5546,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 15.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 14.5,
+  "line": 15.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 14.5
+   "prizepicks": 15.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    14.5,
+    15.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -6170,6 +6269,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 36.9,
   "why": "28.4 min (recent 29.3, \u22120.4 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.465 points/min (86% this season's 0.459 over 30 games, 14% prior 0.484); context: home +1%, rest +1%, shared production on BOS \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points)."
  },
@@ -6249,6 +6349,80 @@
   "units_raw": 0.0,
   "var": 8.799,
   "why": "28.4 min (recent 29.3, \u22120.4 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.283 reb+ast/min (79% this season's 0.280 over 30 games, 21% prior 0.281); context: home +1%, rest +1%, shared production on BOS \u22126%."
+ },
+ "Derrick White|reb|401910208": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 3.59,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5177,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 3.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    3.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "Derrick White",
+  "player_id": 3078576,
+  "proj_min": 28.4,
+  "projected": 3.3,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5177,
+    "line": 3.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 3.3,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.366,
+  "why": "28.4 min (recent 29.3, \u22120.4 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.122 rebounds/min (71% this season's 0.117 over 30 games, 29% prior 0.131); context: home +1%, rest +1%, shared production on BOS \u22125%; calibration -0.0."
  },
  "Devin Booker|pa|401910209": {
   "actual": null,
@@ -7064,40 +7238,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 22.6,
+  "blend_mean": 23.35,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5239,
-  "close_at": "2026-12-28 05:21 UTC",
-  "close_line": 22.5,
+  "chance": 0.5363,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 23.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 23.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 22.5,
+  "line": 23.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 22.5
+   "prizepicks": 23.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    22.5,
+    23.5,
     0.542,
     0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "agree",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -7131,7 +7305,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 61.778,
   "why": "32.6 min (recent 35.5, \u22121.0 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.756 points/min (86% this season's 0.741 over 31 games, 14% prior 0.770); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22125% (where he scores vs where BOS gives up points)."
  },
@@ -7671,40 +7845,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 10.49,
+  "blend_mean": 11.24,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.501,
-  "close_at": "2026-12-28 05:21 UTC",
-  "close_line": 10.5,
+  "chance": 0.5206,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 11.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 10.5,
+  "line": 11.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 10.5
+   "prizepicks": 11.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    10.5,
+    11.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -7738,7 +7912,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 12.803,
   "why": "30.2 min (recent 32.8, \u22120.9 team-minutes adjustment, \u22121.3 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.367 reb+ast/min (72% this season's 0.347 over 21 games, 28% prior 0.398); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +3%."
  },
@@ -7909,40 +8083,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.01,
+  "blend_mean": 19.26,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5243,
-  "close_at": "2026-12-28 05:50 UTC",
-  "close_line": 19.5,
+  "chance": 0.537,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 18.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 05:41 UTC",
   "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:50 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 19.5,
+  "line": 18.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 19.5
+   "prizepicks": 18.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    19.5,
+    18.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "agree",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "PHX",
   "out_ctx": [
    "Al Horford",
@@ -7984,8 +8158,8 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 68.129,
+  "updates": 2,
+  "var": 68.143,
   "why": "28.4 min (recent 26.0, +2.4 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out); \u00d7 0.707 pts+reb+ast/min (91% this season's 0.695 over 29 games, 9% prior 0.730); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +1% (where he scores vs where PHX gives up points); calibration +0.0; injury news: +0.7 with Al Horford, Draymond Green "
  },
  "Gui Santos|pr|401910209": {
@@ -8154,6 +8328,88 @@
   "var": 45.232,
   "why": "28.4 min (recent 26.0, +2.4 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out); \u00d7 0.424 points/min (85% this season's 0.413 over 29 games, 15% prior 0.423); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +1% (where he scores vs where PHX gives up points); injury news: +0.3 with Al Horford, Draymond Green ruled out today (half "
  },
+ "Gui Santos|reb|401910209": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.95,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5233,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 4.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910209,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "PHX",
+  "out_ctx": [
+   "Al Horford",
+   "De'Anthony Melton",
+   "Dillon Brooks",
+   "Draymond Green",
+   "Jimmy Butler III",
+   "Koa Peat",
+   "Kristaps Porzingis",
+   "Mark Williams",
+   "Moses Moody",
+   "Stephen Curry"
+  ],
+  "player": "Gui Santos",
+  "player_id": 4997536,
+  "proj_min": 28.4,
+  "projected": 5.4,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5233,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.4,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "GSW",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T02:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 7.552,
+  "why": "28.4 min (recent 26.0, +2.4 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out); \u00d7 0.185 rebounds/min (71% this season's 0.182 over 29 games, 29% prior 0.198); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +5%; calibration -0.0."
+ },
  "Herbert Jones|pr|401910207": {
   "actual": null,
   "adj": [],
@@ -8233,30 +8489,30 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4774,
-  "be_under": 0.5872,
+  "be_over": 0.4371,
+  "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 7.21,
+  "blend_mean": 7.04,
   "blend_w": 0.25,
-  "break_even": 0.5872,
+  "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5714,
-  "close_at": "2026-12-28 06:21 UTC",
+  "chance": 0.594,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 7.5,
-  "close_mkt": 0.555,
+  "close_mkt": 0.585,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 05:05 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": [
    [
     4,
-    0.87,
+    0.88,
     0.9
    ],
    [
@@ -8266,8 +8522,8 @@
    ],
    [
     8,
-    0.43,
-    0.46
+    0.41,
+    0.42
    ],
    [
     10,
@@ -8286,12 +8542,12 @@
   "lines": {
    "kalshi": 7.5
   },
-  "market_side": 0.555,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     7.5,
-    0.4774,
-    0.5872
+    0.4371,
+    0.6069
    ]
   },
   "move": null,
@@ -8330,7 +8586,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 8.517,
   "why": "31.0 min (recent 32.6, \u22120.9 team-minutes adjustment); \u00d7 0.210 assists/min (85% this season's 0.217 over 28 games, 15% prior 0.181); context: home +1%, shared production on TOR +2%; calibration +0.0."
  },
@@ -8879,45 +9135,45 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.5574,
-  "be_under": 0.5075,
+  "be_under": 0.4975,
   "best5": [],
-  "blend_mean": 3.82,
+  "blend_mean": 3.84,
   "blend_w": 0.25,
   "break_even": 0.5574,
   "call": "OVER",
-  "chance": 0.5224,
-  "close_at": "2026-12-28 05:41 UTC",
+  "chance": 0.5262,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.525,
+  "close_mkt": 0.53,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2026-12-28 05:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.79,
-    0.86
+    0.85,
+    0.88
    ],
    [
     4,
-    0.51,
+    0.52,
     0.54
    ],
    [
     6,
     0.19,
-    0.23
+    0.21
    ],
    [
     8,
-    0.01,
-    0.08
+    0.03,
+    0.07
    ]
   ],
   "label": "lean",
@@ -8926,12 +9182,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.525,
+  "market_side": 0.53,
   "mkt": {
    "kalshi": [
     3.5,
     0.5574,
-    0.5075
+    0.4975
    ]
   },
   "move": null,
@@ -8970,7 +9226,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 4.134,
   "why": "31.0 min (recent 32.6, \u22120.9 team-minutes adjustment); \u00d7 0.121 rebounds/min (70% this season's 0.117 over 28 games, 30% prior 0.128); context: home +1%, opponent defense \u22122%; calibration -0.0."
  },
@@ -9799,40 +10055,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 21.65,
+  "blend_mean": 22.4,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5054,
-  "close_at": "2026-12-28 06:41 UTC",
-  "close_line": 21.5,
+  "call": "UNDER",
+  "chance": 0.5038,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 22.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 06:21 UTC",
   "first_line": 22.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910210,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 21.5,
+  "line": 22.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 21.5
+   "prizepicks": 22.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    21.5,
+    22.5,
     0.542,
     0.542
    ]
   },
-  "move": -1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
    "Anthony Edwards",
@@ -9851,7 +10107,7 @@
   "proj_min": 33.7,
   "projected": 22.1,
   "role_gap": false,
-  "skip": "pa|prizepicks|OVER",
+  "skip": "pa|prizepicks",
   "snaps": {
    "open": {
     "at": "2026-12-28 06:21 UTC",
@@ -9874,7 +10130,7 @@
   "tip_utc": "2026-12-29T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 66.628,
   "why": "33.7 min (recent 34.4, +0.7 team-minutes adjustment with Jaylen Clark, Donte DiVincenzo, Bones Hyland out, \u22121.4 back-to-back); \u00d7 0.605 pts+ast/min (91% this season's 0.615 over 32 games, 9% prior 0.520); context: road \u22121%, rest \u22122%, opponent defense +3%, shared production on MIN +6%; shot-zone matchup +2% (where he scores vs where DEN gives up points); calibration +0.0."
  },
@@ -12042,44 +12298,44 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
-  "be_under": 0.6267,
+  "be_under": 0.6168,
   "best5": [],
-  "blend_mean": 5.6,
+  "blend_mean": 5.63,
   "blend_w": 0.25,
-  "break_even": 0.6267,
+  "break_even": 0.6168,
   "call": "UNDER",
-  "chance": 0.5236,
-  "close_at": "2026-12-28 06:21 UTC",
+  "chance": 0.5199,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.585,
+  "close_mkt": 0.58,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 05:01 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.88,
+    0.89,
     0.93
    ],
    [
     4,
-    0.66,
-    0.72
+    0.71,
+    0.73
    ],
    [
     6,
-    0.39,
+    0.4,
     0.44
    ],
    [
     8,
-    0.16,
+    0.2,
     0.21
    ]
   ],
@@ -12089,12 +12345,12 @@
   "lines": {
    "kalshi": 5.5
   },
-  "market_side": 0.585,
+  "market_side": 0.58,
   "mkt": {
    "kalshi": [
     5.5,
     0.4572,
-    0.6267
+    0.6168
    ]
   },
   "move": null,
@@ -12133,7 +12389,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 8.605,
   "why": "26.3 min (recent 22.0, \u22120.5 team-minutes adjustment; the model had him at 21.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.242 assists/min (86% this season's 0.247 over 31 games, 14% prior 0.222); context: home +1%, shared production on TOR +2%; calibration +0.0."
  },
@@ -12744,6 +13000,80 @@
   "var": 2.264,
   "why": "26.3 min (recent 22.0, \u22120.5 team-minutes adjustment; the model had him at 21.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.081 rebounds/min (72% this season's 0.078 over 31 games, 28% prior 0.084); context: home +1%, opponent defense \u22122%; calibration -0.0."
  },
+ "James Harden|ast|401910208": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 6.51,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5244,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 6.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 6.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 6.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    6.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "James Harden",
+  "player_id": 3992,
+  "proj_min": 32.2,
+  "projected": 6.0,
+  "role_gap": false,
+  "skip": "ast|prizepicks",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5244,
+    "line": 6.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.0,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 5.489,
+  "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.202 assists/min (92% this season's 0.198 over 30 games, 8% prior 0.222); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on CLE +4%; calibration +0.0."
+ },
  "James Harden|fg3m|401910208": {
   "actual": null,
   "adj": [],
@@ -12829,37 +13159,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 25.08,
+  "blend_mean": 24.34,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.516,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 25.5,
+  "chance": 0.5064,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 24.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 25.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 25.5,
+  "line": 24.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 25.5
+   "prizepicks": 24.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    25.5,
+    24.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -12893,8 +13226,9 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 57.638,
-  "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.789 pts+ast/min (95% this season's 0.774 over 30 games, 5% prior 0.866); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22123% (where he scores vs where BOS gives up points)."
+  "updates": 1,
+  "var": 57.662,
+  "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.789 pts+ast/min (95% this season's 0.774 over 30 games, 5% prior 0.866); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22123% (where he scores vs where BOS gives up points); calibration +0.0."
  },
  "James Harden|pra|401910208": {
   "actual": null,
@@ -13061,37 +13395,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.35,
+  "blend_mean": 17.6,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5372,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 18.5,
+  "chance": 0.5236,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 17.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 18.5,
+  "line": 17.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 18.5
+   "prizepicks": 17.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    18.5,
+    17.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -13125,6 +13462,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 51.821,
   "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.589 points/min (92% this season's 0.576 over 30 games, 8% prior 0.643); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22123% (where he scores vs where BOS gives up points)."
  },
@@ -13202,38 +13540,112 @@
   "var": 11.781,
   "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.337 reb+ast/min (88% this season's 0.331 over 30 games, 12% prior 0.368); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on CLE +4%."
  },
- "Jarrett Allen|pa|401910208": {
+ "James Harden|reb|401910208": {
   "actual": null,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.36,
+  "blend_mean": 4.56,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5066,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 13.5,
+  "chance": 0.5241,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 4.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 13.5,
+  "line": 4.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 13.5
+   "prizepicks": 4.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    13.5,
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "James Harden",
+  "player_id": 3992,
+  "proj_min": 32.2,
+  "projected": 4.2,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5241,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 4.453,
+  "why": "32.2 min (recent 35.0, \u22120.9 team-minutes adjustment, \u22121.4 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.135 rebounds/min (83% this season's 0.132 over 30 games, 17% prior 0.146); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on CLE +3%; calibration -0.0."
+ },
+ "Jarrett Allen|ast|401910208": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 1.69,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5034,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 1.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    1.5,
     0.542,
     0.542
    ]
@@ -13248,9 +13660,86 @@
   "player": "Jarrett Allen",
   "player_id": 4066328,
   "proj_min": 27.0,
+  "projected": 1.7,
+  "role_gap": false,
+  "skip": "ast|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5034,
+    "line": 1.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 1.7,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "CLE",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.717,
+  "why": "27.0 min (recent 29.4, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.067 assists/min (85% this season's 0.066 over 29 games, 15% prior 0.069); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on CLE +4%; calibration +0.0."
+ },
+ "Jarrett Allen|pa|401910208": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 12.61,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5053,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 12.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 13.5,
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 12.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 12.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    12.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": -1.0,
+  "move_dir": "against",
+  "opp": "BOS",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "Jarrett Allen",
+  "player_id": 4066328,
+  "proj_min": 27.0,
   "projected": 12.9,
   "role_gap": false,
-  "skip": "pa|prizepicks",
+  "skip": "pa|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 04:41 UTC",
@@ -13273,8 +13762,9 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 40.265,
-  "why": "27.0 min (recent 29.4, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.543 pts+ast/min (91% this season's 0.528 over 29 games, 9% prior 0.590); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on CLE +4%; shot-zone matchup \u221210% (where he scores vs where BOS gives up points)."
+  "updates": 1,
+  "var": 40.296,
+  "why": "27.0 min (recent 29.4, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.543 pts+ast/min (91% this season's 0.528 over 29 games, 9% prior 0.590); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on CLE +4%; shot-zone matchup \u221210% (where he scores vs where BOS gives up points); calibration +0.0."
  },
  "Jarrett Allen|pra|401910208": {
   "actual": null,
@@ -13361,40 +13851,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.12,
+  "blend_mean": 19.37,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5154,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 20.5,
+  "chance": 0.5054,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 19.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 20.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:45 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 20.5,
+  "line": 19.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 20.5
+   "prizepicks": 19.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    20.5,
+    19.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -13428,7 +13918,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 65.135,
   "why": "27.0 min (recent 29.4, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.780 pts+reb/min (91% this season's 0.761 over 29 games, 9% prior 0.845); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on CLE +4%; shot-zone matchup \u221210% (where he scores vs where BOS gives up points); calibration +0.0."
  },
@@ -13441,37 +13931,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.45,
+  "blend_mean": 10.7,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5324,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 11.5,
+  "chance": 0.5157,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -13505,6 +13998,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 35.909,
   "why": "27.0 min (recent 29.4, \u22120.8 team-minutes adjustment, \u22121.2 back-to-back, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.479 points/min (85% this season's 0.461 over 29 games, 15% prior 0.520); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on CLE +4%; shot-zone matchup \u221210% (where he scores vs where BOS gives up points)."
  },
@@ -13825,40 +14319,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 42.54,
+  "blend_mean": 41.79,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5363,
-  "close_at": "2026-12-28 06:21 UTC",
-  "close_line": 43.5,
+  "chance": 0.5271,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 42.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 43.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 43.5,
+  "line": 42.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 43.5
+   "prizepicks": 42.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    43.5,
+    42.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -13892,7 +14386,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 94.299,
   "why": "33.2 min (recent 34.3, \u22120.6 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 1.170 pts+reb+ast/min (91% this season's 1.179 over 29 games, 9% prior 1.054); context: home +1%, rest +1%, shared production on BOS \u22122%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.0."
  },
@@ -13904,40 +14398,40 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 35.71,
+  "blend_mean": 34.96,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5293,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 36.5,
+  "chance": 0.5203,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 35.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 36.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:45 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 36.5,
+  "line": 35.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 36.5
+   "prizepicks": 35.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    36.5,
+    35.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -13971,7 +14465,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 76.76,
   "why": "33.2 min (recent 34.3, \u22120.6 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.979 pts+reb/min (91% this season's 0.984 over 29 games, 9% prior 0.907); context: home +1%, rest +1%, shared production on BOS \u22122%; shot-zone matchup +3% (where he scores vs where CLE gives up points); calibration +0.0."
  },
@@ -13984,37 +14478,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 27.93,
+  "blend_mean": 27.18,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5559,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 28.5,
+  "chance": 0.5441,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 27.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 28.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 28.5,
+  "line": 27.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 28.5
+   "prizepicks": 27.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    28.5,
+    27.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "agree",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -14048,6 +14545,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 63.604,
   "why": "33.2 min (recent 34.3, \u22120.6 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.757 points/min (85% this season's 0.774 over 29 games, 15% prior 0.663); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22121%; shot-zone matchup +3% (where he scores vs where CLE gives up points)."
  },
@@ -14207,20 +14705,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4269,
-  "be_under": 0.6365,
+  "be_over": 0.4371,
+  "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 5.15,
+  "blend_mean": 5.25,
   "blend_w": 0.25,
-  "break_even": 0.6365,
+  "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5934,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.5784,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 5.5,
-  "close_mkt": 0.605,
+  "close_mkt": 0.585,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 06:41 UTC",
+  "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
@@ -14237,13 +14738,13 @@
    ],
    [
     6,
-    0.38,
-    0.41
+    0.41,
+    0.42
    ],
    [
     8,
     0.15,
-    0.19
+    0.2
    ]
   ],
   "label": "lean",
@@ -14252,15 +14753,15 @@
   "lines": {
    "kalshi": 5.5
   },
-  "market_side": 0.605,
+  "market_side": 0.585,
   "mkt": {
    "kalshi": [
     5.5,
-    0.4269,
-    0.6365
+    0.4371,
+    0.6069
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "TOR",
   "out_ctx": [
@@ -14296,6 +14797,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 6.93,
   "why": "31.3 min (recent 32.4, \u22121.2 team-minutes adjustment); \u00d7 0.163 assists/min (87% this season's 0.168 over 33 games, 13% prior 0.132); context: pace vs TOR \u22121%, road \u22121%, opponent defense \u22121%, shared production on NOP +12%; calibration +0.0."
  },
@@ -14303,7 +14805,7 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.6757,
+  "be_over": 0.6855,
   "be_under": 0.3863,
   "best5": [
    "fg3m:best5"
@@ -14311,20 +14813,20 @@
   "best5_at": {
    "fg3m:best5": "2026-12-28 06:41:24 UTC"
   },
-  "blend_mean": 1.15,
+  "blend_mean": 1.16,
   "blend_w": 0.25,
-  "break_even": 0.6757,
+  "break_even": 0.6855,
   "call": "OVER",
-  "chance": 0.6454,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.6492,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 0.5,
-  "close_mkt": 0.645,
+  "close_mkt": 0.65,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 06:21 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
@@ -14332,7 +14834,7 @@
    [
     1,
     0.63,
-    0.66
+    0.67
    ],
    [
     2,
@@ -14342,7 +14844,7 @@
    [
     3,
     0.09,
-    0.14
+    0.13
    ],
    [
     4,
@@ -14361,11 +14863,11 @@
   "lines": {
    "kalshi": 0.5
   },
-  "market_side": 0.645,
+  "market_side": 0.65,
   "mkt": {
    "kalshi": [
     0.5,
-    0.6757,
+    0.6855,
     0.3863
    ]
   },
@@ -14405,7 +14907,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 1.398,
   "why": "31.3 min (recent 32.4, \u22121.2 team-minutes adjustment); \u00d7 0.035 3-pointers made/min (92% this season's 0.034 over 33 games, 8% prior 0.050); context: pace vs TOR \u22121%, road \u22121%, shared production on NOP +10%; shot-zone matchup \u22123% (where he scores vs where TOR gives up points); calibration +0.0."
  },
@@ -15624,40 +16126,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 9.04,
+  "blend_mean": 7.54,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5619,
-  "close_at": "2026-12-28 06:01 UTC",
-  "close_line": 9.5,
+  "chance": 0.526,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 7.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 05:50 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:01 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 9.5,
+  "line": 7.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 9.5
+   "prizepicks": 7.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    9.5,
+    7.5,
     0.542,
     0.542
    ]
   },
-  "move": 2.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "GSW",
   "out_ctx": [
    "Al Horford",
@@ -15699,7 +16201,7 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 25.278,
   "why": "19.6 min (recent 20.0, \u22120.5 team-minutes adjustment with Dillon Brooks out); \u00d7 0.382 points/min (86% this season's 0.384 over 31 games, 14% prior 0.371); context: pace vs GSW \u22121%, home +1%, opponent defense \u22122%, shared production on PHX +3%; shot-zone matchup +1% (where he scores vs where GSW gives up points)."
  },
@@ -16038,40 +16540,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 27.06,
+  "blend_mean": 26.31,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.516,
-  "close_at": "2026-12-28 06:41 UTC",
-  "close_line": 27.5,
+  "chance": 0.5069,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 26.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 06:21 UTC",
   "first_line": 26.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910210,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 27.5,
+  "line": 26.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 27.5
+   "prizepicks": 26.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    27.5,
+    26.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
    "Anthony Edwards",
@@ -16113,7 +16615,7 @@
   "tip_utc": "2026-12-29T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 79.697,
   "why": "31.3 min (recent 31.9, +0.7 team-minutes adjustment with Jaylen Clark, Donte DiVincenzo, Bones Hyland out, \u22121.3 back-to-back); \u00d7 0.800 pts+reb/min (95% this season's 0.785 over 26 games, 5% prior 0.865); context: road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on MIN +5%; shot-zone matchup +2% (where he scores vs where DEN gives up points); calibration +0.0."
  },
@@ -16672,31 +17174,34 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
-  "be_under": 0.4472,
+  "be_under": 0.4269,
   "best5": [
    "ast:best5"
   ],
   "best5_at": {
    "ast:best5": "2026-12-28 06:41:24 UTC"
   },
-  "blend_mean": 2.03,
+  "blend_mean": 2.06,
   "blend_w": 0.25,
   "break_even": 0.6267,
   "call": "OVER",
-  "chance": 0.5898,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.5973,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.59,
+  "close_mkt": 0.6,
   "date": "2026-12-28",
+  "first_call": "OVER",
+  "first_frozen_at": "2026-12-28 06:41 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
   "kladder": [
    [
     2,
-    0.57,
+    0.59,
     0.61
    ],
    [
@@ -16716,15 +17221,15 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.59,
+  "market_side": 0.6,
   "mkt": {
    "kalshi": [
     1.5,
     0.6267,
-    0.4472
+    0.4269
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "TOR",
   "out_ctx": [
@@ -16762,6 +17267,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 2.215,
   "why": "31.0 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.062 assists/min (92% this season's 0.058 over 30 games, 8% prior 0.082); context: pace vs TOR \u22121%, road \u22121%, opponent defense \u22122%, shared production on NOP +12%; calibration +0.0."
  },
@@ -16772,20 +17278,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 2.77,
+  "blend_mean": 2.75,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5053,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.5016,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.495,
+  "close_mkt": 0.49,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
@@ -16797,23 +17303,23 @@
    ],
    [
     2,
-    0.67,
+    0.72,
     0.73
    ],
    [
     3,
     0.48,
-    0.51
+    0.5
    ],
    [
     4,
     0.22,
-    0.32
+    0.3
    ],
    [
     5,
-    0.1,
-    0.16
+    0.11,
+    0.15
    ]
   ],
   "label": "lean",
@@ -16823,11 +17329,11 @@
    "kalshi": 2.5,
    "prizepicks": 2.5
   },
-  "market_side": 0.495,
+  "market_side": 0.49,
   "mkt": {
    "kalshi": [
     2.5,
-    0.5275,
+    0.5175,
     0.5375
    ],
    "prizepicks": [
@@ -16872,7 +17378,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 3.519,
   "why": "31.0 min (recent 32.3, \u22121.3 team-minutes adjustment); \u00d7 0.092 3-pointers made/min (95% this season's 0.091 over 30 games, 5% prior 0.086); context: pace vs TOR \u22121%, road \u22121%, opponent defense \u22122%, shared production on NOP +10%; shot-zone matchup \u22123% (where he scores vs where TOR gives up points); calibration +0.0."
  },
@@ -17762,6 +18268,88 @@
   "var": 44.867,
   "why": "32.5 min (recent 33.2, \u22120.8 team-minutes adjustment with Dillon Brooks out); \u00d7 0.513 points/min (93% this season's 0.504 over 31 games, 7% prior 0.566); context: pace vs GSW \u22121%, home +1%, opponent defense +2%, shared production on PHX +3%; shot-zone matchup +1% (where he scores vs where GSW gives up points)."
  },
+ "Miles Bridges|ra|401910209": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 8.93,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5327,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 8.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910209,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 8.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 8.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    8.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "GSW",
+  "out_ctx": [
+   "Al Horford",
+   "De'Anthony Melton",
+   "Dillon Brooks",
+   "Draymond Green",
+   "Jimmy Butler III",
+   "Koa Peat",
+   "Kristaps Porzingis",
+   "Mark Williams",
+   "Moses Moody",
+   "Stephen Curry"
+  ],
+  "player": "Miles Bridges",
+  "player_id": 4066383,
+  "proj_min": 32.5,
+  "projected": 10.2,
+  "role_gap": false,
+  "skip": "ra|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5327,
+    "line": 8.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 10.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ra",
+  "status": "pending",
+  "team": "PHX",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T02:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 17.041,
+  "why": "32.5 min (recent 33.2, \u22120.8 team-minutes adjustment with Dillon Brooks out); \u00d7 0.307 reb+ast/min (89% this season's 0.308 over 31 games, 11% prior 0.309); context: pace vs GSW \u22121%, home +1%, opponent defense +3%, shared production on PHX \u22122%."
+ },
  "Mitchell Robinson|pra|401910208": {
   "actual": null,
   "adj": [],
@@ -17913,6 +18501,82 @@
   "updates": 1,
   "var": 34.018,
   "why": "18.3 min (recent 18.8, \u22120.4 team-minutes adjustment); \u00d7 0.630 pts+reb/min (94% this season's 0.608 over 25 games, 6% prior 0.738); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22123%; shot-zone matchup \u22122% (where he scores vs where CLE gives up points); calibration +0.0."
+ },
+ "Mitchell Robinson|pts|401910208": {
+  "actual": null,
+  "adj": [
+   "OVER chance -2.9 pts (pattern)"
+  ],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 5.4,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.538,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 5.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 5.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 5.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    5.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "Mitchell Robinson",
+  "player_id": 4351852,
+  "proj_min": 18.3,
+  "projected": 5.1,
+  "role_gap": false,
+  "skip": "pts|prizepicks",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.538,
+    "line": 5.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "pts",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 16.062,
+  "why": "18.3 min (recent 18.8, \u22120.4 team-minutes adjustment); \u00d7 0.280 points/min (91% this season's 0.274 over 25 games, 9% prior 0.321); context: home +1%, rest +1%, shared production on BOS \u22121%; shot-zone matchup \u22122% (where he scores vs where CLE gives up points)."
  },
  "Mitchell Robinson|ra|401910208": {
   "actual": null,
@@ -18297,37 +18961,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 10.68,
+  "blend_mean": 11.43,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5162,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 10.5,
+  "chance": 0.5334,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 11.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 10.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 10.5,
+  "line": 11.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 10.5
+   "prizepicks": 11.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    10.5,
+    11.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -18361,6 +19028,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 32.889,
   "why": "24.7 min (recent 25.2, \u22120.5 team-minutes adjustment); \u00d7 0.452 points/min (85% this season's 0.464 over 29 games, 15% prior 0.404); context: home +1%, rest +1%, shared production on BOS \u22121%."
  },
@@ -18445,37 +19113,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 8.0,
+  "blend_mean": 8.76,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5055,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 7.5,
+  "chance": 0.5283,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 8.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 7.5,
+  "line": 8.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 7.5
+   "prizepicks": 8.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    7.5,
+    8.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -18509,6 +19180,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 16.915,
   "why": "24.7 min (recent 25.2, \u22120.5 team-minutes adjustment); \u00d7 0.322 rebounds/min (71% this season's 0.321 over 29 games, 29% prior 0.318); context: home +1%, rest +1%, opponent defense +2%, shared production on BOS \u22125%; calibration -0.0."
  },
@@ -18594,6 +19266,95 @@
   "var": 8.795,
   "why": "31.1 min (recent 33.0, \u22120.6 team-minutes adjustment with DeMar DeRozan, Rui Hachimura, Spencer Jones out, \u22121.3 back-to-back); \u00d7 0.264 assists/min (86% this season's 0.257 over 30 games, 14% prior 0.269); context: home +1%, rest \u22122%, shared production on DEN +1%; calibration +0.0."
  },
+ "Nikola Jokic|fg3m|401910210": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2026-12-28 07:01:33 UTC"
+  },
+  "blend_mean": 1.56,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5392,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910210,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 1.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    1.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "MIN",
+  "out_ctx": [
+   "Anthony Edwards",
+   "Bones Hyland",
+   "DeMar DeRozan",
+   "Donte DiVincenzo",
+   "Jaylen Clark",
+   "Joan Beringer",
+   "Rui Hachimura",
+   "Spencer Jones",
+   "Terrence Shannon Jr.",
+   "Trevon Brazile"
+  ],
+  "player": "Nikola Jokic",
+  "player_id": 3112335,
+  "proj_min": 31.1,
+  "projected": 1.2,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5392,
+    "line": 1.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 1.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "DEN",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T03:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.196,
+  "why": "31.1 min (recent 33.0, \u22120.6 team-minutes adjustment with DeMar DeRozan, Rui Hachimura, Spencer Jones out, \u22121.3 back-to-back); \u00d7 0.038 3-pointers made/min (91% this season's 0.035 over 30 games, 9% prior 0.048); context: home +1%, rest \u22122%, opponent defense \u22122%, shared production on DEN +11%; shot-zone matchup \u22126% (where he scores vs where MIN gives up points); calibration +0.0."
+ },
  "Nikola Jokic|pa|401910210": {
   "actual": null,
   "adj": [],
@@ -18601,37 +19362,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 31.39,
+  "blend_mean": 32.14,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.54,
-  "close_at": "2026-12-28 06:21 UTC",
-  "close_line": 32.5,
+  "chance": 0.5484,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 33.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 06:21 UTC",
+  "first_line": 32.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910210,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 32.5,
+  "line": 33.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 32.5
+   "prizepicks": 33.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    32.5,
+    33.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "MIN",
   "out_ctx": [
    "Anthony Edwards",
@@ -18673,6 +19437,7 @@
   "tip_utc": "2026-12-29T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 62.463,
   "why": "31.1 min (recent 33.0, \u22120.6 team-minutes adjustment with DeMar DeRozan, Rui Hachimura, Spencer Jones out, \u22121.3 back-to-back); \u00d7 0.933 pts+ast/min (91% this season's 0.908 over 30 games, 9% prior 1.024); context: home +1%, rest \u22122%, opponent defense \u22122%, shared production on DEN +2%; shot-zone matchup \u22121% (where he scores vs where MIN gives up points); calibration +0.0."
  },
@@ -19666,37 +20431,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 18.43,
+  "blend_mean": 19.18,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5323,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 18.5,
+  "chance": 0.5433,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 19.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 18.5,
+  "line": 19.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 18.5
+   "prizepicks": 19.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    18.5,
+    19.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "CLE",
   "out_ctx": [
    "Jaylon Tyson",
@@ -19730,6 +20498,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 72.417,
   "why": "28.6 min (recent 29.4, \u22120.4 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.606 points/min (91% this season's 0.609 over 26 games, 9% prior 0.528); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22121%; shot-zone matchup +4% (where he scores vs where CLE gives up points)."
  },
@@ -19880,6 +20649,80 @@
   "units_raw": 0.0,
   "var": 4.824,
   "why": "28.6 min (recent 29.4, \u22120.4 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.160 rebounds/min (81% this season's 0.157 over 26 games, 19% prior 0.175); context: home +1%, rest +1%, opponent defense \u22121%, shared production on BOS \u22125%; calibration -0.0."
+ },
+ "Payton Pritchard|ast|401910208": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.59,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5231,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 4.5,
+  "close_mkt": null,
+  "date": "2026-12-28",
+  "flip": null,
+  "frozen_at": "2026-12-28 07:01 UTC",
+  "game_id": 401910208,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "CLE",
+  "out_ctx": [
+   "Jaylon Tyson",
+   "Nae'Qwan Tomlin"
+  ],
+  "player": "Payton Pritchard",
+  "player_id": 4066354,
+  "proj_min": 27.7,
+  "projected": 4.2,
+  "role_gap": false,
+  "skip": "ast|prizepicks",
+  "snaps": {
+   "open": {
+    "at": "2026-12-28 07:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5231,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2026-12-29T01:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 4.825,
+  "why": "27.7 min (recent 28.8, \u22120.7 team-minutes adjustment, \u22120.4 blowout risk (ratings margin 11)); \u00d7 0.148 assists/min (85% this season's 0.147 over 29 games, 15% prior 0.146); context: home +1%, rest +1%, opponent defense +1%, shared production on BOS \u22127%; calibration +0.0."
  },
  "Payton Pritchard|fg3m|401910208": {
   "actual": null,
@@ -20662,37 +21505,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 9.46,
+  "blend_mean": 10.21,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5312,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 9.5,
+  "chance": 0.5464,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 9.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 9.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    9.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -20726,6 +21572,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 36.96,
   "why": "24.2 min (recent 25.1, \u22120.8 team-minutes adjustment); \u00d7 0.420 points/min (92% this season's 0.411 over 27 games, 8% prior 0.445); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22126% (where he scores vs where BOS gives up points)."
  },
@@ -20808,45 +21655,45 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.6463,
-  "be_under": 0.4269,
+  "be_under": 0.4168,
   "best5": [
    "ast:best5"
   ],
   "best5_at": {
    "ast:best5": "2026-12-28 05:50:58 UTC"
   },
-  "blend_mean": 4.27,
+  "blend_mean": 4.29,
   "blend_w": 0.25,
   "break_even": 0.6463,
   "call": "OVER",
-  "chance": 0.6173,
-  "close_at": "2026-12-28 06:41 UTC",
+  "chance": 0.621,
+  "close_at": "2026-12-28 07:01 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.61,
+  "close_mkt": 0.615,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 05:25 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": true,
   "kladder": [
    [
     2,
-    0.88,
+    0.9,
     0.91
    ],
    [
     4,
-    0.59,
+    0.6,
     0.63
    ],
    [
     6,
     0.25,
-    0.3
+    0.29
    ],
    [
     8,
@@ -20860,12 +21707,12 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.61,
+  "market_side": 0.615,
   "mkt": {
    "kalshi": [
     3.5,
     0.6463,
-    0.4269
+    0.4168
    ]
   },
   "move": null,
@@ -20904,7 +21751,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 4,
+  "updates": 5,
   "var": 3.353,
   "why": "33.0 min (recent 34.7, \u22120.9 team-minutes adjustment); \u00d7 0.122 assists/min (81% this season's 0.123 over 22 games, 19% prior 0.124); context: home +1%, opponent defense +2%, shared production on TOR +2%; calibration +0.0."
  },
@@ -21708,40 +22555,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 22.47,
+  "blend_mean": 21.72,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5013,
-  "close_at": "2026-12-28 06:41 UTC",
-  "close_line": 22.5,
+  "call": "OVER",
+  "chance": 0.5094,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 21.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 06:21 UTC",
   "first_line": 21.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910210,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 22.5,
+  "line": 21.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 22.5
+   "prizepicks": 21.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    22.5,
+    21.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "DEN",
   "out_ctx": [
    "Anthony Edwards",
@@ -21760,7 +22607,7 @@
   "proj_min": 33.4,
   "projected": 22.4,
   "role_gap": false,
-  "skip": null,
+  "skip": "pr|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 06:21 UTC",
@@ -21783,7 +22630,7 @@
   "tip_utc": "2026-12-29T03:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 62.189,
   "why": "33.4 min (recent 34.0, +0.7 team-minutes adjustment with Jaylen Clark, Donte DiVincenzo, Bones Hyland out, \u22121.4 back-to-back); \u00d7 0.668 pts+reb/min (91% this season's 0.657 over 31 games, 9% prior 0.715); context: road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on MIN +3%; shot-zone matchup +3% (where he scores vs where DEN gives up points); calibration +0.0."
  },
@@ -22234,40 +23081,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 16.87,
+  "blend_mean": 17.62,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5187,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 16.5,
+  "chance": 0.5059,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 17.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 16.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 16.5,
+  "line": 17.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 16.5
+   "prizepicks": 17.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    16.5,
+    17.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "agree",
   "opp": "TOR",
   "out_ctx": [
    "Kawhi Leonard",
@@ -22302,7 +23149,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 60.088,
   "why": "25.0 min (recent 26.2, \u22121.2 team-minutes adjustment); \u00d7 0.743 pts+reb+ast/min (92% this season's 0.735 over 33 games, 8% prior 0.815); context: pace vs TOR \u22121%, road \u22121%, opponent defense \u22121%, shared production on NOP +2%; shot-zone matchup \u22122% (where he scores vs where TOR gives up points); calibration +0.0."
  },
@@ -23207,37 +24054,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 8.85,
+  "blend_mean": 9.6,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5052,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 8.5,
+  "chance": 0.5224,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 9.5,
   "close_mkt": null,
   "date": "2026-12-28",
+  "first_call": "UNDER",
+  "first_frozen_at": "2026-12-28 04:41 UTC",
+  "first_line": 8.5,
   "flip": null,
-  "frozen_at": "2026-12-28 04:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910208,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 8.5,
+  "line": 9.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 8.5
+   "prizepicks": 9.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    8.5,
+    9.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "BOS",
   "out_ctx": [
    "Jaylon Tyson",
@@ -23271,6 +24121,7 @@
   "tip_utc": "2026-12-29T01:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 36.941,
   "why": "27.2 min (recent 27.9, \u22120.7 team-minutes adjustment); \u00d7 0.380 points/min (84% this season's 0.352 over 26 games, 16% prior 0.447); context: pace vs BOS \u22121%, road \u22121%, rest \u22122%, opponent defense \u22122%, shared production on CLE +4%; shot-zone matchup \u22121% (where he scores vs where BOS gives up points)."
  },
@@ -23949,40 +24800,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 19.94,
+  "blend_mean": 19.19,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5095,
-  "close_at": "2026-12-28 06:21 UTC",
-  "close_line": 19.5,
+  "call": "OVER",
+  "chance": 0.5021,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 18.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-28 05:41 UTC",
   "first_line": 18.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:21 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910209,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 19.5,
+  "line": 18.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 19.5
+   "prizepicks": 18.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    19.5,
+    18.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "PHX",
   "out_ctx": [
    "Al Horford",
@@ -24001,7 +24852,7 @@
   "proj_min": 34.7,
   "projected": 21.3,
   "role_gap": false,
-  "skip": "pts|prizepicks",
+  "skip": "pts|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 05:41 UTC",
@@ -24024,8 +24875,8 @@
   "tip_utc": "2026-12-29T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 83.874,
+  "updates": 2,
+  "var": 83.972,
   "why": "34.7 min (recent 33.2, +2.8 team-minutes adjustment with Stephen Curry, Draymond Green, Al Horford out, \u22121.3 back-to-back); \u00d7 0.568 points/min (86% this season's 0.575 over 32 games, 14% prior 0.478); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on GSW +8%; shot-zone matchup +1% (where he scores vs where PHX gives up points); injury news: +0.8 with Al Horford, Draymond Green rul"
  },
  "Yaxel Lendeborg|ra|401910209": {
@@ -24200,40 +25051,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.44,
+  "blend_mean": 10.69,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5033,
-  "close_at": "2026-12-28 04:41 UTC",
-  "close_line": 11.5,
+  "call": "OVER",
+  "chance": 0.5115,
+  "close_at": "2026-12-28 07:01 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2026-12-28",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-28 04:41 UTC",
   "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2026-12-28 06:41 UTC",
+  "frozen_at": "2026-12-28 07:01 UTC",
   "game_id": 401910207,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": -1.0,
+  "move_dir": "against",
   "opp": "TOR",
   "out_ctx": [
    "Kawhi Leonard",
@@ -24245,7 +25096,7 @@
   "proj_min": 18.3,
   "projected": 11.3,
   "role_gap": false,
-  "skip": null,
+  "skip": "pr|prizepicks|OVER",
   "snaps": {
    "open": {
     "at": "2026-12-28 04:41 UTC",
@@ -24268,7 +25119,7 @@
   "tip_utc": "2026-12-29T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 33.407,
   "why": "18.3 min (recent 19.0, \u22120.7 team-minutes adjustment); \u00d7 0.631 pts+reb/min (88% this season's 0.639 over 21 games, 12% prior 0.634); context: pace vs TOR \u22121%, road \u22121%, shared production on NOP +1%; shot-zone matchup \u22121% (where he scores vs where TOR gives up points); calibration +0.0."
  },
