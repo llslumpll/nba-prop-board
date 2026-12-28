@@ -26,18 +26,18 @@
     "units": 0.0,
     "market_side": 0.545,
     "gap": 0.0108,
-    "rec": "2375/4043",
+    "rec": "2384/4058",
     "proven": null,
     "trust": 0.5874,
-    "rgap": 0.020095998023715422
+    "rgap": 0.02014253015013534
    }
   ],
   "chance": 0.5874,
   "pays": 1.76,
-  "ev": 0.0354,
+  "ev": 0.0355,
   "all_kalshi": true,
   "first_tip": "2026-12-28T02:00:00+00:00",
-  "priced_at": "2026-12-28T01:28+00:00",
+  "priced_at": "2026-12-28T01:34+00:00",
   "stake": 0.0,
   "status": "pending",
   "hit": null,
@@ -281,7 +281,8 @@
     "rec": "735/1070",
     "proven": null,
     "trust": 0.687,
-    "rgap": -0.0374576744186047
+    "rgap": -0.0374576744186047,
+    "result": "hit"
    },
    {
     "kalshi_bet": "YES Davion Mitchell 2+ REB",
@@ -984,7 +985,8 @@
     "rec": "47/79",
     "proven": null,
     "trust": 0.592,
-    "rgap": 0.003175000000000039
+    "rgap": 0.003175000000000039,
+    "result": "hit"
    },
    {
     "kind": "game",
@@ -1428,7 +1430,8 @@
     "trust": 0.0,
     "news_out": "Jonathan Mogbo",
     "bump": -4.54,
-    "strength": 3.7833333333333337
+    "strength": 3.7833333333333337,
+    "result": "miss"
    },
    {
     "kalshi_bet": null,
@@ -1494,12 +1497,17 @@
   "first_tip": "2026-12-27T23:00:00+00:00",
   "priced_at": "2026-12-27T22:57+00:00",
   "stake": 0.0,
-  "status": "pending",
-  "hit": null,
+  "status": "graded",
+  "hit": false,
   "created_at": "2026-12-27 20:32 UTC",
   "updated_at": "2026-12-27 22:26 UTC",
   "changes": 6,
-  "locked_at": "2026-12-27 23:04 UTC"
+  "locked_at": "2026-12-27 23:04 UTC",
+  "graded_at": "2026-12-28 01:34 UTC",
+  "legs_played": 3,
+  "pays_final": 6.5,
+  "units": -1.0,
+  "staked_units": 0.0
  },
  "news-4-w2": {
   "id": "news-4-w2",
@@ -2050,7 +2058,8 @@
   "hit": null,
   "created_at": "2026-12-28 00:02 UTC",
   "updated_at": "2026-12-28 00:37 UTC",
-  "changes": 3
+  "changes": 3,
+  "locked_at": "2026-12-28 01:34 UTC"
  },
  "news-2-w3": {
   "id": "news-2-w3",
@@ -2126,7 +2135,8 @@
   "hit": null,
   "created_at": "2026-12-28 00:02 UTC",
   "updated_at": "2026-12-28 00:42 UTC",
-  "changes": 6
+  "changes": 6,
+  "locked_at": "2026-12-28 01:34 UTC"
  },
  "news-3-w4": {
   "id": "news-3-w4",
@@ -2365,5 +2375,129 @@
   "updated_at": "2026-12-28 00:42 UTC",
   "changes": 0,
   "locked_at": "2026-12-28 01:03 UTC"
+ },
+ "news-1-w4": {
+  "id": "news-1-w4",
+  "date": "2026-12-27",
+  "family": "news",
+  "size": 1,
+  "legs": [
+   {
+    "kalshi_bet": null,
+    "kind": "player",
+    "key": "Jaylen Wells|pts|401910206",
+    "player": "Jaylen Wells",
+    "player_id": 5112087,
+    "team": "MEM",
+    "opp": "LAL",
+    "stat": "pts",
+    "call": "OVER",
+    "line": 8.5,
+    "chance": 0.5,
+    "be": 0.5238,
+    "src": "fanduel",
+    "anchor": null,
+    "game_id": 401910206,
+    "tip_utc": "2026-12-28T02:00:00+00:00",
+    "label": "Jaylen Wells OVER 8.5 PTS",
+    "units": 0.0,
+    "market_side": null,
+    "gap": null,
+    "rec": null,
+    "proven": null,
+    "trust": 0.0,
+    "news_out": "Kris Murray",
+    "bump": 2.76,
+    "strength": 1.8399999999999999
+   }
+  ],
+  "chance": 0.5,
+  "pays": 1.91,
+  "ev": -0.0454,
+  "all_kalshi": false,
+  "first_tip": "2026-12-28T02:00:00+00:00",
+  "priced_at": "2026-12-28T01:34+00:00",
+  "stake": 0.0,
+  "status": "pending",
+  "hit": null,
+  "created_at": "2026-12-28 01:34 UTC",
+  "updated_at": "2026-12-28 01:34 UTC",
+  "changes": 0
+ },
+ "news-2-w4": {
+  "id": "news-2-w4",
+  "date": "2026-12-27",
+  "family": "news",
+  "size": 2,
+  "legs": [
+   {
+    "kalshi_bet": null,
+    "kind": "player",
+    "key": "Tyrese Maxey|ra|401910205",
+    "player": "Tyrese Maxey",
+    "player_id": 4431678,
+    "team": "PHI",
+    "opp": "LAC",
+    "stat": "ra",
+    "call": "UNDER",
+    "line": 8.5,
+    "chance": 0.5,
+    "be": 0.5238,
+    "src": "prizepicks",
+    "anchor": null,
+    "game_id": 401910205,
+    "tip_utc": "2026-12-28T02:00:00+00:00",
+    "label": "Tyrese Maxey UNDER 8.5 RA",
+    "units": 0.0,
+    "market_side": null,
+    "gap": null,
+    "rec": null,
+    "proven": null,
+    "trust": 0.0,
+    "news_out": "Caleb Love",
+    "bump": -1.58,
+    "strength": 1.3166666666666669
+   },
+   {
+    "kalshi_bet": null,
+    "kind": "player",
+    "key": "Matisse Thybulle|pts|401910206",
+    "player": "Matisse Thybulle",
+    "player_id": 3907498,
+    "team": "LAL",
+    "opp": "MEM",
+    "stat": "pts",
+    "call": "OVER",
+    "line": 6.5,
+    "chance": 0.5,
+    "be": 0.5238,
+    "src": "fanduel",
+    "anchor": null,
+    "game_id": 401910206,
+    "tip_utc": "2026-12-28T02:00:00+00:00",
+    "label": "Matisse Thybulle OVER 6.5 PTS",
+    "units": 0.0,
+    "market_side": null,
+    "gap": null,
+    "rec": null,
+    "proven": null,
+    "trust": 0.0,
+    "news_out": "Luka Doncic",
+    "bump": 1.96,
+    "strength": 1.3066666666666666
+   }
+  ],
+  "chance": 0.25,
+  "pays": 3.64,
+  "ev": -0.0888,
+  "all_kalshi": false,
+  "first_tip": "2026-12-28T02:00:00+00:00",
+  "priced_at": "2026-12-28T01:34+00:00",
+  "stake": 0.0,
+  "status": "pending",
+  "hit": null,
+  "created_at": "2026-12-28 01:34 UTC",
+  "updated_at": "2026-12-28 01:34 UTC",
+  "changes": 0
  }
 }
