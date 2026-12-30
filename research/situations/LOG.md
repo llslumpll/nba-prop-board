@@ -1,5 +1,39 @@
 # Edge research log (newest first). 1U = $100.
 
+## Dec 30, 2026 (out of sample Dec 6–29: 22 game dates, 9,817 priced props; last 7 days = Dec 23–29)
+
+**Leads, out of sample** (edge = hit − price; block 1 = Dec 6–19, block 2 = Dec 20–29, 10 of 14 days)
+| Lead | n (games) | Hit | Price | Edge | Units | Last 7 days | Blocks | Kalshi rungs, fee in | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 opp rim protector out, OVER | 469 (16) | 51.6 | 53.0 | −1.4 | −6.6U (−$662) | −3.9, n 179 | −2.5 / −0.6 | −1.4, n 1,722, −169U | DEAD (n ≥ 60, edge ≤ 0); 11 of 17 flags are Myles Turner |
+| 2 tired star 34+, UNDER p/r/pra/pr | 65 (18) | 58.5 | 54.8 | +3.6 | +5.5U (+$553) | +32.2, n 21 (6 games) | −16.2 / +12.5 | +1.8, n 263, +15.8U | open; first week over n 60, but block 1 is negative so the rule can't confirm it; the jump is one hot week of 6 games |
+| 2b same, 32+ | 254 (44) | 54.3 | 53.3 | +1.0 | +6.1U (+$607) | +4.7, n 134 | −4.3 / +3.3 | +1.2, n 994, −3.9U | back above 0 (was −3.1); below +2 and block 1 negative |
+| 2c same, 32+, rebounds only | 81 (42) | 53.1 | 52.3 | +0.8 | −0.5U (−$45) | −2.2, n 45 | +2.6 / +0.1 | −1.3, n 343, −48U | open, fading (was +4.5) |
+| 3 star teammate returns, UNDER | 249 (10) | 49.0 | 52.3 | −3.3 | −16.5U (−$1,651) | −2.9, n 100 | −3.6 / −2.9 | −3.8, n 910 | DEAD |
+| 4 own games 1–3 back, UNDER | 235 (72) | 51.5 | 53.0 | −1.5 | −8.1U (−$812) | −0.8, n 81 | +1.9 / −4.8 | −2.6, n 774 | DEAD |
+| 5 star after huge game, OVER | 198 (100) | 51.5 | 53.4 | −1.9 | −6.3U (−$631) | −0.5, n 71 | −1.0 / −2.8 | −0.6, n 821 | DEAD |
+| 6 star, total 235+, OVER | 58 (6) | 37.9 | 51.1 | −13.2 | −15.7U (−$1,567) | −1.4, n 20 | −28.7 / +1.3 | −9.0, n 244 | losing; dead at n 60 |
+
+Baseline, same dates: every over −2.5, every under −2.9 (n 9,817).
+- Nothing is CONFIRMED. Lead 1 is now dead too. Only the tired-star unders (2/2b/2c) are still above zero, all with a losing first block.
+- rim_out_w in data/tuning.json: still 0 (the tuner tried 0.02 and rejected it again).
+
+**New ideas** (week_2026_12_30.py; definitions fixed first; halves split at Nov 30 on Oct 31–Dec 29 priced props; 3-season box check)
+- DEAD, overtime hangover (team's last game went to OT 1–2 days ago, starters UNDER): extra minutes should cost legs. No box effect
+  (starters' minutes −1.2/−1.1/+0.9%, points +2.2/+0.1/−0.6%); unders +1.2 (n 294, 16 games) but the first half is −1.9.
+  Players with 40+ min in that OT game: +1.8 (n 135), second half −7.7. (Overs lose 6.5 — the book already shades these.)
+- DEAD, cold shooter with normal volume (last-3 true shooting 6+ pts under his norm, FGA ≥ 90% of normal, points OVER): expected
+  shooting luck to regress. The box says it doesn't bounce back (points −1.0/−0.8/+0.7% vs normal) and the overs lose 5.1 (n 522);
+  pra overs −2.2, 3s overs −3.0.
+- DEAD, long homestand (team's 4th+ straight home game, OVER): overs −5.2 (n 1,734, 58 games), starters' points overs −6.7; box
+  effect changes sign across seasons (+3.3/+0.4/−2.0%).
+- NOT TESTABLE yet, minutes-limit posts: 5 of 779 beatnews posts since Dec 6. Retry at 30+.
+
+Not tested yet: referee crews and national TV (no free source reachable from the research box), last-hour Kalshi moves (kladder is
+still one snapshot per prop), expiring contracts near the Feb deadline (no contract data in the repo).
+
+Scripts: oos_leads.py 2026-12-06 2026-12-29, week_2026_12_30.py.
+
 ## Dec 23, 2026 (out of sample Dec 6–22: 16 game dates, 6,634 priced props; last 7 days = Dec 16–22)
 
 **Leads, out of sample** (edge = hit − price; block 1 = Dec 6–19 complete, block 2 = Dec 20–22 only, 3 of 14 days)
