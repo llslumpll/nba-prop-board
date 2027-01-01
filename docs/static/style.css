@@ -1729,3 +1729,6 @@ body:not(.sh-all) .sh-row:not(.sh-backed), body:not(.sh-all) .sh-spot.sh-none, b
 .pp-pick.pp-toss small { font-size: .8em; opacity: .8; margin-left: 3px; }
 .v2-pick.tu { background: #3a3236; color: #fff; } .v2-pick.tu small { display: block; font-size: .5em; opacity: .85; margin-top: 2px; }
 .v2-toss, .tc-toss { margin: 8px 0; padding: 8px 10px; border-left: 4px solid #8a8a8a; background: rgba(255,255,255,0.04); font-size: 16px; line-height: 1.25; color: var(--text-dim); }
+
+/* Jan 1 2027: 9 nav items (Breakdown) */
+@media (max-width: 760px) { .bottom-nav { grid-template-columns: repeat(9, 1fr); } .bottom-nav a { font-size: 0.5rem; letter-spacing: -0.02em; } }

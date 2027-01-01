@@ -42,11 +42,12 @@ NAV = [
     ("games", "Games", "games.html"),
     ("rankings", "Teams", "rankings.html"),
     ("sheet", "Sheet", "sheet.html"),   # Dec 22: Matchup Sheet (sheet.py)
+    ("breakdown", "Breakdown", "breakdown.html"),   # Jan 1 2027: Game Breakdown (breakdown.py)
     ("parlays", "Parlays", "parlays.html"),
     ("tipsters", "Tipsters", "tipsters.html"),
     ("history", "History", "history.html"),
 ]
-NAV_ICON = {"home": "\u2302", "picks": "\u2605", "games": "\u25ce", "players": "\u25a6", "rankings": "\u2630", "parlays": "\u2726", "tipsters": "\u2691", "history": "\u21ba", "sheet": "\u25a4"}
+NAV_ICON = {"home": "\u2302", "picks": "\u2605", "games": "\u25ce", "players": "\u25a6", "rankings": "\u2630", "parlays": "\u2726", "tipsters": "\u2691", "history": "\u21ba", "sheet": "\u25a4", "breakdown": "\u25a3"}
 # Old URLs from the 9-page layout forward to their new home, so bookmarks keep working.
 REDIRECTS = {"points.html": "picks.html#pts", "rebounds.html": "picks.html#reb", "assists.html": "picks.html#ast",
              "threes.html": "picks.html#fg3m", "pra.html": "picks.html#combos",
@@ -801,6 +802,16 @@ def render_all(ctx: dict) -> None:
         print(f"Matchup sheet failed: {e}")
         sh = None
     write("sheet.html", "sheet.html", "sheet", sh=sh, slate_date=sl.get("date"), badge=teams.badge)
+    try:  # Jan 1 2027: Game Breakdown, one tab per game (breakdown.py)
+        import breakdown
+        bd = breakdown.build(ctx["preds"], ctx["tpreds"], sl.get("date"),
+                             [{"away": g["away"], "home": g["home"], "game_id": g.get("game_id") or g.get("id"),
+                               "tip": datetime.fromisoformat(str(g.get("tip_utc")).replace("Z", "+00:00")).astimezone(ET).strftime("%-I:%M %p ET") if g.get("tip_utc") else None}
+                              for g in sl["games"] if not g.get("started")], ctx.get("injuries"), sh, labctx)
+    except Exception as e:  # noqa: BLE001
+        print(f"Game breakdown failed: {e}")
+        bd = None
+    write("breakdown.html", "breakdown.html", "breakdown", bd=bd, badge=teams.badge)
     try:
         sheet.record_backed(sh, sl.get("date"), now)
     except Exception as e:  # noqa: BLE001

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m %}
+{% set SS = {'pts':'PTS','reb':'REB','ast':'AST','fg3m':'3PM','pra':'PRA'} %}
+{% block title %}Game Breakdown — Prop Edge NBA{% endblock %}
+{% block content %}
+<h1>Game Breakdown</h1>
+<p class="lede">Every game tonight, broken down the same way: how the game should go, who's hurt, the site's picks, the site next to each player's last 5 games, the defense's soft and tough spots, and the legs where it all lines up.</p>
+{% if bd and bd.games %}
+<div class="seg bd-tabs" data-tabs="bd" data-hash="1">
+  {% for g in bd.games %}<button data-tab="{{ g.tab }}"{% if loop.first %} class="active"{% endif %}>{{ g.away }} @ {{ g.home }}<span class="bd-tip">{{ g.tip or '' }}</span></button>{% endfor %}
+</div>
+{% for g in bd.games %}{% set s = g.script %}
+<section class="{{ 'hidden' if not loop.first }} bd-game" data-tab-panel="bd:{{ g.tab }}">
+  <div class="sa-ghead">{{ m.badge(badge(g.away)) }} <b>{{ g.away }}</b> <span class="dim">@</span> {{ m.badge(badge(g.home)) }} <b>{{ g.home }}</b> <span class="dim small">{{ g.tip or '' }}</span></div>
+
+  <h3 class="bd-h">1 &middot; How the game should go</h3>
+  <div class="bd-box">
+    {% if s.market_margin is not none %}<div>Market: <b>{{ s.fav }} by {{ '%g'|format(s.market_margin|abs) }}</b>{% if s.total %}, total <b>{{ s.total }}</b>{% endif %}.
+      Site: {% if s.our_margin is not none %}<b>{{ g.home if s.our_margin > 0 else g.away }} by {{ '%.1f'|format(s.our_margin|abs) }}</b>{% endif %}{% if s.our_total %}, total <b>{{ '%.0f'|format(s.our_total) }}</b>{% endif %}.</div>{% endif %}
+    <div class="bd-kind k-{{ s.kind }}">{% if s.kind == 'blowout' %}&#9888; Likely blowout: starters may sit in the 4th, so overs on the favorite's stars are riskier.{% elif s.kind == 'close' %}&#10004; Close game: starters should play full minutes, the best spot for player props.{% else %}Normal spread: no big minutes risk either way.{% endif %}</div>
+    {% if s.spread_pick or s.total_pick %}<div class="small dim">Site lean: {% if s.spread_pick %}{{ s.spread_pick }} ({{ (s.spread_ch * 100)|round|int }}% vs {{ (s.spread_be * 100)|round|int }}% needed){% endif %}{% if s.total_pick %}{% if s.spread_pick %} &middot; {% endif %}{{ s.total_pick }} ({{ (s.total_ch * 100)|round|int }}% vs {{ (s.total_be * 100)|round|int }}%){% endif %}</div>{% endif %}
+  </div>
+
+  <h3 class="bd-h">2 &middot; Injuries</h3>
+  <div class="bd-box">{% if g.injuries %}{% for t in [g.away, g.home] %}{% set outs = g.injuries|selectattr('team', 'equalto', t)|selectattr('class', 'equalto', 'out')|list %}{% set qs = g.injuries|selectattr('team', 'equalto', t)|rejectattr('class', 'equalto', 'out')|list %}{% if outs or qs %}<div class="bd-inj"><b>{{ t }}</b>{% if outs %} <span class="bd-st st-out">OUT</span> {% for p in outs %}<span title="{{ p.comment or '' }}">{{ p.player }}</span>{{ ', ' if not loop.last }}{% endfor %}{% endif %}{% if qs %} <span class="bd-st st-questionable">Q</span> {% for p in qs %}<span title="{{ p.comment or '' }}">{{ p.player }}</span>{{ ', ' if not loop.last }}{% endfor %}{% endif %}</div>{% endif %}{% endfor %}{% else %}<span class="dim">Nobody listed out or questionable.</span>{% endif %}</div>
+
+  <h3 class="bd-h">3 &middot; Site picks (Combined model 4+)</h3>
+  <div class="bd-box">{% if g.meta %}<ul class="bd-list">{% for x in g.meta %}<li><b>{{ x.player }}</b> <span class="{{ 'c-over' if x.call == 'OVER' else 'c-under' }}">{{ x.call }} {{ '%g'|format(x.line) }}</span> {{ SS.get(x.stat, x.stat|upper) }} <span class="dim small">{{ (x.ph * 100)|round|int if x.ph else '' }}%{% if x.edge %} &middot; +{{ (x.edge * 100)|round|int }} vs price{% endif %}</span></li>{% endfor %}</ul>{% else %}<span class="dim">None in this game.</span>{% endif %}</div>
+
+  <h3 class="bd-h">4 &middot; The site vs the last 5 games</h3>
+  <div class="bd-box">
+    {% if g.agree %}<div class="bd-sub good">&#10004; Agree</div><ul class="bd-list">{% for r in g.agree %}<li><b>{{ r.player }}</b> <span class="{{ 'c-over' if r.call == 'OVER' else 'c-under' }}">{{ r.call }} {{ '%g'|format(r.line) }}</span> {{ SS[r.stat] }} <span class="dim small">projects {{ r.proj }} &middot; last 5: {{ r.l5|join(', ') }} ({{ r.over if r.call == 'OVER' else r.under }}/5)</span></li>{% endfor %}</ul>{% endif %}
+    {% if g.disagree %}<div class="bd-sub bad">&#9888; Disagree (skip)</div><ul class="bd-list">{% for r in g.disagree %}<li><b>{{ r.player }}</b> site <span class="{{ 'c-over' if r.call == 'OVER' else 'c-under' }}">{{ r.call }} {{ '%g'|format(r.line) }}</span> {{ SS[r.stat] }} <span class="dim small">but last 5: {{ r.l5|join(', ') }} ({{ r.under if r.call == 'OVER' else r.over }}/5 the other way)</span></li>{% endfor %}</ul>{% endif %}
+    {% if not g.agree and not g.disagree %}<span class="dim">No strong agreement or disagreement tonight.</span>{% endif %}
+  </div>
+
+  <h3 class="bd-h">5 &middot; Matchups by position</h3>
+  <div class="bd-box">{% if g.spots %}<ul class="bd-list">{% for sp in g.spots %}<li><span class="sh-tag {{ sp.kind }}">{{ 'SOFT' if sp.kind == 'soft' else 'TOUGH' }}</span> <b>{{ sp.def }}</b> allow the {{ sp.rank }}{{ 'th' if 10 <= sp.rank % 100 <= 20 else {1:'st',2:'nd',3:'rd'}.get(sp.rank % 10, 'th') }}-most {{ sp.stat_name }} to {{ sp.grp }} ({{ sp.val }}/g){% for p in sp.players %}<div class="small">&rarr; {{ p.player }} {{ p.pick }} {{ SS[sp.stat] }} <span class="sx-v v-{{ 'b' if p.verdict == 'BACKED' else ('a' if p.verdict == 'AVOID' else 'p') }}">{{ p.verdict }}</span></div>{% endfor %}</li>{% endfor %}</ul>{% else %}<span class="dim">No soft or tough spots with a priced player.</span>{% endif %}</div>
+
+  <h3 class="bd-h">6 &middot; Where it lines up</h3>
+  <div class="bd-box bd-best">{% if g.lines_up %}<ul class="bd-list">{% for r in g.lines_up %}<li><b>{{ r.player }}</b> <span class="{{ 'c-over' if r.call == 'OVER' else 'c-under' }}">{{ r.call }}{% if r.line is not none %} {{ '%g'|format(r.line) }}{% endif %}</span> {{ SS.get(r.stat, r.stat|upper) }}<div class="small dim">{{ r.why|join(' · ') }}</div></li>{% endfor %}</ul>{% else %}<span class="dim">Nothing backed by two or more signals in this game. That's a pass.</span>{% endif %}</div>
+</section>
+{% endfor %}
+<p class="small dim">Built from what the site already has: FanDuel spreads and totals, the ESPN injury report, the Combined model 4+ list, each player's last 5 games at tonight's line, and the Matchup Sheet's position ranks. "Lines up" needs 2+ of: a Combined model pick, 4+ of the last 5 on the same side, or a Matchup Sheet BACKED spot. Nothing here is staked or graded on its own; the Combined model and Matchup Sheet rows are graded where they live.</p>
+{% else %}
+<p class="lede">No games left to break down right now.</p>
+{% endif %}
+<style>
+.bd-tabs{flex-wrap:wrap}.bd-tabs button{display:flex;flex-direction:column;align-items:center;line-height:1.15}.bd-tip{font-size:10px;opacity:.7}
+.bd-h{margin:16px 0 6px;font-size:15px;letter-spacing:.02em}
+.bd-box{border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:10px 12px;background:rgba(0,0,0,.25)}
+.bd-list{list-style:none;margin:0;padding:0}.bd-list li{padding:5px 0;border-top:1px dashed rgba(255,255,255,.1)}.bd-list li:first-child{border-top:0}
+.bd-kind{margin-top:6px}.k-blowout{color:#ffb347}.k-close{color:#5be39a}
+.bd-st{font-size:11px;padding:1px 5px;border-radius:3px;background:#444}.st-out{background:#a3243b}.st-questionable,.st-doubtful{background:#8a6d1f}
+.bd-inj{padding:3px 0}.bd-sub{font-weight:700;margin:4px 0}.bd-sub.good{color:#5be39a}.bd-sub.bad{color:#ff7a7a}
+.bd-best{border-color:#5be39a}
+</style>
+{% endblock %}
