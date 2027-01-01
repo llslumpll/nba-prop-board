@@ -75,8 +75,9 @@ def build(preds: list, tpreds: list, today: str | None, games: list, injuries: d
         fav = home if (mm or 0) > 0 else away
         script = {
             "spread": sp.get("line"), "market_margin": mm, "fav": fav if mm is not None else None,
-            "our_margin": sp.get("our_margin") or (tp.get("moneyline") or {}).get("our_margin"),
-            "total": to.get("line"), "our_total": to.get("our_total"),
+            # the blended number (model + market) is what the site's spread/total chance uses
+            "our_margin": next((v for v in (sp.get("blend_margin"), sp.get("our_margin"), (tp.get("moneyline") or {}).get("our_margin")) if v is not None), None),
+            "total": to.get("line"), "our_total": to.get("blend_total") if to.get("blend_total") is not None else to.get("our_total"),
             "spread_pick": sp.get("pick_label"), "spread_ch": sp.get("chance"), "spread_be": sp.get("break_even"),
             "total_pick": to.get("pick_label"), "total_ch": to.get("chance"), "total_be": to.get("break_even"),
             "kind": ("blowout" if mm is not None and abs(mm) >= BLOWOUT else "close" if mm is not None and abs(mm) <= CLOSE else "normal"),
