@@ -14,5 +14,68 @@
   "test_from": "2026-11-18",
   "test_rows": 1213,
   "result": "skipped: 1213/1500 held-out player-games so far"
+ },
+ {
+  "at": "2027-01-01 20:09 UTC",
+  "season": 2027,
+  "adopted": false,
+  "test_from": "2026-12-10",
+  "test_rows": 2052,
+  "current_mae": {
+   "pts": 5.0602,
+   "reb": 1.9425,
+   "ast": 1.492,
+   "fg3m": 1.0063,
+   "pra": 6.2781,
+   "pr": 5.8086,
+   "pa": 5.4944,
+   "ra": 2.6669
+  },
+  "candidate_mae": {
+   "pts": 5.0454,
+   "reb": 1.9325,
+   "ast": 1.4883,
+   "fg3m": 1.0074,
+   "pra": 6.2555,
+   "pr": 5.7899,
+   "pa": 5.4759,
+   "ra": 2.6564
+  },
+  "avg_gain_pct": 0.23,
+  "worst_stat_change_pct": 0.11,
+  "changes": {
+   "k": {
+    "from": {
+     "pts": 5,
+     "reb": 12,
+     "ast": 5,
+     "fg3m": 3,
+     "pra": 3,
+     "pr": 3,
+     "pa": 3,
+     "ra": 8
+    },
+    "to": {
+     "pts": 2,
+     "reb": 8,
+     "ast": 3,
+     "fg3m": 3,
+     "pra": 2,
+     "pr": 3,
+     "pa": 2,
+     "ra": 5
+    }
+   },
+   "a_def": {
+    "from": 0.25,
+    "to": 0.5
+   },
+   "redistribute": {
+    "from": 0.5,
+    "to": 0.7
+   }
+  },
+  "runtime_s": 8.0,
+  "result": "kept current: candidate was +0.23% on held-out games (needs +0.5%, worst stat +0.11%, limit +1%)"
  }
 ]
