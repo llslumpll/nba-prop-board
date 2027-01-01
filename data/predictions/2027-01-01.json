@@ -1250,40 +1250,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 13.4,
+  "blend_mean": 12.65,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5369,
-  "close_at": "2027-01-01 05:46 UTC",
-  "close_line": 13.5,
+  "chance": 0.5227,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 12.5,
   "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 12.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:46 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910235,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 13.5,
+  "line": 12.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 13.5
+   "prizepicks": 12.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    13.5,
+    12.5,
     0.542,
     0.542
    ]
   },
-  "move": 1.0,
-  "move_dir": "against",
+  "move": 0.0,
+  "move_dir": null,
   "opp": "SAS",
   "out_ctx": [
    "De'Aaron Fox",
@@ -1325,7 +1325,7 @@
   "tip_utc": "2027-01-01T22:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 46.136,
   "why": "28.3 min (recent 29.4, \u22120.4 team-minutes adjustment with Kyshawn George out, \u22120.7 blowout risk (ratings margin 12)); \u00d7 0.438 points/min (87% this season's 0.412 over 33 games, 13% prior 0.537); context: pace vs SAS \u22121%, home +1%, shared production on WAS +9%; shot-zone matchup \u22123% (where he scores vs where SAS gives up points); calibration +0.0; listed Day-To-Day."
  },
@@ -1577,40 +1577,70 @@
  "Alperen Sengun|fg3m|401910239": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 0.89,
+  "blend_mean": 0.86,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5113,
-  "close_at": "2027-01-01 04:41 UTC",
+  "chance": 0.5227,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 0.5,
-  "close_mkt": null,
+  "close_mkt": 0.515,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 0.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    1,
+    0.46,
+    0.51
+   ],
+   [
+    2,
+    0.12,
+    0.18
+   ],
+   [
+    3,
+    0.02,
+    0.07
+   ],
+   [
+    4,
+    0.01,
+    0.04
+   ]
+  ],
   "label": "lean",
   "line": 0.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 0.5,
    "prizepicks": 0.5
   },
-  "market_side": null,
+  "market_side": 0.515,
   "mkt": {
+   "kalshi": [
+    0.5,
+    0.5275,
+    0.5574
+   ],
    "prizepicks": [
     0.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "DAL",
   "out_ctx": [
@@ -1625,7 +1655,7 @@
   "proj_min": 33.6,
   "projected": 0.8,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -1640,7 +1670,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "HOU",
@@ -1648,6 +1678,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 1.364,
   "why": "33.6 min (recent 34.2, \u22120.6 team-minutes adjustment); \u00d7 0.025 3-pointers made/min (91% this season's 0.027 over 30 games, 9% prior 0.016); context: home +1%, opponent defense \u22126%, shared production on HOU \u22123%; shot-zone matchup +2% (where he scores vs where DAL gives up points); calibration +0.0."
  },
@@ -2043,28 +2074,24 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4673,
-  "be_under": 0.6069,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2027-01-01 05:21:34 UTC"
-  },
-  "blend_mean": 9.2,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 9.27,
   "blend_w": 0.25,
-  "break_even": 0.6069,
-  "call": "UNDER",
-  "chance": 0.5646,
-  "close_at": "2027-01-01 05:46 UTC",
-  "close_line": 9.5,
-  "close_mkt": 0.57,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.502,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 9.0,
+  "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:46 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
@@ -2082,7 +2109,7 @@
    [
     10,
     0.41,
-    0.45
+    0.44
    ],
    [
     12,
@@ -2096,20 +2123,26 @@
    ]
   ],
   "label": "lean",
-  "line": 9.5,
-  "line_source": "kalshi",
+  "line": 9.0,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 9.5
+   "kalshi": 9.5,
+   "prizepicks": 9.0
   },
-  "market_side": 0.57,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     9.5,
-    0.4673,
+    0.4572,
     0.6069
+   ],
+   "prizepicks": [
+    9.0,
+    0.542,
+    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "DAL",
   "out_ctx": [
@@ -2141,7 +2174,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "reb",
   "status": "pending",
   "team": "HOU",
@@ -2149,7 +2182,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 11.968,
   "why": "33.6 min (recent 34.2, \u22120.6 team-minutes adjustment); \u00d7 0.277 rebounds/min (71% this season's 0.274 over 30 games, 29% prior 0.289); context: home +1%, opponent defense \u22121%, shared production on HOU +3%; calibration -0.0."
  },
@@ -2160,20 +2193,20 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.71,
+  "blend_mean": 3.69,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5034,
-  "close_at": "2027-01-01 05:21 UTC",
+  "chance": 0.5072,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.49,
+  "close_mkt": 0.495,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 04:41 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:21 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
@@ -2186,7 +2219,7 @@
    [
     4,
     0.49,
-    0.53
+    0.52
    ],
    [
     6,
@@ -2196,7 +2229,7 @@
    [
     8,
     0.03,
-    0.05
+    0.06
    ]
   ],
   "label": "lean",
@@ -2206,11 +2239,11 @@
    "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": 0.49,
+  "market_side": 0.495,
   "mkt": {
    "kalshi": [
     3.5,
-    0.5474,
+    0.5375,
     0.5275
    ],
    "prizepicks": [
@@ -2257,9 +2290,102 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 4.101,
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.109 assists/min (86% this season's 0.102 over 32 games, 14% prior 0.136); context: home +1%, shared production on HOU \u22127%; calibration +0.0."
+ },
+ "Amen Thompson|fg3m|401910239": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.3965,
+  "be_under": 0.7147,
+  "best5": [],
+  "blend_mean": 0.47,
+  "blend_w": 0.25,
+  "break_even": 0.7147,
+  "call": "UNDER",
+  "chance": 0.6391,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.66,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910239,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.3,
+    0.38
+   ],
+   [
+    2,
+    0.05,
+    0.12
+   ],
+   [
+    3,
+    0.01,
+    0.05
+   ]
+  ],
+  "label": "lean",
+  "line": 0.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 0.5
+  },
+  "market_side": 0.66,
+  "mkt": {
+   "kalshi": [
+    0.5,
+    0.3965,
+    0.7147
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "DAL",
+  "out_ctx": [
+   "Dereck Lively II",
+   "Jett Howard",
+   "Kyrie Irving",
+   "P.J. Washington",
+   "Tobi Lawal"
+  ],
+  "player": "Amen Thompson",
+  "player_id": 4684740,
+  "proj_min": 33.8,
+  "projected": 0.6,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.7147,
+    "call": "UNDER",
+    "chance": 0.6391,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.66,
+    "projected": 0.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "HOU",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T01:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 0.639,
+  "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.017 3-pointers made/min (91% this season's 0.017 over 32 games, 9% prior 0.016); context: home +1%, opponent defense +1%, shared production on HOU \u22123%; shot-zone matchup +2% (where he scores vs where DAL gives up points); calibration +0.0."
  },
  "Amen Thompson|pa|401910239": {
   "actual": null,
@@ -2656,28 +2782,24 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4472,
-  "be_under": 0.6168,
-  "best5": [
-   "reb:best5"
-  ],
-  "best5_at": {
-   "reb:best5": "2027-01-01 05:21:34 UTC"
-  },
-  "blend_mean": 7.16,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 7.26,
   "blend_w": 0.25,
-  "break_even": 0.6168,
-  "call": "UNDER",
-  "chance": 0.5763,
-  "close_at": "2027-01-01 05:41 UTC",
-  "close_line": 7.5,
-  "close_mkt": 0.585,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5042,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 7.0,
+  "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 7.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
@@ -2685,7 +2807,7 @@
    [
     4,
     0.88,
-    0.91
+    0.9
    ],
    [
     6,
@@ -2700,29 +2822,35 @@
    [
     10,
     0.2,
-    0.23
+    0.22
    ],
    [
     12,
-    0.06,
+    0.07,
     0.09
    ]
   ],
   "label": "lean",
-  "line": 7.5,
-  "line_source": "kalshi",
+  "line": 7.0,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 7.5
+   "kalshi": 7.5,
+   "prizepicks": 7.0
   },
-  "market_side": 0.585,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     7.5,
     0.4472,
     0.6168
+   ],
+   "prizepicks": [
+    7.0,
+    0.542,
+    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "DAL",
   "out_ctx": [
@@ -2754,7 +2882,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "reb",
   "status": "pending",
   "team": "HOU",
@@ -2762,7 +2890,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 2,
+  "updates": 3,
   "var": 8.865,
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.214 rebounds/min (73% this season's 0.215 over 32 games, 27% prior 0.210); context: home +1%, shared production on HOU +3%; calibration -0.0."
  },
@@ -4650,6 +4778,199 @@
   "var": 4.206,
   "why": "26.6 min (recent 28.4, \u22120.6 team-minutes adjustment, \u22121.1 back-to-back); \u00d7 0.159 rebounds/min (73% this season's 0.149 over 16 games, 27% prior 0.170); context: pace vs TOR \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on LAC +5%; calibration -0.0."
  },
+ "Brice Sensabaugh|ast|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6757,
+  "be_under": 0.4168,
+  "best5": [
+   "ast:best5"
+  ],
+  "best5_at": {
+   "ast:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 2.12,
+  "blend_w": 0.25,
+  "break_even": 0.6757,
+  "call": "OVER",
+  "chance": 0.607,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.63,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.6,
+    0.66
+   ],
+   [
+    4,
+    0.18,
+    0.25
+   ],
+   [
+    6,
+    0.01,
+    0.06
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.63,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.6757,
+    0.4168
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Brice Sensabaugh",
+  "player_id": 5105839,
+  "proj_min": 22.7,
+  "projected": 1.8,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [
+     "ast:best5"
+    ],
+    "break_even": 0.6757,
+    "call": "OVER",
+    "chance": 0.607,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.63,
+    "projected": 1.8,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.102,
+  "why": "22.7 min (recent 21.9, +0.8 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.079 assists/min (87% this season's 0.078 over 34 games, 13% prior 0.081); context: pace vs BOS \u22121%, home +1%, opponent defense +1%, shared production on UTA +8%; calibration +0.0."
+ },
+ "Brice Sensabaugh|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4067,
+  "be_under": 0.6659,
+  "best5": [],
+  "blend_mean": 2.18,
+  "blend_w": 0.25,
+  "break_even": 0.6659,
+  "call": "UNDER",
+  "chance": 0.6345,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.63,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    3,
+    0.35,
+    0.39
+   ],
+   [
+    4,
+    0.19,
+    0.23
+   ],
+   [
+    5,
+    0.05,
+    0.12
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.63,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.4067,
+    0.6659
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Brice Sensabaugh",
+  "player_id": 5105839,
+  "proj_min": 22.7,
+  "projected": 2.1,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.6659,
+    "call": "UNDER",
+    "chance": 0.6345,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.63,
+    "projected": 2.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.661,
+  "why": "22.7 min (recent 21.9, +0.8 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.095 3-pointers made/min (92% this season's 0.096 over 34 games, 8% prior 0.092); context: pace vs BOS \u22121%, home +1%, opponent defense +5%, shared production on UTA \u22128%; shot-zone matchup +1% (where he scores vs where BOS gives up points); calibration +0.0."
+ },
  "Brice Sensabaugh|pa|401910240": {
   "actual": null,
   "adj": [],
@@ -5037,18 +5358,107 @@
   "var": 6.733,
   "why": "22.7 min (recent 21.9, +0.8 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.246 reb+ast/min (81% this season's 0.255 over 34 games, 19% prior 0.224); context: pace vs BOS \u22121%, home +1%, opponent defense +3%, shared production on UTA +6%."
  },
+ "Brice Sensabaugh|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5971,
+  "be_under": 0.4774,
+  "best5": [],
+  "blend_mean": 4.04,
+  "blend_w": 0.25,
+  "break_even": 0.5971,
+  "call": "OVER",
+  "chance": 0.5593,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": 0.56,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    4,
+    0.54,
+    0.58
+   ],
+   [
+    6,
+    0.26,
+    0.32
+   ],
+   [
+    8,
+    0.07,
+    0.12
+   ]
+  ],
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 3.5
+  },
+  "market_side": 0.56,
+  "mkt": {
+   "kalshi": [
+    3.5,
+    0.5971,
+    0.4774
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Brice Sensabaugh",
+  "player_id": 5105839,
+  "proj_min": 22.7,
+  "projected": 4.0,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.5971,
+    "call": "OVER",
+    "chance": 0.5593,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.56,
+    "projected": 4.0,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "reb",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 4.645,
+  "why": "22.7 min (recent 21.9, +0.8 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.165 rebounds/min (74% this season's 0.177 over 34 games, 26% prior 0.143); context: pace vs BOS \u22121%, home +1%, opponent defense +3%, shared production on UTA +6%; calibration -0.0."
+ },
  "Brook Lopez|fg3m|401910237": {
   "actual": null,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2027-01-01 05:41:17 UTC"
-  },
+  "best5": [],
+  "best5_at": {},
   "blend_mean": 1.79,
   "blend_w": 0.25,
   "break_even": 0.542,
@@ -5934,6 +6344,104 @@
   "units_raw": 0.0,
   "var": 2.885,
   "why": "22.8 min (recent 18.1, \u22120.3 team-minutes adjustment with Kyshawn George out; the model had him at 17.8, but the posted pts+reb+ast line implies more, so minutes moved most of the way toward it); \u00d7 0.108 rebounds/min (70% this season's 0.096 over 28 games, 30% prior 0.128); context: pace vs SAS \u22121%, home +1%, shared production on WAS +3%; calibration -0.0."
+ },
+ "Cam Thomas|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4874,
+  "be_under": 0.6365,
+  "best5": [],
+  "blend_mean": 1.42,
+  "blend_w": 0.25,
+  "break_even": 0.6365,
+  "call": "UNDER",
+  "chance": 0.5902,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.575,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.38,
+    0.47
+   ],
+   [
+    3,
+    0.17,
+    0.24
+   ],
+   [
+    4,
+    0.06,
+    0.11
+   ],
+   [
+    5,
+    0.01,
+    0.05
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.575,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.4874,
+    0.6365
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Cam Thomas",
+  "player_id": 4432174,
+  "proj_min": 20.5,
+  "projected": 1.3,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.6365,
+    "call": "UNDER",
+    "chance": 0.5902,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.575,
+    "projected": 1.3,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "5-14 games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.411,
+  "why": "20.5 min (recent 15.8, +0.7 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out; the model had him at 16.5, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.066 3-pointers made/min (90% this season's 0.071 over 13 games, 10% prior 0.067); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA \u22128%; shot-zone ma"
  },
  "Cam Thomas|pa|401910240": {
   "actual": null,
@@ -8159,45 +8667,55 @@
   "var": 9.916,
   "why": "26.4 min (recent 28.3, \u22120.7 team-minutes adjustment, \u22121.1 back-to-back); \u00d7 0.284 reb+ast/min (88% this season's 0.278 over 29 games, 12% prior 0.302); context: pace vs TOR \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on LAC +2%."
  },
- "Derrick White|fg3m|401910240": {
+ "Derrick White|ast|401910240": {
   "actual": null,
-  "adj": [
-   "no stake yet: picks like this are 15201/29666 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
-  ],
+  "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [
-   "fg3m:best5"
-  ],
-  "best5_at": {
-   "fg3m:best5": "2027-01-01 04:41:30 UTC"
-  },
-  "blend_mean": 2.48,
+  "best5": [],
+  "blend_mean": 5.72,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5476,
-  "close_at": "2027-01-01 04:41 UTC",
-  "close_line": 2.5,
+  "chance": 0.5856,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 6.0,
   "close_mkt": null,
   "date": "2027-01-01",
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    6,
+    0.49,
+    0.59
+   ],
+   [
+    8,
+    0.23,
+    0.3
+   ]
+  ],
   "label": "lean",
-  "line": 2.5,
+  "line": 6.0,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 2.5
+   "kalshi": 5.5,
+   "prizepicks": 6.0
   },
   "market_side": null,
   "mkt": {
+   "kalshi": [
+    5.5,
+    0.6069,
+    0.5275
+   ],
    "prizepicks": [
-    2.5,
+    6.0,
     0.542,
     0.542
    ]
@@ -8215,9 +8733,112 @@
   "player": "Derrick White",
   "player_id": 3078576,
   "proj_min": 29.1,
+  "projected": 4.4,
+  "role_gap": false,
+  "skip": "ast|prizepicks",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5856,
+    "line": 6.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.4,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 4.286,
+  "why": "29.1 min (recent 30.4, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.162 assists/min (86% this season's 0.163 over 32 games, 14% prior 0.150); context: road \u22121%, shared production on BOS \u22125%; calibration +0.0."
+ },
+ "Derrick White|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": "kalshi",
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 2.51,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5398,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.49,
+  "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 2.5,
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    3,
+    0.5,
+    0.52
+   ],
+   [
+    4,
+    0.23,
+    0.31
+   ],
+   [
+    5,
+    0.1,
+    0.16
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
+  "market_side": 0.49,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.5375,
+    0.5175
+   ],
+   "prizepicks": [
+    2.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": 0.0,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Derrick White",
+  "player_id": 3078576,
+  "proj_min": 29.1,
   "projected": 1.9,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -8234,7 +8855,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "BOS",
@@ -8242,6 +8863,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 1.841,
   "why": "29.1 min (recent 30.4, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.070 3-pointers made/min (91% this season's 0.067 over 32 games, 9% prior 0.085); context: road \u22121%, opponent defense +1%, shared production on BOS \u22127%; calibration +0.0."
  },
@@ -8648,6 +9270,85 @@
   "units_raw": 0.0,
   "var": 8.484,
   "why": "29.1 min (recent 30.4, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.281 reb+ast/min (80% this season's 0.278 over 32 games, 20% prior 0.281); context: road \u22121%, shared production on BOS \u22124%."
+ },
+ "Derrick White|reb|401910240": {
+  "actual": null,
+  "adj": [
+   "no stake yet: picks like this are 15226/29721 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
+  ],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 3.97,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.546,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 4.0,
+  "close_mkt": null,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.0,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.0
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.0,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Derrick White",
+  "player_id": 3078576,
+  "proj_min": 29.1,
+  "projected": 3.4,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.546,
+    "line": 4.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 3.4,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.369,
+  "why": "29.1 min (recent 30.4, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.120 rebounds/min (73% this season's 0.116 over 32 games, 27% prior 0.131); context: road \u22121%, opponent defense \u22121%, shared production on BOS \u22122%; calibration -0.0."
  },
  "Desmond Bane|pa|401910236": {
   "actual": null,
@@ -10672,23 +11373,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.4371,
-  "be_under": 0.6168,
+  "be_over": 0.4472,
+  "be_under": 0.6069,
   "best5": [],
-  "blend_mean": 2.35,
+  "blend_mean": 2.38,
   "blend_w": 0.25,
-  "break_even": 0.6168,
+  "break_even": 0.6069,
   "call": "UNDER",
-  "chance": 0.5838,
-  "close_at": "2027-01-01 05:46 UTC",
+  "chance": 0.5764,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 2.5,
-  "close_mkt": 0.59,
+  "close_mkt": 0.58,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 2.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:46 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
@@ -10696,7 +11397,7 @@
    [
     1,
     0.88,
-    0.9
+    0.89
    ],
    [
     2,
@@ -10705,8 +11406,8 @@
    ],
    [
     3,
-    0.4,
-    0.42
+    0.41,
+    0.43
    ],
    [
     4,
@@ -10725,12 +11426,12 @@
   "lines": {
    "kalshi": 2.5
   },
-  "market_side": 0.59,
+  "market_side": 0.58,
   "mkt": {
    "kalshi": [
     2.5,
-    0.4371,
-    0.6168
+    0.4472,
+    0.6069
    ]
   },
   "move": 0.0,
@@ -10771,7 +11472,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 2.487,
   "why": "28.8 min (recent 29.5, \u22120.6 team-minutes adjustment); \u00d7 0.084 3-pointers made/min (90% this season's 0.085 over 27 games, 10% prior 0.072); context: home +1%, opponent defense +1%, shared production on HOU \u22123%; shot-zone matchup +2% (where he scores vs where DAL gives up points); calibration +0.0."
  },
@@ -12285,6 +12986,99 @@
   "var": 4.774,
   "why": "31.0 min (recent 32.1, \u22121.1 team-minutes adjustment); \u00d7 0.122 rebounds/min (73% this season's 0.117 over 33 games, 27% prior 0.131); context: home +1%, opponent defense \u22121%, shared production on TOR +1%; calibration -0.0."
  },
+ "Jabari Smith Jr.|ast|401910239": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5375,
+  "be_under": 0.5872,
+  "best5": [],
+  "blend_mean": 1.65,
+  "blend_w": 0.25,
+  "break_even": 0.5872,
+  "call": "UNDER",
+  "chance": 0.5177,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.525,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910239,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.43,
+    0.52
+   ],
+   [
+    4,
+    0.06,
+    0.12
+   ],
+   [
+    6,
+    0.01,
+    0.04
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.525,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.5375,
+    0.5872
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "DAL",
+  "out_ctx": [
+   "Dereck Lively II",
+   "Jett Howard",
+   "Kyrie Irving",
+   "P.J. Washington",
+   "Tobi Lawal"
+  ],
+  "player": "Jabari Smith Jr.",
+  "player_id": 4432639,
+  "proj_min": 31.7,
+  "projected": 1.7,
+  "role_gap": false,
+  "skip": "ast|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.5872,
+    "call": "UNDER",
+    "chance": 0.5177,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.525,
+    "projected": 1.7,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "HOU",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T01:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.885,
+  "why": "31.7 min (recent 32.4, \u22120.7 team-minutes adjustment); \u00d7 0.057 assists/min (86% this season's 0.058 over 32 games, 14% prior 0.054); context: home +1%, opponent defense +1%, shared production on HOU \u22127%; calibration +0.0."
+ },
  "Jabari Smith Jr.|fg3m|401910239": {
   "actual": null,
   "adj": [],
@@ -12790,23 +13584,23 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.5673,
-  "be_under": 0.4874,
+  "be_over": 0.542,
+  "be_under": 0.542,
   "best5": [],
-  "blend_mean": 6.04,
+  "blend_mean": 6.22,
   "blend_w": 0.25,
-  "break_even": 0.5673,
+  "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5498,
-  "close_at": "2027-01-01 05:26 UTC",
-  "close_line": 5.5,
-  "close_mkt": 0.54,
+  "chance": 0.5016,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 6.0,
+  "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "OVER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:26 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": true,
@@ -12814,7 +13608,7 @@
    [
     4,
     0.8,
-    0.85
+    0.82
    ],
    [
     6,
@@ -12833,20 +13627,26 @@
    ]
   ],
   "label": "lean",
-  "line": 5.5,
-  "line_source": "kalshi",
+  "line": 6.0,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 5.5
+   "kalshi": 5.5,
+   "prizepicks": 6.0
   },
-  "market_side": 0.54,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     5.5,
     0.5673,
     0.4874
+   ],
+   "prizepicks": [
+    6.0,
+    0.542,
+    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "DAL",
   "out_ctx": [
@@ -12876,7 +13676,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "reb",
   "status": "pending",
   "team": "HOU",
@@ -12884,7 +13684,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 7.169,
   "why": "31.7 min (recent 32.4, \u22120.7 team-minutes adjustment); \u00d7 0.194 rebounds/min (73% this season's 0.192 over 32 games, 27% prior 0.203); context: home +1%, shared production on HOU +3%; calibration -0.0."
  },
@@ -14253,37 +15053,151 @@
  "Jaren Jackson Jr.|ast|401910240": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 1.77,
+  "blend_mean": 1.73,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5283,
-  "close_at": "2027-01-01 04:41 UTC",
+  "chance": 0.5175,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 1.5,
-  "close_mkt": null,
+  "close_mkt": 0.485,
   "date": "2027-01-01",
+  "first_call": "OVER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    2,
+    0.46,
+    0.51
+   ]
+  ],
   "label": "lean",
   "line": 1.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": null,
+  "market_side": 0.485,
   "mkt": {
+   "kalshi": [
+    1.5,
+    0.5275,
+    0.5574
+   ],
    "prizepicks": [
     1.5,
     0.542,
     0.542
+   ]
+  },
+  "move": 0.0,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Jaren Jackson Jr.",
+  "player_id": 4277961,
+  "proj_min": 23.2,
+  "projected": 2.0,
+  "role_gap": false,
+  "skip": "ast|prizepicks+kalshi",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 04:41 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5283,
+    "line": 1.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 2.0,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks+kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "5-14 games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "updates": 1,
+  "var": 1.856,
+  "why": "23.2 min (recent 22.1, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.084 assists/min (83% this season's 0.086 over 12 games, 17% prior 0.069); context: pace vs BOS \u22121%, home +1%, opponent defense +1%, shared production on UTA +8%; calibration +0.0."
+ },
+ "Jaren Jackson Jr.|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6267,
+  "be_under": 0.4472,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 0.92,
+  "blend_w": 0.25,
+  "break_even": 0.6267,
+  "call": "OVER",
+  "chance": 0.5988,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 0.5,
+  "close_mkt": 0.59,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    1,
+    0.57,
+    0.61
+   ],
+   [
+    3,
+    0.07,
+    0.13
+   ],
+   [
+    4,
+    0.02,
+    0.06
+   ]
+  ],
+  "label": "lean",
+  "line": 0.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 0.5
+  },
+  "market_side": 0.59,
+  "mkt": {
+   "kalshi": [
+    0.5,
+    0.6267,
+    0.4472
    ]
   },
   "move": null,
@@ -14299,33 +15213,35 @@
   "player": "Jaren Jackson Jr.",
   "player_id": 4277961,
   "proj_min": 23.2,
-  "projected": 2.0,
+  "projected": 1.0,
   "role_gap": false,
-  "skip": "ast|prizepicks|OVER",
+  "skip": null,
   "snaps": {
    "open": {
-    "at": "2027-01-01 04:41 UTC",
-    "best5": [],
-    "break_even": 0.542,
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.6267,
     "call": "OVER",
-    "chance": 0.5283,
-    "line": 1.5,
-    "line_source": "prizepicks",
-    "market_side": null,
-    "projected": 2.0,
+    "chance": 0.5988,
+    "line": 0.5,
+    "line_source": "kalshi",
+    "market_side": 0.59,
+    "projected": 1.0,
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
-  "stat": "ast",
+  "src_key": "kalshi",
+  "stat": "fg3m",
   "status": "pending",
   "team": "UTA",
   "tier": "5-14 games this season",
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 1.856,
-  "why": "23.2 min (recent 22.1, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.084 assists/min (83% this season's 0.086 over 12 games, 17% prior 0.069); context: pace vs BOS \u22121%, home +1%, opponent defense +1%, shared production on UTA +8%; calibration +0.0."
+  "var": 0.996,
+  "why": "23.2 min (recent 22.1, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.043 3-pointers made/min (89% this season's 0.043 over 12 games, 11% prior 0.060); context: pace vs BOS \u22121%, home +1%, opponent defense +5%, shared production on UTA \u22128%; shot-zone matchup +1% (where he scores vs where BOS gives up points); calibration +0.0."
  },
  "Jaren Jackson Jr.|pa|401910240": {
   "actual": null,
@@ -15344,6 +16260,183 @@
   "var": 8.521,
   "why": "32.0 min (recent 32.7, \u22120.6 team-minutes adjustment); \u00d7 0.180 rebounds/min (79% this season's 0.174 over 22 games, 21% prior 0.185); context: pace vs MIL \u22121%, road \u22121%, opponent defense +1%, shared production on PHI +2%; calibration -0.0."
  },
+ "Jayson Tatum|ast|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 6.98,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5438,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 7.0,
+  "close_mkt": null,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    8,
+    0.36,
+    0.43
+   ]
+  ],
+  "label": "lean",
+  "line": 7.0,
+  "line_source": "prizepicks",
+  "lines": {
+   "kalshi": 7.5,
+   "prizepicks": 7.0
+  },
+  "market_side": null,
+  "mkt": {
+   "kalshi": [
+    7.5,
+    0.4472,
+    0.6561
+   ],
+   "prizepicks": [
+    7.0,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Jayson Tatum",
+  "player_id": 4065648,
+  "proj_min": 33.9,
+  "projected": 6.1,
+  "role_gap": false,
+  "skip": "ast|prizepicks",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5438,
+    "line": 7.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 6.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ast",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 8.07,
+  "why": "33.9 min (recent 35.3, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.191 assists/min (86% this season's 0.198 over 31 games, 14% prior 0.147); context: road \u22121%, opponent defense +1%, shared production on BOS \u22125%; calibration +0.0; listed Day-To-Day."
+ },
+ "Jayson Tatum|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4673,
+  "be_under": 0.6365,
+  "best5": [],
+  "blend_mean": 3.17,
+  "blend_w": 0.25,
+  "break_even": 0.6365,
+  "call": "UNDER",
+  "chance": 0.612,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": 0.585,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    4,
+    0.38,
+    0.45
+   ],
+   [
+    6,
+    0.09,
+    0.17
+   ]
+  ],
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 3.5
+  },
+  "market_side": 0.585,
+  "mkt": {
+   "kalshi": [
+    3.5,
+    0.4673,
+    0.6365
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Jayson Tatum",
+  "player_id": 4065648,
+  "proj_min": 33.9,
+  "projected": 2.8,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.6365,
+    "call": "UNDER",
+    "chance": 0.612,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.585,
+    "projected": 2.8,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.385,
+  "why": "33.9 min (recent 35.3, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.086 3-pointers made/min (91% this season's 0.085 over 31 games, 9% prior 0.085); context: road \u22121%, opponent defense +2%, shared production on BOS \u22127%; calibration +0.0; listed Day-To-Day."
+ },
  "Jayson Tatum|pa|401910240": {
   "actual": null,
   "adj": [],
@@ -16356,6 +17449,187 @@
   "var": 10.477,
   "why": "29.8 min (recent 30.3, \u22120.6 team-minutes adjustment); \u00d7 0.275 rebounds/min (66% this season's 0.283 over 23 games, 34% prior 0.263); context: pace vs MIL \u22121%, road \u22121%, opponent defense +1%, shared production on PHI +2%; calibration -0.0."
  },
+ "Jordan Walsh|ast|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.3352,
+  "be_under": 0.792,
+  "best5": [],
+  "blend_mean": 0.88,
+  "blend_w": 0.25,
+  "break_even": 0.792,
+  "call": "UNDER",
+  "chance": 0.7767,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.73,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    2,
+    0.22,
+    0.32
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.73,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.3352,
+    0.792
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Jordan Walsh",
+  "player_id": 4683689,
+  "proj_min": 13.1,
+  "projected": 0.5,
+  "role_gap": false,
+  "skip": "ast|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.792,
+    "call": "UNDER",
+    "chance": 0.7767,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.73,
+    "projected": 0.5,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 0.569,
+  "why": "13.1 min (recent 13.3); \u00d7 0.037 assists/min (86% this season's 0.035 over 32 games, 14% prior 0.057); context: road \u22121%, shared production on BOS \u22125%; calibration +0.0."
+ },
+ "Jordan Walsh|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.3761,
+  "be_under": 0.705,
+  "best5": [],
+  "blend_mean": 1.11,
+  "blend_w": 0.25,
+  "break_even": 0.705,
+  "call": "UNDER",
+  "chance": 0.7017,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.665,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    2,
+    0.31,
+    0.36
+   ],
+   [
+    3,
+    0.13,
+    0.18
+   ],
+   [
+    4,
+    0.03,
+    0.1
+   ],
+   [
+    5,
+    0.01,
+    0.08
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.665,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.3761,
+    0.705
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Jordan Walsh",
+  "player_id": 4683689,
+  "proj_min": 13.1,
+  "projected": 0.8,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.705,
+    "call": "UNDER",
+    "chance": 0.7017,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.665,
+    "projected": 0.8,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 1.002,
+  "why": "13.1 min (recent 13.3); \u00d7 0.061 3-pointers made/min (91% this season's 0.064 over 32 games, 9% prior 0.043); context: road \u22121%, opponent defense +1%, shared production on BOS \u22127%; calibration +0.0."
+ },
  "Jordan Walsh|pa|401910240": {
   "actual": null,
   "adj": [],
@@ -16669,42 +17943,62 @@
  "Jordan Walsh|reb|401910240": {
   "actual": null,
   "adj": [
-   "no stake yet: picks like this are 648/1235 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
+   "no stake yet: picks like this are 228/426 (54%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
-  "best5": [],
-  "blend_mean": 3.65,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 3.38,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5522,
-  "close_at": "2027-01-01 05:26 UTC",
+  "chance": 0.5946,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 3.5,
-  "close_mkt": null,
+  "close_mkt": 0.555,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 05:26 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:26 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    4,
+    0.41,
+    0.48
+   ]
+  ],
   "label": "lean",
   "line": 3.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": null,
+  "market_side": 0.555,
   "mkt": {
+   "kalshi": [
+    3.5,
+    0.4975,
+    0.6069
+   ],
    "prizepicks": [
     3.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "UTA",
   "out_ctx": [
@@ -16734,7 +18028,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "reb",
   "status": "pending",
   "team": "BOS",
@@ -16742,6 +18036,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 5.107,
   "why": "13.1 min (recent 13.3); \u00d7 0.206 rebounds/min (73% this season's 0.207 over 32 games, 27% prior 0.205); context: road \u22121%, opponent defense \u22121%, shared production on BOS \u22122%; calibration -0.0."
  },
@@ -17217,6 +18512,83 @@
   "units_raw": 0.0,
   "var": 11.255,
   "why": "22.3 min (recent 14.5, +0.5 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out; the model had him at 15.0, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.217 reb+ast/min (89% this season's 0.219 over 33 games, 11% prior 0.213); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +6%."
+ },
+ "Josh Okogie|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.31,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5364,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 4.0,
+  "close_mkt": null,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.0,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.0
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.0,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Josh Okogie",
+  "player_id": 4065663,
+  "proj_min": 22.3,
+  "projected": 3.6,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5364,
+    "line": 4.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 3.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 7.784,
+  "why": "22.3 min (recent 14.5, +0.5 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out; the model had him at 15.0, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.157 rebounds/min (85% this season's 0.159 over 33 games, 15% prior 0.151); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +6%; calibration -0.0."
  },
  "Julian Champagnie|fg3m|401910235": {
   "actual": null,
@@ -19554,6 +20926,197 @@
   "var": 60.5,
   "why": "22.0 min (recent 22.2); \u00d7 0.638 points/min (85% this season's 0.660 over 14 games, 15% prior 0.516); context: pace vs DET \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on ORL +9%; shot-zone matchup \u22123% (where he scores vs where DET gives up points); calibration -0.0."
  },
+ "Keyonte George|ast|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5275,
+  "be_under": 0.5375,
+  "best5": [],
+  "blend_mean": 7.73,
+  "blend_w": 0.25,
+  "break_even": 0.5375,
+  "call": "UNDER",
+  "chance": 0.5094,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 7.5,
+  "close_mkt": 0.505,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    4,
+    0.84,
+    0.94
+   ],
+   [
+    8,
+    0.48,
+    0.51
+   ],
+   [
+    10,
+    0.24,
+    0.31
+   ],
+   [
+    12,
+    0.09,
+    0.17
+   ]
+  ],
+  "label": "lean",
+  "line": 7.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 7.5
+  },
+  "market_side": 0.505,
+  "mkt": {
+   "kalshi": [
+    7.5,
+    0.5275,
+    0.5375
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Keyonte George",
+  "player_id": 4433627,
+  "proj_min": 36.1,
+  "projected": 7.6,
+  "role_gap": false,
+  "skip": "ast|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.5375,
+    "call": "UNDER",
+    "chance": 0.5094,
+    "line": 7.5,
+    "line_source": "kalshi",
+    "market_side": 0.505,
+    "projected": 7.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 10.795,
+  "why": "36.1 min (recent 35.6, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.210 assists/min (87% this season's 0.216 over 33 games, 13% prior 0.176); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +8%; calibration +0.0."
+ },
+ "Keyonte George|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4472,
+  "be_under": 0.6069,
+  "best5": [],
+  "blend_mean": 2.38,
+  "blend_w": 0.25,
+  "break_even": 0.6069,
+  "call": "UNDER",
+  "chance": 0.5894,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.58,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    3,
+    0.41,
+    0.43
+   ],
+   [
+    4,
+    0.18,
+    0.23
+   ],
+   [
+    5,
+    0.07,
+    0.13
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.58,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.4472,
+    0.6069
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Keyonte George",
+  "player_id": 4433627,
+  "proj_min": 36.1,
+  "projected": 2.2,
+  "role_gap": false,
+  "skip": "fg3m|kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.6069,
+    "call": "UNDER",
+    "chance": 0.5894,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.58,
+    "projected": 2.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 2.932,
+  "why": "36.1 min (recent 35.6, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.067 3-pointers made/min (92% this season's 0.064 over 33 games, 8% prior 0.076); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA \u22128%; shot-zone matchup +1% (where he scores vs where BOS gives up points); calibration +0.0"
+ },
  "Keyonte George|pa|401910240": {
   "actual": null,
   "adj": [],
@@ -19864,43 +21427,150 @@
   "var": 76.197,
   "why": "36.1 min (recent 35.6, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.604 points/min (87% this season's 0.589 over 33 games, 13% prior 0.623); context: pace vs BOS \u22121%, home +1%, opponent defense \u22122%, shared production on UTA +3%; shot-zone matchup \u22125% (where he scores vs where BOS gives up points); calibration +0.0."
  },
- "Keyonte George|reb|401910240": {
+ "Keyonte George|ra|401910240": {
   "actual": null,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.82,
+  "blend_mean": 11.54,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5196,
-  "close_at": "2027-01-01 04:41 UTC",
-  "close_line": 3.5,
+  "chance": 0.5024,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 11.5,
   "close_mkt": null,
   "date": "2027-01-01",
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 3.5,
+  "line": 11.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 3.5
+   "prizepicks": 11.5
   },
   "market_side": null,
   "mkt": {
+   "prizepicks": [
+    11.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Keyonte George",
+  "player_id": 4433627,
+  "proj_min": 36.1,
+  "projected": 11.6,
+  "role_gap": false,
+  "skip": "ra|prizepicks|OVER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5024,
+    "line": 11.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 11.6,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "ra",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 19.175,
+  "why": "36.1 min (recent 35.6, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.318 reb+ast/min (80% this season's 0.323 over 33 games, 20% prior 0.294); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +7%."
+ },
+ "Keyonte George|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": "kalshi",
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 3.94,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5415,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": 0.53,
+  "date": "2027-01-01",
+  "first_call": "OVER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 3.5,
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.79,
+    0.89
+   ],
+   [
+    4,
+    0.51,
+    0.55
+   ],
+   [
+    6,
+    0.16,
+    0.25
+   ],
+   [
+    8,
+    0.03,
+    0.07
+   ]
+  ],
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "kalshi": 3.5,
+   "prizepicks": 3.5
+  },
+  "market_side": 0.53,
+  "mkt": {
+   "kalshi": [
+    3.5,
+    0.5673,
+    0.5075
+   ],
    "prizepicks": [
     3.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -19930,7 +21600,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "reb",
   "status": "pending",
   "team": "UTA",
@@ -19938,7 +21608,8 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 4.762,
+  "updates": 1,
+  "var": 4.756,
   "why": "36.1 min (recent 35.6, +1.1 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.111 rebounds/min (73% this season's 0.108 over 33 games, 27% prior 0.118); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +6%; calibration -0.0."
  },
  "Kobe Sanders|fg3m|401910237": {
@@ -20259,7 +21930,7 @@
  "Lauri Markkanen|ast|401910240": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
@@ -20268,27 +21939,49 @@
   "break_even": 0.542,
   "call": "OVER",
   "chance": 0.533,
-  "close_at": "2027-01-01 04:41 UTC",
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 1.5,
-  "close_mkt": null,
+  "close_mkt": 0.5,
   "date": "2027-01-01",
   "first_call": "OVER",
   "first_frozen_at": "2027-01-01 04:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:46 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    2,
+    0.48,
+    0.52
+   ],
+   [
+    4,
+    0.09,
+    0.15
+   ],
+   [
+    6,
+    0.01,
+    0.1
+   ]
+  ],
   "label": "lean",
   "line": 1.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": null,
+  "market_side": 0.5,
   "mkt": {
+   "kalshi": [
+    1.5,
+    0.5375,
+    0.5375
+   ],
    "prizepicks": [
     1.5,
     0.542,
@@ -20310,7 +22003,7 @@
   "proj_min": 34.7,
   "projected": 2.1,
   "role_gap": false,
-  "skip": "ast|prizepicks|OVER",
+  "skip": "ast|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -20325,7 +22018,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "ast",
   "status": "pending",
   "team": "UTA",
@@ -20333,47 +22026,72 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 2.012,
   "why": "34.7 min (recent 33.7, +1.5 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.058 assists/min (78% this season's 0.056 over 18 games, 22% prior 0.063); context: pace vs BOS \u22121%, home +1%, opponent defense +1%, shared production on UTA +8%; calibration +0.0."
  },
  "Lauri Markkanen|fg3m|401910240": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 3.69,
+  "blend_mean": 3.63,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5041,
-  "close_at": "2027-01-01 05:01 UTC",
+  "chance": 0.5153,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 3.5,
-  "close_mkt": null,
+  "close_mkt": 0.515,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 05:01 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:01 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    3,
+    0.62,
+    0.7
+   ],
+   [
+    4,
+    0.48,
+    0.49
+   ],
+   [
+    6,
+    0.13,
+    0.18
+   ]
+  ],
   "label": "lean",
   "line": 3.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 3.5,
    "prizepicks": 3.5
   },
-  "market_side": null,
+  "market_side": 0.515,
   "mkt": {
+   "kalshi": [
+    3.5,
+    0.5075,
+    0.5375
+   ],
    "prizepicks": [
     3.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -20388,7 +22106,7 @@
   "proj_min": 34.7,
   "projected": 3.6,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|prizepicks+kalshi",
   "snaps": {
    "open": {
     "at": "2027-01-01 05:01 UTC",
@@ -20403,7 +22121,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "UTA",
@@ -20411,6 +22129,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 4.017,
   "why": "34.7 min (recent 33.7, +1.5 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.107 3-pointers made/min (86% this season's 0.115 over 18 games, 14% prior 0.078); context: pace vs BOS \u22121%, home +1%, opponent defense +5%, shared production on UTA \u22128%; shot-zone matchup +1% (where he scores vs where BOS gives up points); calibration +0."
  },
@@ -20647,43 +22366,66 @@
  },
  "Lauri Markkanen|pts|401910240": {
   "actual": null,
-  "adj": [
-   "OVER chance -3.1 pts (pattern)"
-  ],
-  "anchor": null,
+  "adj": [],
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 20.04,
+  "blend_mean": 19.75,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "UNDER",
-  "chance": 0.5055,
-  "close_at": "2027-01-01 04:41 UTC",
+  "call": "OVER",
+  "chance": 0.512,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 19.5,
-  "close_mkt": null,
+  "close_mkt": 0.48,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 19.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.84,
+    0.93
+   ],
+   [
+    20,
+    0.45,
+    0.51
+   ],
+   [
+    30,
+    0.07,
+    0.13
+   ]
+  ],
   "label": "lean",
   "line": 19.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 19.5,
    "prizepicks": 19.5
   },
-  "market_side": null,
+  "market_side": 0.48,
   "mkt": {
+   "kalshi": [
+    19.5,
+    0.5275,
+    0.5673
+   ],
    "prizepicks": [
     19.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -20713,7 +22455,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pts",
   "status": "pending",
   "team": "UTA",
@@ -20721,6 +22463,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 69.755,
   "why": "34.7 min (recent 33.7, +1.5 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.626 points/min (78% this season's 0.591 over 18 games, 22% prior 0.674); context: pace vs BOS \u22121%, home +1%, opponent defense +2%, shared production on UTA +3%; shot-zone matchup \u22125% (where he scores vs where BOS gives up points); calibration +0.0."
  },
@@ -22655,39 +24398,39 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 12.95,
+  "blend_mean": 13.7,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5212,
-  "close_at": "2027-01-01 05:26 UTC",
-  "close_line": 12.5,
+  "chance": 0.5092,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 13.5,
   "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 04:41 UTC",
   "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:26 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 12.5,
+  "line": 13.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 12.5
+   "prizepicks": 13.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    12.5,
+    13.5,
     0.542,
     0.542
    ]
   },
-  "move": -2.0,
+  "move": -1.0,
   "move_dir": "against",
   "opp": "BOS",
   "out_ctx": [
@@ -22725,8 +24468,8 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
-  "var": 70.148,
+  "updates": 2,
+  "var": 70.091,
   "why": "19.7 min (recent 19.1, +0.7 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.748 pts+reb+ast/min (87% this season's 0.743 over 20 games, 13% prior 0.786); context: pace vs BOS \u22121%, home +1%, opponent defense \u22122%, shared production on UTA +5%; shot-zone matchup \u22129% (where he scores vs where BOS gives up points); calibration +0.0."
  },
  "Mo Bamba|pr|401910240": {
@@ -25352,37 +27095,56 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.542,
-  "be_under": 0.542,
+  "be_over": 0.4774,
+  "be_under": 0.5872,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 3.63,
+  "blend_mean": 3.39,
   "blend_w": 0.25,
-  "break_even": 0.542,
+  "break_even": 0.5872,
   "call": "UNDER",
-  "chance": 0.538,
-  "close_at": "2027-01-01 04:41 UTC",
+  "chance": 0.5799,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 3.5,
-  "close_mkt": null,
+  "close_mkt": 0.555,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    2,
+    0.79,
+    0.86
+   ],
+   [
+    4,
+    0.43,
+    0.46
+   ],
+   [
+    6,
+    0.11,
+    0.18
+   ]
+  ],
   "label": "lean",
   "line": 3.5,
-  "line_source": "prizepicks",
+  "line_source": "kalshi",
   "lines": {
-   "prizepicks": 3.5
+   "kalshi": 3.5
   },
-  "market_side": null,
+  "market_side": 0.555,
   "mkt": {
-   "prizepicks": [
+   "kalshi": [
     3.5,
-    0.542,
-    0.542
+    0.4774,
+    0.5872
    ]
   },
   "move": null,
@@ -25400,7 +27162,7 @@
   "proj_min": 30.7,
   "projected": 3.0,
   "role_gap": false,
-  "skip": null,
+  "skip": "fg3m|kalshi|UNDER",
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -25417,7 +27179,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "kalshi",
   "stat": "fg3m",
   "status": "pending",
   "team": "BOS",
@@ -25425,6 +27187,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 4.592,
   "why": "30.7 min (recent 32.0, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.102 3-pointers made/min (95% this season's 0.103 over 28 games, 5% prior 0.076); context: road \u22121%, opponent defense +2%, shared production on BOS \u22127%; calibration +0.0."
  },
@@ -25823,6 +27586,100 @@
   "var": 10.899,
   "why": "30.7 min (recent 32.0, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.283 reb+ast/min (88% this season's 0.280 over 28 games, 12% prior 0.292); context: road \u22121%, opponent defense +1%, shared production on BOS \u22123%."
  },
+ "Paul George|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 5.13,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "UNDER",
+  "chance": 0.5134,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 5.0,
+  "close_mkt": null,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    6,
+    0.41,
+    0.42
+   ],
+   [
+    8,
+    0.13,
+    0.2
+   ]
+  ],
+  "label": "lean",
+  "line": 5.0,
+  "line_source": "prizepicks",
+  "lines": {
+   "kalshi": 5.5,
+   "prizepicks": 5.0
+  },
+  "market_side": null,
+  "mkt": {
+   "kalshi": [
+    5.5,
+    0.4371,
+    0.6069
+   ],
+   "prizepicks": [
+    5.0,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Paul George",
+  "player_id": 4251,
+  "proj_min": 30.7,
+  "projected": 4.9,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5134,
+    "line": 5.0,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.9,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "reb",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 5.495,
+  "why": "30.7 min (recent 32.0, \u22120.8 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.163 rebounds/min (82% this season's 0.160 over 28 games, 18% prior 0.175); context: road \u22121%, opponent defense +1%, shared production on BOS \u22122%; calibration -0.0."
+ },
  "Paul Reed|pr|401910236": {
   "actual": null,
   "adj": [],
@@ -25990,37 +27847,156 @@
  "Payton Pritchard|ast|401910240": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 5.31,
+  "blend_mean": 5.03,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5645,
-  "close_at": "2027-01-01 04:41 UTC",
+  "chance": 0.6109,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 5.5,
-  "close_mkt": null,
+  "close_mkt": 0.56,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": false,
-  "kladder": null,
+  "kladder": [
+   [
+    6,
+    0.43,
+    0.45
+   ],
+   [
+    8,
+    0.17,
+    0.24
+   ]
+  ],
   "label": "lean",
   "line": 5.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 5.5,
    "prizepicks": 5.5
   },
-  "market_side": null,
+  "market_side": 0.56,
   "mkt": {
+   "kalshi": [
+    5.5,
+    0.4673,
+    0.5872
+   ],
    "prizepicks": [
     5.5,
     0.542,
     0.542
+   ]
+  },
+  "move": 0.0,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Payton Pritchard",
+  "player_id": 4066354,
+  "proj_min": 30.3,
+  "projected": 4.1,
+  "role_gap": false,
+  "skip": "ast|prizepicks+kalshi|UNDER",
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 04:41 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "UNDER",
+    "chance": 0.5645,
+    "line": 5.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 4.1,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks+kalshi",
+  "stat": "ast",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "updates": 1,
+  "var": 4.664,
+  "why": "30.3 min (recent 31.7, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.146 assists/min (86% this season's 0.144 over 31 games, 14% prior 0.146); context: road \u22121%, shared production on BOS \u22125%; calibration +0.0."
+ },
+ "Payton Pritchard|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.5574,
+  "be_under": 0.4874,
+  "best5": [],
+  "blend_mean": 2.85,
+  "blend_w": 0.25,
+  "break_even": 0.5574,
+  "call": "OVER",
+  "chance": 0.5063,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 2.5,
+  "close_mkt": 0.535,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    2,
+    0.74,
+    0.81
+   ],
+   [
+    3,
+    0.53,
+    0.54
+   ],
+   [
+    4,
+    0.36,
+    0.44
+   ],
+   [
+    6,
+    0.06,
+    0.14
+   ]
+  ],
+  "label": "lean",
+  "line": 2.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 2.5
+  },
+  "market_side": 0.535,
+  "mkt": {
+   "kalshi": [
+    2.5,
+    0.5574,
+    0.4874
    ]
   },
   "move": null,
@@ -26036,33 +28012,33 @@
   "player": "Payton Pritchard",
   "player_id": 4066354,
   "proj_min": 30.3,
-  "projected": 4.1,
+  "projected": 2.4,
   "role_gap": false,
-  "skip": "ast|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
-    "at": "2027-01-01 04:41 UTC",
+    "at": "2027-01-01 06:01 UTC",
     "best5": [],
-    "break_even": 0.542,
-    "call": "UNDER",
-    "chance": 0.5645,
-    "line": 5.5,
-    "line_source": "prizepicks",
-    "market_side": null,
-    "projected": 4.1,
+    "break_even": 0.5574,
+    "call": "OVER",
+    "chance": 0.5063,
+    "line": 2.5,
+    "line_source": "kalshi",
+    "market_side": 0.535,
+    "projected": 2.4,
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
-  "stat": "ast",
+  "src_key": "kalshi",
+  "stat": "fg3m",
   "status": "pending",
   "team": "BOS",
   "tier": "15+ games this season",
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "var": 4.676,
-  "why": "30.3 min (recent 31.7, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.146 assists/min (86% this season's 0.144 over 31 games, 14% prior 0.146); context: road \u22121%, shared production on BOS \u22125%; calibration +0.0."
+  "var": 3.453,
+  "why": "30.3 min (recent 31.7, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.085 3-pointers made/min (91% this season's 0.085 over 31 games, 9% prior 0.089); context: road \u22121%, opponent defense +1%, shared production on BOS \u22127%; calibration +0.0."
  },
  "Payton Pritchard|pa|401910240": {
   "actual": null,
@@ -26460,6 +28436,106 @@
   "units_raw": 0.0,
   "var": 8.708,
   "why": "30.3 min (recent 31.7, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.251 reb+ast/min (79% this season's 0.243 over 31 games, 21% prior 0.273); context: road \u22121%, shared production on BOS \u22124%."
+ },
+ "Payton Pritchard|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4572,
+  "be_under": 0.6365,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 3.23,
+  "blend_w": 0.25,
+  "break_even": 0.6365,
+  "call": "UNDER",
+  "chance": 0.5946,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": 0.59,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": false,
+  "kladder": [
+   [
+    4,
+    0.38,
+    0.44
+   ],
+   [
+    6,
+    0.09,
+    0.18
+   ],
+   [
+    8,
+    0.01,
+    0.06
+   ]
+  ],
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 3.5
+  },
+  "market_side": 0.59,
+  "mkt": {
+   "kalshi": [
+    3.5,
+    0.4572,
+    0.6365
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "UTA",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Payton Pritchard",
+  "player_id": 4066354,
+  "proj_min": 30.3,
+  "projected": 3.2,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.6365,
+    "call": "UNDER",
+    "chance": 0.5946,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.59,
+    "projected": 3.2,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "reb",
+  "status": "pending",
+  "team": "BOS",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.054,
+  "why": "30.3 min (recent 31.7, \u22120.9 team-minutes adjustment, \u22120.5 blowout risk (ratings margin 11)); \u00d7 0.107 rebounds/min (72% this season's 0.098 over 31 games, 28% prior 0.127); context: road \u22121%, opponent defense \u22121%, shared production on BOS \u22122%; calibration -0.0."
  },
  "RJ Barrett|fg3m|401910237": {
   "actual": null,
@@ -28085,6 +30161,111 @@
   "var": 17.407,
   "why": "30.2 min (recent 33.1, \u22120.9 team-minutes adjustment, \u22121.3 back-to-back, \u22120.7 blowout risk (ratings margin 12)); \u00d7 0.379 reb+ast/min (82% this season's 0.378 over 36 games, 18% prior 0.366); context: road \u22121%, rest \u22122%, opponent defense +2%, shared production on SAS \u22121%."
  },
+ "Svi Mykhailiuk|fg3m|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.6757,
+  "be_under": 0.4472,
+  "best5": [
+   "fg3m:best5"
+  ],
+  "best5_at": {
+   "fg3m:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 2.35,
+  "blend_w": 0.25,
+  "break_even": 0.6757,
+  "call": "OVER",
+  "chance": 0.5929,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 1.5,
+  "close_mkt": 0.615,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    2,
+    0.57,
+    0.66
+   ],
+   [
+    3,
+    0.32,
+    0.4
+   ],
+   [
+    4,
+    0.14,
+    0.23
+   ],
+   [
+    5,
+    0.05,
+    0.11
+   ]
+  ],
+  "label": "lean",
+  "line": 1.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 1.5
+  },
+  "market_side": 0.615,
+  "mkt": {
+   "kalshi": [
+    1.5,
+    0.6757,
+    0.4472
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Svi Mykhailiuk",
+  "player_id": 3133602,
+  "proj_min": 25.3,
+  "projected": 2.0,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [
+     "fg3m:best5"
+    ],
+    "break_even": 0.6757,
+    "call": "OVER",
+    "chance": 0.5929,
+    "line": 1.5,
+    "line_source": "kalshi",
+    "market_side": 0.615,
+    "projected": 2.0,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "fg3m",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.568,
+  "why": "25.3 min (recent 24.3, +1.0 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.086 3-pointers made/min (91% this season's 0.088 over 29 games, 9% prior 0.083); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA \u22128%; shot-zone matchup +1% (where he scores vs where BOS gives up points); calibration +0.0."
+ },
  "Svi Mykhailiuk|pa|401910240": {
   "actual": null,
   "adj": [],
@@ -28165,40 +30346,65 @@
  "Svi Mykhailiuk|pra|401910240": {
   "actual": null,
   "adj": [],
-  "anchor": null,
+  "anchor": "kalshi",
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 14.39,
+  "blend_mean": 13.65,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5051,
-  "close_at": "2027-01-01 04:41 UTC",
+  "chance": 0.5404,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 14.5,
-  "close_mkt": null,
+  "close_mkt": 0.55,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 14.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
-  "kladder": null,
+  "kladder": [
+   [
+    10,
+    0.71,
+    0.79
+   ],
+   [
+    15,
+    0.42,
+    0.48
+   ],
+   [
+    20,
+    0.18,
+    0.27
+   ]
+  ],
   "label": "lean",
   "line": 14.5,
   "line_source": "prizepicks",
   "lines": {
+   "kalshi": 14.5,
    "prizepicks": 14.5
   },
-  "market_side": null,
+  "market_side": 0.55,
   "mkt": {
+   "kalshi": [
+    14.5,
+    0.4975,
+    0.5971
+   ],
    "prizepicks": [
     14.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
+  "move": 0.0,
   "move_dir": null,
   "opp": "BOS",
   "out_ctx": [
@@ -28213,7 +30419,7 @@
   "proj_min": 25.3,
   "projected": 14.1,
   "role_gap": false,
-  "skip": "pra|prizepicks",
+  "skip": null,
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -28228,7 +30434,7 @@
     "units": 0.0
    }
   },
-  "src_key": "prizepicks",
+  "src_key": "prizepicks+kalshi",
   "stat": "pra",
   "status": "pending",
   "team": "UTA",
@@ -28236,6 +30442,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 64.093,
   "why": "25.3 min (recent 24.3, +1.0 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.554 pts+reb+ast/min (91% this season's 0.545 over 29 games, 9% prior 0.636); context: pace vs BOS \u22121%, home +1%, opponent defense \u22122%, shared production on UTA +5%; shot-zone matchup \u22122% (where he scores vs where BOS gives up points); calibration +0.0."
  },
@@ -28246,37 +30453,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 11.62,
+  "blend_mean": 12.37,
   "blend_w": 0.25,
   "break_even": 0.542,
-  "call": "OVER",
-  "chance": 0.5051,
-  "close_at": "2027-01-01 04:41 UTC",
-  "close_line": 11.5,
+  "call": "UNDER",
+  "chance": 0.5058,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 12.5,
   "close_mkt": null,
   "date": "2027-01-01",
+  "first_call": "OVER",
+  "first_frozen_at": "2027-01-01 04:41 UTC",
+  "first_line": 11.5,
   "flip": null,
-  "frozen_at": "2027-01-01 04:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910240,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 11.5,
+  "line": 12.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 11.5
+   "prizepicks": 12.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    11.5,
+    12.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "BOS",
   "out_ctx": [
    "Ace Bailey",
@@ -28290,7 +30500,7 @@
   "proj_min": 25.3,
   "projected": 12.0,
   "role_gap": false,
-  "skip": "pr|prizepicks|OVER",
+  "skip": "pr|prizepicks",
   "snaps": {
    "open": {
     "at": "2027-01-01 04:41 UTC",
@@ -28313,6 +30523,7 @@
   "tip_utc": "2027-01-02T02:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 54.923,
   "why": "25.3 min (recent 24.3, +1.0 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.472 pts+reb/min (91% this season's 0.465 over 29 games, 9% prior 0.542); context: pace vs BOS \u22121%, home +1%, opponent defense \u22122%, shared production on UTA +4%; shot-zone matchup \u22122% (where he scores vs where BOS gives up points); calibration +0.0."
  },
@@ -28394,6 +30605,101 @@
   "units_raw": 0.0,
   "var": 43.349,
   "why": "25.3 min (recent 24.3, +1.0 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.368 points/min (85% this season's 0.359 over 29 games, 15% prior 0.427); context: pace vs BOS \u22121%, home +1%, opponent defense \u22122%, shared production on UTA +3%; shot-zone matchup \u22122% (where he scores vs where BOS gives up points); calibration +0.0."
+ },
+ "Svi Mykhailiuk|reb|401910240": {
+  "actual": null,
+  "adj": [],
+  "anchor": null,
+  "be_over": 0.4067,
+  "be_under": 0.6463,
+  "best5": [
+   "reb:best5"
+  ],
+  "best5_at": {
+   "reb:best5": "2027-01-01 06:01:39 UTC"
+  },
+  "blend_mean": 3.06,
+  "blend_w": 0.25,
+  "break_even": 0.6463,
+  "call": "UNDER",
+  "chance": 0.6328,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 3.5,
+  "close_mkt": 0.62,
+  "date": "2027-01-01",
+  "flip": null,
+  "frozen_at": "2027-01-01 06:01 UTC",
+  "game_id": 401910240,
+  "hit": null,
+  "home": true,
+  "kladder": [
+   [
+    4,
+    0.37,
+    0.39
+   ],
+   [
+    6,
+    0.09,
+    0.13
+   ]
+  ],
+  "label": "lean",
+  "line": 3.5,
+  "line_source": "kalshi",
+  "lines": {
+   "kalshi": 3.5
+  },
+  "market_side": 0.62,
+  "mkt": {
+   "kalshi": [
+    3.5,
+    0.4067,
+    0.6463
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "BOS",
+  "out_ctx": [
+   "Ace Bailey",
+   "Darryn Peterson",
+   "Jaxson Hayes",
+   "Josh Green",
+   "Jusuf Nurkic"
+  ],
+  "player": "Svi Mykhailiuk",
+  "player_id": 3133602,
+  "proj_min": 25.3,
+  "projected": 2.9,
+  "role_gap": false,
+  "skip": null,
+  "snaps": {
+   "open": {
+    "at": "2027-01-01 06:01 UTC",
+    "best5": [
+     "reb:best5"
+    ],
+    "break_even": 0.6463,
+    "call": "UNDER",
+    "chance": 0.6328,
+    "line": 3.5,
+    "line_source": "kalshi",
+    "market_side": 0.62,
+    "projected": 2.9,
+    "units": 0.0
+   }
+  },
+  "src_key": "kalshi",
+  "stat": "reb",
+  "status": "pending",
+  "team": "UTA",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-02T02:30:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 3.242,
+  "why": "25.3 min (recent 24.3, +1.0 team-minutes adjustment with Ace Bailey, Jaxson Hayes, Jusuf Nurkic out); \u00d7 0.109 rebounds/min (71% this season's 0.106 over 29 games, 29% prior 0.115); context: pace vs BOS \u22121%, home +1%, opponent defense \u22121%, shared production on UTA +6%; calibration -0.0."
  },
  "Tari Eason|pa|401910239": {
   "actual": null,
@@ -32537,37 +34843,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 9.8,
+  "blend_mean": 10.55,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5088,
-  "close_at": "2027-01-01 05:06 UTC",
-  "close_line": 9.5,
+  "chance": 0.5275,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 10.5,
   "close_mkt": null,
   "date": "2027-01-01",
+  "first_call": "UNDER",
+  "first_frozen_at": "2027-01-01 05:06 UTC",
+  "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:06 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910236,
   "hit": null,
   "home": false,
   "kladder": null,
   "label": "lean",
-  "line": 9.5,
+  "line": 10.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 9.5
+   "prizepicks": 10.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    9.5,
+    10.5,
     0.542,
     0.542
    ]
   },
-  "move": null,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "against",
   "opp": "DET",
   "out_ctx": [
    "Cade Cunningham",
@@ -32608,6 +34917,7 @@
   "tip_utc": "2027-01-02T00:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
+  "updates": 1,
   "var": 29.385,
   "why": "27.3 min (recent 28.5, \u22121.1 back-to-back); \u00d7 0.383 points/min (86% this season's 0.377 over 32 games, 14% prior 0.398); context: pace vs DET \u22121%, road \u22121%, rest \u22122%, opponent defense \u22121%, shared production on ORL +9%; shot-zone matchup \u22122% (where he scores vs where DET gives up points); calibration +0.0."
  },
@@ -32785,20 +35095,20 @@
   "be_under": 0.542,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 1.55,
+  "blend_mean": 1.56,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.565,
-  "close_at": "2027-01-01 05:21 UTC",
+  "chance": 0.5611,
+  "close_at": "2027-01-01 06:01 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.525,
+  "close_mkt": 0.52,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 04:41 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:21 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": false,
@@ -32810,17 +35120,17 @@
    ],
    [
     2,
-    0.46,
+    0.47,
     0.49
    ],
    [
     3,
-    0.21,
+    0.23,
     0.24
    ],
    [
     4,
-    0.06,
+    0.09,
     0.11
    ],
    [
@@ -32836,12 +35146,12 @@
    "kalshi": 1.5,
    "prizepicks": 1.5
   },
-  "market_side": 0.525,
+  "market_side": 0.52,
   "mkt": {
    "kalshi": [
     1.5,
     0.5075,
-    0.5574
+    0.5474
    ],
    "prizepicks": [
     1.5,
@@ -32889,7 +35199,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 1.482,
   "why": "24.0 min (recent 26.0); \u00d7 0.045 3-pointers made/min (95% this season's 0.042 over 31 games, 5% prior 0.063); context: pace vs HOU \u22121%, road \u22121%, rest +1%, opponent defense \u22122%, shared production on DAL +11%; shot-zone matchup \u22123% (where he scores vs where HOU gives up points); calibration +0.0."
  },
@@ -33295,33 +35605,27 @@
  "Zaccharie Risacher|reb|401910239": {
   "actual": null,
   "adj": [
-   "no stake yet: picks like this are 792/1155 (69%); a stake needs 30+ graded at 71%+ (2 points over the 69% their prices need)"
+   "no stake yet: picks like this are 648/1235 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
   "anchor": null,
-  "be_over": 0.4168,
-  "be_under": 0.6463,
-  "best5": [
-   "reb:best5",
-   "reb:value"
-  ],
-  "best5_at": {
-   "reb:best5": "2027-01-01 05:21:34 UTC",
-   "reb:value": "2027-01-01 05:21:34 UTC"
-  },
-  "blend_mean": 4.75,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "best5_at": {},
+  "blend_mean": 4.96,
   "blend_w": 0.25,
-  "break_even": 0.6463,
+  "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.6528,
-  "close_at": "2027-01-01 05:41 UTC",
-  "close_line": 5.5,
-  "close_mkt": 0.615,
+  "chance": 0.5573,
+  "close_at": "2027-01-01 06:01 UTC",
+  "close_line": 5.0,
+  "close_mkt": null,
   "date": "2027-01-01",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 05:21 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2027-01-01 05:41 UTC",
+  "frozen_at": "2027-01-01 06:01 UTC",
   "game_id": 401910239,
   "hit": null,
   "home": false,
@@ -33329,7 +35633,7 @@
    [
     2,
     0.92,
-    0.95
+    0.93
    ],
    [
     4,
@@ -33338,7 +35642,7 @@
    ],
    [
     6,
-    0.37,
+    0.38,
     0.4
    ],
    [
@@ -33348,20 +35652,26 @@
    ]
   ],
   "label": "lean",
-  "line": 5.5,
-  "line_source": "kalshi",
+  "line": 5.0,
+  "line_source": "prizepicks",
   "lines": {
-   "kalshi": 5.5
+   "kalshi": 5.5,
+   "prizepicks": 5.0
   },
-  "market_side": 0.615,
+  "market_side": null,
   "mkt": {
    "kalshi": [
     5.5,
     0.4168,
-    0.6463
+    0.6365
+   ],
+   "prizepicks": [
+    5.0,
+    0.542,
+    0.542
    ]
   },
-  "move": 0.0,
+  "move": null,
   "move_dir": null,
   "opp": "HOU",
   "out_ctx": [
@@ -33394,7 +35704,7 @@
     "units": 0.0
    }
   },
-  "src_key": "kalshi",
+  "src_key": "prizepicks",
   "stat": "reb",
   "status": "pending",
   "team": "DAL",
@@ -33402,7 +35712,7 @@
   "tip_utc": "2027-01-02T01:30:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 5.405,
   "why": "24.0 min (recent 26.0); \u00d7 0.173 rebounds/min (84% this season's 0.175 over 31 games, 16% prior 0.166); context: pace vs HOU \u22121%, road \u22121%, rest +1%; calibration -0.0."
  }
