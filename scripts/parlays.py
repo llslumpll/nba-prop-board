@@ -46,6 +46,7 @@ import predictions
 
 DIR = Path(__file__).parent.parent / "data" / "parlays"
 FAMILIES = [
+    ("combo", "Combined model", (2, 3), "Only Combined model 4+ picks, the one group of player props beating its price live (57% vs about 54% needed since Dec 21). Biggest edge first, one leg per game. Tracked with no stake until it earns one."),
     ("single", "Best single", (1,), "The one play whose kind of pick has really hit furthest above what its price needs (its group's graded record, 30+ picks), the same test Best Value uses. No single on nights when none clear it."),
     ("gap", "Books got it wrong", (1, 2, 3), "Where the site disagrees most with the book's own odds (its chance minus the book's fair chance, 3+ points). Tracking only: picks like this hit 47.7% when the book said 51.6% (375 picks, -12.8% per unit), so the book has been right more often. It earns a stake back if gap picks turn profitable over 100+ picks."),
     ("safe", "Safest props", (2, 3, 4), "The highest-chance player props on the board, one per game."),
@@ -53,7 +54,11 @@ FAMILIES = [
     ("ml", "Moneyline", (2, 3, 4), "The site's moneyline picks with the highest chance to win, one per game."),
     ("news", "Injury news", (1, 2, 3, 4), "Today's injury-news plays while their lines still haven't moved (teammates who have done more, or less, without the player just ruled out): the strongest one as a single, and 2-, 3- and 4-leg parlays when news hits that many games. Tracked with no stake until news plays earn one; kept out of the main record."),
 ]
-PAPER = {"news", "gap"}   # families tracked without a stake (until earned) and kept out of the main record
+PAPER = {"news", "gap"}
+# Jan 1 2027: injury-news parlays stopped. Graded Oct 28 - Dec 31: 455 tickets, about -96U at 1U; the news plays
+# under them hit 51.3% vs 54.6% needed (3,512 plays, -6% per bet) and no kind of news play (stat, side, bump size,
+# book, model agrees) was ahead in both Oct-Nov and December. Their record stays on the page; no new ones are built.
+RETIRED = {"news"}   # families tracked without a stake (until earned) and kept out of the main record
 # families whose leg rule changed (update 71/72): the record table also shows results since that slate
 RULE_SINCE = {"single": "2026-11-06", "value": "2026-11-06", "gap": "2026-11-06"}
 STAKES_OFF_SINCE = "2026-11-18"   # update 77: main parlay types tracking-only until each earns a stake (type_earned)
@@ -163,7 +168,32 @@ def candidates(date: str, now: datetime) -> dict:
     by = lambda xs: sorted(xs, key=lambda x: -x["chance"])  # noqa: E731
     gap = sorted([x for x in pl + gl if x["gap"] is not None and x["gap"] >= GAP_MIN and x["chance"] >= 0.55], key=lambda x: -x["gap"])
     single = real_good
-    return {"single": single, "gap": gap, "safe": by(pl), "value": good, "ml": by(ml), "news": news_legs(date, now, ps)}
+    return {"combo": combo_legs(date, now, ps, hurt), "single": single, "gap": gap, "safe": by(pl), "value": good,
+            "ml": by(ml), "news": []}
+
+
+def combo_legs(date: str, now: datetime, ps: dict, hurt) -> list[dict]:
+    """Tonight's Combined model 4+ picks (the Lab's "meta" list, same side and line it recorded), biggest edge
+    first. Skips anyone on the injury report and games that have tipped."""
+    import lab
+    meta = lab._load().get("entries", {}).get(date, {}).get("meta", {})
+    idx = {(p["stat"], str(p.get("game_id")), p["player"]): (k, p) for k, p in ps.items()}
+    out = []
+    for mk, m in meta.items():
+        st, g, pl = mk.split("|", 2)
+        kp = idx.get((st, g, pl))
+        if not kp or m.get("line") is None or not m.get("call"):
+            continue
+        k, p = kp
+        t = _tip(p)
+        if p.get("status") != "pending" or t is None or now >= t or pl in hurt:
+            continue
+        leg = _player_leg(k, {**p, "call": m["call"], "line": m["line"], "line_source": m.get("line_source") or p.get("line_source"),
+                              "chance": m.get("ph") or p.get("chance") or 0.5, "break_even": m.get("break_even")})
+        leg.update(units=0.0, market_side=None, gap=None, rec="Combined model 4+", proven=None, trust=0.0, rgap=None,
+                   edge=m.get("edge") or 0.0)
+        out.append(leg)
+    return sorted(out, key=lambda l: -l["edge"])
 
 
 def news_legs(date: str, now: datetime, ps: dict) -> list[dict]:
@@ -307,10 +337,11 @@ def sync(date: str, now: datetime | None = None) -> dict:
     form = _form()
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
     # a parlay type that was retired before it locked is dropped (never graded)
-    for pid in [k for k, r in store.items() if r["family"] not in FAMILY and not r.get("locked_at") and r["status"] == "pending"]:
+    for pid in [k for k, r in store.items() if (r["family"] not in FAMILY or r["family"] in RETIRED)
+                and not r.get("locked_at") and r["status"] == "pending"]:
         del store[pid]
     made = updated = locked = 0
-    order = [(fam, n) for fam, _label, sizes, _desc in FAMILIES for n in sizes]
+    order = [(fam, n) for fam, _label, sizes, _desc in FAMILIES for n in sizes if fam not in RETIRED]
     # 1) parlays already locked (or locking now) keep their legs, and those players / games are taken.
     #    News parlays come in WAVES: news lands at different times and games tip at different times, so once
     #    a news single / parlay locks at its first tip, a new one of the same size can be built later in the
