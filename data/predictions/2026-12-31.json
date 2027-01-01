@@ -23732,39 +23732,39 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 15.18,
+  "blend_mean": 15.93,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5146,
-  "close_at": "2027-01-01 00:27 UTC",
-  "close_line": 15.5,
+  "chance": 0.5255,
+  "close_at": "2027-01-01 01:28 UTC",
+  "close_line": 16.5,
   "close_mkt": null,
   "date": "2026-12-31",
   "first_call": "OVER",
   "first_frozen_at": "2026-12-31 06:21 UTC",
   "first_line": 13.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:24 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 15.5,
+  "line": 16.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 15.5
+   "prizepicks": 16.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    15.5,
+    16.5,
     0.542,
     0.542
    ]
   },
-  "move": 2.0,
+  "move": 3.0,
   "move_dir": "against",
   "opp": "NYK",
   "out_ctx": [
@@ -23843,7 +23843,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 8,
+  "updates": 9,
   "var": 47.802,
   "why": "26.1 min (recent 26.3); \u00d7 0.554 pts+reb/min (90% this season's 0.550 over 28 games, 10% prior 0.592); context: pace vs NYK \u22122%, home +1%, rest \u22122%, opponent defense \u22121%, shared production on PHX +6%; calibration +0.0; injury news: -0.5 with Dejounte Murray ruled out today (half of how he's actually played without him)."
  },
@@ -26631,7 +26631,7 @@
   "why": "19.8 min (recent 17.2, \u22120.6 team-minutes adjustment; the model had him at 16.6, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.186 rebounds/min (66% this season's 0.197 over 23 games, 34% prior 0.174); context: pace vs LAC \u22121%, home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; calibration -0.0; injury news: -0.6 with Norchad Omier ru"
  },
  "Danny Wolf|ast|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
@@ -26652,7 +26652,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26673,6 +26674,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -26688,6 +26692,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -26744,7 +26749,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -26755,7 +26760,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.093 assists/min (85% this season's 0.090 over 28 games, 15% prior 0.103); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; calibration +0.0."
  },
  "Danny Wolf|fg3m|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -26776,7 +26781,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -26807,6 +26813,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -26828,6 +26838,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 2.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -26884,7 +26895,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -26895,7 +26906,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.078 3-pointers made/min (90% this season's 0.083 over 28 games, 10% prior 0.056); context: road \u22121%, opponent defense +2%, shared production on BKN \u22129%; calibration +0.0; injury news: +0.2 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Danny Wolf|pa|401910231": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -26916,11 +26927,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -26936,6 +26951,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 6.9,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -26992,7 +27008,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27003,7 +27019,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.471 pts+ast/min (90% this season's 0.456 over 28 games, 10% prior 0.540); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points); calibration +0.0; injury news: -0.8 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually pla"
  },
  "Danny Wolf|pra|401910231": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27024,7 +27040,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27050,6 +27067,10 @@
   ],
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "kalshi": 8.5,
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -27071,6 +27092,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 6.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27127,7 +27149,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27138,7 +27160,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.699 pts+reb+ast/min (90% this season's 0.683 over 28 games, 10% prior 0.768); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points); calibration +0.0; injury news: -1.2 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually"
  },
  "Danny Wolf|pr|401910231": {
-  "actual": null,
+  "actual": 20.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27159,11 +27181,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -27179,6 +27205,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 6.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27235,7 +27262,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27246,7 +27273,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.607 pts+reb/min (90% this season's 0.593 over 28 games, 10% prior 0.665); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points); injury news: -1.3 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Danny Wolf|pts|401910231": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5192307692307693,
@@ -27267,7 +27294,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -27288,6 +27316,11 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "kalshi": 5.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -27315,6 +27348,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 6.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27371,7 +27405,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27382,7 +27416,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.382 points/min (85% this season's 0.366 over 28 games, 15% prior 0.437); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points); injury news: -0.8 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Danny Wolf|ra|401910231": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27403,11 +27437,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.5
@@ -27423,6 +27461,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27479,7 +27518,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27490,7 +27529,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.322 reb+ast/min (78% this season's 0.317 over 28 games, 22% prior 0.331); context: road \u22121%, opponent defense +1%, shared production on BKN \u22122%; injury news: -0.4 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Danny Wolf|reb|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4572,
@@ -27511,7 +27550,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -27537,6 +27577,9 @@
   ],
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 5.5
@@ -27552,6 +27595,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27608,7 +27652,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27619,7 +27663,7 @@
   "why": "24.9 min (recent 25.4, \u22120.5 team-minutes adjustment); \u00d7 0.228 rebounds/min (70% this season's 0.227 over 28 games, 30% prior 0.228); context: road \u22121%, opponent defense +1%, shared production on BKN \u22121%; calibration -0.0; injury news: -0.5 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Darius Acuff Jr.|ast|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27640,7 +27684,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -27671,6 +27716,10 @@
   ],
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -27692,6 +27741,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.6,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -27745,7 +27795,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27756,7 +27806,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.187 assists/min (86% this season's 0.196 over 31 games, 14% prior 0.133); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0."
  },
  "Darius Acuff Jr.|fg3m|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -27777,7 +27827,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -27808,6 +27859,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 2.5,
@@ -27829,6 +27884,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27885,7 +27941,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -27896,7 +27952,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.079 3-pointers made/min (91% this season's 0.081 over 31 games, 9% prior 0.065); context: pace vs BKN \u22121%, home +1%, shared production on SAC +5%; calibration +0.0."
  },
  "Darius Acuff Jr.|pa|401910231": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -27917,11 +27973,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 31.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 31.5
@@ -27937,6 +27997,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 0.9,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -27993,7 +28054,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -28004,7 +28065,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.851 pts+ast/min (91% this season's 0.873 over 31 games, 9% prior 0.616); context: pace vs BKN \u22121%, home +1%, shared production on SAC +3%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); calibration +0.0."
  },
  "Darius Acuff Jr.|pra|401910231": {
-  "actual": null,
+  "actual": 32.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -28026,7 +28087,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -28047,6 +28109,10 @@
   ],
   "label": "lean",
   "line": 34.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -28068,6 +28134,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 0.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -28126,7 +28193,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -28137,7 +28204,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.949 pts+reb+ast/min (91% this season's 0.969 over 31 games, 9% prior 0.751); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); calibration +0.0."
  },
  "Darius Acuff Jr.|pr|401910231": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28159,11 +28226,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 27.0,
+  "line_errs": {
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 27.0
@@ -28179,6 +28250,7 @@
   "move": -1.5,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 1.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -28237,7 +28309,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "push",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -28248,7 +28320,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.759 pts+reb/min (91% this season's 0.773 over 31 games, 9% prior 0.618); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points)."
  },
  "Darius Acuff Jr.|pts|401910231": {
-  "actual": null,
+  "actual": 25.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.504950495049505,
@@ -28269,7 +28341,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -28295,6 +28368,11 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 23.5,
@@ -28322,6 +28400,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.9,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -28375,7 +28454,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -28386,7 +28465,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.652 points/min (86% this season's 0.677 over 31 games, 14% prior 0.483); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points)."
  },
  "Darius Acuff Jr.|ra|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -28407,11 +28486,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -28427,6 +28510,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.7,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -28480,7 +28564,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -28491,7 +28575,7 @@
   "why": "34.0 min (recent 34.1); \u00d7 0.285 reb+ast/min (79% this season's 0.292 over 31 games, 21% prior 0.268); context: pace vs BKN \u22121%, home +1%, shared production on SAC +1%."
  },
  "Darius Acuff Jr.|reb|401910231": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -28512,7 +28596,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -28538,6 +28623,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -28553,6 +28641,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -28609,7 +28698,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -30652,7 +30741,7 @@
   "why": "32.2 min (recent 34.2, \u22120.9 team-minutes adjustment with Tim Hardaway Jr. out); \u00d7 0.080 rebounds/min (73% this season's 0.075 over 32 games, 27% prior 0.095); context: pace vs OKC \u22121%, road \u22121%, opponent defense \u22122%; calibration -0.0."
  },
  "Day'Ron Sharpe|ast|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -30673,7 +30762,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -30699,6 +30789,10 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -30720,6 +30814,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -30776,7 +30871,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -30787,7 +30882,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.148 assists/min (86% this season's 0.154 over 32 games, 14% prior 0.113); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; calibration +0.0; injury news: +0.7 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|fg3m|401910231": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.2941,
@@ -30808,7 +30903,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -30829,6 +30925,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -30844,6 +30943,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -30876,7 +30976,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -30887,7 +30987,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.013 3-pointers made/min (91% this season's 0.013 over 32 games, 9% prior 0.012); context: road \u22121%, opponent defense \u22125%, shared production on BKN \u22129%; calibration +0.0."
  },
  "Day'Ron Sharpe|pa|401910231": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -30908,11 +31008,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -30928,6 +31032,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 1.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -30984,7 +31089,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -30995,7 +31100,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.502 pts+ast/min (91% this season's 0.493 over 32 games, 9% prior 0.573); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +5% (where he scores vs where SAC gives up points); calibration +0.0; injury news: -0.5 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|pra|401910231": {
-  "actual": null,
+  "actual": 21.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -31016,7 +31121,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -31042,6 +31148,10 @@
   ],
   "label": "lean",
   "line": 22.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -31063,6 +31173,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 1.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -31119,7 +31230,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31130,7 +31241,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.813 pts+reb+ast/min (91% this season's 0.800 over 32 games, 9% prior 0.924); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +5% (where he scores vs where SAC gives up points); calibration +0.0; injury news: +0.3 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|pr|401910231": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -31151,11 +31262,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -31171,6 +31286,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 1.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -31227,7 +31343,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31238,7 +31354,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.663 pts+reb/min (91% this season's 0.646 over 32 games, 9% prior 0.810); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +5% (where he scores vs where SAC gives up points); injury news: -0.4 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|pts|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5238095238095238,
@@ -31259,7 +31375,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -31285,6 +31402,11 @@
   ],
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "kalshi": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 9.5,
@@ -31312,6 +31434,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -31368,7 +31491,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31379,7 +31502,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.358 points/min (86% this season's 0.340 over 32 games, 14% prior 0.460); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +5% (where he scores vs where SAC gives up points); injury news: -1.2 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|ra|401910231": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -31400,11 +31523,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -31420,6 +31547,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 0.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -31476,7 +31604,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31487,7 +31615,7 @@
   "why": "27.3 min (recent 27.8, \u22120.5 team-minutes adjustment); \u00d7 0.460 reb+ast/min (80% this season's 0.460 over 32 games, 20% prior 0.464); context: road \u22121%, shared production on BKN \u22122%; injury news: +1.6 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Day'Ron Sharpe|reb|401910231": {
-  "actual": null,
+  "actual": 9.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -31508,7 +31636,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -31539,6 +31668,10 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -31560,6 +31693,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 0.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -31616,7 +31750,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31645,6 +31779,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 07:22 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -31718,13 +31853,14 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 2.378,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.062 assists/min (92% this season's 0.060 over 29 games, 8% prior 0.070); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0; listed Day-To-Day."
  },
  "De'Andre Hunter|fg3m|401910231": {
@@ -31746,6 +31882,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 05:41 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -31819,13 +31956,14 @@
   },
   "src_key": "prizepicks",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 2.117,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.061 3-pointers made/min (95% this season's 0.060 over 29 games, 5% prior 0.071); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; calibration +0.0; listed Day-To-Day."
  },
  "De'Andre Hunter|pa|401910231": {
@@ -31850,6 +31988,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 08:01 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -31923,7 +32062,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -31931,6 +32070,7 @@
   "units_raw": 0.0,
   "updates": 2,
   "var": 52.582,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.489 pts+ast/min (95% this season's 0.477 over 29 games, 5% prior 0.622); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); calibration +0.0; listed Day-To-Day."
  },
  "De'Andre Hunter|pra|401910231": {
@@ -31952,6 +32092,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 05:41 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -32025,13 +32166,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 70.505,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.625 pts+reb+ast/min (95% this season's 0.613 over 29 games, 5% prior 0.782); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); listed Day-To-Day."
  },
  "De'Andre Hunter|pr|401910231": {
@@ -32053,6 +32195,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 05:41 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -32126,13 +32269,14 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 62.986,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.564 pts+reb/min (95% this season's 0.552 over 29 games, 5% prior 0.712); context: pace vs BKN \u22121%, home +1%, opponent defense +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); listed Day-To-Day."
  },
  "De'Andre Hunter|pts|401910231": {
@@ -32159,6 +32303,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 15:11 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -32238,7 +32383,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -32246,6 +32391,7 @@
   "units_raw": 0.0,
   "updates": 1,
   "var": 46.388,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.431 points/min (92% this season's 0.417 over 29 games, 8% prior 0.552); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); listed Day-To-Day."
  },
  "De'Andre Hunter|ra|401910231": {
@@ -32267,6 +32413,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 05:41 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -32340,13 +32487,14 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 8.578,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.200 reb+ast/min (88% this season's 0.196 over 29 games, 12% prior 0.231); context: pace vs BKN \u22121%, home +1%; listed Day-To-Day."
  },
  "De'Andre Hunter|reb|401910231": {
@@ -32368,6 +32516,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 14:02 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": true,
   "kladder": null,
@@ -32441,13 +32590,14 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "void",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
   "var": 5.036,
+  "void_reason": "did not play",
   "why": "31.5 min (recent 32.1, \u22120.6 team-minutes adjustment with Leaky Black out); \u00d7 0.139 rebounds/min (83% this season's 0.136 over 29 games, 17% prior 0.160); context: pace vs BKN \u22121%, home +1%, shared production on SAC \u22122%; calibration -0.0; listed Day-To-Day."
  },
  "Dejounte Murray|ast|401910234": {
@@ -38435,7 +38585,7 @@
   "why": "30.0 min (recent 31.1, \u22121.0 team-minutes adjustment); \u00d7 0.127 rebounds/min (73% this season's 0.125 over 33 games, 27% prior 0.131); context: pace vs CHA \u22122%, road \u22121%; calibration -0.0; injury news: +0.2 with David Jones Garcia ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|ast|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5772,
@@ -38456,7 +38606,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -38482,6 +38633,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -38497,6 +38651,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -38553,7 +38708,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -38564,7 +38719,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 0.145 assists/min (86% this season's 0.143 over 30 games, 14% prior 0.147); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0; injury news: -0.1 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|pa|401910231": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -38585,11 +38740,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 7.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -38605,6 +38764,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 6.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -38661,7 +38821,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -38672,7 +38832,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 0.613 pts+ast/min (91% this season's 0.602 over 30 games, 9% prior 0.677); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; shot-zone matchup +2% (where he scores vs where BKN gives up points); calibration +0.0; injury news: +0.2 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|pra|401910231": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -38693,7 +38853,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -38714,6 +38875,10 @@
   ],
   "label": "lean",
   "line": 30.5,
+  "line_errs": {
+   "kalshi": 11.5,
+   "prizepicks": 12.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 29.5,
@@ -38735,6 +38900,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 8.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -38791,7 +38957,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -38802,7 +38968,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 1.015 pts+reb+ast/min (91% this season's 1.011 over 30 games, 9% prior 1.029); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup +2% (where he scores vs where BKN gives up points); calibration +0.0; injury news: -0.4 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|pr|401910231": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -38824,11 +38990,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 25.5,
+  "line_errs": {
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 25.5
@@ -38844,6 +39014,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 7.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -38900,7 +39071,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -38911,7 +39082,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 0.870 pts+reb/min (91% this season's 0.867 over 30 games, 9% prior 0.882); context: pace vs BKN \u22121%, home +1%, opponent defense +1%; shot-zone matchup +2% (where he scores vs where BKN gives up points); injury news: -0.3 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|pts|401910231": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5145631067961165,
@@ -38932,7 +39103,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -38958,6 +39130,11 @@
   ],
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "kalshi": 6.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 14.5,
@@ -38985,6 +39162,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 5.3,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -39038,7 +39216,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -39049,7 +39227,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 0.471 points/min (86% this season's 0.459 over 30 games, 14% prior 0.530); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +2%; shot-zone matchup +2% (where he scores vs where BKN gives up points); injury news: +0.3 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|ra|401910231": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -39071,11 +39249,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 15.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 15.5
@@ -39091,6 +39273,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 3.2,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -39148,7 +39331,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -39159,7 +39342,7 @@
   "why": "26.3 min (recent 26.3); \u00d7 0.541 reb+ast/min (79% this season's 0.552 over 30 games, 21% prior 0.499); context: pace vs BKN \u22121%, home +1%, shared production on SAC \u22121%; injury news: -0.7 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Domantas Sabonis|reb|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [
    "no stake yet: picks like this are 223/418 (53%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -39183,7 +39366,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -39214,6 +39398,10 @@
   ],
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 11.5,
@@ -39235,6 +39423,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -39291,7 +39480,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -43466,7 +43655,7 @@
   "why": "32.4 min (recent 33.6, \u22120.9 team-minutes adjustment with Jock Landale out, \u22120.4 blowout risk (market margin 10)); \u00d7 0.242 rebounds/min (73% this season's 0.265 over 32 games, 27% prior 0.188); context: pace vs MIL \u22121%, home +1%, opponent defense +1%, shared production on ATL +1%; calibration -0.0; injury news: -0.2 with Jock Landale ruled out today (half of how he's actually played without him)."
  },
  "Egor Demin|ast|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6659,
@@ -43492,7 +43681,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -43513,6 +43703,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -43528,6 +43721,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -43584,7 +43778,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -43595,7 +43789,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.129 assists/min (84% this season's 0.128 over 26 games, 16% prior 0.133); context: road \u22121%, shared production on BKN \u22122%; calibration +0.0; injury news: +0.1 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Egor Demin|fg3m|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [
    "no stake: 50% is a coin flip, even at a cheap price"
   ],
@@ -43618,7 +43812,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -43649,6 +43844,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -43664,6 +43862,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -43720,7 +43919,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -43731,7 +43930,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.090 3-pointers made/min (90% this season's 0.091 over 26 games, 10% prior 0.088); context: road \u22121%, shared production on BKN \u22129%; calibration +0.0; injury news: -0.1 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Egor Demin|pa|401910231": {
-  "actual": null,
+  "actual": 16.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43752,11 +43951,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -43772,6 +43975,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 5.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -43828,7 +44032,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -43839,7 +44043,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.613 pts+ast/min (90% this season's 0.634 over 26 games, 10% prior 0.559); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); calibration +0.0; injury news: -0.6 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Egor Demin|pra|401910231": {
-  "actual": null,
+  "actual": 17.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43860,7 +44064,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -43881,6 +44086,10 @@
   ],
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -43902,6 +44111,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 5.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -43958,7 +44168,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -43969,7 +44179,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.709 pts+reb+ast/min (90% this season's 0.729 over 26 games, 10% prior 0.688); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); injury news: -0.6 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without th"
  },
  "Egor Demin|pr|401910231": {
-  "actual": null,
+  "actual": 14.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -43990,11 +44200,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -44010,6 +44224,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 4.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -44066,7 +44281,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -44077,7 +44292,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.580 pts+reb/min (90% this season's 0.601 over 26 games, 10% prior 0.555); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); injury news: -0.7 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Egor Demin|pts|401910231": {
-  "actual": null,
+  "actual": 13.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5192307692307693,
@@ -44098,7 +44313,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -44119,6 +44335,11 @@
   ],
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 3.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -44146,6 +44367,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 5.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -44202,7 +44424,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -44213,7 +44435,7 @@
   "why": "18.2 min (recent 18.8, \u22120.6 team-minutes adjustment); \u00d7 0.480 points/min (84% this season's 0.506 over 26 games, 16% prior 0.427); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); injury news: -0.7 with Ben Saraf, Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Egor Demin|reb|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6069,
@@ -44234,7 +44456,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:12 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -44255,6 +44478,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -44270,6 +44496,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -44326,7 +44553,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -52930,27 +53157,27 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.3557,
-  "be_under": 0.6952,
+  "be_under": 0.6855,
   "best5": [
    "reb:best5"
   ],
   "best5_at": {
    "reb:best5": "2027-01-01 00:42:52 UTC"
   },
-  "blend_mean": 3.05,
+  "blend_mean": 3.06,
   "blend_w": 0.25,
-  "break_even": 0.6952,
+  "break_even": 0.6855,
   "call": "UNDER",
-  "chance": 0.6372,
-  "close_at": "2027-01-01 01:19 UTC",
+  "chance": 0.6334,
+  "close_at": "2027-01-01 01:28 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.67,
+  "close_mkt": 0.665,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-31 10:21 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:19 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": false,
@@ -52962,12 +53189,12 @@
    ],
    [
     4,
-    0.32,
+    0.33,
     0.34
    ],
    [
     6,
-    0.07,
+    0.08,
     0.09
    ]
   ],
@@ -52977,18 +53204,19 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.67,
+  "market_side": 0.665,
   "mkt": {
    "kalshi": [
     3.5,
     0.3557,
-    0.6952
+    0.6855
    ]
   },
   "move": 0.0,
   "move_dir": null,
   "opp": "PHX",
   "out_ctx": [
+   "Dejounte Murray",
    "Dillon Brooks",
    "Jaden Akins",
    "Koa Peat",
@@ -53069,7 +53297,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 35,
+  "updates": 36,
   "var": 3.849,
   "why": "38.1 min (recent 37.5, +2.1 team-minutes adjustment with OG Anunoby, Landry Shamet out, \u22121.5 back-to-back); \u00d7 0.088 rebounds/min (73% this season's 0.084 over 32 games, 27% prior 0.096); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on NYK +2%; calibration -0.0; injury news: +0.2 with Landry Shamet, OG Anunoby, Tyler Nickel ruled out today (half of how he's actually played withou"
  },
@@ -61129,7 +61357,7 @@
   "why": "14.2 min (recent 17.4, \u22127.1 team-minutes adjustment; the model had him at 10.3, but the posted pts+reb+ast line implies more, so minutes moved most of the way toward it); \u00d7 0.280 rebounds/min (76% this season's 0.284 over 19 games, 24% prior 0.266); context: pace vs MIL \u22121%, home +1%, opponent defense +1%; calibration -0.0."
  },
  "Jordan Poole|ast|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -61147,11 +61375,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 1.5
@@ -61167,6 +61399,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 2.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -61199,7 +61432,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -61209,7 +61442,7 @@
   "why": "15.7 min (recent 16.3, \u22120.6 team-minutes adjustment); \u00d7 0.119 assists/min (92% this season's 0.118 over 29 games, 8% prior 0.138); context: road \u22121%, shared production on BKN \u22122%; calibration +0.0."
  },
  "Jordan Poole|pa|401910231": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -61230,11 +61463,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -61250,6 +61487,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -61306,7 +61544,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -61317,7 +61555,7 @@
   "why": "15.7 min (recent 16.3, \u22120.6 team-minutes adjustment); \u00d7 0.672 pts+ast/min (95% this season's 0.680 over 29 games, 5% prior 0.743); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); calibration +0.0."
  },
  "Jordan Poole|pra|401910231": {
-  "actual": null,
+  "actual": 12.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -61338,11 +61576,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -61358,6 +61600,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 0.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -61414,7 +61657,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -61425,7 +61668,7 @@
   "why": "15.7 min (recent 16.3, \u22120.6 team-minutes adjustment); \u00d7 0.755 pts+reb+ast/min (95% this season's 0.761 over 29 games, 5% prior 0.842); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); calibration +0.0."
  },
  "Jordan Poole|pr|401910231": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -61443,11 +61686,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -61463,6 +61710,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -61495,7 +61743,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -61505,7 +61753,7 @@
   "why": "15.7 min (recent 16.3, \u22120.6 team-minutes adjustment); \u00d7 0.636 pts+reb/min (95% this season's 0.643 over 29 games, 5% prior 0.704); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points)."
  },
  "Jordan Poole|pts|401910231": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5614035087719298,
@@ -61526,11 +61774,16 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -61552,6 +61805,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -61608,7 +61862,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -62188,7 +62442,7 @@
   "actual": null,
   "adj": [],
   "anchor": null,
-  "be_over": 0.3965,
+  "be_over": 0.3863,
   "be_under": 0.6659,
   "best5": [
    "pts:best5"
@@ -62196,33 +62450,33 @@
   "best5_at": {
    "pts:best5": "2027-01-01 00:17:33 UTC"
   },
-  "blend_mean": 8.28,
+  "blend_mean": 8.23,
   "blend_w": 0.25,
   "break_even": 0.6659,
   "call": "UNDER",
-  "chance": 0.5801,
-  "close_at": "2027-01-01 01:24 UTC",
+  "chance": 0.5835,
+  "close_at": "2027-01-01 01:28 UTC",
   "close_line": 9.5,
-  "close_mkt": 0.635,
+  "close_mkt": 0.64,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-31 16:02 UTC",
   "first_line": 9.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:24 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": false,
   "kladder": [
    [
     5,
-    0.72,
+    0.65,
     0.74
    ],
    [
     10,
     0.35,
-    0.38
+    0.37
    ],
    [
     15,
@@ -62236,11 +62490,11 @@
   "lines": {
    "kalshi": 9.5
   },
-  "market_side": 0.635,
+  "market_side": 0.64,
   "mkt": {
    "kalshi": [
     9.5,
-    0.3965,
+    0.3863,
     0.6659
    ]
   },
@@ -62327,7 +62581,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 42,
+  "updates": 43,
   "var": 42.099,
   "why": "22.3 min (recent 14.7, +1.3 team-minutes adjustment with OG Anunoby, Landry Shamet out; the model had him at 16.0, but the posted points line implies more, so minutes moved most of the way toward it); \u00d7 0.373 points/min (91% this season's 0.364 over 25 games, 9% prior 0.402); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on NYK +9%; calibration +0.0; injury news: +1.7 with Landry"
  },
@@ -65657,7 +65911,7 @@
   "why": "21.8 min (recent 21.6); \u00d7 0.137 rebounds/min (56% this season's 0.155 over 15 games, 44% prior 0.121); context: road \u22121%, rest +1%, shared production on DEN +4%; calibration -0.0."
  },
  "Julius Randle|ast|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -65678,7 +65932,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -65704,6 +65959,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -65725,6 +65984,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -65781,7 +66041,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -65792,7 +66052,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.127 assists/min (93% this season's 0.124 over 33 games, 7% prior 0.143); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; calibration +0.0; injury news: -0.4 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Julius Randle|fg3m|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [
    "no stake yet: picks like this are 1551/2993 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -65815,7 +66075,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -65846,6 +66107,10 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 1.5,
@@ -65867,6 +66132,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -65923,7 +66189,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -65934,7 +66200,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.053 3-pointers made/min (96% this season's 0.054 over 33 games, 4% prior 0.045); context: road \u22121%, opponent defense +2%, shared production on BKN \u22129%; calibration +0.0; injury news: +0.4 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Julius Randle|pa|401910231": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -65955,11 +66221,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 27.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 27.5
@@ -65975,6 +66245,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 7.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66031,7 +66302,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66042,7 +66313,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.788 pts+ast/min (96% this season's 0.789 over 33 games, 4% prior 0.747); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +3% (where he scores vs where SAC gives up points); calibration +0.0; injury news: +4.1 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without "
  },
  "Julius Randle|pra|401910231": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [
    "no stake yet: picks like this are 1566/3024 (52%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -66070,7 +66341,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -66091,6 +66363,10 @@
   ],
   "label": "lean",
   "line": 34.5,
+  "line_errs": {
+   "kalshi": 5.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 34.5,
@@ -66112,6 +66388,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 9.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66168,7 +66445,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66179,7 +66456,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.985 pts+reb+ast/min (96% this season's 0.985 over 33 games, 4% prior 0.954); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +3% (where he scores vs where SAC gives up points); calibration +0.0; injury news: +5.0 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played with"
  },
  "Julius Randle|pr|401910231": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -66200,11 +66477,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 30.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 30.5
@@ -66220,6 +66501,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 10.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66276,7 +66558,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66287,7 +66569,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.858 pts+reb/min (96% this season's 0.861 over 33 games, 4% prior 0.811); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +3% (where he scores vs where SAC gives up points); injury news: +5.5 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Julius Randle|pts|401910231": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.504950495049505,
@@ -66308,7 +66590,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -66334,6 +66617,11 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "fanduel": 4.5,
+   "kalshi": 5.5,
+   "prizepicks": 4.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 23.5,
@@ -66361,6 +66649,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 8.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66417,7 +66706,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66428,7 +66717,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.660 points/min (93% this season's 0.665 over 33 games, 7% prior 0.604); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +3% (where he scores vs where SAC gives up points); injury news: +4.5 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Julius Randle|ra|401910231": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -66449,11 +66738,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -66469,6 +66762,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66525,7 +66819,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66536,7 +66830,7 @@
   "why": "33.8 min (recent 34.5, \u22120.7 team-minutes adjustment); \u00d7 0.325 reb+ast/min (89% this season's 0.320 over 33 games, 11% prior 0.350); context: road \u22121%, opponent defense +1%, shared production on BKN \u22122%; injury news: +0.6 with Drake Powell, Chaney Johnson ruled out today (half of how he's actually played without them)."
  },
  "Julius Randle|reb|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -66557,7 +66851,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -66588,6 +66883,10 @@
   ],
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -66609,6 +66908,7 @@
   "move": 0.5,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 2.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -66665,7 +66965,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -66825,47 +67125,54 @@
  },
  "Karl-Anthony Towns|fg3m|401910234": {
   "actual": null,
-  "adj": [],
+  "adj": [
+   "no stake: 50% is a coin flip, even at a cheap price"
+  ],
   "anchor": null,
   "be_over": 0.4673,
-  "be_under": 0.5872,
-  "best5": [],
-  "blend_mean": 1.67,
+  "be_under": 0.5772,
+  "best5": [
+   "fg3m:value"
+  ],
+  "best5_at": {
+   "fg3m:value": "2027-01-01 01:28:59 UTC"
+  },
+  "blend_mean": 1.68,
   "blend_w": 0.25,
-  "break_even": 0.5872,
-  "call": "UNDER",
-  "chance": 0.5034,
-  "close_at": "2027-01-01 00:58 UTC",
+  "break_even": 0.4673,
+  "call": "OVER",
+  "chance": 0.5001,
+  "close_at": "2027-01-01 01:28 UTC",
   "close_line": 1.5,
-  "close_mkt": 0.56,
+  "close_mkt": 0.445,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-31 06:01 UTC",
   "first_line": 1.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:09 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": false,
   "kladder": [
    [
     1,
-    0.75,
+    0.76,
     0.77
    ],
    [
     2,
-    0.43,
+    0.44,
     0.45
    ],
    [
     3,
-    0.19,
+    0.2,
     0.21
    ],
    [
     4,
-    0.07,
+    0.08,
     0.09
    ],
    [
@@ -66880,18 +67187,19 @@
   "lines": {
    "kalshi": 1.5
   },
-  "market_side": 0.56,
+  "market_side": 0.445,
   "mkt": {
    "kalshi": [
     1.5,
     0.4673,
-    0.5872
+    0.5772
    ]
   },
   "move": null,
   "move_dir": null,
   "opp": "PHX",
   "out_ctx": [
+   "Dejounte Murray",
    "Dillon Brooks",
    "Jaden Akins",
    "Koa Peat",
@@ -66907,7 +67215,7 @@
   "proj_min": 36.2,
   "projected": 2.2,
   "role_gap": false,
-  "skip": "fg3m|kalshi|UNDER",
+  "skip": null,
   "snaps": {
    "10am": {
     "at": "2026-12-31 16:02 UTC",
@@ -66966,7 +67274,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 32,
+  "updates": 33,
   "var": 2.072,
   "why": "36.2 min (recent 35.1, +2.5 team-minutes adjustment with OG Anunoby, Landry Shamet out, \u22121.4 back-to-back); \u00d7 0.051 3-pointers made/min (91% this season's 0.051 over 31 games, 9% prior 0.049); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, opponent defense \u22123%, shared production on NYK +12%; shot-zone matchup \u22121% (where he scores vs where PHX gives up points); calibration +0.0; injury news: +0.3 wi"
  },
@@ -69092,7 +69400,7 @@
   "why": "24.7 min (recent 24.6); \u00d7 0.151 rebounds/min (72% this season's 0.158 over 31 games, 28% prior 0.135); context: road \u22121%, shared production on LAC +2%; calibration -0.0; listed Day-To-Day; injury news: -0.6 with Baba Miller, Nick Martinelli ruled out today (half of how he's actually played without them)."
  },
  "Keegan Murray|ast|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4673,
@@ -69113,7 +69421,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -69134,6 +69443,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -69149,6 +69461,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -69193,7 +69506,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69204,7 +69517,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.049 assists/min (77% this season's 0.050 over 17 games, 23% prior 0.053); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0."
  },
  "Keegan Murray|fg3m|401910231": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -69225,7 +69538,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -69256,6 +69570,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -69271,6 +69588,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -69315,7 +69633,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69326,7 +69644,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.039 3-pointers made/min (85% this season's 0.038 over 17 games, 15% prior 0.052); context: pace vs BKN \u22121%, home +1%, shared production on SAC +5%; calibration +0.0; injury news: +0.1 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Keegan Murray|pa|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -69347,11 +69665,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 21:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -69367,6 +69689,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 4.3,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -69420,7 +69743,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69431,7 +69754,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.406 pts+ast/min (85% this season's 0.400 over 17 games, 15% prior 0.451); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); calibration +0.0; injury news: +1.0 with De'Andre Hunter ruled out today"
  },
  "Keegan Murray|pra|401910231": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -69452,7 +69775,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -69478,6 +69802,10 @@
   ],
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 14.5,
@@ -69499,6 +69827,7 @@
   "move": 3.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 4.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -69555,7 +69884,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69566,7 +69895,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.555 pts+reb+ast/min (85% this season's 0.550 over 17 games, 15% prior 0.637); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); calibration +0.0; injury news: +1.3 with De'Andre Hunter ruled out t"
  },
  "Keegan Murray|pr|401910231": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -69587,11 +69916,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 14.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 14.5
@@ -69607,6 +69940,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 3.9,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -69663,7 +69997,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69674,7 +70008,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.507 pts+reb/min (85% this season's 0.500 over 17 games, 15% prior 0.584); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); injury news: +1.3 with De'Andre Hunter ruled out today (half of how he's"
  },
  "Keegan Murray|pts|401910231": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.49019607843137253,
@@ -69692,11 +70026,16 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "fanduel": 2.5,
+   "prizepicks": 2.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 8.5,
@@ -69718,6 +70057,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 4.1,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -69771,7 +70111,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69781,7 +70121,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.361 points/min (77% this season's 0.351 over 17 games, 23% prior 0.397); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +2%; shot-zone matchup \u22122% (where he scores vs where BKN gives up points); injury news: +1.0 with De'Andre Hunter ruled out today (half of how he's "
  },
  "Keegan Murray|ra|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -69799,11 +70139,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 21:21 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -69819,6 +70163,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.3,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -69860,7 +70205,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -69870,7 +70215,7 @@
   "why": "24.8 min (recent 25.9, \u22121.1 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.204 reb+ast/min (68% this season's 0.199 over 17 games, 32% prior 0.239); context: pace vs BKN \u22121%, home +1%, shared production on SAC \u22121%; injury news: +0.3 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Keegan Murray|reb|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.6267,
@@ -69891,7 +70236,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -69917,6 +70263,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -69932,6 +70281,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -69976,7 +70326,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -82102,40 +82452,40 @@
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 6.2,
+  "blend_mean": 6.95,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "OVER",
-  "chance": 0.5276,
-  "close_at": "2027-01-01 01:15 UTC",
-  "close_line": 5.5,
+  "chance": 0.5047,
+  "close_at": "2027-01-01 01:28 UTC",
+  "close_line": 6.5,
   "close_mkt": null,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2027-01-01 01:15 UTC",
   "first_line": 5.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:24 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 5.5,
+  "line": 6.5,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 5.5
+   "prizepicks": 6.5
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    5.5,
+    6.5,
     0.542,
     0.542
    ]
   },
-  "move": 0.0,
-  "move_dir": null,
+  "move": 1.0,
+  "move_dir": "agree",
   "opp": "NYK",
   "out_ctx": [
    "Dejounte Murray",
@@ -82189,7 +82539,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 1,
+  "updates": 2,
   "var": 27.983,
   "why": "18.0 min (recent 18.1); \u00d7 0.394 points/min (92% this season's 0.394 over 27 games, 8% prior 0.400); context: pace vs NYK \u22122%, home +1%, rest \u22122%, opponent defense \u22121%, shared production on PHX +7%; shot-zone matchup \u22122% (where he scores vs where NYK gives up points); calibration +0.0; injury news: +1.1 with Dejounte Murray ruled out today (half of how he's actually played without him)."
  },
@@ -84674,7 +85024,7 @@
   "why": "26.7 min (recent 28.1, \u22120.9 team-minutes adjustment with Baba Miller out, \u22120.5 blowout risk (market margin 12)); \u00d7 0.180 rebounds/min (81% this season's 0.180 over 26 games, 19% prior 0.172); context: road \u22121%, shared production on LAC +4%; calibration -0.0; injury news: +0.7 with Baba Miller, Nick Martinelli ruled out today (half of how he's actually played without them)."
  },
  "Maxime Raynaud|ast|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -84692,11 +85042,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 1.5
@@ -84712,6 +85066,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -84744,7 +85099,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -84754,7 +85109,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.110 assists/min (69% this season's 0.154 over 11 games, 31% prior 0.057); context: pace vs BKN \u22121%, home +1%, opponent defense \u22123%, shared production on SAC +3%; calibration +0.0; injury news: -0.5 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Maxime Raynaud|pa|401910231": {
-  "actual": null,
+  "actual": 11.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -84772,11 +85127,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.5
@@ -84792,6 +85151,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -84824,7 +85184,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -84834,7 +85194,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.573 pts+ast/min (79% this season's 0.622 over 11 games, 21% prior 0.525); context: pace vs BKN \u22121%, home +1%, shared production on SAC +3%; shot-zone matchup \u22123% (where he scores vs where BKN gives up points); calibration +0.1; injury news: +1.6 with De'Andre Hunter ruled out today (half of how he's act"
  },
  "Maxime Raynaud|pra|401910231": {
-  "actual": null,
+  "actual": 18.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -84855,11 +85215,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 13.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 13.5
@@ -84875,6 +85239,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -84907,7 +85272,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -84918,7 +85283,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.840 pts+reb+ast/min (79% this season's 0.872 over 11 games, 21% prior 0.811); context: pace vs BKN \u22121%, home +1%, shared production on SAC +1%; shot-zone matchup \u22123% (where he scores vs where BKN gives up points); injury news: +3.0 with De'Andre Hunter ruled out today (half of how he's actually played w"
  },
  "Maxime Raynaud|pr|401910231": {
-  "actual": null,
+  "actual": 15.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -84939,11 +85304,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 11.5,
+  "line_errs": {
+   "prizepicks": 3.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 11.5
@@ -84959,6 +85328,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 3.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -85003,7 +85373,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -85014,7 +85384,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.722 pts+reb/min (79% this season's 0.718 over 11 games, 21% prior 0.755); context: pace vs BKN \u22121%, home +1%, shared production on SAC +1%; shot-zone matchup \u22123% (where he scores vs where BKN gives up points); injury news: +3.5 with De'Andre Hunter ruled out today (half of how he's actually played witho"
  },
  "Maxime Raynaud|pts|401910231": {
-  "actual": null,
+  "actual": 8.0,
   "adj": [
    "OVER chance -3.2 pts (pattern)"
   ],
@@ -85034,11 +85404,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 21:41 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -85054,6 +85428,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 3.6,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -85095,7 +85470,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -85105,7 +85480,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.456 points/min (69% this season's 0.468 over 11 games, 31% prior 0.468); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; shot-zone matchup \u22123% (where he scores vs where BKN gives up points); calibration -0.0; injury news: +2.0 with De'Andre Hunter ruled out today (half of how he's actu"
  },
  "Maxime Raynaud|ra|401910231": {
-  "actual": null,
+  "actual": 10.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -85123,11 +85498,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -85143,6 +85522,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -85175,7 +85555,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -85185,7 +85565,7 @@
   "why": "21.1 min (recent 21.4, \u22120.3 team-minutes adjustment with Leaky Black, De'Andre Hunter out); \u00d7 0.374 reb+ast/min (58% this season's 0.404 over 11 games, 42% prior 0.343); context: pace vs BKN \u22121%, home +1%, opponent defense \u22121%, shared production on SAC \u22121%; injury news: +1.0 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Maxime Raynaud|reb|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [
    "no stake yet: picks like this are 785/1145 (69%); a stake needs 30+ graded at 71%+ (2 points over the 69% their prices need)"
   ],
@@ -85213,7 +85593,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -85239,6 +85620,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 3.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -85254,6 +85638,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -85302,7 +85687,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87221,23 +87606,23 @@
   "adj": [],
   "anchor": null,
   "be_over": 0.5375,
-  "be_under": 0.5275,
+  "be_under": 0.5075,
   "best5": [],
   "best5_at": {},
-  "blend_mean": 3.88,
+  "blend_mean": 3.93,
   "blend_w": 0.25,
   "break_even": 0.5375,
   "call": "OVER",
-  "chance": 0.5191,
-  "close_at": "2027-01-01 01:19 UTC",
+  "chance": 0.5264,
+  "close_at": "2027-01-01 01:28 UTC",
   "close_line": 3.5,
-  "close_mkt": 0.505,
+  "close_mkt": 0.515,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-31 06:01 UTC",
   "first_line": 3.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:19 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": false,
@@ -87245,16 +87630,16 @@
    [
     2,
     0.83,
-    0.85
+    0.86
    ],
    [
     4,
-    0.49,
+    0.51,
     0.52
    ],
    [
     6,
-    0.16,
+    0.17,
     0.18
    ],
    [
@@ -87269,18 +87654,19 @@
   "lines": {
    "kalshi": 3.5
   },
-  "market_side": 0.505,
+  "market_side": 0.515,
   "mkt": {
    "kalshi": [
     3.5,
     0.5375,
-    0.5275
+    0.5075
    ]
   },
   "move": null,
   "move_dir": null,
   "opp": "PHX",
   "out_ctx": [
+   "Dejounte Murray",
    "Dillon Brooks",
    "Jaden Akins",
    "Koa Peat",
@@ -87355,12 +87741,12 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 28,
+  "updates": 29,
   "var": 5.46,
   "why": "35.6 min (recent 34.4, +2.7 team-minutes adjustment with OG Anunoby, Landry Shamet out, \u22121.4 back-to-back); \u00d7 0.114 rebounds/min (73% this season's 0.115 over 33 games, 27% prior 0.108); context: pace vs PHX \u22121%, road \u22121%, rest \u22122%, shared production on NYK +2%; calibration -0.0; injury news: +0.2 with Landry Shamet, OG Anunoby, Tyler Nickel ruled out today (half of how he's actually played withou"
  },
  "Mikel Brown Jr.|ast|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -87381,6 +87767,7 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:27 UTC",
   "game_id": 401910231,
+  "graded_at": "2027-01-01 01:28 UTC",
   "hit": null,
   "home": false,
   "kladder": [
@@ -87407,6 +87794,10 @@
   ],
   "label": "lean",
   "line": 4.0,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -87428,6 +87819,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -87484,7 +87876,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ast",
-  "status": "pending",
+  "status": "push",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87495,7 +87887,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.139 assists/min (85% this season's 0.141 over 28 games, 15% prior 0.133); context: road \u22121%, shared production on BKN \u22122%; calibration +0.0; injury news: -0.1 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|fg3m|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5772,
@@ -87516,7 +87908,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -87547,6 +87940,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -87562,6 +87958,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -87618,7 +88015,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87629,7 +88026,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.097 3-pointers made/min (90% this season's 0.099 over 28 games, 10% prior 0.065); context: road \u22121%, shared production on BKN \u22129%; calibration +0.0; injury news: +0.2 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|pa|401910231": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -87650,11 +88047,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 21.5
@@ -87670,6 +88071,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 2.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -87726,7 +88128,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87737,7 +88139,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.690 pts+ast/min (90% this season's 0.694 over 28 games, 10% prior 0.616); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); calibration +0.0; injury news: +0.9 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|pra|401910231": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [
    "no stake yet: picks like this are 223/418 (53%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
   ],
@@ -87765,7 +88167,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -87786,6 +88189,10 @@
   ],
   "label": "lean",
   "line": 24.5,
+  "line_errs": {
+   "kalshi": 1.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -87807,6 +88214,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 0.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -87863,7 +88271,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87874,7 +88282,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.783 pts+reb+ast/min (90% this season's 0.782 over 28 games, 10% prior 0.751); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); calibration +0.0; injury news: +1.1 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|pr|401910231": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -87896,11 +88304,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 19.5
@@ -87916,6 +88328,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 0.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -87974,7 +88387,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -87985,7 +88398,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.643 pts+reb/min (90% this season's 0.641 over 28 games, 10% prior 0.618); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); injury news: +1.2 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|pts|401910231": {
-  "actual": null,
+  "actual": 19.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5555555555555556,
@@ -88007,7 +88420,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -88033,6 +88447,11 @@
   ],
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "fanduel": 1.5,
+   "kalshi": 0.5,
+   "prizepicks": 1.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 17.5,
@@ -88060,6 +88479,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 2.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -88118,7 +88538,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -88129,7 +88549,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.546 points/min (85% this season's 0.552 over 28 games, 15% prior 0.483); context: road \u22121%, shared production on BKN \u22122%; shot-zone matchup +1% (where he scores vs where SAC gives up points); injury news: +1.0 with Chaney Johnson ruled out today (half of how he's actually played without him)."
  },
  "Mikel Brown Jr.|ra|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -88150,11 +88570,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 6.5
@@ -88170,6 +88594,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 2.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -88226,7 +88651,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -88237,7 +88662,7 @@
   "why": "28.8 min (recent 29.3, \u22120.6 team-minutes adjustment); \u00d7 0.238 reb+ast/min (78% this season's 0.230 over 28 games, 22% prior 0.268); context: road \u22121%, opponent defense \u22121%, shared production on BKN \u22122%."
  },
  "Mikel Brown Jr.|reb|401910231": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.705,
@@ -88263,7 +88688,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -88284,6 +88710,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -88299,6 +88728,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 3.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -88355,7 +88785,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -99784,6 +100214,102 @@
   "var": 30.27,
   "why": "19.4 min (recent 19.4); \u00d7 0.460 pts+reb/min (91% this season's 0.448 over 31 games, 9% prior 0.529); context: pace vs NYK \u22122%, home +1%, rest \u22122%, opponent defense +1%, shared production on PHX +4%; shot-zone matchup \u22127% (where he scores vs where NYK gives up points); calibration +0.0; injury news: +1.1 with Dejounte Murray ruled out today (half of how he's actually played without him)."
  },
+ "Oso Ighodaro|pts|401910234": {
+  "actual": null,
+  "adj": [
+   "OVER chance -3.1 pts (pattern)"
+  ],
+  "anchor": null,
+  "be_over": 0.542,
+  "be_under": 0.542,
+  "best5": [],
+  "blend_mean": 4.81,
+  "blend_w": 0.25,
+  "break_even": 0.542,
+  "call": "OVER",
+  "chance": 0.5017,
+  "close_at": "2027-01-01 01:28 UTC",
+  "close_line": 4.5,
+  "close_mkt": null,
+  "date": "2026-12-31",
+  "flip": null,
+  "frozen_at": "2027-01-01 01:28 UTC",
+  "game_id": 401910234,
+  "hit": null,
+  "home": true,
+  "kladder": null,
+  "label": "lean",
+  "line": 4.5,
+  "line_source": "prizepicks",
+  "lines": {
+   "prizepicks": 4.5
+  },
+  "market_side": null,
+  "mkt": {
+   "prizepicks": [
+    4.5,
+    0.542,
+    0.542
+   ]
+  },
+  "move": null,
+  "move_dir": null,
+  "opp": "NYK",
+  "out_ctx": [
+   "Dejounte Murray",
+   "Dillon Brooks",
+   "Jaden Akins",
+   "Koa Peat",
+   "Landry Shamet",
+   "Mark Williams",
+   "Miles McBride",
+   "Mohamed Diawara",
+   "OG Anunoby",
+   "Tyler Nickel"
+  ],
+  "player": "Oso Ighodaro",
+  "player_id": 4601023,
+  "proj_min": 19.4,
+  "projected": 5.7,
+  "role_gap": false,
+  "skip": "pts|prizepicks|OVER",
+  "snaps": {
+   "5pm": {
+    "at": "2027-01-01 01:28 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5017,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.7,
+    "units": 0.0
+   },
+   "open": {
+    "at": "2027-01-01 01:28 UTC",
+    "best5": [],
+    "break_even": 0.542,
+    "call": "OVER",
+    "chance": 0.5017,
+    "line": 4.5,
+    "line_source": "prizepicks",
+    "market_side": null,
+    "projected": 5.7,
+    "units": 0.0
+   }
+  },
+  "src_key": "prizepicks",
+  "stat": "pts",
+  "status": "pending",
+  "team": "PHX",
+  "tier": "15+ games this season",
+  "tip_utc": "2027-01-01T02:00:00+00:00",
+  "units": 0.0,
+  "units_raw": 0.0,
+  "var": 15.773,
+  "why": "19.4 min (recent 19.4); \u00d7 0.250 points/min (86% this season's 0.236 over 31 games, 14% prior 0.306); context: pace vs NYK \u22122%, home +1%, rest \u22122%, opponent defense +1%, shared production on PHX +7%; shot-zone matchup \u22127% (where he scores vs where NYK gives up points); calibration +0.0; injury news: +1.0 with Dejounte Murray ruled out today (half of how he's actually played without him)."
+ },
  "Oso Ighodaro|ra|401910234": {
   "actual": null,
   "adj": [],
@@ -99908,47 +100434,45 @@
  },
  "Oso Ighodaro|reb|401910234": {
   "actual": null,
-  "adj": [
-   "no stake yet: picks like this are 15121/29493 (51%); a stake needs 30+ graded at 56%+ (2 points over the 54% their prices need)"
-  ],
+  "adj": [],
   "anchor": null,
   "be_over": 0.542,
   "be_under": 0.542,
   "best5": [],
-  "blend_mean": 5.1,
+  "blend_mean": 4.34,
   "blend_w": 0.25,
   "break_even": 0.542,
   "call": "UNDER",
-  "chance": 0.5431,
-  "close_at": "2026-12-31 21:41 UTC",
-  "close_line": 5.0,
+  "chance": 0.5034,
+  "close_at": "2027-01-01 01:28 UTC",
+  "close_line": 4.0,
   "close_mkt": null,
   "date": "2026-12-31",
   "first_call": "UNDER",
   "first_frozen_at": "2026-12-31 16:02 UTC",
   "first_line": 4.5,
   "flip": null,
-  "frozen_at": "2027-01-01 01:24 UTC",
+  "frozen_at": "2027-01-01 01:28 UTC",
   "game_id": 401910234,
   "hit": null,
   "home": true,
   "kladder": null,
   "label": "lean",
-  "line": 5.0,
+  "line": 4.0,
   "line_source": "prizepicks",
   "lines": {
-   "prizepicks": 5.0
+   "prizepicks": 4.0
   },
   "market_side": null,
   "mkt": {
    "prizepicks": [
-    5.0,
+    4.0,
     0.542,
     0.542
    ]
   },
-  "move": 0.5,
-  "move_dir": "against",
+  "move": -0.5,
+  "move_dir": "agree",
   "opp": "NYK",
   "out_ctx": [
    "Dejounte Murray",
@@ -100026,7 +100550,7 @@
   "tip_utc": "2027-01-01T02:00:00+00:00",
   "units": 0.0,
   "units_raw": 0.0,
-  "updates": 3,
+  "updates": 4,
   "var": 6.838,
   "why": "19.4 min (recent 19.4); \u00d7 0.215 rebounds/min (72% this season's 0.212 over 31 games, 28% prior 0.223); context: pace vs NYK \u22122%, home +1%, rest \u22122%, opponent defense +2%, shared production on PHX +1%; calibration -0.0; injury news: +0.2 with Dejounte Murray ruled out today (half of how he's actually played without him)."
  },
@@ -104734,7 +105258,7 @@
   "why": "25.8 min (recent 27.2, \u22121.0 team-minutes adjustment); \u00d7 0.156 rebounds/min (82% this season's 0.156 over 28 games, 18% prior 0.154); context: pace vs LAC \u22121%, home +1%, rest +1%, opponent defense \u22121%, shared production on CLE \u22121%; calibration -0.0; injury news: -0.2 with Norchad Omier, Zack Austin ruled out today (half of how he's actually played without them)."
  },
  "Precious Achiuwa|ast|401910231": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4371,
@@ -104755,7 +105279,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -104776,6 +105301,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 1.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -104791,6 +105319,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -104823,7 +105352,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -104834,7 +105363,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.049 assists/min (85% this season's 0.046 over 28 games, 15% prior 0.060); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0."
  },
  "Precious Achiuwa|fg3m|401910231": {
-  "actual": null,
+  "actual": 0.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.3659,
@@ -104855,7 +105384,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -104881,6 +105411,9 @@
   ],
   "label": "lean",
   "line": 0.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 0.5
@@ -104896,6 +105429,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -104928,7 +105462,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -104939,7 +105473,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.013 3-pointers made/min (90% this season's 0.012 over 28 games, 10% prior 0.019); context: pace vs BKN \u22121%, home +1%, shared production on SAC +5%; calibration +0.0."
  },
  "Precious Achiuwa|pa|401910231": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -104957,11 +105491,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 19:47 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 12.5,
+  "line_errs": {
+   "prizepicks": 10.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 12.5
@@ -104977,6 +105515,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 10.2,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -105018,7 +105557,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -105028,7 +105567,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.449 pts+ast/min (90% this season's 0.448 over 28 games, 10% prior 0.467); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +2%; shot-zone matchup +1% (where he scores vs where BKN gives up points); calibration +0.0; injury news: +0.2 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Precious Achiuwa|pra|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -105049,7 +105588,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -105070,6 +105610,10 @@
   ],
   "label": "lean",
   "line": 19.5,
+  "line_errs": {
+   "kalshi": 12.5,
+   "prizepicks": 12.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 19.5,
@@ -105091,6 +105635,7 @@
   "move": -2.0,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 11.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -105147,7 +105692,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -105158,7 +105703,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.687 pts+reb+ast/min (90% this season's 0.678 over 28 games, 10% prior 0.735); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup +1% (where he scores vs where BKN gives up points); calibration +0.0; injury news: +0.7 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Precious Achiuwa|pr|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -105179,11 +105724,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 11.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -105199,6 +105748,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 10.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -105255,7 +105805,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -105266,7 +105816,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.638 pts+reb/min (90% this season's 0.632 over 28 games, 10% prior 0.675); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +1%; shot-zone matchup +1% (where he scores vs where BKN gives up points); injury news: +0.6 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Precious Achiuwa|pts|401910231": {
-  "actual": null,
+  "actual": 2.0,
   "adj": [
    "OVER chance -3.1 pts (pattern)"
   ],
@@ -105289,7 +105839,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:33 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -105310,6 +105861,10 @@
   ],
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "kalshi": 7.5,
+   "prizepicks": 8.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 9.5,
@@ -105331,6 +105886,7 @@
   "move": -1.0,
   "move_dir": "agree",
   "opp": "BKN",
+  "our_err": 8.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -105387,7 +105943,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -105398,7 +105954,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.401 points/min (85% this season's 0.402 over 28 games, 15% prior 0.407); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +2%; shot-zone matchup +1% (where he scores vs where BKN gives up points); injury news: +0.1 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Precious Achiuwa|ra|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -105419,11 +105975,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 21:41 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 8.0,
+  "line_errs": {
+   "prizepicks": 3.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 8.0
@@ -105439,6 +105999,7 @@
   "move": 0.5,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 2.8,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -105480,7 +106041,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -105491,7 +106052,7 @@
   "why": "25.4 min (recent 25.3); \u00d7 0.291 reb+ast/min (78% this season's 0.276 over 28 games, 22% prior 0.328); context: pace vs BKN \u22121%, home +1%, shared production on SAC \u22121%; injury news: +0.6 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Precious Achiuwa|reb|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -105512,7 +106073,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 21:41 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": true,
   "kladder": [
    [
@@ -105538,6 +106100,10 @@
   ],
   "label": "lean",
   "line": 6.5,
+  "line_errs": {
+   "kalshi": 2.5,
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 7.5,
@@ -105559,6 +106125,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.4,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -105600,7 +106167,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -117993,7 +118560,7 @@
   "why": "23.7 min (recent 23.2, +0.5 team-minutes adjustment with Jaylen Clark, Bones Hyland, Jonathan Kuminga out); \u00d7 0.230 rebounds/min (74% this season's 0.234 over 34 games, 26% prior 0.223); context: home +1%, rest +1%, opponent defense +1%, shared production on MIN \u22122%; calibration -0.0."
  },
  "Trey Murphy III|ast|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.7147,
@@ -118021,7 +118588,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:56 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -118042,6 +118610,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -118057,6 +118628,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 1.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118119,7 +118691,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118130,7 +118702,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.081 assists/min (91% this season's 0.076 over 24 games, 9% prior 0.103); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; calibration +0.0."
  },
  "Trey Murphy III|fg3m|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": "kalshi",
   "be_over": 0.542,
@@ -118151,7 +118723,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -118182,6 +118755,10 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 4.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 2.5,
@@ -118203,6 +118780,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 4.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118259,7 +118837,7 @@
   },
   "src_key": "prizepicks+kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118270,7 +118848,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.080 3-pointers made/min (94% this season's 0.080 over 24 games, 6% prior 0.085); context: road \u22121%, opponent defense +2%, shared production on BKN \u22129%; calibration +0.0."
  },
  "Trey Murphy III|pa|401910231": {
-  "actual": null,
+  "actual": 24.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118291,11 +118869,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 18.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 18.5
@@ -118311,6 +118893,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 5.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118367,7 +118950,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118378,7 +118961,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.600 pts+ast/min (94% this season's 0.586 over 24 games, 6% prior 0.692); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points); calibration +0.0."
  },
  "Trey Murphy III|pra|401910231": {
-  "actual": null,
+  "actual": 28.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118399,7 +118982,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -118420,6 +119004,10 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "kalshi": 3.5,
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -118441,6 +119029,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 4.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118497,7 +119086,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118508,7 +119097,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.744 pts+reb+ast/min (94% this season's 0.727 over 24 games, 6% prior 0.854); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points)."
  },
  "Trey Murphy III|pr|401910231": {
-  "actual": null,
+  "actual": 27.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118529,11 +119118,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "prizepicks": 6.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 20.5
@@ -118549,6 +119142,7 @@
   "move": -1.0,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 6.4,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118605,7 +119199,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118616,7 +119210,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.664 pts+reb/min (94% this season's 0.651 over 24 games, 6% prior 0.750); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points)."
  },
  "Trey Murphy III|pts|401910231": {
-  "actual": null,
+  "actual": 23.0,
   "adj": [
    "side set to UNDER to match PrizePicks at the same line (books disagreed); no stake"
   ],
@@ -118639,7 +119233,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": [
    [
@@ -118665,6 +119260,11 @@
   ],
   "label": "lean",
   "line": 16.5,
+  "line_errs": {
+   "fanduel": 6.5,
+   "kalshi": 8.5,
+   "prizepicks": 6.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 16.5,
@@ -118692,6 +119292,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 6.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118748,7 +119349,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118759,7 +119360,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.522 points/min (91% this season's 0.510 over 24 games, 9% prior 0.588); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%; shot-zone matchup +2% (where he scores vs where SAC gives up points)."
  },
  "Trey Murphy III|ra|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118780,11 +119381,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 7.0,
+  "line_errs": {
+   "prizepicks": 2.0
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 7.0
@@ -118800,6 +119405,7 @@
   "move": -0.5,
   "move_dir": "against",
   "opp": "SAC",
+  "our_err": 2.1,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118856,7 +119462,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -118867,7 +119473,7 @@
   "why": "31.0 min (recent 31.6, \u22120.6 team-minutes adjustment); \u00d7 0.228 reb+ast/min (86% this season's 0.217 over 24 games, 14% prior 0.265); context: road \u22121%, opponent defense +1%, shared production on BKN \u22122%."
  },
  "Trey Murphy III|reb|401910231": {
-  "actual": null,
+  "actual": 4.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -118888,7 +119494,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": [
    [
@@ -118914,6 +119521,10 @@
   ],
   "label": "lean",
   "line": 4.5,
+  "line_errs": {
+   "kalshi": 0.5,
+   "prizepicks": 0.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 3.5,
@@ -118935,6 +119546,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 0.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -118991,7 +119603,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -120050,7 +120662,7 @@
   "why": "32.4 min (recent 32.6); \u00d7 0.135 rebounds/min (71% this season's 0.125 over 30 games, 29% prior 0.155); context: road \u22121%, opponent defense +1%; calibration -0.0."
  },
  "Tyler Bilodeau|pra|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -120071,11 +120683,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 10.5,
+  "line_errs": {
+   "prizepicks": 5.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 10.5
@@ -120091,6 +120707,7 @@
   "move": 1.0,
   "move_dir": "agree",
   "opp": "SAC",
+  "our_err": 5.5,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -120147,7 +120764,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -120158,7 +120775,7 @@
   "why": "15.1 min (recent 15.5, \u22120.4 team-minutes adjustment); \u00d7 0.709 pts+reb+ast/min (73% this season's 0.702 over 8 games, 27% prior 0.765); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%."
  },
  "Tyler Bilodeau|pr|401910231": {
-  "actual": null,
+  "actual": 5.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -120176,11 +120793,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 9.5,
+  "line_errs": {
+   "prizepicks": 4.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 9.5
@@ -120196,6 +120817,7 @@
   "move": null,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 4.8,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -120228,7 +120850,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -120238,7 +120860,7 @@
   "why": "15.1 min (recent 15.5, \u22120.4 team-minutes adjustment); \u00d7 0.657 pts+reb/min (73% this season's 0.658 over 8 games, 27% prior 0.675); context: road \u22121%, opponent defense +2%, shared production on BKN \u22122%."
  },
  "Tyler Bilodeau|reb|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -120259,11 +120881,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:07 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": true,
   "home": false,
   "kladder": null,
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "prizepicks": 2.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 3.5
@@ -120279,6 +120905,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "SAC",
+  "our_err": 2.0,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -120335,7 +120962,7 @@
   },
   "src_key": "prizepicks",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "BKN",
   "tier": "5-14 games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125010,7 +125637,7 @@
   "why": "14.4 min (recent 14.2); \u00d7 0.346 rebounds/min (66% this season's 0.370 over 23 games, 34% prior 0.302); context: pace vs LAL \u22121%, home +1%, rest \u22122%, opponent defense \u22121%, shared production on NOP +2%; calibration -0.0; injury news: +0.5 with Zion Williamson, Herbert Jones, Michael Porter Jr. ruled out today (half of how he's actually played without them)."
  },
  "Zach LaVine|ast|401910231": {
-  "actual": null,
+  "actual": 1.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.7147,
@@ -125032,7 +125659,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:38 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -125053,6 +125681,9 @@
   ],
   "label": "lean",
   "line": 1.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 1.5
@@ -125068,6 +125699,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 1.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -125126,7 +125758,7 @@
   },
   "src_key": "kalshi",
   "stat": "ast",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125137,7 +125769,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.080 assists/min (83% this season's 0.078 over 24 games, 17% prior 0.102); context: pace vs BKN \u22121%, home +1%, opponent defense +1%, shared production on SAC +3%; calibration +0.0."
  },
  "Zach LaVine|fg3m|401910231": {
-  "actual": null,
+  "actual": 3.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.4975,
@@ -125158,7 +125790,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:49 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -125189,6 +125822,9 @@
   ],
   "label": "lean",
   "line": 2.5,
+  "line_errs": {
+   "kalshi": 0.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 2.5
@@ -125204,6 +125840,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 0.6,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -125260,7 +125897,7 @@
   },
   "src_key": "kalshi",
   "stat": "fg3m",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125271,7 +125908,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.084 3-pointers made/min (89% this season's 0.083 over 24 games, 11% prior 0.083); context: pace vs BKN \u22121%, home +1%, shared production on SAC +5%; calibration +0.0."
  },
  "Zach LaVine|pa|401910231": {
-  "actual": null,
+  "actual": 30.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -125292,11 +125929,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 20.5,
+  "line_errs": {
+   "prizepicks": 9.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 20.5
@@ -125312,6 +125953,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 10.7,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -125368,7 +126010,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pa",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125379,7 +126021,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.682 pts+ast/min (89% this season's 0.687 over 24 games, 11% prior 0.713); context: pace vs BKN \u22121%, home +1%, shared production on SAC +3%; calibration +0.0; injury news: +0.4 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Zach LaVine|pra|401910231": {
-  "actual": null,
+  "actual": 36.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -125400,7 +126042,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 19:42 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -125421,6 +126064,10 @@
   ],
   "label": "lean",
   "line": 23.5,
+  "line_errs": {
+   "kalshi": 11.5,
+   "prizepicks": 12.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "kalshi": 24.5,
@@ -125442,6 +126089,7 @@
   "move": 1.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 14.0,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -125495,7 +126143,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125506,7 +126154,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.798 pts+reb+ast/min (89% this season's 0.806 over 24 games, 11% prior 0.823); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; injury news: +0.1 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Zach LaVine|pr|401910231": {
-  "actual": null,
+  "actual": 35.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -125527,11 +126175,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:43 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 21.5,
+  "line_errs": {
+   "prizepicks": 13.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 21.5
@@ -125547,6 +126199,7 @@
   "move": 2.0,
   "move_dir": "against",
   "opp": "BKN",
+  "our_err": 15.2,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -125603,7 +126256,7 @@
   },
   "src_key": "prizepicks",
   "stat": "pr",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125614,7 +126267,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.720 pts+reb/min (89% this season's 0.728 over 24 games, 11% prior 0.721); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; injury news: +0.2 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Zach LaVine|pts|401910231": {
-  "actual": null,
+  "actual": 29.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.5098039215686274,
@@ -125635,7 +126288,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -125661,6 +126315,11 @@
   ],
   "label": "lean",
   "line": 17.5,
+  "line_errs": {
+   "fanduel": 11.5,
+   "kalshi": 9.5,
+   "prizepicks": 11.5
+  },
   "line_source": "fanduel",
   "lines": {
    "fanduel": 17.5,
@@ -125688,6 +126347,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 11.9,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -125741,7 +126401,7 @@
   },
   "src_key": "fanduel",
   "stat": "pts",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125752,7 +126412,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.604 points/min (83% this season's 0.608 over 24 games, 17% prior 0.611); context: pace vs BKN \u22121%, home +1%, shared production on SAC +2%; injury news: +0.5 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Zach LaVine|ra|401910231": {
-  "actual": null,
+  "actual": 7.0,
   "adj": [],
   "anchor": null,
   "be_over": 0.542,
@@ -125773,11 +126433,15 @@
   "flip": null,
   "frozen_at": "2026-12-31 18:27 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": null,
   "label": "lean",
   "line": 5.5,
+  "line_errs": {
+   "prizepicks": 1.5
+  },
   "line_source": "prizepicks",
   "lines": {
    "prizepicks": 5.5
@@ -125793,6 +126457,7 @@
   "move": 0.0,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 2.1,
   "out_ctx": [
    "Ben Simmons",
    "De'Andre Hunter",
@@ -125846,7 +126511,7 @@
   },
   "src_key": "prizepicks",
   "stat": "ra",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
@@ -125857,7 +126522,7 @@
   "why": "27.1 min (recent 27.1); \u00d7 0.197 reb+ast/min (75% this season's 0.197 over 24 games, 25% prior 0.212); context: pace vs BKN \u22121%, home +1%; injury news: -0.3 with De'Andre Hunter ruled out today (half of how he's actually played without him)."
  },
  "Zach LaVine|reb|401910231": {
-  "actual": null,
+  "actual": 6.0,
   "adj": [
    "no stake yet: picks like this are 1949/3166 (62%); a stake needs 30+ graded at 67%+ (2 points over the 65% their prices need)"
   ],
@@ -125881,7 +126546,8 @@
   "flip": null,
   "frozen_at": "2026-12-31 22:53 UTC",
   "game_id": 401910231,
-  "hit": null,
+  "graded_at": "2027-01-01 01:28 UTC",
+  "hit": false,
   "home": true,
   "kladder": [
    [
@@ -125907,6 +126573,9 @@
   ],
   "label": "lean",
   "line": 3.5,
+  "line_errs": {
+   "kalshi": 2.5
+  },
   "line_source": "kalshi",
   "lines": {
    "kalshi": 3.5
@@ -125922,6 +126591,7 @@
   "move": null,
   "move_dir": null,
   "opp": "BKN",
+  "our_err": 3.3,
   "out_ctx": [
    "Ben Saraf",
    "Ben Simmons",
@@ -125980,7 +126650,7 @@
   },
   "src_key": "kalshi",
   "stat": "reb",
-  "status": "pending",
+  "status": "graded",
   "team": "SAC",
   "tier": "15+ games this season",
   "tip_utc": "2026-12-31T23:00:00+00:00",
