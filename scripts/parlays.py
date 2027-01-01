@@ -47,6 +47,7 @@ import predictions
 DIR = Path(__file__).parent.parent / "data" / "parlays"
 FAMILIES = [
     ("combo", "Combined model", (2, 3), "Only Combined model 4+ picks, the one group of player props beating its price live (57% vs about 54% needed since Dec 21). Biggest edge first, one leg per game. Tracked with no stake until it earns one."),
+    ("tipster", "Tipster + model", (2, 3), "Single player props from the tipsters we follow closest where our projection agrees with their side and our chance at their line beats their posted price. On their own those picks are ahead (about 57% vs 53% needed since Nov 20), but replayed as parlays they went 4/23 as 2-legs and 0/7 as 3-legs, so this is tracking only and kept out of the main record until it proves itself"),
     ("single", "Best single", (1,), "The one play whose kind of pick has really hit furthest above what its price needs (its group's graded record, 30+ picks), the same test Best Value uses. No single on nights when none clear it."),
     ("gap", "Books got it wrong", (1, 2, 3), "Where the site disagrees most with the book's own odds (its chance minus the book's fair chance, 3+ points). Tracking only: picks like this hit 47.7% when the book said 51.6% (375 picks, -12.8% per unit), so the book has been right more often. It earns a stake back if gap picks turn profitable over 100+ picks."),
     ("safe", "Safest props", (2, 3, 4), "The highest-chance player props on the board, one per game."),
@@ -54,7 +55,7 @@ FAMILIES = [
     ("ml", "Moneyline", (2, 3, 4), "The site's moneyline picks with the highest chance to win, one per game."),
     ("news", "Injury news", (1, 2, 3, 4), "Today's injury-news plays while their lines still haven't moved (teammates who have done more, or less, without the player just ruled out): the strongest one as a single, and 2-, 3- and 4-leg parlays when news hits that many games. Tracked with no stake until news plays earn one; kept out of the main record."),
 ]
-PAPER = {"news", "gap"}
+PAPER = {"news", "gap", "tipster"}
 # Jan 1 2027: injury-news parlays stopped. Graded Oct 28 - Dec 31: 455 tickets, about -96U at 1U; the news plays
 # under them hit 51.3% vs 54.6% needed (3,512 plays, -6% per bet) and no kind of news play (stat, side, bump size,
 # book, model agrees) was ahead in both Oct-Nov and December. Their record stays on the page; no new ones are built.
@@ -131,8 +132,8 @@ def _kalshi_ok(leg):
     return bool(leg.get("kalshi_bet")) or (leg["kind"] == "game" and leg["src"] == "kalshi")
 
 
-def candidates(date: str, now: datetime) -> dict:
-    """Open legs per family, best first."""
+def candidates(date: str, now: datetime, tips: list | None = None) -> dict:
+    """Open legs per family, best first. tips = tipsters.summary()["tonight"] (None: tipster legs unknown yet)."""
     ps = predictions.load_date(date)
     ts = predictions.load_date(date, team=True)
 
@@ -168,8 +169,45 @@ def candidates(date: str, now: datetime) -> dict:
     by = lambda xs: sorted(xs, key=lambda x: -x["chance"])  # noqa: E731
     gap = sorted([x for x in pl + gl if x["gap"] is not None and x["gap"] >= GAP_MIN and x["chance"] >= 0.55], key=lambda x: -x["gap"])
     single = real_good
-    return {"combo": combo_legs(date, now, ps, hurt), "single": single, "gap": gap, "safe": by(pl), "value": good,
+    return {"combo": combo_legs(date, now, ps, hurt), "tipster": tipster_legs(now, ps, hurt, tips or []), "single": single, "gap": gap, "safe": by(pl), "value": good,
             "ml": by(ml), "news": []}
+
+
+def tipster_legs(now: datetime, ps: dict, hurt, tips: list) -> list[dict]:
+    """Tonight's single-leg tipster props (tipsters.AGREE_SRC) where our projection agrees with their side
+    (model tag agree or strong), at the tipster's posted line and price; chance = our model at that line."""
+    import model
+    import tipsters as T
+    idx = {(p["player"], p["stat"]): (k, p) for k, p in ps.items()}
+    out = []
+    for r in tips:
+        tag = (r.get("model") or {}).get("tag")
+        lg = (r.get("legs") or [None])[0]
+        if (r.get("kind") != "prop" or len(r.get("legs") or []) != 1 or tag not in ("agree", "strong")
+                or r.get("tipster") not in T.AGREE_SRC or r.get("status") == "graded" or not r.get("odds") or not lg):
+            continue
+        kp = idx.get((lg.get("player"), lg.get("stat")))
+        if not kp or lg.get("line") is None:
+            continue
+        k, p = kp
+        t = _tip(p)
+        if p.get("status") != "pending" or t is None or now >= t or p["player"] in hurt or p.get("projected") is None:
+            continue
+        over = str(lg.get("side", "over")).lower() == "over"
+        try:
+            po = model.prob_over(p["stat"], p["projected"], p.get("var"), float(lg["line"]))
+        except Exception:  # noqa: BLE001
+            continue
+        o = r["odds"]
+        be = (-o) / (-o + 100) if o < 0 else 100 / (o + 100)
+        leg = _player_leg(k, {**p, "call": "OVER" if over else "UNDER", "line": float(lg["line"]), "line_source": "tipster",
+                              "anchor": None, "chance": round(po if over else 1 - po, 4), "break_even": be})
+        leg.update(units=0.0, market_side=None, gap=None, rec=f"{r.get('tipster')} + model", proven=None, trust=0.0,
+                   rgap=None, edge=round(leg["chance"] - be, 4), tipster=r.get("tipster"), tip_id=r.get("id"),
+                   src=(r.get("who") if isinstance(r.get("who"), str) else (r.get("who") or {}).get("name")) or r.get("tipster"), price_str=f"{int(o):+d}")
+        if leg["edge"] > 0:   # our chance at their line must still beat their price
+            out.append(leg)
+    return sorted(out, key=lambda l: -l["edge"])
 
 
 def combo_legs(date: str, now: datetime, ps: dict, hurt) -> list[dict]:
@@ -329,11 +367,14 @@ def _summary(legs, fam=None):
             "all_kalshi": all(_kalshi_ok(l) for l in legs), "first_tip": min(l["tip_utc"] for l in legs)}
 
 
-def sync(date: str, now: datetime | None = None) -> dict:
-    """Create / refresh tonight's parlays; locked ones never change."""
+def sync(date: str, now: datetime | None = None, tips: list | None = None) -> dict:
+    """Create / refresh tonight's parlays; locked ones never change. Without tips (the early call in the build,
+    before the Tipsters tab is computed) open Tipster + model parlays are left as they are; the later call
+    with tips rebuilds everything."""
     now = now or _now()
     store = load_date(date)
-    cands = candidates(date, now)
+    cands = candidates(date, now, tips)
+    keep_tip = tips is None
     form = _form()
     stamp = now.strftime("%Y-%m-%d %H:%M UTC")
     # a parlay type that was retired before it locked is dropped (never graded)
@@ -354,7 +395,7 @@ def sync(date: str, now: datetime | None = None) -> dict:
             cur = store.get(pid)
             if cur and not cur.get("locked_at") and cur.get("status") == "pending" and now >= datetime.fromisoformat(cur["first_tip"]):
                 cur["locked_at"] = stamp
-            if cur and (cur.get("locked_at") or cur.get("status") != "pending"):
+            if cur and (cur.get("locked_at") or cur.get("status") != "pending" or (keep_tip and fam == "tipster")):
                 locked += 1
                 used |= {_used_key(l) for l in cur["legs"]}
                 continue

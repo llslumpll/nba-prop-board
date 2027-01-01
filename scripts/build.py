@@ -562,6 +562,11 @@ def build(args) -> None:
     try:  # Tipsters tab (update 78): tail-test prices + cushion combo for today, then grade everything
         tipsters.sync(sl, now)
         tp = tipsters.summary(box, sl, now)
+        try:  # Jan 1 2027: Tipster + model parlays need tonight's tipster picks, so parlays re-sync here
+            if sl.get("date"):
+                print(f"Parlays (with tipster legs): {parlays.sync(sl['date'], now, tips=tp.get('tonight') or [])}")
+        except Exception as e:  # noqa: BLE001
+            print(f"Parlays with tipster legs failed: {e}")
         try:  # site ladders vs Sam (update 89)
             import siteladder
             siteladder.sync(box, sl, now)
