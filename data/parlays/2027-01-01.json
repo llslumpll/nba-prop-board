@@ -732,7 +732,8 @@
     "proven": null,
     "trust": 0.0,
     "rgap": null,
-    "edge": 0.0577
+    "edge": 0.0577,
+    "result": "miss"
    },
    {
     "kalshi_bet": null,
@@ -798,12 +799,17 @@
   "first_tip": "2027-01-01T22:00:00+00:00",
   "priced_at": "2027-01-01T21:45+00:00",
   "stake": 0.0,
-  "status": "pending",
-  "hit": null,
+  "status": "graded",
+  "hit": false,
   "created_at": "2027-01-01 21:22 UTC",
   "updated_at": "2027-01-01 21:22 UTC",
   "changes": 0,
-  "locked_at": "2027-01-01 22:01 UTC"
+  "locked_at": "2027-01-01 22:01 UTC",
+  "graded_at": "2027-01-02 05:00 UTC",
+  "legs_played": 3,
+  "pays_final": 6.28,
+  "units": -1.0,
+  "staked_units": 0.0
  },
  "tipster-2": {
   "id": "tipster-2",
@@ -839,7 +845,8 @@
     "edge": 0.0899,
     "tipster": "izzo",
     "tip_id": "2027-01-01-izzo-1171",
-    "price_str": "-113"
+    "price_str": "-113",
+    "result": "hit"
    },
    {
     "kalshi_bet": null,
@@ -880,12 +887,17 @@
   "first_tip": "2027-01-02T00:30:00+00:00",
   "priced_at": "2027-01-02T00:25+00:00",
   "stake": 1.0,
-  "status": "pending",
-  "hit": null,
+  "status": "graded",
+  "hit": true,
   "created_at": "2027-01-01 21:22 UTC",
   "updated_at": "2027-01-01 21:22 UTC",
   "changes": 0,
-  "locked_at": "2027-01-02 00:30 UTC"
+  "locked_at": "2027-01-02 00:30 UTC",
+  "graded_at": "2027-01-02 05:00 UTC",
+  "legs_played": 2,
+  "pays_final": 3.52,
+  "units": 2.52,
+  "staked_units": 2.52
  },
  "gap-2": {
   "id": "gap-2",
@@ -944,7 +956,8 @@
     "rec": "228/426",
     "proven": null,
     "trust": 0.5356,
-    "rgap": -0.006591647331786632
+    "rgap": -0.006591647331786632,
+    "result": "hit"
    }
   ],
   "chance": 0.3124,
@@ -954,11 +967,16 @@
   "first_tip": "2027-01-02T00:30:00+00:00",
   "priced_at": "2027-01-02T00:25+00:00",
   "stake": 0.0,
-  "status": "pending",
-  "hit": null,
+  "status": "graded",
+  "hit": true,
   "created_at": "2027-01-01 23:49 UTC",
   "updated_at": "2027-01-02 00:25 UTC",
   "changes": 3,
-  "locked_at": "2027-01-02 00:30 UTC"
+  "locked_at": "2027-01-02 00:30 UTC",
+  "graded_at": "2027-01-02 05:00 UTC",
+  "legs_played": 2,
+  "pays_final": 3.43,
+  "units": 2.43,
+  "staked_units": 0.0
  }
 }
